@@ -1,0 +1,108 @@
+# Catalogo del brano: fonte unica delle parti generate della scheda (ADR 0003).
+# Nessuna melodia, in alcuna forma (ADR 0002).
+slug = "take-the-a-train"
+titolo = "Take the “A” Train"
+autori = [{ nome = "Billy Strayhorn", ruolo = "musica e testo" }]
+anno = 1941
+origine = "brano strumentale scritto per l'orchestra di Duke Ellington, che ne fece la propria sigla"
+famiglia = "6-swing-medium"
+forma = "AABA 32"
+livello = 1
+tonalita = "Do maggiore"
+chiave = "c major"
+feel = "medium swing"
+bpm_uso = 140
+bpm_studio = 70
+versione = "griglia del lead sheet in Do (Jazz Play-Along, vol. 1). Le sigle sono semplificate alle forme del catalogo: D7(9/♯11) diventa D7 e l'ultima battuta del bridge, G7–G7(♭9), un solo G7. La prima e l'ultima A chiudono con Dm7–G7, la seconda con Gm7–C7, il II–V del Fa del bridge. Da confrontare con la registrazione di riferimento."
+# ADR 0005: note al canto, una per accordo, ad altezza reale (E4 = prima corda a vuoto).
+# "-" = pausa, "?" = da trascrivere. Lo spartito si pubblica solo con canto_verificato = true.
+# Note ricavate dal lead sheet in Do (Jazz Play-Along, vol. 1): su ogni accordo la nota lunga del tema.
+canto_verificato = true
+
+[[sezioni]]
+nome = "A"
+battute = ["C6", "C6", "D7", "D7", "Dm7", "G7", "C6", "Dm7 G7"]
+canto = ["G4", "E5", "G#4", "G#4", "A4", "A4", "E4", "E4 -"]
+
+[[sezioni]]
+nome = "A"
+battute = ["C6", "C6", "D7", "D7", "Dm7", "G7", "C6", "Gm7 C7"]
+canto = ["G4", "E5", "G#4", "G#4", "A4", "A4", "E4", "E4 -"]
+
+[[sezioni]]
+nome = "B"
+battute = ["Fmaj7", "Fmaj7", "Fmaj7", "Fmaj7", "D7", "D7", "Dm7", "G7"]
+canto = ["C5", "F4", "A4", "A4", "C5", "F#4", "A4", "A4"]
+
+[[sezioni]]
+nome = "A"
+battute = ["C6", "C6", "D7", "D7", "Dm7", "G7", "C6", "Dm7 G7"]
+canto = ["G4", "E5", "G#4", "G#4", "A4", "A4", "E4", "E4 -"]
+
+[[ascolti]]
+ruolo = "riferimento"
+artista = "Duke Ellington and His Famous Orchestra"
+versione = "incisione per la Victor del 15 febbraio 1941"
+youtube = "https://www.youtube.com/watch?v=rMsAwdDbTpA"
+compito = "Ascolta l'introduzione del pianoforte, poi conta le 32 battute del tema e segna dove inizia il bridge. Senti la nota lunga e tesa della terza battuta, sul D7? È il suono che fa riconoscere il brano."
+
+[[ascolti]]
+ruolo = "riferimento"
+artista = "Clifford Brown e Max Roach"
+versione = "Study in Brown (EmArcy), 1955"
+youtube = "https://www.youtube.com/watch?v=cZO_hGJaIKk"
+compito = "Il tempo è molto più veloce della versione di Ellington: riesci ancora a seguire la forma? Durante gli assoli segna l'inizio di ogni chorus e di ogni bridge."
+
+[[ascolti]]
+ruolo = "riferimento"
+artista = "Ella Fitzgerald con Duke Ellington and His Orchestra"
+versione = "Ella Fitzgerald Sings the Duke Ellington Song Book (Verve), 1957"
+youtube = "https://www.youtube.com/watch?v=31MD-4qpHyg"
+compito = "Impara il tema dalla voce: canta la prima A insieme a Ella, poi senza il disco. Nell'improvvisazione vocale, riesci a seguire la forma e a sentire quando arriva il bridge in Fa?"
+
+[[ascolti]]
+ruolo = "riferimento"
+artista = "Charles Mingus"
+versione = "Pre-Bird (Mercury), 1960"
+youtube = "https://www.youtube.com/watch?v=IXxePStP0T0"
+compito = "Mingus non suona il brano da solo: ascolta cosa succede quando entra un secondo tema sopra il primo. Riesci a seguire la griglia di Take the “A” Train sotto le due melodie?"
+
+[[ascolti]]
+ruolo = "riferimento"
+artista = "Joe Henderson"
+versione = "Lush Life: The Music of Billy Strayhorn (Verve), 1991"
+youtube = "https://www.youtube.com/watch?v=DZO7QU0ZWW8"
+compito = "Confronta l'esposizione del tema con quella di Ellington: che cosa cambia nel ritmo e nel suono? Conta le battute e segna dove inizia il bridge."
+
+[[ascolti]]
+ruolo = "chitarra"
+artista = "Barney Kessel con l'Oscar Peterson Trio"
+versione = "Oscar Peterson Plays the Duke Ellington Song Book (Clef), 1952"
+youtube = "https://www.youtube.com/watch?v=Qw2bQ49IyFg"
+compito = "Un trio di pianoforte, chitarra e contrabbasso, senza batteria: ascolta come la chitarra di Kessel tiene il tempo con l'accompagnamento. Prova a suonare gli shell sopra la registrazione."
+
+[[ascolti]]
+ruolo = "chitarra"
+artista = "Kenny Burrell"
+versione = "Ellington Is Forever, Vol. 2 (Fantasy), 1975"
+youtube = "https://www.youtube.com/watch?v=PXtxIHJpPqE"
+compito = "Conta i chorus dell'assolo di chitarra e segna l'inizio di ogni bridge. Senti, anche senza il tema, il momento in cui D7 diventa Dm7?"
+
+[[ascolti]]
+ruolo = "chitarra"
+artista = "George Benson"
+versione = "Bad Benson (CTI), 1974, brano aggiunto nella ristampa"
+youtube = "https://www.youtube.com/watch?v=ZObtyFHJwKo"
+compito = "Ascolta l'esposizione del tema: dove Benson lo suona a note singole e dove in ottave? Nell'assolo, segui le frasi veloci senza perdere la forma: dove arriva il bridge?"
+
+[[collegati]]
+slug = "satin-doll"
+motivo = "l'altro brano di Ellington e Strayhorn in Do maggiore, con la stessa forma AABA di 32 battute"
+
+[[collegati]]
+slug = "all-of-me"
+motivo = "un altro swing medium di livello 1 in Do maggiore, costruito su dominanti secondarie"
+
+[[collegati]]
+slug = "in-a-sentimental-mood"
+motivo = "un brano di Duke Ellington in forma AABA, a tempo di ballad"

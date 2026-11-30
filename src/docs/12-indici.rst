@@ -19,6 +19,7 @@ Per forma
 - :doc:`brani/oleo`
 - :doc:`brani/satin-doll`
 - :doc:`brani/so-what`
+- :doc:`brani/take-the-a-train`
 
 **AABA 40**
 
@@ -55,6 +56,7 @@ Per tonalità
 
 - :doc:`brani/all-of-me`
 - :doc:`brani/satin-doll`
+- :doc:`brani/take-the-a-train`
 
 **Do minore**
 
@@ -125,6 +127,7 @@ Per tempo e feel
 - :doc:`brani/nows-the-time`
 - :doc:`brani/satin-doll`
 - :doc:`brani/so-what`
+- :doc:`brani/take-the-a-train`
 - :doc:`brani/there-will-never-be-another-you`
 
 **up swing**
@@ -144,6 +147,7 @@ Per livello
 - :doc:`brani/blue-monk`
 - :doc:`brani/mr-pc`
 - :doc:`brani/so-what`
+- :doc:`brani/take-the-a-train`
 
 **Livello 2**
 

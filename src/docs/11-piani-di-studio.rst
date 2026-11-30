@@ -21,6 +21,7 @@ Livello 1
 - :doc:`brani/blue-monk` — blues 12, medium swing
 - :doc:`brani/mr-pc` — blues 12, up swing
 - :doc:`brani/so-what` — AABA 32, medium swing
+- :doc:`brani/take-the-a-train` — AABA 32, medium swing
 
 Livello 2
 ---------

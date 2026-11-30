@@ -246,5 +246,6 @@ Brani collegati
 - :doc:`In a Sentimental Mood <in-a-sentimental-mood>`: l'altro brano di Duke Ellington del volume, con la stessa forma AABA di 32 battute.
 - :doc:`All of Me <all-of-me>`: un altro swing medium in Do maggiore, costruito su dominanti secondarie.
 - :doc:`There Will Never Be Another You <there-will-never-be-another-you>`: anche qui i II–V puntano a gradi diversi della tonalità.
+- :doc:`Take the “A” Train <take-the-a-train>`: il brano di Billy Strayhorn che divenne la sigla dell'orchestra di Ellington, anch'esso AABA in Do.
 
 .. END collegati

@@ -31,6 +31,10 @@ Brani
      - AABA 32
      - Do maggiore
      - 2
+   * - :doc:`brani/take-the-a-train`
+     - AABA 32
+     - Do maggiore
+     - 1
    * - :doc:`brani/there-will-never-be-another-you`
      - ABAC 32
      - Mi♭ maggiore
@@ -42,6 +46,7 @@ Brani
    brani/all-of-me
    brani/autumn-leaves
    brani/satin-doll
+   brani/take-the-a-train
    brani/there-will-never-be-another-you
 
 .. END brani
