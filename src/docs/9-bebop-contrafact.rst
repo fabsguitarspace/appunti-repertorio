@@ -27,11 +27,16 @@ Brani
      - AABA 32
      - Si♭ maggiore
      - 3
+   * - :doc:`brani/ornithology`
+     - ABAC 32
+     - Sol maggiore
+     - 3
 
 .. toctree::
    :hidden:
 
    brani/i-got-rhythm
    brani/oleo
+   brani/ornithology
 
 .. END brani

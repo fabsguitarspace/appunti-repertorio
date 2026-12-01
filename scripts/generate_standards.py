@@ -14,6 +14,8 @@ Per ogni brano produce:
 
 Le basi hanno basso, batteria e accompagnamento, senza melodia. Il campo ``feel`` sceglie
 il disegno ritmico: ``ballad`` (due movimenti), ``bossa`` o ``crome dritte`` (crome regolari) o swing negli altri casi.
+Il campo facoltativo ``chord_melody = false`` toglie dalla scheda la sezione Chord melody, per i temi
+che un voicing per accordo non rende (linee bebop veloci): il brano allora non ha il campo ``canto``.
 Il campo facoltativo ``metro`` (``"4/4"`` se assente, oppure ``"3/4"``) dà il numero di movimenti per battuta. I file .ly generati
 non vanno modificati a mano. Nelle schede RST il generatore riscrive solo le parti
 comprese fra i marcatori ``.. BEGIN nome:`` e ``.. END nome``; se una scheda non
@@ -176,6 +178,8 @@ def load_catalogue():
             raise ValueError(f"{t['slug']}: famiglia sconosciuta {t['famiglia']}")
         if len(bars_of(t)) != expected_bars(t):
             raise ValueError(f"{t['slug']}: {len(bars_of(t))} battute, forma {t['forma']}")
+        if not has_chord_melody(t) and any('canto' in sec for sec in t['sezioni']):
+            raise ValueError(f"{t['slug']}: chord_melody = false ma il catalogo ha il campo canto")
         for key in t:
             if key.lower() in ('melodia', 'melody', 'tema_note'):
                 raise ValueError(f"{t['slug']}: campo vietato dall'ADR 0002: {key}")
@@ -292,8 +296,13 @@ def canto_complete(tune):
     return all('?' not in bar.split() for sec in tune['sezioni'] for bar in sec.get('canto', []))
 
 
+def has_chord_melody(tune):
+    """Falso se il brano esclude la sezione Chord melody (``chord_melody = false``)."""
+    return tune.get('chord_melody', True) is not False
+
+
 def chord_melody_published(tune):
-    if canto_of(tune) is None or tune.get('canto_verificato') is not True:
+    if not has_chord_melody(tune) or canto_of(tune) is None or tune.get('canto_verificato') is not True:
         return False
     if not canto_complete(tune):
         raise ValueError(f"{tune['slug']}: canto_verificato = true ma ci sono note da trascrivere ('?')")
@@ -996,6 +1005,8 @@ def skeleton(t):
     title = t['titolo']
     parts = [f".. _brano-{t['slug']}:\n\n{title}\n{'=' * len(title)}"]
     for key, heading in SKELETON:
+        if key == 'chordmelody' and not has_chord_melody(t):
+            continue
         section = f'{heading}\n{"-" * len(heading)}\n\n' if heading else ''
         if key in GENERATED_IN_CARD:
             section += marker(key, '')
@@ -1068,7 +1079,7 @@ def write_docs(tunes):
     by_slug = {t['slug']: t for t in tunes}
     for t in tunes:
         bars = bars_of(t)
-        update(DOCS / 'brani' / f"{t['slug']}.rst", {
+        blocks = {
             'identita': block_identita(t),
             'ascolti': block_ascolti(t),
             'forma': block_forma(t, bars),
@@ -1078,7 +1089,10 @@ def write_docs(tunes):
             'guide': block_media(t, 'guide-tones', 'guide tones', f"guide tones a {t['bpm_studio']} BPM"),
             'base': block_base(t),
             'collegati': block_collegati(t, by_slug),
-        }, create=skeleton(t))
+        }
+        if not has_chord_melody(t):
+            del blocks['chordmelody']
+        update(DOCS / 'brani' / f"{t['slug']}.rst", blocks, create=skeleton(t))
     for family in FAMILIES:
         members = sorted((t for t in tunes if t['famiglia'] == family), key=sort_key)
         update(DOCS / f'{family}.rst', {'brani': family_block(members)})

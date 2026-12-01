@@ -36,6 +36,7 @@ Per forma
 **ABAC 32**
 
 - :doc:`brani/all-of-me`
+- :doc:`brani/ornithology`
 - :doc:`brani/there-will-never-be-another-you`
 
 **blues 12**
@@ -93,6 +94,10 @@ Per tonalità
 - :doc:`brani/i-got-rhythm`
 - :doc:`brani/oleo`
 
+**Sol maggiore**
+
+- :doc:`brani/ornithology`
+
 **Sol minore**
 
 - :doc:`brani/autumn-leaves`
@@ -135,6 +140,7 @@ Per tempo e feel
 - :doc:`brani/i-got-rhythm`
 - :doc:`brani/mr-pc`
 - :doc:`brani/oleo`
+- :doc:`brani/ornithology`
 
 Per livello
 -----------
@@ -165,5 +171,6 @@ Per livello
 - :doc:`brani/blues-for-alice`
 - :doc:`brani/i-got-rhythm`
 - :doc:`brani/oleo`
+- :doc:`brani/ornithology`
 
 .. END indici

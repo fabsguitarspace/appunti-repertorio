@@ -14,17 +14,13 @@ feel = "medium swing"
 bpm_uso = 160
 bpm_studio = 80
 versione = "«Bird blues» in Fa dal lead sheet in Do: il primo accordo è F6 e le battute 2–10 sono una catena di II–V che scende fino a Gm7–C7. Le sigle sono semplificate alle forme del catalogo: A7(♭9) diventa A7; la coda finale su Fmaj9 non è riportata. Molti fake book scrivono Fmaj7 al posto di F6 e D7 al posto di Dm7 nell'undicesima battuta. Da confrontare con la registrazione di riferimento."
-# ADR 0005: note al canto, una per accordo, ad altezza reale (E4 = prima corda a vuoto).
-# "-" = pausa, "?" = da trascrivere. Lo spartito si pubblica solo con canto_verificato = true.
-# Note dal lead sheet fornito dall'utente il 26 novembre 2026, da controllare a orecchio.
-canto_verificato = true
+# Nessuna sezione Chord melody: un voicing per accordo non rende un tema bebop.
+chord_melody = false
 
 [[sezioni]]
 nome = "A"
 battute = ["F6", "Em7 A7", "Dm7 G7", "Cm7 F7", "Bb7", "Bbm7 Eb7", "Am7 D7", "Abm7 Db7",
            "Gm7", "C7", "F6 Dm7", "Gm7 C7"]
-canto = ["F5", "D5 C#5", "A4 G4", "Eb4 F4", "C5", "Eb5 C5", "A4 D4", "Db5 Bb4",
-         "G4", "A4", "C5 G4", "D5 A4"]
 
 [[ascolti]]
 ruolo = "riferimento"

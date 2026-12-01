@@ -14,14 +14,12 @@ feel = "medium swing"
 bpm_uso = 160
 bpm_studio = 80
 versione = "blues bebop in Fa con il diminuito alla sesta battuta e la discesa cromatica di dominanti E7–E♭7–D7 verso Gm7 nelle battute 7 e 8, come nel tema dei fake book. Nei chorus di assolo molti suonano le battute 6–8 più semplici (B♭7, F7, F7). Da confrontare con la registrazione di riferimento."
-# ADR 0005: note al canto, una per accordo, ad altezza reale (E4 = prima corda a vuoto).
-# "-" = pausa, "?" = da trascrivere. Lo spartito si pubblica solo con canto_verificato = true.
-canto_verificato = true
+# Nessuna sezione Chord melody: un voicing per accordo non rende un tema bebop.
+chord_melody = false
 
 [[sezioni]]
 nome = "A"
 battute = ["F7", "Bb7", "F7", "F7", "Bb7", "Bdim7", "F7/C E7", "Eb7 D7", "Gm7", "C7", "F7", "F7"]
-canto = ["F4", "F4", "F4", "F4", "F4", "F4", "F4 F4", "F4 F4", "A4", "G4", "C4", "C4"]
 
 [[ascolti]]
 ruolo = "riferimento"
@@ -42,7 +40,7 @@ ruolo = "chitarra"
 artista = "Joe Pass"
 versione = "Virtuoso #4 (Pablo), chitarra sola, pubblicato nel 1983"
 youtube = "https://www.youtube.com/watch?v=gDu-c6YzJbE"
-compito = "Joe Pass suona senza accompagnamento. Ascolta il tema: dove suona il riff a note singole e dove mette un accordo o un basso sotto? Confronta le sue scelte con lo spartito del chord melody di questa scheda."
+compito = "Joe Pass suona senza accompagnamento. Ascolta il tema: dove suona il riff a note singole e dove mette un accordo o un basso sotto?"
 
 [[ascolti]]
 ruolo = "chitarra"

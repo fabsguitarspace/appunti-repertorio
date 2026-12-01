@@ -134,31 +134,6 @@ Accompagnamento
 
 .. END accompagnamento
 
-Chord melody
-------------
-
-.. BEGIN chordmelody: generato da scripts/generate_standards.py, non modificare a mano
-
-Il chord melody è il tema suonato da soli, con gli accordi sotto. La scheda propone un voicing per ogni cambio di accordo, senza ritmo e senza le note fra un cambio e l'altro: l'arrangiamento lo completi tu, partendo dal tema imparato a orecchio.
-
-Il vocabolario è in `Voicing per il chord melody <https://appunti-pratica-per-chitarra-jazz.readthedocs.io/it/latest/6-accordi.html#chord-melody-voicings>`__ negli Appunti di Pratica. L'esempio `Mettere tutto insieme: otto battute <https://appunti-pratica-per-chitarra-jazz.readthedocs.io/it/latest/6-accordi.html#mettere-tutto-insieme-otto-battute>`__ mostra il procedimento su una progressione originale.
-
-#. Trova il tema in Fa maggiore sulle prime tre corde, all'ottava più acuta che ti è comoda: la melodia deve restare sempre sopra gli accordi.
-#. Su ogni cambio di accordo suona il voicing dello spartito qui sotto: ha la nota del tema al canto ed è scelto per muovere la mano il meno possibile. Se una forma non ti è comoda, cercane un'altra drop 2 o drop 3 con la stessa nota in cima, senza la settima al basso. Dove nessuna lo permette, lo spartito ripiega, in quest'ordine, su close position, rootless, voicing per quarte, upper structure o una forma aperta con la terza al basso.
-#. Fra un cambio e l'altro suona le note del tema da sole, o con il solo basso sotto.
-#. In 8 battute su 12 gli accordi cambiano a metà battuta: lì scegli forme drop 2 o drop 3 vicine fra loro, per non spostare la mano.
-#. Studialo lento ma in tempo: accordi sui tempi forti e sulle note lunghe, note singole sulle crome.
-
-.. image:: ../_static/music/blues-for-alice-chord-melody.*
-   :width: 100%
-   :alt: Blues for Alice: un voicing per ogni cambio di accordo, con la nota del tema al canto
-
-**Compito.** Arrangia il primo chorus (12 battute), con un accordo su ogni cambio, e suonalo senza base, lentamente e senza fermarti.
-
-**Verifica.** La nota più acuta di ogni accordo è sempre quella del tema? Chi ascolta riconosce il brano senza la base?
-
-.. END chordmelody
-
 Linee per improvvisare
 ----------------------
 

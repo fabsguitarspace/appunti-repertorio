@@ -83,7 +83,8 @@ def test_catalogo_e_schede():
     for t in tunes:
         card = (DOCS / 'brani' / (t['slug'] + '.rst')).read_text()
         headings = [h for h in re.findall(r'^(.+)\n-+$', card, re.MULTILINE)]
-        assert headings == SCHEDA, (t['slug'], headings)
+        expected = SCHEDA if g.has_chord_melody(t) else [h for h in SCHEDA if h != 'Chord melody']
+        assert headings == expected, (t['slug'], headings)
         assert '*Da scrivere.*' not in card, t['slug']
         for stem, exts in SUFFIXES.items():
             for ext in exts:

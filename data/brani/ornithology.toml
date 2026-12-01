@@ -1,0 +1,58 @@
+# Catalogo del brano: fonte unica delle parti generate della scheda (ADR 0003).
+# Nessuna melodia, in alcuna forma (ADR 0002).
+slug = "ornithology"
+titolo = "Ornithology"
+autori = [{ nome = "Charlie Parker", ruolo = "musica" }, { nome = "Benny Harris", ruolo = "musica" }]
+anno = 1946
+origine = "tema bebop sugli accordi di How High the Moon (Morgan Lewis e Nancy Hamilton, 1940), inciso per la Dial dal settetto di Charlie Parker"
+famiglia = "9-bebop-contrafact"
+forma = "ABAC 32"
+livello = 3
+tonalita = "Sol maggiore"
+chiave = "g major"
+feel = "up swing"
+bpm_uso = 200
+bpm_studio = 80
+versione = "griglia d'uso più diffusa in Sol, quella di How High the Moon: Gmaj7 per due battute, poi i II–V che portano a Fa e a Mi♭, e il ritorno a Sol con Am7♭5–D7. Nella C il turnaround Cm7–F7 è il IV minore con la sua dominante (backdoor). Sigle ricostruite, non ricavate da un lead sheet: da confrontare con la registrazione di riferimento."
+# Nessuna sezione Chord melody: un voicing per accordo non rende un tema bebop di crome veloci.
+chord_melody = false
+
+[[sezioni]]
+nome = "A"
+battute = ["Gmaj7", "Gmaj7", "Gm7", "C7", "Fmaj7", "Fmaj7", "Fm7", "Bb7"]
+
+[[sezioni]]
+nome = "B"
+battute = ["Ebmaj7", "Am7b5 D7", "Gmaj7", "Am7 D7", "Bm7", "E7", "Am7", "D7"]
+
+[[sezioni]]
+nome = "A"
+battute = ["Gmaj7", "Gmaj7", "Gm7", "C7", "Fmaj7", "Fmaj7", "Fm7", "Bb7"]
+
+[[sezioni]]
+nome = "C"
+battute = ["Ebmaj7", "Am7b5 D7", "Gmaj7", "Bm7b5 E7", "Am7", "Cm7 F7", "Gmaj7", "Am7 D7"]
+
+[[ascolti]]
+ruolo = "riferimento"
+artista = "Charlie Parker Septet"
+versione = "Dial, registrazione del 28 marzo 1946 a Hollywood, con Miles Davis, Lucky Thompson, Dodo Marmarosa, Arv Garrison alla chitarra, Vic McMillan e Roy Porter"
+compito = "Conta le 32 battute del tema e segna dove la seconda metà riparte da capo. Senti, alla terza battuta, che il Sol maggiore diventa minore? È il primo spostamento verso una nuova tonalità."
+
+[[ascolti]]
+ruolo = "riferimento"
+artista = "Ella Fitzgerald"
+versione = "How High the Moon, in Ella in Berlin (Verve), registrazione dal vivo del 13 febbraio 1960"
+compito = "Questa è la canzone da cui Ornithology prende gli accordi. Canta le fondamentali delle prime otto battute insieme al disco: Sol, Sol, Sol, Do, Fa, Fa, Fa, Si♭. Nell'improvvisazione Ella cita il tema di Ornithology: riesci a riconoscerlo?"
+
+[[collegati]]
+slug = "oleo"
+motivo = "un altro contrafact bebop a tempo veloce, sui rhythm changes invece che su How High the Moon"
+
+[[collegati]]
+slug = "there-will-never-be-another-you"
+motivo = "la stessa forma ABAC di 32 battute, con un II–V che porta presto a una tonalità vicina"
+
+[[collegati]]
+slug = "blues-for-alice"
+motivo = "un altro tema di Charlie Parker, dove quasi ogni accordo diventa un II–V"
