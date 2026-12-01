@@ -3,8 +3,8 @@
 Copia identica nei tre volumi (Teoria, Pratica, Repertorio). Quando cambia ``VERSIONE`` in
 conf.py, aggiungere in ``src/docs/note-di-rilascio.rst`` la sezione «X.Y (dal …)».
 
-Solo Repertorio: ogni push su main è un rilascio, quindi le novità vanno subito sotto la data
-di pubblicazione («1° dicembre 2026»), mai in una sezione «Prossimo aggiornamento».
+Ogni push su main è un rilascio (la PATCH avanza da sola), quindi le novità vanno subito sotto
+la data di pubblicazione («1° dicembre 2026»), mai in una sezione «Prossimo aggiornamento».
 """
 from pathlib import Path
 import re
