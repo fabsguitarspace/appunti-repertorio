@@ -17,19 +17,39 @@ Le novità sono raggruppate per MAJOR.MINOR e, all’interno, per data di pubbli
 
 Il volume è in costruzione: le schede crescono un brano alla volta.
 
-Prossimo aggiornamento
-~~~~~~~~~~~~~~~~~~~~~~
+1° dicembre 2026
+~~~~~~~~~~~~~~~~
 
 - Nuova scheda: *Ornithology* di Charlie Parker, il primo contrafact su una canzone di Broadway invece che sui rhythm changes: una forma ABAC di 32 battute in Sol maggiore che passa per Fa e Mi♭ maggiore. Il tema è una linea bebop veloce, quindi la scheda non ha la sezione Chord melody. La scheda di *Oleo* rimanda al nuovo brano.
-- **Chord melody:** le schede di *Oleo* e *Now's the Time* non hanno più la sezione Chord melody e il suo spartito, e la nuova scheda di *Blues for Alice* nasce senza. Sono temi bebop, fatti di frasi veloci o spezzate: un voicing per ogni accordo non li fa riconoscere. Il chord melody resta nelle schede delle canzoni e delle ballad.
-- **Audio:** in tutti gli esempi accordi e linee suonano ora con un piano elettrico dal suono morbido al posto della chitarra sintetizzata. Note, tempi, basso e batteria non cambiano.
+- **Chord melody:** le schede di *Oleo*, *Now's the Time* e *Blues for Alice* non hanno più la sezione Chord melody e il suo spartito. Sono temi bebop, fatti di frasi veloci o spezzate: un voicing per ogni accordo non li fa riconoscere. Il chord melody resta nelle schede delle canzoni e delle ballad.
+
+30 novembre 2026
+~~~~~~~~~~~~~~~~
+
 - Nuova scheda: *Take the “A” Train* di Billy Strayhorn, la sigla dell'orchestra di Duke Ellington: uno swing medium di livello 1 in Do maggiore, dove la dominante sul secondo grado diventa un II–V. Ci sono otto ascolti guidati, tre con la chitarra, e lo spartito del chord melody. La scheda di *Satin Doll* rimanda al nuovo brano.
-- Nuova scheda: *Blues for Alice* di Charlie Parker, il primo blues di livello 3: dodici battute in Fa in cui quasi ogni accordo diventa un II–V. Ci sono cinque ascolti guidati, due con la chitarra. La scheda di *Now's the Time* rimanda al nuovo brano.
+
+26 novembre 2026
+~~~~~~~~~~~~~~~~
+
+- Nuova scheda: *Blues for Alice* di Charlie Parker, il primo blues di livello 3: dodici battute in Fa in cui quasi ogni accordo diventa un II–V. Ci sono cinque ascolti guidati, due con la chitarra, e lo spartito del chord melody. La scheda di *Now's the Time* rimanda al nuovo brano.
+- **Link a YouTube:** i collegamenti ai video e al canale YouTube si aprono ora in una nuova scheda, così la pagina degli appunti resta aperta.
+
+24 novembre 2026
+~~~~~~~~~~~~~~~~
+
+- **Audio:** in tutti gli esempi accordi e linee suonano ora con un piano elettrico dal suono morbido al posto della chitarra sintetizzata. Note, tempi, basso e batteria non cambiano.
 - Nuova scheda: *Footprints* di Wayne Shorter, un blues minore di 24 battute in 3/4, il primo jazz waltz del volume, con basi audio in tre e lo spartito del chord melody. La scheda di *Mr. P.C.* rimanda al nuovo brano.
-- Nuova scheda: *Satin Doll* di Duke Ellington, uno swing medium in Do maggiore costruito su II–V che si spostano senza risolvere, con lo spartito del chord melody. La scheda di *In a Sentimental Mood* rimanda al nuovo brano.
+
+23 novembre 2026
+~~~~~~~~~~~~~~~~
+
 - **Tema scuro:** gli spartiti ora si leggono anche con il tema scuro, con l'inchiostro chiaro sul fondo scuro.
 - **Menu laterale richiudibile:** su computer e tablet il nuovo pulsante nell'intestazione, accanto a quello del tema, nasconde il menu a sinistra e lascia al contenuto tutta la larghezza; lo stesso pulsante lo riapre. La scelta resta valida passando da una pagina all'altra.
-- **Link a YouTube:** i collegamenti ai video e al canale YouTube si aprono ora in una nuova scheda, così la pagina degli appunti resta aperta.
+
+22 novembre 2026
+~~~~~~~~~~~~~~~~
+
+- Nuova scheda: *Satin Doll* di Duke Ellington, uno swing medium in Do maggiore costruito su II–V che si spostano senza risolvere, con lo spartito del chord melody. La scheda di *In a Sentimental Mood* rimanda al nuovo brano.
 
 21 novembre 2026
 ~~~~~~~~~~~~~~~~
