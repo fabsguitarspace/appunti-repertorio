@@ -13,7 +13,7 @@ Il volume è in costruzione: le schede crescono un brano alla volta.
 1° dicembre 2026
 ~~~~~~~~~~~~~~~~
 
-- Nuova scheda: *Ornithology* di Charlie Parker, il primo contrafact su una canzone di Broadway invece che sui rhythm changes: una forma ABAC di 32 battute in Sol maggiore che passa per Fa e Mi♭ maggiore. Il tema è una linea bebop veloce, quindi la scheda non ha la sezione Chord melody. La scheda di *Oleo* rimanda al nuovo brano.
+- Nuova scheda: *Ornithology* di Charlie Parker, il primo contrafact su una canzone di Broadway invece che sui rhythm changes: una forma ABAC di 32 battute in Sol maggiore che passa per Fa e Mi♭ maggiore. Il tema è una linea bebop veloce, quindi la scheda non ha la sezione Chord melody. Ci sono otto ascolti guidati, due con la chitarra. La scheda di *Oleo* rimanda al nuovo brano.
 - **Chord melody:** le schede di *Oleo*, *Now's the Time* e *Blues for Alice* non hanno più la sezione Chord melody e il suo spartito. Sono temi bebop, fatti di frasi veloci o spezzate: un voicing per ogni accordo non li fa riconoscere. Il chord melody resta nelle schede delle canzoni e delle ballad.
 
 30 novembre 2026

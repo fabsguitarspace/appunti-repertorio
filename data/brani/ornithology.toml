@@ -37,13 +37,56 @@ battute = ["Ebmaj7", "Am7b5 D7", "Gmaj7", "Bm7b5 E7", "Am7", "Cm7 F7", "Gmaj7", 
 ruolo = "riferimento"
 artista = "Charlie Parker Septet"
 versione = "Dial, registrazione del 28 marzo 1946 a Hollywood, con Miles Davis, Lucky Thompson, Dodo Marmarosa, Arv Garrison alla chitarra, Vic McMillan e Roy Porter"
+youtube = "https://www.youtube.com/watch?v=OKQcgu8dbuw"
 compito = "Conta le 32 battute del tema e segna dove la seconda metà riparte da capo. Senti, alla terza battuta, che il Sol maggiore diventa minore? È il primo spostamento verso una nuova tonalità."
+
+[[ascolti]]
+ruolo = "riferimento"
+artista = "Bud Powell"
+versione = "The Amazing Bud Powell, Vol. 1 (Blue Note), 1949"
+youtube = "https://www.youtube.com/watch?v=lMUR2dF67I8"
+compito = "Il tema suonato al pianoforte: ascolta la mano sinistra mentre la destra improvvisa. Suona accordi lunghi o brevi colpi? Segna dove cambia accordo e confronta con la mappa della forma."
+
+[[ascolti]]
+ruolo = "riferimento"
+artista = "Charlie Parker"
+versione = "One Night in Birdland, registrazione dal vivo del 1950"
+youtube = "https://www.youtube.com/watch?v=mvZeMCnKvCc"
+compito = "Confronta il tempo con l'incisione del 1946: è più veloce o più lento? Durante l'assolo di Parker segna l'inizio di ogni chorus e prova a dire in quale tonalità si trova: Sol, Fa o Mi♭."
+
+[[ascolti]]
+ruolo = "riferimento"
+artista = "Gerry Mulligan e Chet Baker"
+versione = "Reunion with Chet Baker, 1957"
+youtube = "https://www.youtube.com/watch?v=VGMOH3C-TWA"
+compito = "Un quartetto senza pianoforte: gli accordi li fanno sentire solo il contrabbasso e i due fiati. Mentre uno improvvisa, l'altro suona linee di sostegno: riesci a seguire la forma solo con quelle?"
+
+[[ascolti]]
+ruolo = "riferimento"
+artista = "Sonny Stitt"
+versione = "Stitt Plays Bird, 1963"
+youtube = "https://www.youtube.com/watch?v=KQB-Ju_fXbc"
+compito = "Stitt suona il tema con un fraseggio vicino a quello di Parker. Nell'assolo ascolta la terza e la settima battuta di ogni A: come sottolinea il passaggio dall'accordo maggiore al minore?"
 
 [[ascolti]]
 ruolo = "riferimento"
 artista = "Ella Fitzgerald"
 versione = "How High the Moon, in Ella in Berlin (Verve), registrazione dal vivo del 13 febbraio 1960"
 compito = "Questa è la canzone da cui Ornithology prende gli accordi. Canta le fondamentali delle prime otto battute insieme al disco: Sol, Sol, Sol, Do, Fa, Fa, Fa, Si♭. Nell'improvvisazione Ella cita il tema di Ornithology: riesci a riconoscerlo?"
+
+[[ascolti]]
+ruolo = "chitarra"
+artista = "Biréli Lagrène"
+versione = "Standards, 1992"
+youtube = "https://www.youtube.com/watch?v=VXvPBKCqSsY"
+compito = "Ascolta come Lagrène espone il tema: a note singole, in ottave o con accordi? Nell'assolo conta i chorus e segna l'inizio di ogni seconda metà della forma."
+
+[[ascolti]]
+ruolo = "chitarra"
+artista = "Howard Alden, Frank Vignola e Jimmy Bruno"
+versione = "Concord Jazz Guitar Collective, 1995"
+youtube = "https://www.youtube.com/watch?v=fn90LtcSkSM"
+compito = "Tre chitarre insieme: mentre una improvvisa, che cosa fanno le altre due? Prova ad accompagnare un chorus del video con gli shell della scheda."
 
 [[collegati]]
 slug = "oleo"
