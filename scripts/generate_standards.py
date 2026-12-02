@@ -258,6 +258,19 @@ def guide_line(chords):
 PITCH_RE = re.compile(r'^([A-G])([b#]?)(\d)$')
 # Corde per i voicing a quattro voci: drop 2 su corde adiacenti, drop 3 con una corda saltata.
 CM_SETS = {(4, 3, 2, 1): 'drop 2', (5, 4, 3, 2): 'drop 2', (6, 4, 3, 2): 'drop 3', (5, 3, 2, 1): 'drop 3'}
+# Drop 2-4 (2026-12-02): due voci abbassate d'ottava, su qualsiasi gruppo di quattro corde non adiacenti.
+CM_SETS_24 = tuple(s for s in itertools.combinations((6, 5, 4, 3, 2, 1), 4) if s[0] - s[-1] > 3)
+
+
+def cm_string_sets():
+    """Coppie (corde, forma) della prima scelta: drop 2, drop 3 e drop 2-4."""
+    return list(CM_SETS.items()) + [(s, 'drop 2-4') for s in CM_SETS_24]
+
+
+def cm_stretch(frets):
+    """Presa stirata (2026-12-02): cinque tasti di estensione, o quattro tasti diversi su quattro."""
+    span = max(frets) - min(frets)
+    return span >= 4 or (len(set(frets)) == 4 and span >= 3)
 CM_MAX_FRET = 15
 
 
@@ -326,7 +339,12 @@ def cm_pitch_classes(chord, top):
 
 
 def is_drop(pitches, kind):
-    """pitches ascendenti; drop 2 / drop 3 rispetto a una posizione stretta entro l'ottava."""
+    """pitches ascendenti; drop 2 / drop 3 / drop 2-4 rispetto a una posizione stretta entro l'ottava."""
+    if kind == 'drop 2-4':
+        # le due voci più gravi, riportate su di un'ottava, tornano alla quarta e alla seconda dall'alto
+        close = sorted([pitches[0] + 12, pitches[1] + 12] + pitches[2:])
+        return (close[-1] - close[0] < 12 and close[-1] == pitches[3]
+                and close.index(pitches[0] + 12) == 0 and close.index(pitches[1] + 12) == 2)
     low = pitches[0] + 12
     rest = pitches[1:]
     close = sorted(rest + [low])
@@ -345,7 +363,7 @@ def cm_candidates(chord, top_note, top):
     for name, pc in tones.items():
         names[pc] = chord.root if name == 'R' else chord.tone(name)[0]
     out = []
-    for strings, kind in CM_SETS.items():
+    for strings, kind in cm_string_sets():
         top_fret = top - OPEN[strings[-1]]
         if not 1 <= top_fret <= CM_MAX_FRET:
             continue
@@ -366,14 +384,14 @@ def cm_candidates(chord, top_note, top):
                     if a % 12 == seventh:          # niente settima al basso (2026-11-18)
                         continue
                     frets = [p - OPEN[s] for s, p in zip(strings, pitches)]
-                    if max(frets) - min(frets) > 4:
+                    if max(frets) - min(frets) > 4 or cm_stretch(frets):
                         continue
                     voicing = tuple((s, names[p % 12], p) for s, p in zip(strings[:-1], pitches[:-1]))
                     out.append((voicing + ((strings[-1], top_note, top),), kind))
     return out
 
 
-# Ripiego (2026-11-18): se nessun drop 2/drop 3 evita la settima al basso, si prova in quest'ordine.
+# Ripiego (2026-11-18): se nessun drop 2/drop 3/drop 2-4 evita la settima al basso, si prova in quest'ordine.
 CM_FALLBACK = ('close', 'rootless', 'quarte', 'upper structure', 'spread')
 # Tensioni ammesse oltre ai suoni dell'accordo, come (passi di lettera, semitoni) dalla fondamentale.
 CM_TENSIONS = {
@@ -438,7 +456,7 @@ def cm_fallback_candidates(chord, top_note, top, family):
             if len(set(pcs)) != 4 or not required <= set(pcs) or pcs[0] == no_bass:
                 continue
             frets = [p - OPEN[s] for s, p in zip(strings, pitches)]
-            if max(frets) - min(frets) > 4:
+            if max(frets) - min(frets) > 4 or cm_stretch(frets):
                 continue
             steps = [y - x for x, y in zip(pitches, pitches[1:])]
             if family == 'close' and top - a >= 12:
@@ -456,7 +474,7 @@ def cm_fallback_candidates(chord, top_note, top, family):
 
 
 def chord_melody_options(chord, note, top):
-    """Le forme della prima famiglia che ha soluzioni: drop 2/drop 3, poi il ripiego in ordine."""
+    """Le forme della prima famiglia che ha soluzioni: drop 2/drop 3/drop 2-4, poi il ripiego in ordine."""
     options = cm_candidates(chord, note, top)
     for family in CM_FALLBACK:
         if options:
@@ -937,7 +955,7 @@ def block_chordmelody(t, bars):
         where = 'una battuta' if split == 1 else f'{split} battute'
         inside = 'a metà battuta' if meter(t) == 4 else 'dentro la battuta'
         rhythm.append(f"In {where} su {len(bars)} gli accordi cambiano {inside}: "
-                      'lì scegli forme drop 2 o drop 3 vicine fra loro, per non spostare la mano.')
+                      'lì scegli forme drop 2, drop 3 o drop 2-4 vicine fra loro, per non spostare la mano.')
     if run >= 4:
         rhythm.append(f"Dove un accordo dura fino a {run} battute di fila, cambia voicing sotto le note "
                       'lunghe invece di ripetere la stessa forma.')
@@ -946,10 +964,11 @@ def block_chordmelody(t, bars):
         'la melodia deve restare sempre sopra gli accordi.',
         ('Su ogni cambio di accordo suona il voicing dello spartito qui sotto: ha la nota del tema al '
          'canto ed è scelto per muovere la mano il meno possibile. Se una forma non ti è comoda, cercane '
-         'un\'altra drop 2 o drop 3 con la stessa nota in cima, senza la settima al basso. Dove nessuna lo '
+         'un\'altra drop 2, drop 3 o drop 2-4 con la stessa nota in cima, senza la settima al basso e senza '
+         'stirare la mano su quattro tasti diversi. Dove nessuna lo '
          'permette, lo spartito ripiega, in quest\'ordine, su close position, rootless, voicing per quarte, '
          'upper structure o una forma aperta con la terza al basso.' if published else
-         'Su ogni cambio di accordo cerca un voicing drop 2 o drop 3 che abbia la nota del tema al canto e '
+         'Su ogni cambio di accordo cerca un voicing drop 2, drop 3 o drop 2-4 che abbia la nota del tema al canto e '
          'non la settima al basso. '
          'Se la nota del tema non è un suono dell\'accordo, è una tensione: la nona (o ♭9, ♯9) prende il '
          'posto della fondamentale, l\'undicesima o la tredicesima (o ♯11, ♭13) quello della quinta.'),

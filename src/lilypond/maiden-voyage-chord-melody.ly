@@ -7,19 +7,19 @@ cm = \absolute { \cadenzaOn \omit Staff.TimeSignature
   \sectionLabel "A" <c'\4 g'\3 a'\2 d''\1>1^\markup { \concat { "A" "m7" "/" "D" } } \bar "|"
   <c'\4 g'\3 a'\2 d''\1>1^\markup { \concat { "A" "m7" "/" "D" } } \bar "|"
   <c'\4 g'\3 a'\2 d''\1>1^\markup { \concat { "A" "m7" "/" "D" } } \bar "|"
-  <a\5 e'\4 g'\3 c''\2>1^\markup { \concat { "A" "m7" "/" "D" } } \bar "|" \break
+  <e\6 a\5 g'\3 c''\2>1^\markup { \concat { "A" "m7" "/" "D" } } \bar "|" \break
   <c'\4 g'\3 bf'\2 ef''\1>1^\markup { \concat { "C" "m7" "/" "F" } } \bar "|"
-  <g\5 ef'\3 bf'\2 c''\1>1^\markup { \concat { "C" "m7" "/" "F" } } \bar "|"
-  <g\5 ef'\3 bf'\2 c''\1>1^\markup { \concat { "C" "m7" "/" "F" } } \bar "|"
+  <ef\6 bf\5 g'\3 c''\2>1^\markup { \concat { "C" "m7" "/" "F" } } \bar "|"
+  <ef\6 bf\5 g'\3 c''\2>1^\markup { \concat { "C" "m7" "/" "F" } } \bar "|"
   <c\6 bf\4 ef'\3 a'\2>1^\markup { \concat { "C" "m7" "/" "F" } } \bar "|" \break
   \section \sectionLabel "A" <c'\4 g'\3 a'\2 d''\1>1^\markup { \concat { "A" "m7" "/" "D" } } \bar "|"
   <c'\4 g'\3 a'\2 d''\1>1^\markup { \concat { "A" "m7" "/" "D" } } \bar "|"
   <c'\4 g'\3 a'\2 d''\1>1^\markup { \concat { "A" "m7" "/" "D" } } \bar "|"
-  <a\5 e'\4 g'\3 c''\2>1^\markup { \concat { "A" "m7" "/" "D" } } \bar "|" \break
+  <e\6 a\5 g'\3 c''\2>1^\markup { \concat { "A" "m7" "/" "D" } } \bar "|" \break
   <c'\4 g'\3 bf'\2 ef''\1>1^\markup { \concat { "C" "m7" "/" "F" } } \bar "|"
-  <g\5 ef'\3 bf'\2 c''\1>1^\markup { \concat { "C" "m7" "/" "F" } } \bar "|"
-  <g\5 ef'\3 bf'\2 c''\1>1^\markup { \concat { "C" "m7" "/" "F" } } \bar "|"
-  <g\5 ef'\3 bf'\2 c''\1>1^\markup { \concat { "C" "m7" "/" "F" } } \bar "|" \break
+  <ef\6 bf\5 g'\3 c''\2>1^\markup { \concat { "C" "m7" "/" "F" } } \bar "|"
+  <ef\6 bf\5 g'\3 c''\2>1^\markup { \concat { "C" "m7" "/" "F" } } \bar "|"
+  <ef\6 bf\5 g'\3 c''\2>1^\markup { \concat { "C" "m7" "/" "F" } } \bar "|" \break
   \section \sectionLabel "B" <df'\4 af'\3 bf'\2 f''\1>1^\markup { \concat { "B" \raise #0.7 \fontsize #-3 \flat "m7" "/" "E" \raise #0.7 \fontsize #-3 \flat } } \bar "|"
   <df'\4 af'\3 bf'\2 f''\1>1^\markup { \concat { "B" \raise #0.7 \fontsize #-3 \flat "m7" "/" "E" \raise #0.7 \fontsize #-3 \flat } } \bar "|"
   <df'\4 af'\3 bf'\2 f''\1>1^\markup { \concat { "B" \raise #0.7 \fontsize #-3 \flat "m7" "/" "E" \raise #0.7 \fontsize #-3 \flat } } \bar "|"
@@ -31,10 +31,10 @@ cm = \absolute { \cadenzaOn \omit Staff.TimeSignature
   \section \sectionLabel "A" <c'\4 g'\3 a'\2 d''\1>1^\markup { \concat { "A" "m7" "/" "D" } } \bar "|"
   <c'\4 g'\3 a'\2 d''\1>1^\markup { \concat { "A" "m7" "/" "D" } } \bar "|"
   <c'\4 g'\3 a'\2 d''\1>1^\markup { \concat { "A" "m7" "/" "D" } } \bar "|"
-  <a\5 e'\4 g'\3 c''\2>1^\markup { \concat { "A" "m7" "/" "D" } } \bar "|" \break
+  <e\6 a\5 g'\3 c''\2>1^\markup { \concat { "A" "m7" "/" "D" } } \bar "|" \break
   <c'\4 g'\3 bf'\2 ef''\1>1^\markup { \concat { "C" "m7" "/" "F" } } \bar "|"
-  <g\5 ef'\3 bf'\2 c''\1>1^\markup { \concat { "C" "m7" "/" "F" } } \bar "|"
-  <g\5 ef'\3 bf'\2 c''\1>1^\markup { \concat { "C" "m7" "/" "F" } } \bar "|"
+  <ef\6 bf\5 g'\3 c''\2>1^\markup { \concat { "C" "m7" "/" "F" } } \bar "|"
+  <ef\6 bf\5 g'\3 c''\2>1^\markup { \concat { "C" "m7" "/" "F" } } \bar "|"
   r1^\markup { \concat { "C" "m7" "/" "F" } } \bar "|" \bar "|." }
 \score {
  \new StaffGroup <<

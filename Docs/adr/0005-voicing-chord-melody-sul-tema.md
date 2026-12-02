@@ -1,6 +1,6 @@
 # ADR 0005 — Voicing di chord melody scelti sul tema
 
-- Stato: Accettato; generatore e test attuati il 2026-11-15, note al canto da trascrivere
+- Stato: Accettato; generatore e test attuati il 2026-11-15, note al canto da trascrivere; drop 2-4 e divieto delle prese stirate dal 2026-12-02
 - Data: 2026-11-15
 - Decisore: utente responsabile dei progetti, nella conversazione di lavoro
 - Ambito: appunti-repertorio
@@ -78,6 +78,16 @@ Su richiesta dell'utente, nella stessa giornata:
 4. **Scelta.** Dentro la famiglia vince la forma più vicina alla precedente. A parità di comodità, sotto il canto la nona viene prima dell'undicesima e della tredicesima.
 
 **Effetto sui dieci brani.** Prima della modifica 60 dei 288 voicing pubblicati avevano la settima al basso. Ne cambiano 72: gli altri 12 cambiano a cascata, per la scelta del voicing più vicino al precedente. Solo quattro accordi escono dai drop. In Blue Bossa, Fm7 con Fa5 al canto diventa uno spread La♭-Mi♭-Sol-Fa (corde 5-4-3-1, tasti 11-13-12-13). In Misty, Abmaj7 con Do4 al canto diventa, tre volte, un rootless Si♭-Mi♭-Sol-Do (corde 6-5-4-3, tasti 6-6-5-5). La scelta della forma spread per Fm7 è dell'utente.
+
+## Drop 2-4 e niente prese stirate (2026-12-02)
+
+L'utente ha segnalato quattro voicing scomodi in All the Things You Are: D7 (corde 5-3-2-1, tasti 12-11-13-10), E7 (14-13-15-15, ♯9 al canto), G♭7 (corde 4-3-2-1, tasti 8-9-7-11) ed E♭7 (13-12-14-11). L'assistente ha cercato le stesse prese negli altri chord melody, ha proposto alternative in uno spartito di confronto e l'utente ha approvato queste regole:
+
+1. **Niente prese stirate** (`cm_stretch`): si scartano le forme che coprono cinque tasti (estensione di quattro) e quelle con quattro tasti diversi su un'estensione di tre. La regola vale per tutte le famiglie, ripiego compreso. Prima della modifica le prese stirate erano 38 su 517, in 11 brani.
+2. **Drop 2-4 fra le forme di prima scelta**, insieme a drop 2 e drop 3: le due voci più gravi, riportate su di un'ottava, tornano alla quarta e alla seconda dall'alto. Corde: qualsiasi gruppo di quattro non adiacenti (`CM_SETS_24`). Supera la regola del 2026-11-18 «solo drop 2 e drop 3». La scelta resta quella della forma più vicina alla precedente.
+3. **E7 in All the Things You Are**: il Sol al canto (♯9) resta all'altezza scritta nel lead sheet, Sol4 invece di Sol5; la presa è una drop 3 al settimo tasto.
+
+**Effetto.** Nessuna presa stirata resta; cambiano 163 voicing su 517, molti a cascata. Ora le forme sono 227 drop 3, 150 drop 2, 131 drop 2-4 e 9 rootless; nessuno spread. In Blue Bossa il Fm7 con Fa5 al canto, che l'utente aveva scelto come spread (La♭-Mi♭-Sol-Fa, tasti 11-13-12-13), diventa la drop 2-4 La♭-Mi♭-Do-Fa (corde 5-4-2-1, tasti 11-13-13-13): stessa terza al basso, la nona lascia il posto alla quinta. Il testo generato della scheda cita ora anche il drop 2-4 e le prese stirate.
 
 ## Questioni aperte
 

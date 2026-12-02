@@ -18,7 +18,8 @@ versione = "griglia del lead sheet in La♭ fornito dall'utente: la prima A in L
 # "-" = pausa, "?" = da trascrivere. Lo spartito si pubblica solo con canto_verificato = true.
 # Note dal lead sheet fornito dall'utente il 2 dicembre 2026: su ogni accordo la nota lunga del tema,
 # o la prima se sono tutte uguali. Nella seconda A la frase delle battute 13-16, che nel lead sheet
-# scende fino a Si3, è un'ottava sopra: con Do4 al canto Am7♭5 non ha voicing. Da controllare a orecchio.
+# scende fino a Si3, è un'ottava sopra: con Do4 al canto Am7♭5 non ha voicing. Il Sol su E7 resta invece
+# all'altezza scritta, dove la presa è comoda (2 dicembre 2026). Da controllare a orecchio.
 canto_verificato = true
 
 [[sezioni]]
@@ -29,7 +30,7 @@ canto = ["Ab4", "Db5", "G4", "C5", "F4", "B4", "E4", "E4"]
 [[sezioni]]
 nome = "A"
 battute = ["Cm7", "Fm7", "Bb7", "Ebmaj7", "Abmaj7", "Am7b5 D7", "Gmaj7", "Gmaj7 E7"]
-canto = ["Eb4", "Ab4", "D4", "G4", "C5", "C5 D5", "B4", "B4 G5"]
+canto = ["Eb4", "Ab4", "D4", "G4", "C5", "C5 D5", "B4", "B4 G4"]
 
 [[sezioni]]
 nome = "B"

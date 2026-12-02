@@ -138,7 +138,7 @@ def test_voicing():
 
 
 def test_chord_melody():
-    # ADR 0005: un voicing drop 2 o drop 3 per accordo, con la nota indicata al canto.
+    # ADR 0005: un voicing drop 2, drop 3 o drop 2-4 per accordo, con la nota indicata al canto.
     # Dati sintetici (terze, settime e tensioni), nessuna melodia reale.
     g = generator()
     tune = {'slug': 'prova', 'sezioni': [{'nome': 'A',
@@ -158,8 +158,8 @@ def test_chord_melody():
         assert voicing[-1][2] == entry[1], chord.symbol                   # nota al canto in cima
         pitches = [p for s, n, p in voicing]
         assert pitches == sorted(pitches) and len({p % 12 for p in pitches}) == 4, chord.symbol
-        if kind in ('drop 2', 'drop 3'):
-            assert g.CM_SETS.get(strings) == kind and g.is_drop(pitches, kind), chord.symbol
+        if kind in ('drop 2', 'drop 3', 'drop 2-4'):
+            assert (strings, kind) in g.cm_string_sets() and g.is_drop(pitches, kind), chord.symbol
         else:                                    # ripiego solo se nessun drop evita la settima al basso
             assert kind in g.CM_FALLBACK and not g.cm_candidates(chord, *entry), (chord.symbol, kind)
         pcs = {p % 12 for p in pitches}
@@ -168,9 +168,11 @@ def test_chord_melody():
         if (chord.tone('7')[0].pc - chord.root.pc) % 12 in (10, 11):
             assert pitches[0] % 12 != chord.tone('7')[0].pc, chord.symbol     # niente settima al basso
         frets = [p - g.OPEN[s] for s, n, p in voicing]
-        assert min(frets) >= 1 and max(frets) - min(frets) <= 4, (chord.symbol, frets)
-    # Fm7 con Fa5 e Abmaj7 con Do4 non hanno drop senza settima al basso: spread e rootless.
-    assert kinds[-2:] == ['spread', 'rootless'], kinds
+        assert min(frets) >= 1 and max(frets) - min(frets) <= 3, (chord.symbol, frets)
+        assert not g.cm_stretch(frets), (chord.symbol, frets)          # niente prese stirate
+    # Fm7 con Fa5 trova un drop 2-4 (dal 2026-12-02); Abmaj7 con Do4 non ha drop: rootless.
+    assert kinds[-2:] == ['drop 2-4', 'rootless'], kinds
+    assert g.cm_stretch([12, 11, 13, 10]) and g.cm_stretch([8, 8, 4, 4]) and not g.cm_stretch([9, 10, 10, 10])
     for bad in (['B4', 'F4', 'A4', 'A4', 'D5', 'G4', '-', 'Eb5', 'F5', 'C4'],  # una nota per due accordi
                 ['H4'] + ['C5'] * 9):                                         # nota non valida
         broken = {'slug': 'prova', 'sezioni': [dict(tune['sezioni'][0], canto=bad)]}
