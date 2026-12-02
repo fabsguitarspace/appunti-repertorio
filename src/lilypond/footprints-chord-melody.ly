@@ -16,7 +16,7 @@ cm = \absolute { \cadenzaOn \omit Staff.TimeSignature
   <af\4 ef'\3 f'\2 bf'\1>1^\markup { \concat { "F" "m7" } } \bar "|"
   <c'\4 f'\3 af'\2 ef''\1>1^\markup { \concat { "F" "m7" } } \bar "|"
   <c\6 af\4 ef'\3 g'\2>1^\markup { \concat { "F" "m7" } } \bar "|" \break
-  <c\6 g\4 ef'\3 bf'\1>1^\markup { \concat { "C" "m7" } } \bar "|"
+  <ef\5 c'\3 g'\2 bf'\1>1^\markup { \concat { "C" "m7" } } \bar "|"
   <g,\6 ef\4 bf\3 d'\2>1^\markup { \concat { "C" "m7" } } \bar "|"
   r1^\markup { \concat { "C" "m7" } } \bar "|"
   r1^\markup { \concat { "C" "m7" } } \bar "|" \break

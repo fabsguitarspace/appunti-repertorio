@@ -7,13 +7,13 @@ cm = \absolute { \cadenzaOn \omit Staff.TimeSignature
   \sectionLabel "A" <bf,\5 f\4 af\3 d'\2>1^\markup { \concat { "B" \raise #0.7 \fontsize #-3 \flat "7" } } \bar "|"
   <ef\4 bf\3 df'\2 g'\1>1^\markup { \concat { "E" \raise #0.7 \fontsize #-3 \flat "7" } } \bar "|"
   <bf,\5 af\3 d'\2 f'\1>1^\markup { \concat { "B" \raise #0.7 \fontsize #-3 \flat "7" } } \bar "|"
-  <f,\6 bf,\5 af\3 d'\2>1^\markup { \concat { "B" \raise #0.7 \fontsize #-3 \flat "7" } } \bar "|" \break
-  <bf,\5 ef\4 df'\2 g'\1>1^\markup { \concat { "E" \raise #0.7 \fontsize #-3 \flat "7" } } \bar "|"
+  <bf,\5 f\4 af\3 d'\2>1^\markup { \concat { "B" \raise #0.7 \fontsize #-3 \flat "7" } } \bar "|" \break
+  <ef\4 bf\3 df'\2 g'\1>1^\markup { \concat { "E" \raise #0.7 \fontsize #-3 \flat "7" } } \bar "|"
   <g\4 df'\3 e'\2 bf'\1>1^\markup { \concat { "E" "dim7" } } \bar "|"
   <bf,\6 af\4 d'\3 f'\2>1^\markup { \concat { "B" \raise #0.7 \fontsize #-3 \flat "7" } } \bar "|"
   <g,\6 f\4 b\3 d'\2>1^\markup { \concat { "G" "7" } } \bar "|" \break
   <c\5 bf\3 ef'\2 f'\1>1^\markup { \concat { "C" "m7" } } \bar "|"
-  <a,\6 ef\5 c'\3 f'\2>1^\markup { \concat { "F" "7" } } \bar "|"
+  <c\6 a\4 ef'\3 f'\2>1^\markup { \concat { "F" "7" } } \bar "|"
   <bf,\5 f\4 af\3 d'\2>1^\markup { \concat { "B" \raise #0.7 \fontsize #-3 \flat "7" } } <d\5 g\4 b\3 f'\2>1^\markup { \concat { "G" "7" } } \bar "|"
   <g,\6 ef\4 bf\3 cs'\2>1^\markup { \concat { "C" "m7" } } <f,\6 ef\4 a\3 d'\2>1^\markup { \concat { "F" "7" } } \bar "|" \bar "|." }
 \score {

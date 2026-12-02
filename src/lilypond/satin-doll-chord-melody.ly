@@ -5,9 +5,9 @@
 \paper { page-breaking = #ly:one-page-breaking line-width = 160\mm paper-height = 396\mm ragged-right = ##f ragged-last-bottom = ##t }
 cm = \absolute { \cadenzaOn \omit Staff.TimeSignature
   \sectionLabel "A" <d\5 c'\3 f'\2 a'\1>1^\markup { \concat { "D" "m7" } } <d\5 b\3 f'\2 a'\1>1^\markup { \concat { "G" "7" } } \bar "|"
-  <d\5 c'\3 f'\2 a'\1>1^\markup { \concat { "D" "m7" } } <b,\6 f\5 d'\3 g'\2>1^\markup { \concat { "G" "7" } } \bar "|"
+  <d\5 c'\3 f'\2 a'\1>1^\markup { \concat { "D" "m7" } } <d\6 b\4 f'\3 g'\2>1^\markup { \concat { "G" "7" } } \bar "|"
   <e\5 d'\3 g'\2 b'\1>1^\markup { \concat { "E" "m7" } } <e\5 cs'\3 g'\2 b'\1>1^\markup { \concat { "A" "7" } } \bar "|"
-  <e\5 d'\3 g'\2 b'\1>1^\markup { \concat { "E" "m7" } } <cs\6 g\5 e'\3 a'\2>1^\markup { \concat { "A" "7" } } \bar "|" \break
+  <e\5 d'\3 g'\2 b'\1>1^\markup { \concat { "E" "m7" } } <e\6 cs'\4 g'\3 a'\2>1^\markup { \concat { "A" "7" } } \bar "|" \break
   <c'\4 g'\3 a'\2 d''\1>1^\markup { \concat { "A" "m7" } } <a\5 d'\4 fs'\3 c''\2>1^\markup { \concat { "D" "7" } } \bar "|"
   <ef\6 cf'\4 gf'\3 bf'\2>1^\markup { \concat { "A" \raise #0.7 \fontsize #-3 \flat "m7" } } <df\6 cf'\4 f'\3 af'\2>1^\markup { \concat { "D" \raise #0.7 \fontsize #-3 \flat "7" } } \bar "|"
   <c\6 bf\4 e'\3 g'\2>1^\markup { \concat { "C" "7" } } <b,\6 a\4 ds'\3 g'\2>1^\markup { \concat { "B" "7" } } \bar "|"
@@ -15,7 +15,7 @@ cm = \absolute { \cadenzaOn \omit Staff.TimeSignature
   \section \sectionLabel "A" <d\6 c'\4 f'\3 a'\2>1^\markup { \concat { "D" "m7" } } <d\6 b\4 f'\3 a'\2>1^\markup { \concat { "G" "7" } } \bar "|"
   <d\6 c'\4 f'\3 a'\2>1^\markup { \concat { "D" "m7" } } <d\6 b\4 f'\3 g'\2>1^\markup { \concat { "G" "7" } } \bar "|"
   <e\5 d'\3 g'\2 b'\1>1^\markup { \concat { "E" "m7" } } <e\5 cs'\3 g'\2 b'\1>1^\markup { \concat { "A" "7" } } \bar "|"
-  <e\5 d'\3 g'\2 b'\1>1^\markup { \concat { "E" "m7" } } <cs\6 g\5 e'\3 a'\2>1^\markup { \concat { "A" "7" } } \bar "|" \break
+  <e\5 d'\3 g'\2 b'\1>1^\markup { \concat { "E" "m7" } } <e\6 cs'\4 g'\3 a'\2>1^\markup { \concat { "A" "7" } } \bar "|" \break
   <c'\4 g'\3 a'\2 d''\1>1^\markup { \concat { "A" "m7" } } <a\5 d'\4 fs'\3 c''\2>1^\markup { \concat { "D" "7" } } \bar "|"
   <ef\6 cf'\4 gf'\3 bf'\2>1^\markup { \concat { "A" \raise #0.7 \fontsize #-3 \flat "m7" } } <df\6 cf'\4 f'\3 af'\2>1^\markup { \concat { "D" \raise #0.7 \fontsize #-3 \flat "7" } } \bar "|"
   <c\6 b\4 e'\3 g'\2>1^\markup { \concat { "C" "maj7" } } \bar "|"
@@ -27,11 +27,11 @@ cm = \absolute { \cadenzaOn \omit Staff.TimeSignature
   <c'\4 g'\3 a'\2 d''\1>1^\markup { \concat { "A" "m7" } } <d\6 c'\4 fs'\3 a'\2>1^\markup { \concat { "D" "7" } } \bar "|"
   <c'\4 g'\3 a'\2 d''\1>1^\markup { \concat { "A" "m7" } } <d\6 c'\4 fs'\3 a'\2>1^\markup { \concat { "D" "7" } } \bar "|"
   <d\6 b\4 f'\3 g'\2>1^\markup { \concat { "G" "7" } } \bar "|"
-  <cs\6 g\5 e'\3 bf'\2>1^\markup { \concat { "A" "7" } } \bar "|" \break
+  <e\6 cs'\4 g'\3 bf'\2>1^\markup { \concat { "A" "7" } } \bar "|" \break
   \section \sectionLabel "A" <d\6 c'\4 f'\3 a'\2>1^\markup { \concat { "D" "m7" } } <d\6 b\4 f'\3 a'\2>1^\markup { \concat { "G" "7" } } \bar "|"
   <d\6 c'\4 f'\3 a'\2>1^\markup { \concat { "D" "m7" } } <d\6 b\4 f'\3 g'\2>1^\markup { \concat { "G" "7" } } \bar "|"
   <e\5 d'\3 g'\2 b'\1>1^\markup { \concat { "E" "m7" } } <e\5 cs'\3 g'\2 b'\1>1^\markup { \concat { "A" "7" } } \bar "|"
-  <e\5 d'\3 g'\2 b'\1>1^\markup { \concat { "E" "m7" } } <cs\6 g\5 e'\3 a'\2>1^\markup { \concat { "A" "7" } } \bar "|" \break
+  <e\5 d'\3 g'\2 b'\1>1^\markup { \concat { "E" "m7" } } <e\6 cs'\4 g'\3 a'\2>1^\markup { \concat { "A" "7" } } \bar "|" \break
   <c'\4 g'\3 a'\2 d''\1>1^\markup { \concat { "A" "m7" } } <a\5 d'\4 fs'\3 c''\2>1^\markup { \concat { "D" "7" } } \bar "|"
   <ef\6 cf'\4 gf'\3 bf'\2>1^\markup { \concat { "A" \raise #0.7 \fontsize #-3 \flat "m7" } } <df\6 cf'\4 f'\3 af'\2>1^\markup { \concat { "D" \raise #0.7 \fontsize #-3 \flat "7" } } \bar "|"
   <c\6 bf\4 e'\3 g'\2>1^\markup { \concat { "C" "7" } } \bar "|"

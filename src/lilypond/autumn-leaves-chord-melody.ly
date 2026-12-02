@@ -4,36 +4,36 @@
 \header { title = "Autumn Leaves" subtitle = "Chord melody: un voicing per cambio, nota del tema al canto" tagline = ##f }
 \paper { page-breaking = #ly:one-page-breaking line-width = 160\mm paper-height = 396\mm ragged-right = ##f ragged-last-bottom = ##t }
 cm = \absolute { \cadenzaOn \omit Staff.TimeSignature
-  \sectionLabel "A" <g\5 c'\4 bf'\2 ef''\1>1^\markup { \concat { "C" "m7" } } \bar "|"
+  \sectionLabel "A" <c'\4 g'\3 bf'\2 ef''\1>1^\markup { \concat { "C" "m7" } } \bar "|"
   <c'\4 f'\3 a'\2 ef''\1>1^\markup { \concat { "F" "7" } } \bar "|"
   <bf\4 f'\3 a'\2 d''\1>1^\markup { \concat { "B" \raise #0.7 \fontsize #-3 \flat "maj7" } } \bar "|"
-  <ef\6 bf\4 g'\2 d''\1>1^\markup { \concat { "E" \raise #0.7 \fontsize #-3 \flat "maj7" } } \bar "|" \break
+  <g\5 ef'\3 bf'\2 d''\1>1^\markup { \concat { "E" \raise #0.7 \fontsize #-3 \flat "maj7" } } \bar "|" \break
   <a\4 ef'\3 g'\2 c''\1>1^\markup { \concat { "A" "m7" \raise #0.7 \fontsize #-3 \flat "5" } } \bar "|"
   <a\4 d'\3 fs'\2 c''\1>1^\markup { \concat { "D" "7" } } \bar "|"
   <e\5 d'\3 g'\2 bf'\1>1^\markup { \concat { "G" "m6" } } \bar "|"
   <e\5 bf\4 d'\3 g'\2>1^\markup { \concat { "G" "m6" } } \bar "|" \break
-  \section \sectionLabel "A" <g\5 c'\4 bf'\2 ef''\1>1^\markup { \concat { "C" "m7" } } \bar "|"
+  \section \sectionLabel "A" <c'\4 g'\3 bf'\2 ef''\1>1^\markup { \concat { "C" "m7" } } \bar "|"
   <c'\4 f'\3 a'\2 ef''\1>1^\markup { \concat { "F" "7" } } \bar "|"
   <bf\4 f'\3 a'\2 d''\1>1^\markup { \concat { "B" \raise #0.7 \fontsize #-3 \flat "maj7" } } \bar "|"
-  <ef\6 bf\4 g'\2 d''\1>1^\markup { \concat { "E" \raise #0.7 \fontsize #-3 \flat "maj7" } } \bar "|" \break
+  <g\5 ef'\3 bf'\2 d''\1>1^\markup { \concat { "E" \raise #0.7 \fontsize #-3 \flat "maj7" } } \bar "|" \break
   <a\4 ef'\3 g'\2 c''\1>1^\markup { \concat { "A" "m7" \raise #0.7 \fontsize #-3 \flat "5" } } \bar "|"
   <a\4 d'\3 fs'\2 c''\1>1^\markup { \concat { "D" "7" } } \bar "|"
   <e\5 bf\4 d'\3 g'\2>1^\markup { \concat { "G" "m6" } } \bar "|"
-  <g,\6 e\4 bf\3 fs'\1>1^\markup { \concat { "G" "m6" } } \bar "|" \break
-  \section \sectionLabel "B" <c\5 g\4 ef'\2 a'\1>1^\markup { \concat { "A" "m7" \raise #0.7 \fontsize #-3 \flat "5" } } \bar "|"
-  <fs\4 c'\3 d'\2 a'\1>1^\markup { \concat { "D" "7" } } \bar "|"
-  <d\5 g\4 e'\2 bf'\1>1^\markup { \concat { "G" "m6" } } \bar "|"
-  <d\5 g\4 e'\2 bf'\1>1^\markup { \concat { "G" "m6" } } \bar "|" \break
-  <ef\5 bf\4 g'\2 c''\1>1^\markup { \concat { "C" "m7" } } \bar "|"
-  <a\4 ef'\3 f'\2 c''\1>1^\markup { \concat { "F" "7" } } \bar "|"
-  <f\5 bf\4 a'\2 d''\1>1^\markup { \concat { "B" \raise #0.7 \fontsize #-3 \flat "maj7" } } \bar "|"
-  <bf\4 ef'\3 g'\2 d''\1>1^\markup { \concat { "E" \raise #0.7 \fontsize #-3 \flat "maj7" } } \bar "|" \break
+  <e\5 bf\4 d'\3 fs'\2>1^\markup { \concat { "G" "m6" } } \bar "|" \break
+  \section \sectionLabel "B" <ef\5 c'\3 g'\2 a'\1>1^\markup { \concat { "A" "m7" \raise #0.7 \fontsize #-3 \flat "5" } } \bar "|"
+  <d\5 c'\3 fs'\2 a'\1>1^\markup { \concat { "D" "7" } } \bar "|"
+  <g\4 d'\3 e'\2 bf'\1>1^\markup { \concat { "G" "m6" } } \bar "|"
+  <g\4 d'\3 e'\2 bf'\1>1^\markup { \concat { "G" "m6" } } \bar "|" \break
+  <g\5 ef'\3 bf'\2 c''\1>1^\markup { \concat { "C" "m7" } } \bar "|"
+  <f\5 ef'\3 a'\2 c''\1>1^\markup { \concat { "F" "7" } } \bar "|"
+  <bf\4 f'\3 a'\2 d''\1>1^\markup { \concat { "B" \raise #0.7 \fontsize #-3 \flat "maj7" } } \bar "|"
+  <g\5 ef'\3 bf'\2 d''\1>1^\markup { \concat { "E" \raise #0.7 \fontsize #-3 \flat "maj7" } } \bar "|" \break
   \section \sectionLabel "C" <c'\4 g'\3 a'\2 ef''\1>1^\markup { \concat { "A" "m7" \raise #0.7 \fontsize #-3 \flat "5" } } \bar "|"
   <d\6 c'\4 fs'\3 a'\2>1^\markup { \concat { "D" "7" } } \bar "|"
   <g\5 f'\3 bf'\2 d''\1>1^\markup { \concat { "G" "m7" } } <g\5 e'\3 bf'\2 d''\1>1^\markup { \concat { "C" "7" } } \bar "|"
   <f\5 ef'\3 af'\2 d''\1>1^\markup { \concat { "F" "m7" } } <bf,\6 af\4 d'\3 g'\2>1^\markup { \concat { "B" \raise #0.7 \fontsize #-3 \flat "7" } } \bar "|" \break
   <ef\5 d'\3 g'\2 c''\1>1^\markup { \concat { "E" \raise #0.7 \fontsize #-3 \flat "maj7" } } \bar "|"
-  <c\6 g\4 ef'\3 a'\1>1^\markup { \concat { "A" "m7" \raise #0.7 \fontsize #-3 \flat "5" } } <d\5 c'\3 fs'\2 bf'\1>1^\markup { \concat { "D" "7" } } \bar "|"
+  <ef\5 c'\3 g'\2 a'\1>1^\markup { \concat { "A" "m7" \raise #0.7 \fontsize #-3 \flat "5" } } <d\5 c'\3 fs'\2 bf'\1>1^\markup { \concat { "D" "7" } } \bar "|"
   <e\5 bf\4 d'\3 g'\2>1^\markup { \concat { "G" "m6" } } \bar "|"
   r1^\markup { \concat { "G" "m6" } } \bar "|" \bar "|." }
 \score {

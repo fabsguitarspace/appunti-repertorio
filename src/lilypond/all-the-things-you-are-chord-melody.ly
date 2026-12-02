@@ -4,22 +4,22 @@
 \header { title = "All the Things You Are" subtitle = "Chord melody: un voicing per cambio, nota del tema al canto" tagline = ##f }
 \paper { page-breaking = #ly:one-page-breaking line-width = 160\mm paper-height = 438\mm ragged-right = ##f ragged-last-bottom = ##t }
 cm = \absolute { \cadenzaOn \omit Staff.TimeSignature
-  \sectionLabel "A" <c\6 f\5 ef'\3 af'\2>1^\markup { \concat { "F" "m7" } } \bar "|"
-  <f\5 bf\4 af'\2 df''\1>1^\markup { \concat { "B" \raise #0.7 \fontsize #-3 \flat "m7" } } \bar "|"
+  \sectionLabel "A" <f\4 c'\3 ef'\2 af'\1>1^\markup { \concat { "F" "m7" } } \bar "|"
+  <bf\4 f'\3 af'\2 df''\1>1^\markup { \concat { "B" \raise #0.7 \fontsize #-3 \flat "m7" } } \bar "|"
   <ef\5 bf\4 df'\3 g'\2>1^\markup { \concat { "E" \raise #0.7 \fontsize #-3 \flat "7" } } \bar "|"
-  <ef\5 af\4 g'\2 c''\1>1^\markup { \concat { "A" \raise #0.7 \fontsize #-3 \flat "maj7" } } \bar "|" \break
+  <af\4 ef'\3 g'\2 c''\1>1^\markup { \concat { "A" \raise #0.7 \fontsize #-3 \flat "maj7" } } \bar "|" \break
   <df\5 af\4 c'\3 f'\2>1^\markup { \concat { "D" \raise #0.7 \fontsize #-3 \flat "maj7" } } \bar "|"
-  <d\5 g\4 f'\2 b'\1>1^\markup { \concat { "G" "7" } } \bar "|"
+  <g\4 d'\3 f'\2 b'\1>1^\markup { \concat { "G" "7" } } \bar "|"
   <c\5 g\4 b\3 e'\2>1^\markup { \concat { "C" "maj7" } } \bar "|"
   <c\5 g\4 b\3 e'\2>1^\markup { \concat { "C" "maj7" } } \bar "|" \break
   \section \sectionLabel "A" <c\5 g\4 bf\3 ef'\2>1^\markup { \concat { "C" "m7" } } \bar "|"
-  <c\5 f\4 ef'\2 af'\1>1^\markup { \concat { "F" "m7" } } \bar "|"
+  <f\4 c'\3 ef'\2 af'\1>1^\markup { \concat { "F" "m7" } } \bar "|"
   <bf,\5 f\4 af\3 d'\2>1^\markup { \concat { "B" \raise #0.7 \fontsize #-3 \flat "7" } } \bar "|"
-  <bf,\5 ef\4 d'\2 g'\1>1^\markup { \concat { "E" \raise #0.7 \fontsize #-3 \flat "maj7" } } \bar "|" \break
-  <ef\5 af\4 g'\2 c''\1>1^\markup { \concat { "A" \raise #0.7 \fontsize #-3 \flat "maj7" } } \bar "|"
-  <a\4 ef'\3 g'\2 c''\1>1^\markup { \concat { "A" "m7" \raise #0.7 \fontsize #-3 \flat "5" } } <fs\5 c'\4 a'\2 d''\1>1^\markup { \concat { "D" "7" } } \bar "|"
-  <d\6 g\5 fs'\3 b'\2>1^\markup { \concat { "G" "maj7" } } \bar "|"
-  <d\6 g\5 fs'\3 b'\2>1^\markup { \concat { "G" "maj7" } } <b,\6 gs\4 d'\3 g'\2>1^\markup { \concat { "E" "7" } } \bar "|" \break
+  <ef\4 bf\3 d'\2 g'\1>1^\markup { \concat { "E" \raise #0.7 \fontsize #-3 \flat "maj7" } } \bar "|" \break
+  <af\4 ef'\3 g'\2 c''\1>1^\markup { \concat { "A" \raise #0.7 \fontsize #-3 \flat "maj7" } } \bar "|"
+  <a\4 ef'\3 g'\2 c''\1>1^\markup { \concat { "A" "m7" \raise #0.7 \fontsize #-3 \flat "5" } } <fs\5 c'\4 e'\3 d''\1>1^\markup { \concat { "D" "7" } } \bar "|"
+  <g\5 d'\4 fs'\3 b'\2>1^\markup { \concat { "G" "maj7" } } \bar "|"
+  <g\5 d'\4 fs'\3 b'\2>1^\markup { \concat { "G" "maj7" } } <b,\6 gs\4 d'\3 g'\2>1^\markup { \concat { "E" "7" } } \bar "|" \break
   \section \sectionLabel "B" <c'\4 g'\3 a'\2 d''\1>1^\markup { \concat { "A" "m7" } } \bar "|"
   <a\5 d'\4 fs'\3 c''\2>1^\markup { \concat { "D" "7" } } \bar "|"
   <g\5 d'\4 fs'\3 b'\2>1^\markup { \concat { "G" "maj7" } } \bar "|"
@@ -28,17 +28,17 @@ cm = \absolute { \cadenzaOn \omit Staff.TimeSignature
   <ds\6 b\4 fs'\3 a'\2>1^\markup { \concat { "B" "7" } } \bar "|"
   <e\5 b\4 ds'\3 gs'\2>1^\markup { \concat { "E" "maj7" } } \bar "|"
   <c\6 bf\4 e'\3 af'\2>1^\markup { \concat { "C" "7" } } \bar "|" \break
-  \section \sectionLabel "A" <c\6 f\5 ef'\3 af'\2>1^\markup { \concat { "F" "m7" } } \bar "|"
-  <f\5 bf\4 af'\2 df''\1>1^\markup { \concat { "B" \raise #0.7 \fontsize #-3 \flat "m7" } } \bar "|"
+  \section \sectionLabel "A" <f\5 c'\4 ef'\3 af'\2>1^\markup { \concat { "F" "m7" } } \bar "|"
+  <bf\4 f'\3 af'\2 df''\1>1^\markup { \concat { "B" \raise #0.7 \fontsize #-3 \flat "m7" } } \bar "|"
   <ef\5 bf\4 df'\3 g'\2>1^\markup { \concat { "E" \raise #0.7 \fontsize #-3 \flat "7" } } \bar "|"
-  <ef\5 af\4 g'\2 c''\1>1^\markup { \concat { "A" \raise #0.7 \fontsize #-3 \flat "maj7" } } \bar "|" \break
+  <af\4 ef'\3 g'\2 c''\1>1^\markup { \concat { "A" \raise #0.7 \fontsize #-3 \flat "maj7" } } \bar "|" \break
   <df\5 af\4 c'\3 f'\2>1^\markup { \concat { "D" \raise #0.7 \fontsize #-3 \flat "maj7" } } \bar "|"
   <gf\5 ff'\3 bf'\2 ef''\1>1^\markup { \concat { "G" \raise #0.7 \fontsize #-3 \flat "7" } } \bar "|"
   <c\5 g\4 bf\3 ef'\2>1^\markup { \concat { "C" "m7" } } \bar "|"
-  <af,\6 d\5 b\3 f'\2>1^\markup { \concat { "B" "dim7" } } \bar "|" \break
+  <d\5 af\4 b\3 f'\2>1^\markup { \concat { "B" "dim7" } } \bar "|" \break
   <bf,\5 f\4 af\3 df'\2>1^\markup { \concat { "B" \raise #0.7 \fontsize #-3 \flat "m7" } } \bar "|"
-  <g\5 df'\4 bf'\2 ef''\1>1^\markup { \concat { "E" \raise #0.7 \fontsize #-3 \flat "7" } } \bar "|"
-  <c\6 g\5 ef'\3 af'\2>1^\markup { \concat { "A" \raise #0.7 \fontsize #-3 \flat "maj7" } } \bar "|"
+  <g\5 df'\4 f'\3 ef''\1>1^\markup { \concat { "E" \raise #0.7 \fontsize #-3 \flat "7" } } \bar "|"
+  <c\6 g\5 bf\4 af'\2>1^\markup { \concat { "A" \raise #0.7 \fontsize #-3 \flat "maj7" } } \bar "|"
   r1^\markup { \concat { "G" "m7" \raise #0.7 \fontsize #-3 \flat "5" } } r1^\markup { \concat { "C" "7" } } \bar "|" \bar "|." }
 \score {
  \new StaffGroup <<

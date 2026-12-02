@@ -13,7 +13,7 @@ Il volume è in costruzione: le schede crescono un brano alla volta.
 2 dicembre 2026
 ~~~~~~~~~~~~~~~
 
-- **Chord melody:** niente più prese che stirano la mano su quattro tasti diversi o su cinque tasti. Al loro posto, e dove la mano si muove meno, gli spartiti usano anche i voicing drop 2-4. Cambiano gli spartiti di quindici brani; in *All the Things You Are* il Sol su E7, nel bridge, torna all'altezza del tema.
+- **Chord melody:** niente più prese che stirano la mano su quattro tasti diversi o su cinque tasti. Al loro posto ci sono altre forme drop 2 o drop 3 e, dove non bastano, un voicing aperto con la terza al basso o senza fondamentale. Cambiano gli spartiti di undici brani; in *All the Things You Are* il Sol su E7, alla fine della seconda A, torna all'altezza del tema.
 - Nuova scheda: *All the Things You Are* di Jerome Kern e Oscar Hammerstein II, uno swing medium di livello 2 in La♭ maggiore, con una forma AABA di 36 battute che passa per cinque tonalità. Ci sono dodici ascolti guidati, cinque con la chitarra, e lo spartito del chord melody. La scheda di *Ornithology* rimanda al nuovo brano.
 
 1° dicembre 2026
