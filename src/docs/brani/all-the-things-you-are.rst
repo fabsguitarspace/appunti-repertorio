@@ -51,15 +51,73 @@ Ascolti guidati
 
 - **Dizzy Gillespie e Charlie Parker** — Guild, registrazione del 1945 (versione di riferimento).
 
+  `Ascolta su YouTube <https://www.youtube.com/watch?v=kADmgRtwXaU>`__
+
   **Compito.** Conta le 36 battute del tema: dove la forma si allunga di quattro battute rispetto alle 32 abituali? Segna l'inizio del bridge e senti il cambio di colore quando arriva in Sol.
+
+- **The Quintet: Charlie Parker, Dizzy Gillespie, Bud Powell, Charles Mingus e Max Roach** — Jazz at Massey Hall, registrazione dal vivo del 1953 (versione di riferimento).
+
+  `Ascolta su YouTube <https://www.youtube.com/watch?v=ziJ1ideCOuA>`__
+
+  **Compito.** Confronta con l'incisione del 1945: l'introduzione è la stessa? Durante gli assoli segna l'inizio di ogni chorus e di ogni bridge.
 
 - **Ella Fitzgerald** — Ella Fitzgerald Sings the Jerome Kern Song Book (Verve), 1963 (versione di riferimento).
 
   **Compito.** Impara il tema dalla voce: canta la prima A insieme al disco, poi senza. Senti come la stessa melodia, nella seconda A, riparte più in basso in un'altra tonalità?
 
+- **Art Tatum e Ben Webster** — The Art Tatum–Ben Webster Quartet, 1956 (versione di riferimento).
+
+  `Ascolta su YouTube <https://www.youtube.com/watch?v=MsZZkOgtMyI>`__
+
+  **Compito.** Ascolta come Webster espone il tema, con note lunghe e un suono pieno: riconosci le note della linea delle guide tones? Sotto, il pianoforte di Tatum riempie ogni spazio: segui la forma anche quando cambia gli accordi.
+
+- **Johnny Griffin** — A Blowing Session, 1957 (versione di riferimento).
+
+  `Ascolta su YouTube <https://www.youtube.com/watch?v=aLK1Mr4vVcI>`__
+
+  **Compito.** Un tempo veloce e tre sassofoni tenori: conta i chorus di ogni assolo. Riesci ancora a sentire i cambi di tonalità alla quinta battuta di ogni A?
+
+- **Bill Evans Trio** — At Shelly's Manne-Hole, 1963 (versione di riferimento).
+
+  `Ascolta su YouTube <https://www.youtube.com/watch?v=0RaNCW0MZDU>`__
+
+  **Compito.** Ascolta gli accordi del pianoforte mentre il contrabbasso suona il tema o improvvisa: dove senti la catena di quinte? Confronta i voicing di Evans con gli shell della scheda.
+
+- **Lee Morgan, Curtis Fuller, Hank Mobley, Billy Root, Ray Bryant e Tommy Bryant** — Monday Nights at Birdland (versione di riferimento).
+
+  `Ascolta su YouTube <https://www.youtube.com/watch?v=Tw6CUuIm-UM>`__
+
+  **Compito.** Una jam session dal vivo: chi suona il tema e chi lo accompagna con i fiati? Segna l'ordine degli assoli e l'inizio di ogni chorus.
+
 - **Joe Pass** — Virtuoso (Pablo), 1973, chitarra sola (versione per chitarra).
 
+  `Ascolta su YouTube <https://www.youtube.com/watch?v=8VnF0Vtwdd8>`__
+
   **Compito.** Joe Pass suona da solo: ascolta dove mette accordi sotto il tema e dove lascia le note singole. Riesci a seguire la forma di 36 battute senza basso né batteria?
+
+- **Wes Montgomery con il Wynton Kelly Trio** — Maximum Swing: The Unissued 1965 Half Note Recordings, 1965 (versione per chitarra).
+
+  `Ascolta su YouTube <https://www.youtube.com/watch?v=imHJhcDz_uI>`__
+
+  **Compito.** Nell'assolo Wes passa dalle note singole alle ottave e poi agli accordi: segna in quale chorus avviene ogni passaggio.
+
+- **Jim Hall e Pat Metheny** — Jim Hall & Pat Metheny, 1999 (versione per chitarra).
+
+  `Ascolta su YouTube <https://www.youtube.com/watch?v=SELBuHGHvK8>`__
+
+  **Compito.** Due chitarre senza sezione ritmica: mentre una suona il tema o improvvisa, che cosa fa l'altra? Prova ad accompagnare un chorus del video con gli shell della scheda.
+
+- **Pat Metheny** — Question and Answer, 1990 (versione per chitarra).
+
+  `Ascolta su YouTube <https://www.youtube.com/watch?v=oVQcCDZEm_8>`__
+
+  **Compito.** Un trio di chitarra, contrabbasso e batteria: segui l'assolo e segna dove Metheny resta dentro la tonalità del momento e dove la anticipa.
+
+- **George Benson** — Love Walked In (versione per chitarra).
+
+  `Ascolta su YouTube <https://www.youtube.com/watch?v=3iLypUVgzH8>`__
+
+  **Compito.** Ascolta l'esposizione del tema: dove Benson suona a note singole e dove in ottave o con accordi? Nell'assolo, conta i chorus senza perdere la forma.
 
 Per le versioni senza collegamento cerca la registrazione nei servizi di ascolto o in un'edizione su disco.
 
