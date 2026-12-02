@@ -374,3 +374,6 @@ vite.config.ts.timestamp-*
 
 # Local music build manifests and logs
 .music-build/
+
+# Cartella locale di Claude Code (worktree e impostazioni)
+.claude/
