@@ -21,6 +21,10 @@ Per forma
 - :doc:`brani/so-what`
 - :doc:`brani/take-the-a-train`
 
+**AABA 36**
+
+- :doc:`brani/all-the-things-you-are`
+
 **AABA 40**
 
 - :doc:`brani/the-girl-from-ipanema`
@@ -75,6 +79,10 @@ Per tonalità
 
 - :doc:`brani/in-a-sentimental-mood`
 
+**La♭ maggiore**
+
+- :doc:`brani/all-the-things-you-are`
+
 **Mi♭ maggiore**
 
 - :doc:`brani/misty`
@@ -126,6 +134,7 @@ Per tempo e feel
 **medium swing**
 
 - :doc:`brani/all-of-me`
+- :doc:`brani/all-the-things-you-are`
 - :doc:`brani/autumn-leaves`
 - :doc:`brani/blue-monk`
 - :doc:`brani/blues-for-alice`
@@ -157,6 +166,7 @@ Per livello
 
 **Livello 2**
 
+- :doc:`brani/all-the-things-you-are`
 - :doc:`brani/footprints`
 - :doc:`brani/in-a-sentimental-mood`
 - :doc:`brani/maiden-voyage`

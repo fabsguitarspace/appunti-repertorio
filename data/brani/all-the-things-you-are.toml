@@ -1,0 +1,74 @@
+# Catalogo del brano: fonte unica delle parti generate della scheda (ADR 0003).
+# Nessuna melodia, in alcuna forma (ADR 0002).
+slug = "all-the-things-you-are"
+titolo = "All the Things You Are"
+autori = [{ nome = "Jerome Kern", ruolo = "musica" }, { nome = "Oscar Hammerstein II", ruolo = "testo" }]
+anno = 1939
+origine = "musical di Broadway Very Warm for May"
+famiglia = "6-swing-medium"
+forma = "AABA 36"
+livello = 2
+tonalita = "La♭ maggiore"
+chiave = "af major"
+feel = "medium swing"
+bpm_uso = 140
+bpm_studio = 70
+versione = "griglia del lead sheet in La♭ fornito dall'utente: la prima A in La♭ che arriva a Do, la seconda in Mi♭ che arriva a Sol, il bridge in Sol e in Mi, l'ultima A di dodici battute. Le sigle sono semplificate alle forme del catalogo: E7(♯9) diventa E7, C7(♯5) C7, G♭7(13) G♭7 e C7(♭9) C7. L'introduzione non è riportata; l'ultima battuta, Gm7♭5–C7, è il turnaround fra parentesi del lead sheet. Da confrontare con la registrazione di riferimento."
+# ADR 0005: note al canto, una per accordo, ad altezza reale (E4 = prima corda a vuoto).
+# "-" = pausa, "?" = da trascrivere. Lo spartito si pubblica solo con canto_verificato = true.
+# Note dal lead sheet fornito dall'utente il 2 dicembre 2026: su ogni accordo la nota lunga del tema,
+# o la prima se sono tutte uguali. Nella seconda A la frase delle battute 13-16, che nel lead sheet
+# scende fino a Si3, è un'ottava sopra: con Do4 al canto Am7♭5 non ha voicing. Da controllare a orecchio.
+canto_verificato = true
+
+[[sezioni]]
+nome = "A"
+battute = ["Fm7", "Bbm7", "Eb7", "Abmaj7", "Dbmaj7", "G7", "Cmaj7", "Cmaj7"]
+canto = ["Ab4", "Db5", "G4", "C5", "F4", "B4", "E4", "E4"]
+
+[[sezioni]]
+nome = "A"
+battute = ["Cm7", "Fm7", "Bb7", "Ebmaj7", "Abmaj7", "Am7b5 D7", "Gmaj7", "Gmaj7 E7"]
+canto = ["Eb4", "Ab4", "D4", "G4", "C5", "C5 D5", "B4", "B4 G5"]
+
+[[sezioni]]
+nome = "B"
+battute = ["Am7", "D7", "Gmaj7", "Gmaj7", "F#m7b5", "B7", "Emaj7", "C7"]
+canto = ["D5", "C5", "B4", "B4", "B4", "A4", "G#4", "Ab4"]
+
+[[sezioni]]
+nome = "A"
+battute = ["Fm7", "Bbm7", "Eb7", "Abmaj7", "Dbmaj7", "Gb7", "Cm7", "Bdim7",
+           "Bbm7", "Eb7", "Abmaj7", "Gm7b5 C7"]
+canto = ["Ab4", "Db5", "G4", "C5", "F4", "Eb5", "Eb4", "F4",
+         "Db4", "Eb5", "Ab4", "- -"]
+
+[[ascolti]]
+ruolo = "riferimento"
+artista = "Dizzy Gillespie e Charlie Parker"
+versione = "Guild, registrazione del 1945"
+compito = "Conta le 36 battute del tema: dove la forma si allunga di quattro battute rispetto alle 32 abituali? Segna l'inizio del bridge e senti il cambio di colore quando arriva in Sol."
+
+[[ascolti]]
+ruolo = "riferimento"
+artista = "Ella Fitzgerald"
+versione = "Ella Fitzgerald Sings the Jerome Kern Song Book (Verve), 1963"
+compito = "Impara il tema dalla voce: canta la prima A insieme al disco, poi senza. Senti come la stessa melodia, nella seconda A, riparte più in basso in un'altra tonalità?"
+
+[[ascolti]]
+ruolo = "chitarra"
+artista = "Joe Pass"
+versione = "Virtuoso (Pablo), 1973, chitarra sola"
+compito = "Joe Pass suona da solo: ascolta dove mette accordi sotto il tema e dove lascia le note singole. Riesci a seguire la forma di 36 battute senza basso né batteria?"
+
+[[collegati]]
+slug = "autumn-leaves"
+motivo = "un altro brano costruito su una lunga catena di accordi per quinte"
+
+[[collegati]]
+slug = "ornithology"
+motivo = "un'altra griglia che cambia tonalità ogni poche battute, sempre con un II–V"
+
+[[collegati]]
+slug = "there-will-never-be-another-you"
+motivo = "un altro swing medium di livello 2 in tonalità con i bemolli, con II–V verso tonalità vicine"

@@ -236,5 +236,6 @@ Brani collegati
 - :doc:`Oleo <oleo>`: un altro contrafact bebop a tempo veloce, sui rhythm changes invece che su How High the Moon.
 - :doc:`There Will Never Be Another You <there-will-never-be-another-you>`: la stessa forma ABAC di 32 battute, con un II–V che porta presto a una tonalità vicina.
 - :doc:`Blues for Alice <blues-for-alice>`: un altro tema di Charlie Parker, dove quasi ogni accordo diventa un II–V.
+- :doc:`All the Things You Are <all-the-things-you-are>`: un altro standard che cambia tonalità ogni poche battute, sempre con un II–V.
 
 .. END collegati

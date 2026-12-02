@@ -10,6 +10,11 @@ Qui trovi che cosa è stato aggiunto o cambiato in ogni versione degli Appunti d
 
 Il volume è in costruzione: le schede crescono un brano alla volta.
 
+2 dicembre 2026
+~~~~~~~~~~~~~~~
+
+- Nuova scheda: *All the Things You Are* di Jerome Kern e Oscar Hammerstein II, uno swing medium di livello 2 in La♭ maggiore, con una forma AABA di 36 battute che passa per cinque tonalità. Ci sono tre ascolti guidati, uno con la chitarra, e lo spartito del chord melody. La scheda di *Ornithology* rimanda al nuovo brano.
+
 1° dicembre 2026
 ~~~~~~~~~~~~~~~~
 

@@ -1,0 +1,234 @@
+.. _brano-all-the-things-you-are:
+
+All the Things You Are
+======================
+
+.. BEGIN identita: generato da scripts/generate_standards.py, non modificare a mano
+
+.. list-table::
+   :widths: 25 75
+   :class: scheda-identita
+
+   * - Autori
+     - Jerome Kern (musica); Oscar Hammerstein II (testo)
+   * - Anno
+     - 1939
+   * - Origine
+     - musical di Broadway Very Warm for May
+   * - Forma
+     - AABA 36
+   * - Tonalità
+     - La♭ maggiore
+   * - Tempo e feel
+     - medium swing; base a 70 e a 140 BPM
+   * - Livello
+     - 2
+   * - Famiglia
+     - :doc:`../6-swing-medium`
+   * - Versione seguita
+     - griglia del lead sheet in La♭ fornito dall'utente: la prima A in La♭ che arriva a Do, la seconda in Mi♭ che arriva a Sol, il bridge in Sol e in Mi, l'ultima A di dodici battute. Le sigle sono semplificate alle forme del catalogo: E7(♯9) diventa E7, C7(♯5) C7, G♭7(13) G♭7 e C7(♭9) C7. L'introduzione non è riportata; l'ultima battuta, Gm7♭5–C7, è il turnaround fra parentesi del lead sheet. Da confrontare con la registrazione di riferimento.
+
+.. END identita
+
+Perché studiarlo
+----------------
+
+È lo standard dei **centri tonali**: in 36 battute tocca cinque tonalità, La♭, Do, Mi♭, Sol e Mi, quasi sempre con un II–V–I. Gli accordi si susseguono per quinte discendenti, come in :doc:`Autumn Leaves <autumn-leaves>`, ma ogni tanto la catena si interrompe e la musica atterra in una tonalità nuova.
+
+Il tema è fatto di note lunghe, una o due per battuta, e ogni nota lunga è la terza o la settima dell'accordo: impararlo vuol dire imparare anche la linea delle guide tones. È uno dei brani più suonati nelle jam session, perché mette alla prova l'orecchio armonico senza un tempo troppo veloce.
+
+Storia e contesto
+-----------------
+
+Jerome Kern e Oscar Hammerstein II scrissero la canzone per *Very Warm for May*, un musical andato in scena a Broadway nel novembre del 1939. Lo spettacolo ebbe poche repliche, ma la canzone ebbe subito successo con le orchestre da ballo, e Kern stesso la considerava troppo complessa per diventare popolare.
+
+Negli anni Quaranta la adottarono i musicisti bebop, attratti dai continui cambi di tonalità. Dizzy Gillespie e Charlie Parker la incisero nel 1945 con un'introduzione su due accordi di dominante, che molti lead sheet riportano ancora oggi. Da allora è uno degli standard più registrati, cantato e suonato in tutti gli stili.
+
+Ascolti guidati
+---------------
+
+.. BEGIN ascolti: generato da scripts/generate_standards.py, non modificare a mano
+
+- **Dizzy Gillespie e Charlie Parker** — Guild, registrazione del 1945 (versione di riferimento).
+
+  **Compito.** Conta le 36 battute del tema: dove la forma si allunga di quattro battute rispetto alle 32 abituali? Segna l'inizio del bridge e senti il cambio di colore quando arriva in Sol.
+
+- **Ella Fitzgerald** — Ella Fitzgerald Sings the Jerome Kern Song Book (Verve), 1963 (versione di riferimento).
+
+  **Compito.** Impara il tema dalla voce: canta la prima A insieme al disco, poi senza. Senti come la stessa melodia, nella seconda A, riparte più in basso in un'altra tonalità?
+
+- **Joe Pass** — Virtuoso (Pablo), 1973, chitarra sola (versione per chitarra).
+
+  **Compito.** Joe Pass suona da solo: ascolta dove mette accordi sotto il tema e dove lascia le note singole. Riesci a seguire la forma di 36 battute senza basso né batteria?
+
+Per le versioni senza collegamento cerca la registrazione nei servizi di ascolto o in un'edizione su disco.
+
+.. END ascolti
+
+Imparare la melodia a orecchio
+------------------------------
+
+Ascolta più volte la versione cantata, finché sai cantare la prima A senza registrazione. Il tema procede per note lunghe: ogni battuta ha una sola nota principale, spesso ripetuta. Cantala insieme alla fondamentale dell'accordo e senti che è quasi sempre la terza o la settima.
+
+Sulla chitarra cerca la prima A sulle prime tre corde, poi la seconda: è la stessa melodia una quinta sotto, in un'altra tonalità. Il bridge ripete la stessa frase due volte, la seconda una terza minore sotto; l'ultima A riparte come la prima e si allunga di quattro battute prima di chiudere su La♭.
+
+Mappa della forma
+-----------------
+
+.. BEGIN forma: generato da scripts/generate_standards.py, non modificare a mano
+
+**A** — 8 battute
+
+    | Fm7 | B♭m7 | E♭7 | A♭maj7 |
+    | D♭maj7 | G7 | Cmaj7 | Cmaj7 |
+
+**A** — 8 battute
+
+    | Cm7 | Fm7 | B♭7 | E♭maj7 |
+    | A♭maj7 | Am7♭5 D7 | Gmaj7 | Gmaj7 E7 |
+
+**B** — 8 battute
+
+    | Am7 | D7 | Gmaj7 | Gmaj7 |
+    | F♯m7♭5 | B7 | Emaj7 | C7 |
+
+**A** — 12 battute
+
+    | Fm7 | B♭m7 | E♭7 | A♭maj7 |
+    | D♭maj7 | G♭7 | Cm7 | Bdim7 |
+    | B♭m7 | E♭7 | A♭maj7 | Gm7♭5 C7 |
+
+.. image:: ../_static/music/all-the-things-you-are-griglia.*
+   :width: 100%
+   :alt: All the Things You Are: forma e sigle, senza melodia
+
+.. END forma
+
+Lettura armonica
+----------------
+
+**Prima A.** Fm7–B♭m7–E♭7–A♭maj7 è un VI–II–V–I in La♭, seguito dal **D♭maj7**, il IV, che continua la catena di quinte. Poi **G7–Cmaj7**: un V–I che porta il brano in Do maggiore, una terza maggiore sopra La♭. Fra D♭maj7 e G7 c'è un tritono: il cambio di tonalità arriva senza preparazione.
+
+**Seconda A.** È la prima A una quinta sotto: Cm7–Fm7–B♭7–E♭maj7–A♭maj7 in Mi♭, poi **Am7♭5–D7–Gmaj7**, un II–V minore che risolve su un accordo maggiore, in Sol. **E7** all'ultima battuta è la dominante di Am7 e apre il bridge.
+
+**Bridge.** Due II–V–I: **Am7–D7–Gmaj7** in Sol e **F♯m7♭5–B7–Emaj7** in Mi, una terza maggiore sotto. **C7** è la dominante di Fm7 e riporta all'inizio, in La♭.
+
+**Ultima A.** Comincia come la prima, ma dopo D♭maj7 arriva **G♭7**, il ♭VII7: è la dominante del backdoor, che qui va su **Cm7**, il III, un accordo di tonica. Seguono **Bdim7**, un diminuito di passaggio, e B♭m7–E♭7–A♭maj7, la cadenza finale. Gm7♭5–C7 riporta da capo.
+
+Approfondisci in `Modulazione <https://appunti-di-teoria-e-armonia-per-chitarra-jazz.readthedocs.io/it/latest/9-modulazione.html>`__, `Armonia cromatica <https://appunti-di-teoria-e-armonia-per-chitarra-jazz.readthedocs.io/it/latest/7-armonia-cromatica.html>`__ e `Armonia diminuita <https://appunti-di-teoria-e-armonia-per-chitarra-jazz.readthedocs.io/it/latest/8-armonia-diminuita.html>`__ negli Appunti di Teoria.
+
+Accompagnamento
+---------------
+
+Il primo passo sono gli **shell** di tre note sulle corde 6–4–3 o 5–4–3, una forma per accordo, come in `Shell voicings <https://appunti-pratica-per-chitarra-jazz.readthedocs.io/it/latest/6-accordi.html#shell-voicings>`__ negli Appunti di Pratica. Il voicing di ogni accordo è scelto per muovere la mano il meno possibile rispetto al precedente: lungo la catena di quinte la terza di un accordo diventa la settima del successivo, e la mano scende di poco.
+
+Quando gli shell sono sicuri, passa alle **quattro voci**: aggiungi la nona sugli accordi minori e maggiori, la nona o la tredicesima sulle dominanti, e segui la voce più acuta. Il terzo passo è il **ritmo**: a tempo medio alterna note lunghe e attacchi brevi in levare, lasciando spazio al tema. Gli esempi scritti di questi due passi saranno aggiunti in seguito.
+
+.. BEGIN accompagnamento: generato da scripts/generate_standards.py, non modificare a mano
+
+.. image:: ../_static/music/all-the-things-you-are-shell.*
+   :width: 100%
+   :alt: All the Things You Are: accompagnamento con shell
+
+.. raw:: html
+
+   <audio controls class="audio-controls" preload="none" aria-label="All the Things You Are, accompagnamento con shell a 70 BPM">
+     <source src="../_static/music/all-the-things-you-are-shell.mp3" type="audio/mpeg">
+   </audio>
+
+.. END accompagnamento
+
+Chord melody
+------------
+
+.. BEGIN chordmelody: generato da scripts/generate_standards.py, non modificare a mano
+
+Il chord melody è il tema suonato da soli, con gli accordi sotto. La scheda propone un voicing per ogni cambio di accordo, senza ritmo e senza le note fra un cambio e l'altro: l'arrangiamento lo completi tu, partendo dal tema imparato a orecchio.
+
+Il vocabolario è in `Voicing per il chord melody <https://appunti-pratica-per-chitarra-jazz.readthedocs.io/it/latest/6-accordi.html#chord-melody-voicings>`__ negli Appunti di Pratica. L'esempio `Mettere tutto insieme: otto battute <https://appunti-pratica-per-chitarra-jazz.readthedocs.io/it/latest/6-accordi.html#mettere-tutto-insieme-otto-battute>`__ mostra il procedimento su una progressione originale.
+
+#. Trova il tema in La♭ maggiore sulle prime tre corde, all'ottava più acuta che ti è comoda: la melodia deve restare sempre sopra gli accordi.
+#. Su ogni cambio di accordo suona il voicing dello spartito qui sotto: ha la nota del tema al canto ed è scelto per muovere la mano il meno possibile. Se una forma non ti è comoda, cercane un'altra drop 2 o drop 3 con la stessa nota in cima, senza la settima al basso. Dove nessuna lo permette, lo spartito ripiega, in quest'ordine, su close position, rootless, voicing per quarte, upper structure o una forma aperta con la terza al basso.
+#. Fra un cambio e l'altro suona le note del tema da sole, o con il solo basso sotto.
+#. In 3 battute su 36 gli accordi cambiano a metà battuta: lì scegli forme drop 2 o drop 3 vicine fra loro, per non spostare la mano.
+#. Studialo lento ma in tempo: accordi sui tempi forti e sulle note lunghe, note singole sulle crome.
+
+.. image:: ../_static/music/all-the-things-you-are-chord-melody.*
+   :width: 100%
+   :alt: All the Things You Are: un voicing per ogni cambio di accordo, con la nota del tema al canto
+
+**Compito.** Arrangia la prima sezione A (8 battute), con un accordo su ogni cambio, e suonala senza base, lentamente e senza fermarti.
+
+**Verifica.** La nota più acuta di ogni accordo è sempre quella del tema? Chi ascolta riconosce il brano senza la base?
+
+.. END chordmelody
+
+Linee per improvvisare
+----------------------
+
+La linea suona per ogni accordo la **terza** o la **settima**, scegliendo sempre la nota più vicina alla precedente. Nella prima A scende lentamente: La♭, Sol, Fa, Mi, due battute per nota. La seconda A fa lo stesso una quinta sotto: Mi♭, Re, Do, Si. Sono quasi le stesse note del tema: suonando la linea senti già la melodia.
+
+Prima di improvvisare, suona la linea sulla base di studio finché i cambi di tonalità non ti sorprendono più. Poi usala come scheletro: parti da una nota della linea su ogni cambio di accordo e collegale con note della scala di quella tonalità. Uno studio originale di un chorus completo sarà aggiunto in seguito.
+
+.. BEGIN guide: generato da scripts/generate_standards.py, non modificare a mano
+
+.. image:: ../_static/music/all-the-things-you-are-guide-tones.*
+   :width: 100%
+   :alt: All the Things You Are: guide tones
+
+.. raw:: html
+
+   <audio controls class="audio-controls" preload="none" aria-label="All the Things You Are, guide tones a 70 BPM">
+     <source src="../_static/music/all-the-things-you-are-guide-tones.mp3" type="audio/mpeg">
+   </audio>
+
+.. END guide
+
+Base per suonare
+----------------
+
+.. BEGIN base: generato da scripts/generate_standards.py, non modificare a mano
+
+**Studio, 70 BPM, un chorus.**
+
+.. raw:: html
+
+   <audio controls class="audio-controls" preload="none" aria-label="All the Things You Are, base a 70 BPM">
+     <source src="../_static/music/all-the-things-you-are-base-studio.mp3" type="audio/mpeg">
+   </audio>
+
+**Uso, 140 BPM, due chorus.**
+
+.. raw:: html
+
+   <audio controls class="audio-controls" preload="none" aria-label="All the Things You Are, base a 140 BPM">
+     <source src="../_static/music/all-the-things-you-are-base.mp3" type="audio/mpeg">
+   </audio>
+
+.. END base
+
+Piano di studio
+---------------
+
+#. Ascolta la versione di riferimento e conta le 36 battute; segna dove inizia il bridge e dove l'ultima A si allunga.
+#. Scrivi sopra la griglia la tonalità di ogni gruppo di battute: La♭, Do, Mi♭, Sol, Sol, Mi, La♭.
+#. Recita le sigle a tempo, poi suona le fondamentali sulla base a 70 BPM.
+#. Accompagna con gli shell sulla base a 70 BPM; poi canta la linea delle guide tones mentre accompagni.
+#. Canta il tema sulla base di studio, poi trovalo sulla chitarra e confrontalo con la linea delle guide tones.
+#. Suona il chord melody della prima A, poi della seconda, lentamente e senza fermarti.
+#. Improvvisa usando la linea come scheletro; passa alla base a 140 BPM quando i cambi di tonalità non ti sorprendono più.
+
+**Compito.** Suona un chorus di accompagnamento a memoria sulla base a 140 BPM, poi un chorus di chord melody sulla base di studio.
+
+**Verifica.** Sai dire in ogni momento in quale tonalità ti trovi? Nell'ultima A senti la differenza fra G7, nella prima, e G♭7?
+
+Brani collegati
+---------------
+
+.. BEGIN collegati: generato da scripts/generate_standards.py, non modificare a mano
+
+- :doc:`Autumn Leaves <autumn-leaves>`: un altro brano costruito su una lunga catena di accordi per quinte.
+- :doc:`Ornithology <ornithology>`: un'altra griglia che cambia tonalità ogni poche battute, sempre con un II–V.
+- :doc:`There Will Never Be Another You <there-will-never-be-another-you>`: un altro swing medium di livello 2 in tonalità con i bemolli, con II–V verso tonalità vicine.
+
+.. END collegati

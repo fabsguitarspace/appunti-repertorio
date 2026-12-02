@@ -23,6 +23,10 @@ Brani
      - ABAC 32
      - Do maggiore
      - 1
+   * - :doc:`brani/all-the-things-you-are`
+     - AABA 36
+     - La♭ maggiore
+     - 2
    * - :doc:`brani/autumn-leaves`
      - AABC 32
      - Sol minore
@@ -44,6 +48,7 @@ Brani
    :hidden:
 
    brani/all-of-me
+   brani/all-the-things-you-are
    brani/autumn-leaves
    brani/satin-doll
    brani/take-the-a-train
