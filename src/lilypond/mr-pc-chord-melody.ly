@@ -3,19 +3,20 @@
 \language "english"
 \header { title = "Mr. P.C." subtitle = "Chord melody: un voicing per cambio, nota del tema al canto" tagline = ##f }
 \paper { page-breaking = #ly:one-page-breaking line-width = 160\mm paper-height = 186\mm ragged-right = ##f ragged-last-bottom = ##t }
+nuovaBattuta = \applyContext #(lambda (ctx) (let ((st (ly:context-find ctx 'Staff))) (if st (ly:context-set-property! st 'localAlterations (ly:context-property st 'keyAlterations)))))
 cm = \absolute { \cadenzaOn \omit Staff.TimeSignature
-  \sectionLabel "A" <g,\6 ef\4 bf\3 c'\2>1^\markup { \concat { "C" "m7" } } \bar "|"
-  <ef\4 bf\3 c'\2 g'\1>1^\markup { \concat { "C" "m7" } } \bar "|"
-  <g,\6 ef\4 bf\3 c'\2>1^\markup { \concat { "C" "m7" } } \bar "|"
-  <g,\6 ef\4 bf\3 c'\2>1^\markup { \concat { "C" "m7" } } \bar "|" \break
-  <c\5 af\3 ef'\2 f'\1>1^\markup { \concat { "F" "m7" } } \bar "|"
-  <af\4 ef'\3 f'\2 c''\1>1^\markup { \concat { "F" "m7" } } \bar "|"
-  <g,\6 ef\4 bf\3 c'\2>1^\markup { \concat { "C" "m7" } } \bar "|"
-  <g,\6 ef\4 bf\3 c'\2>1^\markup { \concat { "C" "m7" } } \bar "|" \break
-  <ef\4 af\3 c'\2 gf'\1>1^\markup { \concat { "A" \raise #0.7 \fontsize #-3 \flat "7" } } \bar "|"
-  <d\5 b\3 f'\2 af'\1>1^\markup { \concat { "G" "7" } } \bar "|"
-  <g,\6 ef\4 bf\3 c'\2>1^\markup { \concat { "C" "m7" } } \bar "|"
-  <g,\6 f\4 b\3 c'\2>1^\markup { \concat { "G" "7" } } \bar "|" \bar "|." }
+  \sectionLabel "A" <g,\6 ef\4 bf\3 c'\2>1^\markup { \concat { "C" "m7" } } \bar "|" \nuovaBattuta
+  <ef\4 bf\3 c'\2 g'\1>1^\markup { \concat { "C" "m7" } } \bar "|" \nuovaBattuta
+  <g,\6 ef\4 bf\3 c'\2>1^\markup { \concat { "C" "m7" } } \bar "|" \nuovaBattuta
+  <g,\6 ef\4 bf\3 c'\2>1^\markup { \concat { "C" "m7" } } \bar "|" \nuovaBattuta \break
+  <c\5 af\3 ef'\2 f'\1>1^\markup { \concat { "F" "m7" } } \bar "|" \nuovaBattuta
+  <af\4 ef'\3 f'\2 c''\1>1^\markup { \concat { "F" "m7" } } \bar "|" \nuovaBattuta
+  <g,\6 ef\4 bf\3 c'\2>1^\markup { \concat { "C" "m7" } } \bar "|" \nuovaBattuta
+  <g,\6 ef\4 bf\3 c'\2>1^\markup { \concat { "C" "m7" } } \bar "|" \nuovaBattuta \break
+  <ef\4 af\3 c'\2 gf'\1>1^\markup { \concat { "A" \raise #0.7 \fontsize #-3 \flat "7" } } \bar "|" \nuovaBattuta
+  <d\5 b\3 f'\2 af'\1>1^\markup { \concat { "G" "7" } } \bar "|" \nuovaBattuta
+  <g,\6 ef\4 bf\3 c'\2>1^\markup { \concat { "C" "m7" } } \bar "|" \nuovaBattuta
+  <g,\6 f\4 b\3 c'\2>1^\markup { \concat { "G" "7" } } \bar "|" \nuovaBattuta \bar "|." }
 \score {
  \new StaffGroup <<
   \new Staff { \clef "treble_8" \key c \minor \cm }

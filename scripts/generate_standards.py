@@ -638,6 +638,12 @@ def shell_source(tune, bars, voicings):
         ''])
 
 
+# In \cadenzaOn tutto il brano è una sola battuta e le alterazioni restano valide oltre le stanghette:
+# a ogni stanghetta la memoria delle alterazioni torna all'armatura, come all'inizio di una battuta.
+CM_NEW_BAR = (r"nuovaBattuta = \applyContext #(lambda (ctx) (let ((st (ly:context-find ctx 'Staff))) "
+              r"(if st (ly:context-set-property! st 'localAlterations (ly:context-property st 'keyAlterations)))))")
+
+
 def chord_melody_source(tune, bars, voicings):
     """Un voicing per cambio, tutti della stessa durata grafica: niente ritmo (ADR 0005)."""
     it = iter(voicings)
@@ -652,7 +658,7 @@ def chord_melody_source(tune, bars, voicings):
         prefix = ''
         if bar['section']:
             prefix = (r'\section ' if i else '') + rf'\sectionLabel "{bar["section"]}" '
-        line = prefix + render(i, bar) + r' \bar "|"'
+        line = prefix + render(i, bar) + r' \bar "|" \nuovaBattuta'
         if (i + 1) % 4 == 0 and i + 1 < len(bars):
             line += r' \break'
         out.append(line)
@@ -661,6 +667,7 @@ def chord_melody_source(tune, bars, voicings):
     return '\n'.join([
         header(tune['titolo'], 'Chord melody: un voicing per cambio, nota del tema al canto'),
         paper(systems, 42),
+        CM_NEW_BAR,
         f"cm = \\absolute {{ \\cadenzaOn \\omit Staff.TimeSignature\n  {music} \\bar \"|.\" }}",
         staff_tab(tune, 'cm', systems),
         ''])

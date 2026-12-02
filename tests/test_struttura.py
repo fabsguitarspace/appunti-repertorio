@@ -46,6 +46,10 @@ def test_nessuna_melodia():
     for folder in [ROOT / 'src/lilypond', DOCS / '_static/music']:
         audio = [p.name for p in folder.glob('*-chord-melody.*') if p.suffix in ('.mp3', '.midi', '.mid')]
         assert not audio, audio
+    # Chord melody in \cadenzaOn: a ogni stanghetta le alterazioni ripartono dall'armatura (2026-12-02).
+    for path in (ROOT / 'src/lilypond').glob('*-chord-melody.ly'):
+        text = path.read_text()
+        assert text.count('\\bar "|"') == text.count('\\bar "|" \\nuovaBattuta') > 0, path.name
     for path in (ROOT / 'data/brani').glob('*.toml'):
         keys = re.findall(r'^\s*-?\s*(melodia|melody|tema_note)\s*[:=]', path.read_text(),
                           re.MULTILINE | re.IGNORECASE)
