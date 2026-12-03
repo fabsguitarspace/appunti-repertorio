@@ -21,8 +21,8 @@ cm = \absolute { \cadenzaOn \omit Staff.TimeSignature
   <ef\5 c'\3 g'\2 bf'\1>1^\markup { \concat { "E" \raise #0.7 \fontsize #-3 \flat "6" } } <df'\4 g'\3 bf'\2 ef''\1>1^\markup { \concat { "E" "dim7" } } \bar "|" \nuovaBattuta
   <g\5 f'\3 bf'\2 d''\1>1^\markup { \concat { "B" \raise #0.7 \fontsize #-3 \flat "6" "/" "F" } } <f\5 ef'\3 a'\2 c''\1>1^\markup { \concat { "F" "7" } } \bar "|" \nuovaBattuta
   <f\5 d'\3 g'\2 bf'\1>1^\markup { \concat { "B" \raise #0.7 \fontsize #-3 \flat "6" } } \bar "|" \nuovaBattuta \break
-  \section \sectionLabel "B" <fs\5 c'\4 e'\3 d''\1>1^\markup { \concat { "D" "7" } } \bar "|" \nuovaBattuta
-  <fs\5 c'\4 e'\3 d''\1>1^\markup { \concat { "D" "7" } } \bar "|" \nuovaBattuta
+  \section \sectionLabel "B" <a,\6 fs\4 c'\3 d'\2>1^\markup { \concat { "D" "7" } } \bar "|" \nuovaBattuta
+  <a,\6 fs\4 c'\3 d'\2>1^\markup { \concat { "D" "7" } } \bar "|" \nuovaBattuta
   <b\4 f'\3 g'\2 d''\1>1^\markup { \concat { "G" "7" } } \bar "|" \nuovaBattuta
   <b\4 f'\3 g'\2 d''\1>1^\markup { \concat { "G" "7" } } \bar "|" \nuovaBattuta \break
   <g\6 e'\4 bf'\3 c''\2>1^\markup { \concat { "C" "7" } } \bar "|" \nuovaBattuta

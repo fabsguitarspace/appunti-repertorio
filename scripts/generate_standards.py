@@ -263,6 +263,12 @@ def cm_string_sets():
     return list(CM_SETS.items())
 
 
+def cm_layout(strings):
+    """Corde ammesse (2026-12-03): voci superiori su corde contigue; al massimo una corda saltata,
+    fra il basso e le altre voci, come nel drop 3."""
+    return all(a - b == 1 for a, b in zip(strings[1:], strings[2:])) and strings[0] - strings[1] in (1, 2)
+
+
 def cm_stretch(frets):
     """Presa stirata (2026-12-02): cinque tasti di estensione, o quattro tasti diversi su quattro."""
     span = max(frets) - min(frets)
@@ -439,6 +445,8 @@ def cm_fallback_candidates(chord, top_note, top, family):
         return []
     out = []
     for strings in itertools.combinations((6, 5, 4, 3, 2, 1), 4):
+        if not cm_layout(strings):
+            continue
         top_fret = top - OPEN[strings[-1]]
         if not 1 <= top_fret <= CM_MAX_FRET:
             continue
@@ -471,14 +479,30 @@ def cm_fallback_candidates(chord, top_note, top, family):
     return out
 
 
-def chord_melody_options(chord, note, top):
-    """Le forme della prima famiglia che ha soluzioni: drop 2/drop 3, poi il ripiego in ordine;
-    se nessuna forma evita lo stiramento, il drop 2/drop 3 stirato."""
+def cm_comfortable(chord, note, top):
+    """Le forme della prima famiglia che ha soluzioni comode: drop 2/drop 3, poi il ripiego in ordine."""
     options = cm_candidates(chord, note, top)
     for family in CM_FALLBACK:
         if options:
             break
         options = cm_fallback_candidates(chord, note, top, family)
+    return options
+
+
+CM_SIXTH = ', sesta'                # maj7 suonato come accordo di sesta
+CM_OCTAVE = ", un'ottava sotto"     # nota del tema un'ottava sotto
+
+
+def chord_melody_options(chord, note, top):
+    """Forme comode (cm_comfortable). Se non ce ne sono (2026-12-03): su un maj7 con la fondamentale
+    al canto l'accordo di sesta; poi la nota del tema un'ottava sotto; solo in ultimo il drop 2/drop 3
+    stirato."""
+    options = cm_comfortable(chord, note, top)
+    if not options and chord.quality == 'maj7' and note.pc == chord.root.pc:
+        sixth = Chord(chord.symbol, chord.root, '6', chord.bass)
+        options = [(v, kind + CM_SIXTH) for v, kind in cm_comfortable(sixth, note, top)]
+    if not options:
+        options = [(v, kind + CM_OCTAVE) for v, kind in cm_comfortable(chord, note, top - 12)]
     return options or cm_candidates(chord, note, top, allow_stretch=True)
 
 
@@ -503,7 +527,7 @@ def chord_melody_voicings(tune, chords, with_kind=False):
             other = sum((p - chord.root.pc) % 12 in (5, 8, 9) and p % 12 not in chord_pcs
                         for s, n, p in option[0][:-1])
             return (abs(centre - (previous if previous is not None else 6)) + 0.5 * span
-                    + (0.2 if option[1] == 'drop 3' else 0) + 0.3 * other)
+                    + (0.2 if option[1].startswith('drop 3') else 0) + 0.3 * other)
         best = min(options, key=cost)
         frets = [p - OPEN[s] for s, n, p in best[0]]
         previous = sum(frets) / len(frets)
@@ -970,10 +994,13 @@ def block_chordmelody(t, bars):
         'la melodia deve restare sempre sopra gli accordi.',
         ('Su ogni cambio di accordo suona il voicing dello spartito qui sotto: ha la nota del tema al '
          'canto ed è scelto per muovere la mano il meno possibile. Se una forma non ti è comoda, cercane '
-         'un\'altra drop 2 o drop 3 con la stessa nota in cima, senza la settima al basso e senza '
-         'stirare la mano su quattro tasti diversi. Dove nessuna lo '
+         'un\'altra drop 2 o drop 3 con la stessa nota in cima, senza la settima al basso, senza '
+         'stirare la mano su quattro tasti diversi e senza saltare corde fra le voci: si salta solo, come '
+         'nel drop 3, la corda sopra il basso. Dove nessuna lo '
          'permette, lo spartito ripiega, in quest\'ordine, su close position, rootless, voicing per quarte, '
-         'upper structure o una forma aperta con la terza al basso.' if published else
+         'upper structure o una forma aperta con la terza al basso. Se nemmeno così c\'è una forma comoda, '
+         'su un accordo maj7 con la fondamentale al canto suona la sesta al posto della settima; '
+         'altrimenti porta la nota del tema un\'ottava sotto.' if published else
          'Su ogni cambio di accordo cerca un voicing drop 2 o drop 3 che abbia la nota del tema al canto e '
          'non la settima al basso. '
          'Se la nota del tema non è un suono dell\'accordo, è una tensione: la nona (o ♭9, ♯9) prende il '

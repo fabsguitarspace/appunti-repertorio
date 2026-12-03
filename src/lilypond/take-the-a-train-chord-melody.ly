@@ -22,9 +22,9 @@ cm = \absolute { \cadenzaOn \omit Staff.TimeSignature
   <a,\6 g\4 c'\3 e'\2>1^\markup { \concat { "C" "6" } } \bar "|" \nuovaBattuta
   <g,\6 f\4 bf\3 e'\2>1^\markup { \concat { "G" "m7" } } r1^\markup { \concat { "C" "7" } } \bar "|" \nuovaBattuta \break
   \section \sectionLabel "B" <f\5 e'\3 a'\2 c''\1>1^\markup { \concat { "F" "maj7" } } \bar "|" \nuovaBattuta
-  <a,\6 e\5 g\4 f'\2>1^\markup { \concat { "F" "maj7" } } \bar "|" \nuovaBattuta
-  <f\4 c'\3 e'\2 a'\1>1^\markup { \concat { "F" "maj7" } } \bar "|" \nuovaBattuta
-  <f\4 c'\3 e'\2 a'\1>1^\markup { \concat { "F" "maj7" } } \bar "|" \nuovaBattuta \break
+  <c\6 a\4 d'\3 f'\2>1^\markup { \concat { "F" "maj7" } } \bar "|" \nuovaBattuta
+  <f\5 c'\4 e'\3 a'\2>1^\markup { \concat { "F" "maj7" } } \bar "|" \nuovaBattuta
+  <f\5 c'\4 e'\3 a'\2>1^\markup { \concat { "F" "maj7" } } \bar "|" \nuovaBattuta \break
   <a\4 d'\3 fs'\2 c''\1>1^\markup { \concat { "D" "7" } } \bar "|" \nuovaBattuta
   <d\5 a\4 c'\3 fs'\2>1^\markup { \concat { "D" "7" } } \bar "|" \nuovaBattuta
   <d\5 c'\3 f'\2 a'\1>1^\markup { \concat { "D" "m7" } } \bar "|" \nuovaBattuta

@@ -18,9 +18,9 @@ cm = \absolute { \cadenzaOn \omit Staff.TimeSignature
   <bf,\5 f\4 af\3 d'\2>1^\markup { \concat { "B" \raise #0.7 \fontsize #-3 \flat "7" } } \bar "|" \nuovaBattuta
   <ef\4 bf\3 d'\2 g'\1>1^\markup { \concat { "E" \raise #0.7 \fontsize #-3 \flat "maj7" } } \bar "|" \nuovaBattuta \break
   <af\4 ef'\3 g'\2 c''\1>1^\markup { \concat { "A" \raise #0.7 \fontsize #-3 \flat "maj7" } } \bar "|" \nuovaBattuta
-  <a\4 ef'\3 g'\2 c''\1>1^\markup { \concat { "A" "m7" \raise #0.7 \fontsize #-3 \flat "5" } } <fs\5 c'\4 e'\3 d''\1>1^\markup { \concat { "D" "7" } } \bar "|" \nuovaBattuta
-  <g\5 d'\4 fs'\3 b'\2>1^\markup { \concat { "G" "maj7" } } \bar "|" \nuovaBattuta
-  <g\5 d'\4 fs'\3 b'\2>1^\markup { \concat { "G" "maj7" } } <b,\6 gs\4 d'\3 g'\2>1^\markup { \concat { "E" "7" } } \bar "|" \nuovaBattuta \break
+  <a\4 ef'\3 g'\2 c''\1>1^\markup { \concat { "A" "m7" \raise #0.7 \fontsize #-3 \flat "5" } } <a,\6 fs\4 c'\3 d'\2>1^\markup { \concat { "D" "7" } } \bar "|" \nuovaBattuta
+  <g\4 d'\3 fs'\2 b'\1>1^\markup { \concat { "G" "maj7" } } \bar "|" \nuovaBattuta
+  <g\4 d'\3 fs'\2 b'\1>1^\markup { \concat { "G" "maj7" } } <b,\6 gs\4 d'\3 g'\2>1^\markup { \concat { "E" "7" } } \bar "|" \nuovaBattuta \break
   \section \sectionLabel "B" <c'\4 g'\3 a'\2 d''\1>1^\markup { \concat { "A" "m7" } } \bar "|" \nuovaBattuta
   <a\5 d'\4 fs'\3 c''\2>1^\markup { \concat { "D" "7" } } \bar "|" \nuovaBattuta
   <g\5 d'\4 fs'\3 b'\2>1^\markup { \concat { "G" "maj7" } } \bar "|" \nuovaBattuta
@@ -38,8 +38,8 @@ cm = \absolute { \cadenzaOn \omit Staff.TimeSignature
   <c\5 g\4 bf\3 ef'\2>1^\markup { \concat { "C" "m7" } } \bar "|" \nuovaBattuta
   <d\5 af\4 b\3 f'\2>1^\markup { \concat { "B" "dim7" } } \bar "|" \nuovaBattuta \break
   <bf,\5 f\4 af\3 df'\2>1^\markup { \concat { "B" \raise #0.7 \fontsize #-3 \flat "m7" } } \bar "|" \nuovaBattuta
-  <g\5 df'\4 f'\3 ef''\1>1^\markup { \concat { "E" \raise #0.7 \fontsize #-3 \flat "7" } } \bar "|" \nuovaBattuta
-  <c\6 g\5 bf\4 af'\2>1^\markup { \concat { "A" \raise #0.7 \fontsize #-3 \flat "maj7" } } \bar "|" \nuovaBattuta
+  <bf,\6 g\4 df'\3 ef'\2>1^\markup { \concat { "E" \raise #0.7 \fontsize #-3 \flat "7" } } \bar "|" \nuovaBattuta
+  <ef\5 c'\3 f'\2 af'\1>1^\markup { \concat { "A" \raise #0.7 \fontsize #-3 \flat "maj7" } } \bar "|" \nuovaBattuta
   r1^\markup { \concat { "G" "m7" \raise #0.7 \fontsize #-3 \flat "5" } } r1^\markup { \concat { "C" "7" } } \bar "|" \nuovaBattuta \bar "|." }
 \score {
  \new StaffGroup <<

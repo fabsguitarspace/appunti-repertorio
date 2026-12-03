@@ -146,8 +146,9 @@ def test_chord_melody():
     # Dati sintetici (terze, settime e tensioni), nessuna melodia reale.
     g = generator()
     tune = {'slug': 'prova', 'sezioni': [{'nome': 'A',
-            'battute': ['Cmaj7', 'Dm7 G7', 'Em7b5 A7', 'Ebdim7', 'F6', 'Am7/D', 'Bb7', 'Cm6', 'Fm7', 'Abmaj7'],
-            'canto': ['B4', 'F4 A4', 'Bb4 C#5', 'A4', 'D5', 'G4', '-', 'Eb5', 'F5', 'C4']}]}
+            'battute': ['Cmaj7', 'Dm7 G7', 'Em7b5 A7', 'Ebdim7', 'F6', 'Am7/D', 'Bb7', 'Cm6', 'Fm7', 'Abmaj7',
+                        'Fmaj7'],
+            'canto': ['B4', 'F4 A4', 'Bb4 C#5', 'A4', 'D5', 'G4', '-', 'Eb5', 'F5', 'C4', 'F4']}]}
     chords = [c for c, _ in g.flat_chords(g.bars_of(tune))]
     canto = g.canto_of(tune)
     kinds = []
@@ -159,13 +160,23 @@ def test_chord_melody():
         kinds.append(kind)
         strings = tuple(s for s, n, p in voicing)
         assert list(strings) == sorted(strings, reverse=True), (chord.symbol, strings)
-        assert voicing[-1][2] == entry[1], chord.symbol                   # nota al canto in cima
+        assert g.cm_layout(strings), (chord.symbol, strings)       # corda saltata solo sopra il basso
+        octave = kind.endswith(g.CM_OCTAVE)
+        sixth = kind.endswith(g.CM_SIXTH)
+        kind = kind.removesuffix(g.CM_OCTAVE).removesuffix(g.CM_SIXTH)
+        top = entry[1] - (12 if octave else 0)
+        assert voicing[-1][2] == top, chord.symbol                        # nota al canto in cima
+        if octave or sixth:                      # solo se all'altezza scritta non c'è una forma comoda
+            assert not g.cm_comfortable(chord, entry[0], entry[1]), (chord.symbol, kind)
+        if sixth:
+            assert chord.quality == 'maj7' and entry[0].pc == chord.root.pc, chord.symbol
+            chord = g.Chord(chord.symbol, chord.root, '6', chord.bass)
         pitches = [p for s, n, p in voicing]
         assert pitches == sorted(pitches) and len({p % 12 for p in pitches}) == 4, chord.symbol
         if kind in ('drop 2', 'drop 3'):
             assert (strings, kind) in g.cm_string_sets() and g.is_drop(pitches, kind), chord.symbol
         else:                                    # ripiego solo se nessun drop evita la settima al basso
-            assert kind in g.CM_FALLBACK and not g.cm_candidates(chord, *entry), (chord.symbol, kind)
+            assert kind in g.CM_FALLBACK and not g.cm_candidates(chord, entry[0], top), (chord.symbol, kind)
         pcs = {p % 12 for p in pitches}
         assert {chord.tone('3')[0].pc, chord.tone('7')[0].pc} <= pcs, chord.symbol
         assert all(p % 12 == n.pc for s, n, p in voicing), chord.symbol
@@ -175,8 +186,11 @@ def test_chord_melody():
         assert min(frets) >= 1 and max(frets) - min(frets) <= 3, (chord.symbol, frets)
         assert not g.cm_stretch(frets), (chord.symbol, frets)          # niente prese stirate
         assert not g.is_drop(pitches, 'drop 2-4'), (chord.symbol, pitches)   # niente drop 2-4
-    # Fm7 con Fa5 e Abmaj7 con Do4 non hanno drop senza settima al basso: spread e rootless.
-    assert kinds[-2:] == ['spread', 'rootless'], kinds
+    # Fm7 con Fa5: nessuna forma comoda, la nota scende di un'ottava. Abmaj7 con Do4: nessun drop
+    # senza settima al basso, rootless. Fmaj7 con Fa4 al canto: accordo di sesta (2026-12-03).
+    assert kinds[-3:] == ["drop 3, un'ottava sotto", 'rootless', 'drop 2, sesta'], kinds
+    assert not g.cm_layout((5, 4, 3, 1)) and not g.cm_layout((5, 4, 2, 1)) and not g.cm_layout((6, 3, 2, 1))
+    assert g.cm_layout((6, 4, 3, 2)) and g.cm_layout((4, 3, 2, 1))
     assert g.cm_stretch([12, 11, 13, 10]) and g.cm_stretch([8, 8, 4, 4]) and not g.cm_stretch([9, 10, 10, 10])
     for bad in (['B4', 'F4', 'A4', 'A4', 'D5', 'G4', '-', 'Eb5', 'F5', 'C4'],  # una nota per due accordi
                 ['H4'] + ['C5'] * 9):                                         # nota non valida

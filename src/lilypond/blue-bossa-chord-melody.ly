@@ -8,7 +8,7 @@ cm = \absolute { \cadenzaOn \omit Staff.TimeSignature
   \sectionLabel "A" <ef'\4 bf'\3 c''\2 g''\1>1^\markup { \concat { "C" "m7" } } \bar "|" \nuovaBattuta
   <g\6 ef'\4 bf'\3 c''\2>1^\markup { \concat { "C" "m7" } } \bar "|" \nuovaBattuta
   <f\5 c'\4 ef'\3 af'\2>1^\markup { \concat { "F" "m7" } } \bar "|" \nuovaBattuta
-  <af\5 ef'\4 g'\3 f''\1>1^\markup { \concat { "F" "m7" } } \bar "|" \nuovaBattuta \break
+  <c\6 af\4 ef'\3 f'\2>1^\markup { \concat { "F" "m7" } } \bar "|" \nuovaBattuta \break
   <d'\4 af'\3 c''\2 f''\1>1^\markup { \concat { "D" "m7" \raise #0.7 \fontsize #-3 \flat "5" } } \bar "|" \nuovaBattuta
   <d\6 b\4 f'\3 bf'\2>1^\markup { \concat { "G" "7" } } \bar "|" \nuovaBattuta
   <c\6 bf\4 ef'\3 g'\2>1^\markup { \concat { "C" "m7" } } \bar "|" \nuovaBattuta

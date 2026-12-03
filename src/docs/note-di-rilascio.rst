@@ -10,6 +10,11 @@ Qui trovi che cosa è stato aggiunto o cambiato in ogni versione degli Appunti d
 
 Il volume è in costruzione: le schede crescono un brano alla volta.
 
+3 dicembre 2026
+~~~~~~~~~~~~~~~
+
+- **Chord melody:** niente più forme con una corda saltata fra le voci superiori; si salta una corda solo sopra il basso, come nel drop 3. Dove nessuna forma è comoda, sugli accordi maj7 con la fondamentale al canto lo spartito usa l'accordo di sesta, per esempio A♭6 in *All the Things You Are* e F6 in *Take the "A" Train*. Negli altri casi la nota del tema scende di un'ottava, solo su quell'accordo: succede sui D7 con Re al canto di *All the Things You Are*, *I Got Rhythm* e *In a Sentimental Mood*, su E♭7 in *All the Things You Are* e su Fm7 in *Blue Bossa*. Cambiano gli spartiti di cinque brani.
+
 2 dicembre 2026
 ~~~~~~~~~~~~~~~
 

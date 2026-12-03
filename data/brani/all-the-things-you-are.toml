@@ -19,7 +19,8 @@ versione = "griglia del lead sheet in La♭ fornito dall'utente: la prima A in L
 # Note dal lead sheet fornito dall'utente il 2 dicembre 2026: su ogni accordo la nota lunga del tema,
 # o la prima se sono tutte uguali. Nella seconda A la frase delle battute 13-16, che nel lead sheet
 # scende fino a Si3, è un'ottava sopra: con Do4 al canto Am7♭5 non ha voicing. Il Sol su E7 resta invece
-# all'altezza scritta, dove la presa è comoda (2 dicembre 2026). Da controllare a orecchio.
+# all'altezza scritta, dove la presa è comoda (2 dicembre 2026). Il Re5 su D7 non ha forme comode:
+# il generatore lo porta un'ottava sotto, all'altezza del lead sheet (3 dicembre 2026). Da controllare a orecchio.
 canto_verificato = true
 
 [[sezioni]]

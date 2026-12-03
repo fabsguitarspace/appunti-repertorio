@@ -1,6 +1,6 @@
 # ADR 0005 — Voicing di chord melody scelti sul tema
 
-- Stato: Accettato; generatore e test attuati il 2026-11-15, note al canto da trascrivere; divieto delle prese stirate dal 2026-12-02
+- Stato: Accettato; generatore e test attuati il 2026-11-15, note al canto da trascrivere; divieto delle prese stirate dal 2026-12-02; corde saltate solo sopra il basso, sesta e ottava sotto come ripiego dal 2026-12-03
 - Data: 2026-11-15
 - Decisore: utente responsabile dei progetti, nella conversazione di lavoro
 - Ambito: appunti-repertorio
@@ -89,6 +89,16 @@ L'utente ha segnalato quattro voicing scomodi in All the Things You Are: D7 (cor
 4. **E7 in All the Things You Are**: il Sol al canto (♯9) resta all'altezza scritta nel lead sheet, Sol4 invece di Sol5; la presa è una drop 3 al settimo tasto.
 
 **Effetto.** Nessuna presa stirata resta; rispetto al 2026-12-01 cambiano 48 voicing su 517, molti a cascata. Le forme sono 294 drop 3, 203 drop 2, 10 spread e 10 rootless. Nuovi ripieghi: spread con la terza al basso e la nona sotto la fondamentale al canto sui D7 con Re al canto (All the Things You Are, I Got Rhythm, In a Sentimental Mood: sette accordi, tasti 9-10-9-10) e su E♭7, A♭maj7 (All the Things You Are) e Fmaj7 (Take the "A" Train); rootless su Gm6 in Autumn Leaves (tasti 7-8-7-7). Lo spread di Fm7 in Blue Bossa, scelto dall'utente il 2026-11-18, non cambia.
+
+## Corde saltate solo sopra il basso (2026-12-03)
+
+Dopo la pubblicazione l'utente ha scartato anche gli spread scelti il giorno prima, per esempio E♭7 su corde 5-4-3-1 (tasti 10-11-10-11) e A♭maj7 su 6-5-4-2 (8-10-8-9): non vuole forme con una corda saltata fra le voci superiori. Decisioni dell'utente:
+
+1. **Corde come nel drop 3** (`cm_layout`): le voci superiori stanno su corde contigue; si può saltare al massimo una corda, fra il basso e le altre voci. La regola vale anche per il ripiego. Le forme drop 2 e drop 3 la rispettano già.
+2. **Accordo di sesta sui maj7 con la fondamentale al canto**, se nessuna forma è comoda: la sesta prende il posto della settima maggiore, che con la fondamentale sopra farebbe un intervallo di ♭9. La sigla resta maj7.
+3. **Nota del tema un'ottava sotto**, se ancora nessuna forma è comoda, solo su quell'accordo. La drop 2/drop 3 stirata resta l'ultima scelta; oggi non succede.
+
+**Effetto.** Cambiano 26 voicing su 517, alcuni a cascata. Le forme sono 297 drop 3, 200 drop 2, 10 rootless; 8 drop 3 hanno la nota del tema un'ottava sotto e 2 sono accordi di sesta. Un'ottava sotto: i sette D7 con Re al canto di All the Things You Are, I Got Rhythm e In a Sentimental Mood (tasti 5-4-5-3 su 6-4-3-2; in All the Things You Are il Re4 è l'altezza del lead sheet), E♭7 in All the Things You Are (6-5-6-4) e Fm7 in Blue Bossa (8-6-8-6 su 6-4-3-2), che sostituisce lo spread del 2026-11-18. Sesta: A♭maj7 in All the Things You Are (A♭6, 6-5-6-4 su 5-3-2-1) e Fmaj7 in Take the "A" Train (F6, 8-7-7-6 su 6-4-3-2). Il rootless di Dm7 in In a Sentimental Mood passa da corde 6-5-2-1 a 4-3-2-1 (15-14-13-15).
 
 ## Questioni aperte
 
