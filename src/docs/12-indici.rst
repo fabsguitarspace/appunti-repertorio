@@ -10,6 +10,10 @@ stesso tempo o dello stesso livello.
 Per forma
 ---------
 
+**A 12**
+
+- :doc:`brani/solar`
+
 **AABA 32**
 
 - :doc:`brani/i-got-rhythm`
@@ -68,6 +72,7 @@ Per tonalità
 - :doc:`brani/blue-bossa`
 - :doc:`brani/footprints`
 - :doc:`brani/mr-pc`
+- :doc:`brani/solar`
 
 **Fa maggiore**
 
@@ -141,6 +146,7 @@ Per tempo e feel
 - :doc:`brani/nows-the-time`
 - :doc:`brani/satin-doll`
 - :doc:`brani/so-what`
+- :doc:`brani/solar`
 - :doc:`brani/take-the-a-train`
 - :doc:`brani/there-will-never-be-another-you`
 
@@ -173,6 +179,7 @@ Per livello
 - :doc:`brani/misty`
 - :doc:`brani/nows-the-time`
 - :doc:`brani/satin-doll`
+- :doc:`brani/solar`
 - :doc:`brani/the-girl-from-ipanema`
 - :doc:`brani/there-will-never-be-another-you`
 

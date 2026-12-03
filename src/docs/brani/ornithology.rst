@@ -237,5 +237,6 @@ Brani collegati
 - :doc:`There Will Never Be Another You <there-will-never-be-another-you>`: la stessa forma ABAC di 32 battute, con un II–V che porta presto a una tonalità vicina.
 - :doc:`Blues for Alice <blues-for-alice>`: un altro tema di Charlie Parker, dove quasi ogni accordo diventa un II–V.
 - :doc:`All the Things You Are <all-the-things-you-are>`: un altro standard che cambia tonalità ogni poche battute, sempre con un II–V.
+- :doc:`Solar <solar>`: un tema a tempo medio sugli stessi accordi di How High the Moon, portati in Do minore.
 
 .. END collegati

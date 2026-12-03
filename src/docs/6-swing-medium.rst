@@ -35,6 +35,10 @@ Brani
      - AABA 32
      - Do maggiore
      - 2
+   * - :doc:`brani/solar`
+     - A 12
+     - Do minore
+     - 2
    * - :doc:`brani/take-the-a-train`
      - AABA 32
      - Do maggiore
@@ -51,6 +55,7 @@ Brani
    brani/all-the-things-you-are
    brani/autumn-leaves
    brani/satin-doll
+   brani/solar
    brani/take-the-a-train
    brani/there-will-never-be-another-you
 

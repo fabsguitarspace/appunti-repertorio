@@ -1,0 +1,52 @@
+# Catalogo del brano: fonte unica delle parti generate della scheda (ADR 0003).
+# Nessuna melodia, in alcuna forma (ADR 0002).
+slug = "solar"
+titolo = "Solar"
+autori = [{ nome = "Miles Davis", ruolo = "musica" }]
+anno = 1954
+origine = "tema inciso dal quintetto di Miles Davis per la Prestige, sugli accordi delle prime battute di How High the Moon (Morgan Lewis e Nancy Hamilton, 1940) portati in minore"
+famiglia = "6-swing-medium"
+forma = "A 12"
+livello = 2
+tonalita = "Do minore"
+chiave = "c minor"
+feel = "medium swing"
+bpm_uso = 140
+bpm_studio = 70
+versione = "griglia d'uso più diffusa in Do minore: l'accordo di tonica per due battute, poi i II–V che portano a Fa, Mi♭ e Re♭ maggiore e il II–V minore che torna a Do. Cm(maj7) è scritto Cm6, l'accordo del catalogo più vicino. Sigle ricostruite, non ricavate da un lead sheet: da confrontare con la registrazione di riferimento."
+# ADR 0005: note al canto da trascrivere da un lead sheet o dal disco; finché mancano,
+# la scheda dà solo il metodo del chord melody, senza spartito.
+
+[[sezioni]]
+nome = "A"
+battute = ["Cm6", "Cm6", "Gm7", "C7", "Fmaj7", "Fmaj7", "Fm7", "Bb7", "Ebmaj7", "Ebm7 Ab7", "Dbmaj7", "Dm7b5 G7"]
+
+[[ascolti]]
+ruolo = "riferimento"
+artista = "Miles Davis"
+versione = "Walkin' (Prestige), registrazione del 3 aprile 1954 con Davey Schildkraut, Horace Silver, Percy Heath e Kenny Clarke"
+compito = "Conta le 12 battute del tema e segna dove ricomincia. Non è un blues, anche se ne ha la lunghezza: senti dove l'accordo minore dell'inizio diventa maggiore?"
+
+[[ascolti]]
+ruolo = "riferimento"
+artista = "Bill Evans Trio"
+versione = "Sunday at the Village Vanguard (Riverside), registrazione dal vivo del 25 giugno 1961, con Scott LaFaro e Paul Motian"
+compito = "In un chorus di 12 battute i cambi arrivano in fretta: segui il contrabbasso e segna l'inizio di ogni chorus. Dove il pianoforte lascia spazio al contrabbasso?"
+
+[[ascolti]]
+ruolo = "chitarra"
+artista = "Pat Metheny con Dave Holland e Roy Haynes"
+versione = "Question and Answer (Geffen), 1990"
+compito = "Ascolta come Metheny espone il tema e poi improvvisa: conta i chorus dell'assolo e segna dove la frase scavalca la fine della forma."
+
+[[collegati]]
+slug = "ornithology"
+motivo = "un altro tema sugli accordi di How High the Moon, in maggiore e a tempo veloce"
+
+[[collegati]]
+slug = "blue-bossa"
+motivo = "un altro brano in Do minore che passa per Re♭ maggiore con il II–V Mi♭m7–A♭7"
+
+[[collegati]]
+slug = "all-the-things-you-are"
+motivo = "un altro swing medium di livello 2 che cambia tonalità con un II–V ogni poche battute"
