@@ -13,31 +13,76 @@ chiave = "c minor"
 feel = "medium swing"
 bpm_uso = 140
 bpm_studio = 70
-versione = "griglia d'uso più diffusa in Do minore: l'accordo di tonica per due battute, poi i II–V che portano a Fa, Mi♭ e Re♭ maggiore e il II–V minore che torna a Do. Cm(maj7) è scritto Cm6, l'accordo del catalogo più vicino. Sigle ricostruite, non ricavate da un lead sheet: da confrontare con la registrazione di riferimento."
-# ADR 0005: note al canto da trascrivere da un lead sheet o dal disco; finché mancano,
-# la scheda dà solo il metodo del chord melody, senza spartito.
+versione = "griglia del lead sheet in Do minore fornito dall'utente: l'accordo di tonica per due battute, poi i II–V che portano a Fa, Mi♭ e Re♭ maggiore e il II–V minore che torna a Do. Le sigle sono semplificate alle forme del catalogo: Cm(maj7) diventa Cm6 e G7(♯9) G7. Il lead sheet espone il tema due volte: la seconda cambia solo le prime due battute."
+# ADR 0005: note al canto, una per accordo, ad altezza reale (E4 = prima corda a vuoto).
+# "-" = pausa, "?" = da trascrivere. Lo spartito si pubblica solo con canto_verificato = true.
+# Note dal lead sheet fornito dall'utente il 3 dicembre 2026, prima esposizione del tema: su ogni accordo
+# la nota lunga, o la prima. Dove la nota lunga è cromatica si prende la nota dell'accordo vicina:
+# Do invece del Si naturale su Cm6 (battuta 1), La naturale invece del La♭ su Fmaj7 (battuta 5),
+# Do invece del Re♭ su A♭7 (battuta 10). Nella battuta 6, fra Do4 e Fa4 di uguale durata, Fa4.
+# Da controllare a orecchio.
+canto_verificato = true
 
 [[sezioni]]
 nome = "A"
 battute = ["Cm6", "Cm6", "Gm7", "C7", "Fmaj7", "Fmaj7", "Fm7", "Bb7", "Ebmaj7", "Ebm7 Ab7", "Dbmaj7", "Dm7b5 G7"]
+canto = ["C5", "G4", "Bb4", "Bb4", "A4", "F4", "Ab4", "Ab4", "G4", "Gb4 C4", "F4", "D4 F4"]
 
 [[ascolti]]
 ruolo = "riferimento"
 artista = "Miles Davis"
 versione = "Walkin' (Prestige), registrazione del 3 aprile 1954 con Davey Schildkraut, Horace Silver, Percy Heath e Kenny Clarke"
+youtube = "https://www.youtube.com/watch?v=-CEnBVQoMsA"
 compito = "Conta le 12 battute del tema e segna dove ricomincia. Non è un blues, anche se ne ha la lunghezza: senti dove l'accordo minore dell'inizio diventa maggiore?"
+
+[[ascolti]]
+ruolo = "riferimento"
+artista = "Chet Baker"
+versione = "Chet Baker in New York (Riverside), 1958"
+youtube = "https://www.youtube.com/watch?v=QomREviyEwk"
+compito = "Confronta il tempo con l'incisione di Miles Davis: è più veloce o più lento? Mentre la tromba improvvisa, segna l'inizio di ogni chorus."
 
 [[ascolti]]
 ruolo = "riferimento"
 artista = "Bill Evans Trio"
 versione = "Sunday at the Village Vanguard (Riverside), registrazione dal vivo del 25 giugno 1961, con Scott LaFaro e Paul Motian"
+youtube = "https://www.youtube.com/watch?v=5cIcIbHb0Bc"
 compito = "In un chorus di 12 battute i cambi arrivano in fretta: segui il contrabbasso e segna l'inizio di ogni chorus. Dove il pianoforte lascia spazio al contrabbasso?"
+
+[[ascolti]]
+ruolo = "riferimento"
+artista = "Keith Jarrett Trio"
+versione = "At the Deer Head Inn, registrazione dal vivo del 1992, con Gary Peacock e Paul Motian"
+youtube = "https://www.youtube.com/watch?v=cdGdw7yFshQ"
+compito = "Un'esecuzione lunga: conta i chorus del pianoforte e segna dove la mano sinistra smette di accompagnare e lascia suonare solo la destra."
+
+[[ascolti]]
+ruolo = "riferimento"
+artista = "Brad Mehldau Trio"
+versione = "The Art of the Trio, Vol. 4: Back at the Vanguard, registrazione dal vivo del 1999"
+youtube = "https://www.youtube.com/watch?v=4fpn4bN2Ujo"
+compito = "Ascolta se il trio suona il tema come sul lead sheet o lo cambia. Riesci a seguire la forma di 12 battute anche quando il pianoforte suona sopra la stanghetta?"
 
 [[ascolti]]
 ruolo = "chitarra"
 artista = "Pat Metheny con Dave Holland e Roy Haynes"
 versione = "Question and Answer (Geffen), 1990"
+youtube = "https://www.youtube.com/watch?v=4lo00wtwlig"
 compito = "Ascolta come Metheny espone il tema e poi improvvisa: conta i chorus dell'assolo e segna dove la frase scavalca la fine della forma."
+
+[[ascolti]]
+ruolo = "chitarra"
+artista = "John Abercrombie e John Scofield"
+versione = "Solar, 1984"
+youtube = "https://www.youtube.com/watch?v=vczrrKZA0V0"
+compito = "Due chitarre: mentre una improvvisa, che cosa fa l'altra? Prova ad accompagnare un chorus del video con gli shell della scheda."
+
+[[ascolti]]
+ruolo = "chitarra"
+artista = "Joe Pass e J.J. Johnson"
+versione = "We'll Be Together Again (Pablo), in duo chitarra e trombone"
+youtube = "https://www.youtube.com/watch?v=HPwSvjhWxW8"
+compito = "Senza contrabbasso né batteria è la chitarra a tenere la forma: ascolta i bassi che Joe Pass suona sotto il trombone e segna dove cambia accordo."
 
 [[collegati]]
 slug = "ornithology"

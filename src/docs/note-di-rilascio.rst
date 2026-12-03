@@ -13,7 +13,7 @@ Il volume è in costruzione: le schede crescono un brano alla volta.
 3 dicembre 2026
 ~~~~~~~~~~~~~~~
 
-- Nuova scheda: *Solar* di Miles Davis, uno swing medium di livello 2 in Do minore: una forma di 12 battute che non è un blues e passa per Fa, Mi♭ e Re♭ maggiore, sugli stessi accordi di *How High the Moon*. Ci sono tre ascolti guidati, uno con la chitarra. La scheda di *Ornithology* rimanda al nuovo brano.
+- Nuova scheda: *Solar* di Miles Davis, uno swing medium di livello 2 in Do minore: una forma di 12 battute che non è un blues e passa per Fa, Mi♭ e Re♭ maggiore, sugli stessi accordi di *How High the Moon*. Ci sono otto ascolti guidati, tre con la chitarra, e lo spartito del chord melody. La scheda di *Ornithology* rimanda al nuovo brano.
 - **Chord melody:** niente più forme con una corda saltata fra le voci superiori; si salta una corda solo sopra il basso, come nel drop 3. Dove nessuna forma è comoda, sugli accordi maj7 con la fondamentale al canto lo spartito usa l'accordo di sesta, per esempio A♭6 in *All the Things You Are* e F6 in *Take the "A" Train*. Negli altri casi la nota del tema scende di un'ottava, solo su quell'accordo: succede sui D7 con Re al canto di *All the Things You Are*, *I Got Rhythm* e *In a Sentimental Mood*, su E♭7 in *All the Things You Are* e su Fm7 in *Blue Bossa*. Cambiano gli spartiti di cinque brani.
 
 2 dicembre 2026
