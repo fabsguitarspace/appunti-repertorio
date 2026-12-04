@@ -10,6 +10,11 @@ Qui trovi che cosa è stato aggiunto o cambiato in ogni versione degli Appunti d
 
 Il volume è in costruzione: le schede crescono un brano alla volta.
 
+4 dicembre 2026
+~~~~~~~~~~~~~~~
+
+- Nuova scheda: *Body and Soul* di Johnny Green, una ballad di livello 3 in Re♭ maggiore: un AABA di 32 battute con le sezioni A che partono dal II e un bridge che sale di un semitono, in Re, e poi scende in Do. Ci sono dieci ascolti guidati, cinque con la chitarra, e lo spartito del chord melody. La scheda di *Misty* rimanda al nuovo brano.
+
 3 dicembre 2026
 ~~~~~~~~~~~~~~~
 

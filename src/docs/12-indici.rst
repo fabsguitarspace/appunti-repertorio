@@ -16,6 +16,7 @@ Per forma
 
 **AABA 32**
 
+- :doc:`brani/body-and-soul`
 - :doc:`brani/i-got-rhythm`
 - :doc:`brani/in-a-sentimental-mood`
 - :doc:`brani/maiden-voyage`
@@ -101,6 +102,10 @@ Per tonalità
 
 - :doc:`brani/maiden-voyage`
 
+**Re♭ maggiore**
+
+- :doc:`brani/body-and-soul`
+
 **Si♭ maggiore**
 
 - :doc:`brani/blue-monk`
@@ -120,6 +125,7 @@ Per tempo e feel
 
 **ballad**
 
+- :doc:`brani/body-and-soul`
 - :doc:`brani/in-a-sentimental-mood`
 - :doc:`brani/misty`
 
@@ -186,6 +192,7 @@ Per livello
 **Livello 3**
 
 - :doc:`brani/blues-for-alice`
+- :doc:`brani/body-and-soul`
 - :doc:`brani/i-got-rhythm`
 - :doc:`brani/oleo`
 - :doc:`brani/ornithology`

@@ -220,5 +220,6 @@ Brani collegati
 
 - :doc:`There Will Never Be Another You <there-will-never-be-another-you>`: stessa tonalità di Mi♭ e lo stesso passaggio verso il IV (Abmaj7).
 - :doc:`In a Sentimental Mood <in-a-sentimental-mood>`: l'altra ballad del volume, un AABA di 32 battute che parte da Re minore e ha il bridge in Re♭.
+- :doc:`Body and Soul <body-and-soul>`: un'altra ballad AABA di 32 battute in maggiore, più difficile: le sezioni A partono dal II e il bridge sale di un semitono.
 
 .. END collegati

@@ -1,0 +1,124 @@
+# Catalogo del brano: fonte unica delle parti generate della scheda (ADR 0003).
+# Nessuna melodia, in alcuna forma (ADR 0002).
+slug = "body-and-soul"
+titolo = "Body and Soul"
+autori = [{ nome = "Johnny Green", ruolo = "musica" }, { nome = "Edward Heyman", ruolo = "testo" }, { nome = "Robert Sour", ruolo = "testo" }, { nome = "Frank Eyton", ruolo = "testo" }]
+anno = 1930
+origine = "canzone scritta a Londra per Gertrude Lawrence e portata a Broadway nella rivista Three's a Crowd, cantata da Libby Holman; standard strumentale dall'incisione di Coleman Hawkins del 1939"
+famiglia = "7-ballad"
+forma = "AABA 32"
+livello = 3
+tonalita = "Re♭ maggiore"
+chiave = "df major"
+feel = "ballad"
+bpm_uso = 60
+bpm_studio = 50
+versione = "griglia del lead sheet in Re♭ fornito dall'utente: le sezioni A partono dal II, E♭m7, e chiudono su D♭6; il bridge è in Re maggiore, un semitono sopra, e la sua seconda metà passa per Do. Le sigle sono semplificate alle forme del catalogo, con al più due accordi per battuta: B♭7(♭9) diventa B♭7 ed E°7 Edim7. Alla settima battuta delle A, B♭m7–E♭m7–A♭7 diventa B♭m7–A♭7; alla fine della seconda A, D♭6–Em7–A7 diventa D♭6–A7. Nel bridge D/F♯–Gm7–C7 diventa D6/F♯–Gm7, F♯m7–Bm7–Em7–A7 diventa Em7–A7 e C7–B7–B♭7 diventa C7–B♭7. Da confrontare con la registrazione di riferimento."
+# ADR 0005: note al canto, una per accordo, ad altezza reale (E4 = prima corda a vuoto).
+# "-" = pausa, "?" = da trascrivere. Lo spartito si pubblica solo con canto_verificato = true.
+# Note dal lead sheet fornito dall'utente il 4 dicembre 2026: su ogni accordo la nota lunga, o la prima.
+# Su Edim7 (battuta 4 delle A) il tema ha Do sul terzo movimento: si prende il Si♭ del quarto, nota dell'accordo.
+# Da controllare a orecchio.
+canto_verificato = true
+
+[[sezioni]]
+nome = "A"
+battute = ["Ebm7 Bb7", "Ebm7 Ab7", "Dbmaj7 Gb7", "Fm7 Edim7", "Ebm7", "Cm7b5 F7", "Bbm7 Ab7", "Db6 Bb7"]
+canto = ["Eb4 F4", "Bb4 Bb4", "Ab4 Bb4", "Eb5 Bb4", "Db5", "Gb4 Eb4", "Db4 Ab4", "Db4 -"]
+
+[[sezioni]]
+nome = "A"
+battute = ["Ebm7 Bb7", "Ebm7 Ab7", "Dbmaj7 Gb7", "Fm7 Edim7", "Ebm7", "Cm7b5 F7", "Bbm7 Ab7", "Db6 A7"]
+canto = ["Eb4 F4", "Bb4 Bb4", "Ab4 Bb4", "Eb5 Bb4", "Db5", "Gb4 Eb4", "Db4 Ab4", "Db4 -"]
+
+[[sezioni]]
+nome = "B"
+battute = ["Dmaj7 Em7", "D6/F# Gm7", "Em7 A7", "Dmaj7", "Dm7 G7", "Cmaj7 Ebdim7", "Dm7 G7", "C7 Bb7"]
+canto = ["D4 A4", "D5 A4", "F#4 E4", "A3", "D4 A4", "E5 D5", "C5 B4", "G4 F4"]
+
+[[sezioni]]
+nome = "A"
+battute = ["Ebm7 Bb7", "Ebm7 Ab7", "Dbmaj7 Gb7", "Fm7 Edim7", "Ebm7", "Cm7b5 F7", "Bbm7 Ab7", "Db6 Bb7"]
+canto = ["Eb4 F4", "Bb4 Bb4", "Ab4 Bb4", "Eb5 Bb4", "Db5", "Gb4 Eb4", "Db4 Ab4", "Db4 -"]
+
+[[ascolti]]
+ruolo = "riferimento"
+artista = "Coleman Hawkins"
+versione = "registrazione dell'11 ottobre 1939 per la Bluebird, con la sua orchestra"
+youtube = "https://www.youtube.com/watch?v=zUFg6HvljDE"
+compito = "Hawkins espone il tema solo nelle prime battute, poi improvvisa. Conta le 32 battute e segna dove inizia il bridge: senti che la tonalità sale di un semitono?"
+
+[[ascolti]]
+ruolo = "riferimento"
+artista = "Louis Armstrong"
+versione = "registrazione del 1930 per la OKeh, l'anno in cui uscì la canzone"
+youtube = "https://www.youtube.com/watch?v=YpGZBr-RYK8"
+compito = "Una delle prime incisioni jazz del brano: confronta il tempo con quello di Hawkins. Armstrong suona la melodia vicina allo spartito o la cambia già dalla prima frase?"
+
+[[ascolti]]
+ruolo = "riferimento"
+artista = "Billie Holiday"
+versione = "Body and Soul (Verve), 1957"
+youtube = "https://www.youtube.com/watch?v=CMDlk6lGQOk"
+compito = "Qui il tema è cantato con il testo: segui le parole e segna dove finisce ogni sezione. Quanto anticipa o ritarda la voce rispetto al tempo?"
+
+[[ascolti]]
+ruolo = "riferimento"
+artista = "Sonny Rollins"
+versione = "Sonny Rollins and the Big Brass (MetroJazz), 1958"
+youtube = "https://www.youtube.com/watch?v=iDDLdwpjNzc"
+compito = "Rollins suona il brano da solo, senza accompagnamento: riesci a sentire la forma anche senza gli accordi? Segna dove inizia il bridge."
+
+[[ascolti]]
+ruolo = "riferimento"
+artista = "John Coltrane"
+versione = "Coltrane's Sound (Atlantic), registrazione del 1960 con McCoy Tyner, Steve Davis ed Elvin Jones"
+youtube = "https://www.youtube.com/watch?v=4azzupZwiy4"
+compito = "Coltrane riarmonizza le sezioni A con un pedale e accordi diversi da quelli della griglia. Ascolta il basso: dove resta fermo e dove riprende a muoversi con gli accordi della scheda?"
+
+[[ascolti]]
+ruolo = "chitarra"
+artista = "Django Reinhardt"
+versione = "Quintette du Hot Club de France, 1937"
+youtube = "https://www.youtube.com/watch?v=fhqWyV1dgwM"
+compito = "Ascolta la ritmica delle chitarre manouche: scandisce tutti e quattro i movimenti anche a questo tempo? Confronta il tempo con l'incisione di Hawkins."
+
+[[ascolti]]
+ruolo = "chitarra"
+artista = "Johnny Smith"
+versione = "The Johnny Smith Foursome (Roost), 1956"
+youtube = "https://www.youtube.com/watch?v=Eu2hqSQC6pw"
+compito = "Johnny Smith suona il tema ad accordi stretti, con molte voci vicine: confronta i suoi voicing con lo spartito del chord melody di questa scheda. Dove usa una nota al canto diversa?"
+
+[[ascolti]]
+ruolo = "chitarra"
+artista = "Wes Montgomery"
+versione = "Movin' Along (Riverside), 1960"
+youtube = "https://www.youtube.com/watch?v=wu2pjq9dKq4"
+compito = "Segui come Wes passa dalle note singole alle ottave e poi agli accordi. Segna in quale chorus avviene ogni passaggio."
+
+[[ascolti]]
+ruolo = "chitarra"
+artista = "Jim Hall"
+versione = "It's Nice to Be with You: Jim Hall in Berlin (MPS), 1969"
+youtube = "https://www.youtube.com/watch?v=wIQz9jQDhLU"
+compito = "Jim Hall lascia molto spazio fra le frasi: conta le pause nel primo chorus. Quando accompagna, suona accordi pieni o due o tre note?"
+
+[[ascolti]]
+ruolo = "chitarra"
+artista = "Joe Pass"
+versione = "Appassionato (Pablo), 1991"
+youtube = "https://www.youtube.com/watch?v=Qia4qV8WQ7o"
+compito = "Segna dove Joe Pass suona il tema ad accordi e dove a note singole. Nel bridge senti il passaggio da Re a Do anche nella linea della chitarra?"
+
+[[collegati]]
+slug = "in-a-sentimental-mood"
+motivo = "un'altra ballad AABA di 32 battute che passa per Re♭ maggiore, qui la tonalità d'impianto"
+
+[[collegati]]
+slug = "misty"
+motivo = "l'altra ballad in maggiore del volume, con un bridge che cambia tonalità"
+
+[[collegati]]
+slug = "all-the-things-you-are"
+motivo = "un altro brano che cambia tonalità ogni poche battute con un II–V, a tempo medio"

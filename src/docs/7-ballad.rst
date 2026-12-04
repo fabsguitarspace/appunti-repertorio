@@ -19,6 +19,10 @@ Brani
      - Forma
      - Tonalità
      - Livello
+   * - :doc:`brani/body-and-soul`
+     - AABA 32
+     - Re♭ maggiore
+     - 3
    * - :doc:`brani/in-a-sentimental-mood`
      - AABA 32
      - Fa maggiore (Re minore)
@@ -31,6 +35,7 @@ Brani
 .. toctree::
    :hidden:
 
+   brani/body-and-soul
    brani/in-a-sentimental-mood
    brani/misty
 
