@@ -35,6 +35,7 @@ ROOT = Path(__file__).resolve().parents[1]
 DATA = ROOT / 'data/brani'
 LILYPOND = ROOT / 'src/lilypond'
 DOCS = ROOT / 'src/docs'
+MUSIC = DOCS / '_static/music'
 
 FAMILIES = {
     '5-blues': 'Blues', '6-swing-medium': 'Swing medium', '7-ballad': 'Ballad',
@@ -863,6 +864,10 @@ def write_sources(tune):
             chord_melody_voicings(tune, chords)      # la bozza va comunque risolta, anche se non pubblicata
         if stale.exists():
             stale.unlink()                           # bozza non verificata: niente spartito
+        for suffix in ('.pdf', '.svg', '.midi', '.mid', '.mp3'):
+            artifact = MUSIC / f'{slug}-chord-melody{suffix}'
+            if artifact.exists():
+                artifact.unlink()                    # output non più pubblicabile
     for stem, text in files.items():
         path = LILYPOND / f'{stem}.ly'
         if not path.exists() or path.read_text() != text:

@@ -4,6 +4,8 @@ Esecuzione: python3 tests/test_struttura.py   (anche pytest raccoglie i test_*)
 """
 import re
 from pathlib import Path
+from tempfile import TemporaryDirectory
+from unittest.mock import patch
 
 ROOT = Path(__file__).resolve().parents[1]
 DOCS = ROOT / 'src/docs'
@@ -98,8 +100,32 @@ def test_catalogo_e_schede():
         if g.chord_melody_published(t):                 # ADR 0005
             assert cm.is_file() and cm.stat().st_size, cm
             assert f"{t['slug']}-chord-melody.*" in card, t['slug']
+        else:
+            stale = list((DOCS / '_static/music').glob(f"{t['slug']}-chord-melody.*"))
+            assert not stale, (t['slug'], [p.name for p in stale])
         family = (DOCS / (t['famiglia'] + '.rst')).read_text()
         assert f"brani/{t['slug']}" in family, (t['slug'], t['famiglia'])
+
+def test_generatore_rimuove_chord_melody_non_pubblicato():
+    g = generator()
+    tune = next(t for t in g.load_catalogue() if t['slug'] == 'blues-for-alice')
+    assert not g.chord_melody_published(tune)
+    with TemporaryDirectory() as tmp:
+        root = Path(tmp)
+        lilypond = root / 'lilypond'
+        music = root / 'music'
+        lilypond.mkdir()
+        music.mkdir()
+        (lilypond / f"{tune['slug']}-chord-melody.ly").write_text('stale source')
+        artifacts = [music / f"{tune['slug']}-chord-melody{suffix}"
+                     for suffix in ('.pdf', '.svg', '.midi', '.mid', '.mp3')]
+        for path in artifacts:
+            path.write_bytes(b'stale output')
+        with patch.object(g, 'LILYPOND', lilypond), patch.object(g, 'MUSIC', music):
+            stems = g.write_sources(tune)
+        assert len(stems) == 5 and f"{tune['slug']}-chord-melody" not in stems, stems
+        assert not (lilypond / f"{tune['slug']}-chord-melody.ly").exists()
+        assert not [path for path in artifacts if path.exists()]
 
 
 def test_ascolti():
