@@ -21,6 +21,7 @@ Per forma
 **AABA 32**
 
 - :doc:`brani/body-and-soul`
+- :doc:`brani/honeysuckle-rose`
 - :doc:`brani/i-got-rhythm`
 - :doc:`brani/in-a-sentimental-mood`
 - :doc:`brani/maiden-voyage`
@@ -82,6 +83,7 @@ Per tonalità
 **Fa maggiore**
 
 - :doc:`brani/blues-for-alice`
+- :doc:`brani/honeysuckle-rose`
 - :doc:`brani/nows-the-time`
 - :doc:`brani/the-girl-from-ipanema`
 
@@ -158,6 +160,7 @@ Per tempo e feel
 - :doc:`brani/autumn-leaves`
 - :doc:`brani/blue-monk`
 - :doc:`brani/blues-for-alice`
+- :doc:`brani/honeysuckle-rose`
 - :doc:`brani/nows-the-time`
 - :doc:`brani/satin-doll`
 - :doc:`brani/so-what`
@@ -190,6 +193,7 @@ Per livello
 
 - :doc:`brani/all-the-things-you-are`
 - :doc:`brani/footprints`
+- :doc:`brani/honeysuckle-rose`
 - :doc:`brani/in-a-sentimental-mood`
 - :doc:`brani/maiden-voyage`
 - :doc:`brani/misty`

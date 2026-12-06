@@ -1,0 +1,54 @@
+# Catalogo del brano: fonte unica delle parti generate della scheda (ADR 0003).
+# Nessuna melodia, in alcuna forma (ADR 0002).
+slug = "honeysuckle-rose"
+titolo = "Honeysuckle Rose"
+autori = [{ nome = "Fats Waller", ruolo = "musica" }, { nome = "Andy Razaf", ruolo = "testo" }]
+anno = 1929
+origine = "presentato nella revue musicale Load of Coal al Connie's Inn di Harlem"
+famiglia = "6-swing-medium"
+forma = "AABA 32"
+livello = 2
+tonalita = "Fa maggiore"
+chiave = "f major"
+feel = "medium swing"
+bpm_uso = 140
+bpm_studio = 70
+versione = "griglia di studio in Fa maggiore basata sulla chart del JazzShiryokan: AABA di 32 battute, con turnarounds nelle sezioni A e bridge di dominanti. Le armonizzazioni delle A variano fra le fonti e le registrazioni; le battute senza due sigle proseguono sull'accordo indicato."
+
+[[sezioni]]
+nome = "A"
+battute = ["Gm7 C7", "Gm7 C7", "Gm7 C7", "Gm7 C7", "F6 F7/A", "Bb6 C7", "F6 Bb7", "Am7 D7"]
+
+[[sezioni]]
+nome = "A"
+battute = ["Gm7 C7", "Gm7 C7", "Gm7 C7", "Gm7 C7", "F6 F7/A", "Bb6 C7", "F6", "F6"]
+
+[[sezioni]]
+nome = "B"
+battute = ["F7", "F7", "Bb6", "Bb6", "G7", "G7", "C7", "C7"]
+
+[[sezioni]]
+nome = "A"
+battute = ["Gm7 C7", "Gm7 C7", "Gm7 C7", "Gm7 C7", "F6 F7/A", "Bb6 C7", "F6", "F6"]
+
+[[ascolti]]
+ruolo = "riferimento"
+artista = "Fats Waller and His Rhythm"
+versione = "incisione Victor del 1934, ristampata da RCA/Legacy"
+youtube = "https://www.youtube.com/watch?v=qcfB2ab4ThQ"
+compito = "Impara il tema a orecchio, una frase alla volta. Poi segui le 32 battute: senti il ritorno di Gm7–C7 e riconosci il bridge quando arriva F7?"
+
+[[ascolti]]
+ruolo = "chitarra"
+artista = "Django Reinhardt e Quintette du Hot Club de France"
+versione = "registrazione di Honeysuckle Rose a Londra, 31 gennaio 1938"
+youtube = "https://www.youtube.com/watch?v=uFUE4FpqLSU"
+compito = "Canta la melodia insieme alla registrazione. Durante l'assolo di chitarra, segui la forma senza contare ogni battuta: usa l'ingresso del bridge e il ritorno alla A come punti di orientamento."
+
+[[collegati]]
+slug = "satin-doll"
+motivo = "un altro medium swing in forma AABA, utile per confrontare il fraseggio sulle sezioni ripetute"
+
+[[collegati]]
+slug = "i-got-rhythm"
+motivo = "stessa forma di 32 battute, con un bridge costruito sulla successione di dominanti"

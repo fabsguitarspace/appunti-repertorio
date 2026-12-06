@@ -29,6 +29,7 @@ Livello 2
 
 - :doc:`brani/all-the-things-you-are` — AABA 36, medium swing
 - :doc:`brani/footprints` — blues 24, jazz waltz
+- :doc:`brani/honeysuckle-rose` — AABA 32, medium swing
 - :doc:`brani/in-a-sentimental-mood` — AABA 32, ballad
 - :doc:`brani/maiden-voyage` — AABA 32, crome dritte
 - :doc:`brani/misty` — AABA 32, ballad

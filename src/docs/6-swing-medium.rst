@@ -31,6 +31,10 @@ Brani
      - AABC 32
      - Sol minore
      - 1
+   * - :doc:`brani/honeysuckle-rose`
+     - AABA 32
+     - Fa maggiore
+     - 2
    * - :doc:`brani/satin-doll`
      - AABA 32
      - Do maggiore
@@ -54,6 +58,7 @@ Brani
    brani/all-of-me
    brani/all-the-things-you-are
    brani/autumn-leaves
+   brani/honeysuckle-rose
    brani/satin-doll
    brani/solar
    brani/take-the-a-train
