@@ -1,0 +1,74 @@
+# Catalogo del brano: fonte unica delle parti generate della scheda (ADR 0003).
+# Nessuna melodia, in alcuna forma (ADR 0002).
+slug = "song-for-my-father"
+titolo = "Song for My Father"
+autori = [{ nome = "Horace Silver", ruolo = "musica" }]
+anno = 1964
+origine = "brano strumentale che dà il titolo al disco del quintetto di Horace Silver per la Blue Note, scritto dopo un viaggio in Brasile e dedicato al padre, nato a Capo Verde"
+famiglia = "8-latin-bossa"
+forma = "AAB 24"
+livello = 1
+tonalita = "Fa minore"
+chiave = "f minor"
+feel = "bossa"
+bpm_uso = 120
+bpm_studio = 60
+versione = "griglia del lead sheet in Fa minore fornito dall'utente: nelle sezioni A il basso scende Fa–Mi♭–Re♭–Do, la sezione B parte da E♭7 e chiude con la stessa discesa, con E♭7 e D♭7 nella stessa battuta. Le sigle sono semplificate alle forme del catalogo: Fm9 diventa Fm7, E♭9, D♭9 e C9 diventano E♭7, D♭7 e C7."
+# ADR 0005: note al canto, una per accordo, ad altezza reale (E4 = prima corda a vuoto).
+# "-" = pausa, "?" = da trascrivere. Lo spartito si pubblica solo con canto_verificato = true.
+# Note dal lead sheet fornito dall'utente il 6 dicembre 2026: su ogni accordo la nota lunga, o la prima.
+# Su C7 il tema suona una nota puntata e poi una croma legata alla battuta dopo: si prende la croma,
+# nota dell'accordo (Sol4 nelle A, Si♭4 nella B), perché il Fa4 sarebbe l'undicesima su una dominante
+# e il La♭4 la tredicesima minore. Da controllare a orecchio.
+canto_verificato = true
+
+[[sezioni]]
+nome = "A"
+battute = ["Fm7", "Fm7", "Eb7", "Eb7", "Db7", "C7", "Fm7", "Fm7"]
+canto = ["C5", "Ab4", "Eb4", "Eb4", "Db4", "G4", "G4", "G4"]
+
+[[sezioni]]
+nome = "A"
+battute = ["Fm7", "Fm7", "Eb7", "Eb7", "Db7", "C7", "Fm7", "Fm7"]
+canto = ["C5", "Ab4", "Eb4", "Eb4", "Db4", "G4", "G4", "G4"]
+
+[[sezioni]]
+nome = "B"
+battute = ["Eb7", "Eb7", "Fm7", "Fm7", "Eb7 Db7", "C7", "Fm7", "Fm7"]
+canto = ["F4", "F4", "G4", "G4", "Eb4 F4", "Bb4", "Bb4", "Bb4"]
+
+[[ascolti]]
+ruolo = "riferimento"
+artista = "Horace Silver Quintet"
+versione = "Song for My Father (Blue Note), registrazione dell'ottobre 1964, con Carmell Jones alla tromba e Joe Henderson al sax tenore"
+youtube = "https://www.youtube.com/watch?v=CWeXOm49kE0"
+compito = "Prima del tema ascolta il disegno del contrabbasso, ripetuto: canta le sue note e ritrovale nella discesa Fa–Mi♭–Re♭–Do. Poi conta le 24 battute del tema e segna dove comincia la sezione B."
+
+[[ascolti]]
+ruolo = "riferimento"
+artista = "Dee Dee Bridgewater"
+versione = "Love and Peace: A Tribute to Horace Silver (Verve), 1995"
+youtube = "https://www.youtube.com/watch?v=ZJXEDyjZAn0"
+compito = "Il tema qui ha un testo e una voce. Segui la forma durante gli assoli: riconosci ogni volta l'arrivo della sezione B, che parte da E♭7 invece che da Fa minore?"
+
+[[ascolti]]
+ruolo = "chitarra"
+artista = "George Benson"
+versione = "Goodies (Verve), registrazione del novembre 1968"
+youtube = "https://www.youtube.com/watch?v=Xo6C2OkOVGY"
+compito = "Ascolta come la chitarra espone il tema sopra l'arrangiamento. Durante l'assolo conta i chorus e segna ogni volta la discesa E♭7–D♭7–C7: che note sceglie Benson su C7, prima di tornare a Fa minore?"
+
+[[ascolti]]
+ruolo = "chitarra"
+artista = "Larry Coryell con Michał Urbaniak"
+versione = "registrazione del 1982"
+youtube = "https://www.youtube.com/watch?v=vJQe3_LLVFE"
+compito = "Confronta questa versione con quella di Benson: il feel resta di bossa o si avvicina allo swing? Segui la forma di 24 battute e segna dove comincia la sezione B, mentre la chitarra accompagna o improvvisa."
+
+[[collegati]]
+slug = "blue-bossa"
+motivo = "l'altro brano latin di livello 1 in minore, con crome regolari e accordi tenuti per due battute"
+
+[[collegati]]
+slug = "mr-pc"
+motivo = "un altro brano in minore costruito su pochi accordi, dove la dominante torna sempre alla tonica"

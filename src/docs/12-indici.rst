@@ -14,6 +14,10 @@ Per forma
 
 - :doc:`brani/solar`
 
+**AAB 24**
+
+- :doc:`brani/song-for-my-father`
+
 **AABA 32**
 
 - :doc:`brani/body-and-soul`
@@ -85,6 +89,10 @@ Per tonalità
 
 - :doc:`brani/in-a-sentimental-mood`
 
+**Fa minore**
+
+- :doc:`brani/song-for-my-father`
+
 **La♭ maggiore**
 
 - :doc:`brani/all-the-things-you-are`
@@ -132,6 +140,7 @@ Per tempo e feel
 **bossa**
 
 - :doc:`brani/blue-bossa`
+- :doc:`brani/song-for-my-father`
 - :doc:`brani/the-girl-from-ipanema`
 
 **crome dritte**
@@ -174,6 +183,7 @@ Per livello
 - :doc:`brani/blue-monk`
 - :doc:`brani/mr-pc`
 - :doc:`brani/so-what`
+- :doc:`brani/song-for-my-father`
 - :doc:`brani/take-the-a-train`
 
 **Livello 2**

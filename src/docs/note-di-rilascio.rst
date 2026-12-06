@@ -10,6 +10,11 @@ Qui trovi che cosa è stato aggiunto o cambiato in ogni versione degli Appunti d
 
 Il volume è in costruzione: le schede crescono un brano alla volta.
 
+6 dicembre 2026
+~~~~~~~~~~~~~~~
+
+- Nuova scheda: *Song for My Father* di Horace Silver, un brano latin di livello 1 in Fa minore: un AAB di 24 battute su quattro soli accordi, con il basso che scende Fa–Mi♭–Re♭–Do. Ci sono quattro ascolti guidati, due con la chitarra, e lo spartito del chord melody. La scheda di *Blue Bossa* rimanda al nuovo brano.
+
 4 dicembre 2026
 ~~~~~~~~~~~~~~~
 

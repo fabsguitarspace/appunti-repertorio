@@ -23,6 +23,10 @@ Brani
      - AB 16
      - Do minore
      - 1
+   * - :doc:`brani/song-for-my-father`
+     - AAB 24
+     - Fa minore
+     - 1
    * - :doc:`brani/the-girl-from-ipanema`
      - AABA 40
      - Fa maggiore
@@ -32,6 +36,7 @@ Brani
    :hidden:
 
    brani/blue-bossa
+   brani/song-for-my-father
    brani/the-girl-from-ipanema
 
 .. END brani

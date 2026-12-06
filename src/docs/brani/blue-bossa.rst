@@ -221,5 +221,6 @@ Brani collegati
 
 - :doc:`Autumn Leaves <autumn-leaves>`: stesso II–V minore (semidiminuito e dominante) verso un accordo minore.
 - :doc:`So What <so-what>`: accordi minori tenuti per più battute, senza swing qui e senza cadenze là.
+- :doc:`Song for My Father <song-for-my-father>`: l'altro brano latin di livello 1 in minore, in Fa, con la discesa del basso Fa–Mi♭–Re♭–Do.
 
 .. END collegati
