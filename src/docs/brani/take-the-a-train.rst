@@ -44,6 +44,8 @@ Il brano è di Billy Strayhorn, il compositore e arrangiatore che dal 1939 lavor
 
 In quei mesi le radio americane non trasmettevano i brani delle edizioni ASCAP, fra cui tutto il catalogo di Ellington, e l'orchestra aveva bisogno di musica nuova. *Take the “A” Train* divenne la sigla dell'orchestra e lo rimase fino all'ultimo concerto. Il testo cantato nelle versioni vocali arrivò dopo; la più nota è quella di Ella Fitzgerald, con l'orchestra di Ellington, nel *Duke Ellington Song Book* del 1957. Da allora è uno standard da jam session, inciso in ogni stile: dal bebop di Clifford Brown e Max Roach a Charles Mingus e Joe Henderson. Fra i chitarristi lo hanno inciso Barney Kessel, con il trio di Oscar Peterson, Kenny Burrell e George Benson.
 
+Fonti: `Smithsonian, Duke Ellington e Billy Strayhorn: Take the “A” Train <https://americanhistory.si.edu/documentsgallery/exhibitions/ellington_strayhorn_7.html>`__; `Library of Congress, archivio di Billy Strayhorn <https://findingaids.loc.gov/repositories/15/resources/1449>`__.
+
 Ascolti guidati
 ---------------
 
@@ -215,6 +217,8 @@ Nel bridge la linea resta sul Mi, la settima di Fmaj7, per quattro battute, poi 
 
 Base per suonare
 ----------------
+
+Conta le 32 battute sulla base lenta e ascolta il passaggio da D7 a Dm7, che conserva il Re ma cambia la qualità dell'accordo. Poi accompagna lasciando emergere il ritmo del tema; sul tempo d'uso mantieni chiaro il bridge e torna alla A senza fermarti.
 
 .. BEGIN base: generato da scripts/generate_standards.py, non modificare a mano
 

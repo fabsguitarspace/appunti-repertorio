@@ -110,6 +110,8 @@ Nella prima A il II–V di Fa, Gm7–C7, ritorna in ciascuna delle prime quattro
 
 Nelle ultime due A il turnaround è più semplice: dopo F6–F7/A e B♭6–C7, F6 resta per due battute. Il bridge sposta il centro prima su Si♭ e poi ritorna verso Fa: F7 è V/IV, G7 è V/V e C7 chiude la catena come V7 di Fa. Le sigle che dividono una battuta durano due movimenti ciascuna; quando c’è una sola sigla, l’accordo dura tutti e quattro i movimenti.
 
+Per leggere i gradi e le funzioni degli accordi nel contesto della tonalità, vedi il capitolo `Armonia funzionale <https://appunti-di-teoria-e-armonia-per-chitarra-jazz.readthedocs.io/it/latest/6-armonia-funzionale.html>`__ negli Appunti di Teoria.
+
 Accompagnamento
 ---------------
 

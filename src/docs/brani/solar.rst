@@ -44,6 +44,8 @@ Miles Davis incise *Solar* il 3 aprile 1954 per la Prestige, in quintetto con Da
 
 Gli accordi vengono dalle prime battute di *How High the Moon*, la canzone di Broadway del 1940 che i musicisti bebop suonavano in ogni jam session e su cui Charlie Parker scrisse *Ornithology*. Qui l'accordo di partenza è minore e la forma si chiude dopo 12 battute. Bill Evans lo portò nel repertorio del suo trio con Scott LaFaro e Paul Motian, e da allora è uno standard molto suonato anche dai chitarristi.
 
+Fonti: `Library of Congress, Chuck Wayne, Sonny & Solar <https://blogs.loc.gov/music/2012/07/chuck-wayne-sonny-solar/>`__; `catalogo Prestige di Miles Davis <https://www.jazzdisco.org/miles-davis/catalog/>`__.
+
 Ascolti guidati
 ---------------
 
@@ -203,6 +205,8 @@ Prima di improvvisare, suona la linea sulla base di studio finché i cambi non t
 
 Base per suonare
 ----------------
+
+Conta i dodici movimenti di battuta del chorus lento e pronuncia i centri indicati nella griglia: Do minore, Fa, Mi♭, Re♭ e ritorno a Do minore. Canta la linea guida mentre accompagni; sul tempo d'uso prova una frase per chorus senza perdere l'inizio della forma.
 
 .. BEGIN base: generato da scripts/generate_standards.py, non modificare a mano
 

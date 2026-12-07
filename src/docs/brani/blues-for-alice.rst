@@ -44,6 +44,8 @@ Charlie Parker incise *Blues for Alice* l'8 agosto 1951 per la Verve di Norman G
 
 Non è il primo blues di Parker con questa armonia, ma è quello che le ha dato il nome: nei libri e nelle jam session la griglia con la catena di II–V si chiama ancora oggi «Bird blues» o «Blues for Alice changes», e molti musicisti la usano per improvvisare anche su blues scritti in modo più semplice.
 
+Fonti: `Charlie Parker sessionography, seduta Verve dell'8 agosto 1951 <https://www.plosin.com/MilesAhead/BirdSessions.aspx?s=510808>`__.
+
 Ascolti guidati
 ---------------
 
@@ -120,6 +122,8 @@ In ogni II–V la settima del primo accordo scende di semitono e diventa la terz
 Accompagnamento
 ---------------
 
+Studia le coppie II–V una alla volta: canta la settima del minore e la terza della dominante, poi collegale con il movimento più breve della mano. Nella base lenta ascolta la discesa che prima procede per toni e poi per semitoni; applica il percorso del capitolo sul `blues jazz <https://appunti-pratica-per-chitarra-jazz.readthedocs.io/it/latest/7-progressioni.html#progressioni-blues-jazz>`__ degli Appunti di Pratica alla griglia specifica di questa scheda.
+
 .. BEGIN accompagnamento: generato da scripts/generate_standards.py, non modificare a mano
 
 .. image:: ../_static/music/blues-for-alice-shell.*
@@ -137,6 +141,8 @@ Accompagnamento
 Linee per improvvisare
 ----------------------
 
+La linea delle guide tones fa sentire la catena senza dover suonare una scala diversa a ogni accordo. Prima canta una coppia alla volta sopra la base lenta; poi improvvisa usando terze e settime come arrivi, collegandole con poche note vicine e lasciando una pausa tra le frasi.
+
 .. BEGIN guide: generato da scripts/generate_standards.py, non modificare a mano
 
 .. image:: ../_static/music/blues-for-alice-guide-tones.*
@@ -153,6 +159,8 @@ Linee per improvvisare
 
 Base per suonare
 ----------------
+
+Segui il chorus di dodici battute e canta la fondamentale di ogni cambio: riconosci il B♭7 alla quinta battuta e la successiva discesa per semitoni. Alterna un chorus di shell e uno di improvvisazione; sul tempo d'uso conserva il conteggio anche quando le frasi attraversano più accordi.
 
 .. BEGIN base: generato da scripts/generate_standards.py, non modificare a mano
 

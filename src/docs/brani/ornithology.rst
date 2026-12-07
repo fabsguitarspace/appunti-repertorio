@@ -44,6 +44,8 @@ Storia e contesto
 
 Charlie Parker incise *Ornithology* il 28 marzo 1946 a Hollywood, per la Dial, con un settetto che comprendeva Miles Davis alla tromba e Arv Garrison alla chitarra; il brano è firmato anche dal trombettista Benny Harris. Il titolo gioca sul soprannome di Parker, *Bird*: l'ornitologia è lo studio degli uccelli. Scrivere un tema nuovo su accordi noti permetteva ai musicisti di suonare un brano proprio, senza pagare i diritti della melodia originale.
 
+Fonti: `Music Theory Online, studio su Ornithology e sulla sessione Dial del 1946 <https://mtosmt.org/issues/mto.18.24.2/martin.pdf>`__; `catalogo discografico Dial Records <https://www.jazzdisco.org/dial-records/discography-1943-1951/>`__.
+
 Ascolti guidati
 ---------------
 
@@ -192,6 +194,8 @@ Prima di improvvisare a tempo veloce, suona la linea sulla base di studio finch�
 
 Base per suonare
 ----------------
+
+Sulla base lenta canta il tema e segna i cambi di centro tonale, confrontando le prime battute con *How High the Moon*. Al tempo d'uso tieni la forma ABAC contando i gruppi di otto; prova una frase per ciascun centro e rendi udibile il passaggio con le note guida.
 
 .. BEGIN base: generato da scripts/generate_standards.py, non modificare a mano
 

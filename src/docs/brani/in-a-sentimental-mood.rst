@@ -44,6 +44,8 @@ Duke Ellington scrisse il brano nel 1935 e lo incise lo stesso anno con la sua o
 
 La versione più famosa è quella del settembre 1962, incisa per la Impulse! nel disco *Duke Ellington & John Coltrane*: Ellington al pianoforte, Coltrane al sax tenore, Aaron Bell al contrabbasso ed Elvin Jones alla batteria. Da allora è una delle ballad più suonate dai jazzisti, anche dai chitarristi.
 
+Fonti: `Library of Congress, In a Sentimental Mood (1935) <https://blogs.loc.gov/nls-music-notes/2018/05/american-composers-from-a-to-z-e-part-1-ellington-duke/>`__; `The New Yorker, profilo di Ellington con il suo racconto della nascita del brano <https://www.newyorker.com/magazine/1944/07/01/duke-ellington-profile-the-hot-bach-ii>`__; `sessione di Duke Ellington e John Coltrane del 26 settembre 1962 <https://johncoltranediscography.org/release/duke-ellington-and-john-coltrane/>`__.
+
 Ascolti guidati
 ---------------
 
@@ -209,6 +211,8 @@ Nel bridge la linea sta fra Do, Re♭ e Mi♭: Do su D♭maj7, Re♭ su B♭m7 e
 
 Base per suonare
 ----------------
+
+Sulla base lenta conta le 32 battute della ballad e ascolta dove il basso lascia il Re delle A per arrivare al Re♭ del bridge. Suona gli accordi con attacchi distanziati e respira fra una frase e l'altra; sul tempo d'uso conserva la stessa ampiezza del fraseggio.
 
 .. BEGIN base: generato da scripts/generate_standards.py, non modificare a mano
 

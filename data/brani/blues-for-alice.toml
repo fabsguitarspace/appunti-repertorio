@@ -14,8 +14,9 @@ feel = "medium swing"
 bpm_uso = 160
 bpm_studio = 80
 versione = "«Bird blues» in Fa dal lead sheet in Do: il primo accordo è F6 e le battute 2–10 sono una catena di II–V che scende fino a Gm7–C7. Le sigle sono semplificate alle forme del catalogo: A7(♭9) diventa A7; la coda finale su Fmaj9 non è riportata. Molti fake book scrivono Fmaj7 al posto di F6 e D7 al posto di Dm7 nell'undicesima battuta. Da confrontare con la registrazione di riferimento."
-# Nessuna sezione Chord melody: un voicing per accordo non rende un tema bebop.
+# Nessuna sezione Chord melody: il tema bebop è una linea continua, e un voicing a ogni cambio ne interromperebbe il profilo.
 chord_melody = false
+chord_melody_escluso_motivo = "Il tema è una linea bebop continua che segue gli accordi a ogni battuta; un voicing per cambio ne interromperebbe il profilo melodico. La scheda mantiene guide tones e accompagnamento per studiare la griglia."
 
 [[sezioni]]
 nome = "A"

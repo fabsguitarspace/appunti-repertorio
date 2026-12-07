@@ -42,6 +42,8 @@ Storia e contesto
 
 È il brano che apre *Kind of Blue* (Columbia), registrato nel 1959 da Miles Davis con John Coltrane e Cannonball Adderley ai sassofoni, Bill Evans al pianoforte, Paul Chambers al contrabbasso e Jimmy Cobb alla batteria. Il disco è l'esempio più noto di jazz modale: temi costruiti su poche scale tenute a lungo, al posto delle progressioni fitte del bebop. John Coltrane riprese poi la stessa forma, a tempo più veloce, per *Impressions*.
 
+Fonti: `Miles Davis, pagina ufficiale di Kind of Blue <https://www.milesdavis.com/albums/kind-of-blue/>`__; `Library of Congress, Kind of Blue nel National Recording Registry <https://lcweb2.loc.gov/static/programs/national-recording-preservation-board/documents/KindOfBlue.pdf#page=1>`__.
+
 Ascolti guidati
 ---------------
 
@@ -192,6 +194,8 @@ Per improvvisare lavora per **limitazione**. Comincia con le sole note dell'arpe
 
 Base per suonare
 ----------------
+
+Ascolta la base lenta contando le battute delle sezioni e individua il passaggio da Re dorico a Mi♭ dorico. Suona prima una sola fondamentale per battuta, poi costruisci una frase di due o quattro battute; al tempo d'uso lavora con poche note e pause, perché l'armonia rimane ferma a lungo.
 
 .. BEGIN base: generato da scripts/generate_standards.py, non modificare a mano
 

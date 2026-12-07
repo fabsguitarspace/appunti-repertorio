@@ -44,6 +44,8 @@ Johnny Green scrisse *Body and Soul* nel 1930 a Londra, per l'attrice Gertrude L
 
 Per il jazz la data che conta è l'11 ottobre 1939: Coleman Hawkins, appena tornato dall'Europa, la incise per la Bluebird quasi senza esporre il tema, con due chorus di improvvisazione al sax tenore. Il disco vendette moltissimo e da allora il brano è una prova per ogni solista. Louis Armstrong l'aveva incisa già nel 1930, l'anno della canzone. Billie Holiday la cantò più volte, fino al disco omonimo per la Verve del 1957; Sonny Rollins la suonò da solo, senza accompagnamento, nel 1958, e John Coltrane la riarmonizzò in *Coltrane's Sound* (1960). Fra i chitarristi, Django Reinhardt la incise nel 1937, Johnny Smith ne fece un modello di accordi stretti, e Wes Montgomery, Jim Hall e Joe Pass la tennero nel repertorio.
 
+Fonti: `Library of Congress, Coleman Hawkins: Body and Soul (1939) <https://www.loc.gov/static/programs/national-recording-preservation-board/documents/BodyAndSoul.pdf#page=1>`__; `Smithsonian Folkways, note e crediti dell'incisione di Hawkins <https://folkways-media.si.edu/docs/folkways/artwork/SFW40820.pdf#page=70>`__; `Mississippi State University, edizione e crediti di Body and Soul <https://scholarsjunction.msstate.edu/cht-sheet-music/1686/>`__.
+
 Ascolti guidati
 ---------------
 
@@ -229,6 +231,8 @@ Prima di improvvisare, suona la linea sulla base di studio finché i cambi non t
 
 Base per suonare
 ----------------
+
+Conta lentamente le 32 battute sulla base di studio e lascia durare ogni accordo per tutta la sua estensione. Canta la linea guida mentre segui il bridge, che cambia centro; sul tempo d'uso suona poche note e ascolta come il basso sostiene la frase.
 
 .. BEGIN base: generato da scripts/generate_standards.py, non modificare a mano
 

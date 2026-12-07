@@ -42,6 +42,8 @@ Storia e contesto
 
 John Coltrane lo incise nel 1959 per *Giant Steps* (Atlantic), con Tommy Flanagan al pianoforte, Paul Chambers al contrabbasso e Art Taylor alla batteria. Il titolo sono le iniziali di Paul Chambers, a cui il brano è dedicato. Nello stesso disco ci sono i brani più complessi di Coltrane; questo è il più semplice nella forma, e proprio per questo è diventato uno standard delle jam.
 
+Fonti: `Library of Congress, saggio sul disco Giant Steps <https://lcweb2.loc.gov/static/programs/national-recording-preservation-board/documents/GiantSteps.pdf#page=1>`__; `catalogo discografico di John Coltrane <https://www.jazzdisco.org/john-coltrane/catalog/>`__.
+
 Ascolti guidati
 ---------------
 
@@ -168,6 +170,8 @@ Per improvvisare, la pentatonica minore di Do e la scala blues funzionano su Cm7
 
 Base per suonare
 ----------------
+
+Conta le dodici battute sulla base lenta e marca il passaggio al IV minore; canta anche la discesa di semitono da La♭ a Sol. Sul tempo d'uso prova frasi di due battute, lasciando che la qualità minore del blues resti chiara lungo tutto il chorus.
 
 .. BEGIN base: generato da scripts/generate_standards.py, non modificare a mano
 

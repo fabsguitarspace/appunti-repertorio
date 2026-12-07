@@ -44,6 +44,8 @@ Wayne Shorter lo incise all'inizio del 1966 per *Adam's Apple* (Blue Note), con 
 
 Shorter era il principale compositore del quintetto di Davis in quegli anni. Il brano è diventato uno standard proprio perché unisce una forma semplice, il blues minore, a un'armonia e a un modo di suonare che vengono dal jazz modale.
 
+Fonti: `Blue Note, Adam's Apple di Wayne Shorter <https://www.bluenote.com/spotlight/wayne-shorters-adams-apple/>`__; `sessionografia di Wayne Shorter <https://www.jazzdisco.org/wayne-shorter/catalog/>`__.
+
 Ascolti guidati
 ---------------
 
@@ -197,6 +199,8 @@ Per improvvisare, su Cm7 usa **Do dorico** e su Fm7 **Fa dorico**: le due scale 
 
 Base per suonare
 ----------------
+
+Conta il chorus in tre sulla base lenta, una pulsazione per battuta, e canta la discesa del basso alle battute 17–20. Sul tempo d'uso tieni riconoscibile lo stesso accento ternario: prova a suonare una frase breve e a lasciare spazio prima di riprenderla.
 
 .. BEGIN base: generato da scripts/generate_standards.py, non modificare a mano
 

@@ -44,6 +44,8 @@ Duke Ellington incise *Satin Doll* con la sua orchestra il 6 aprile 1953, per la
 
 Fra le incisioni cantate la più nota è quella di Ella Fitzgerald nel *Duke Ellington Song Book* del 1957. Per i chitarristi è uno dei primi standard da jam session: lo hanno inciso, fra gli altri, Barney Kessel, Wes Montgomery, Joe Pass e Kenny Burrell. Nei lead sheet il brano compare spesso con l'indicazione *Sophisticated Ladies*, il musical del 1981 costruito sulle musiche di Ellington.
 
+Fonti: `Smithsonian, manoscritti e crediti di Satin Doll <https://sirismm.si.edu/EADpdfs/NMAH.AC.0301.pdf#page=1863>`__; `American Symphony Orchestra, note su Satin Doll <https://americansymphony.org/wp-content/uploads/03-24-ASO-FINAL.pdf#page=6>`__; `Duke Ellington Music Society, storia discografica del brano <https://tdwaw.ca/DEMS/DEMS-03-3a%2C200312-200403%2Cpts1-18.html>`__.
+
 Ascolti guidati
 ---------------
 
@@ -203,6 +205,8 @@ Nella seconda e nell'ultima A la linea parte più in basso, dal Do: Do–Si su D
 
 Base per suonare
 ----------------
+
+Conta le 32 battute sulla base lenta e individua il bridge e il turnaround cromatico in chiusura della prima A. Sulla base d'uso accompagna con attacchi leggeri e lascia spazio al tema; poi prova a cantare la linea delle guide tones mentre continui a tenere il tempo.
 
 .. BEGIN base: generato da scripts/generate_standards.py, non modificare a mano
 

@@ -42,6 +42,8 @@ Storia e contesto
 
 Herbie Hancock lo incise nel 1965 come brano d'apertura del suo disco *Maiden Voyage* (Blue Note), con Freddie Hubbard alla tromba, George Coleman al sassofono tenore, Ron Carter al contrabbasso e Tony Williams alla batteria. Il disco è un album a tema sul mare; il brano è diventato uno dei riferimenti del jazz modale degli anni Sessanta.
 
+Fonti: `Herbie Hancock, scheda ufficiale di Maiden Voyage <https://www.herbiehancock.com/music/discography/album/maiden-voyage/>`__; `discografia ufficiale di Herbie Hancock <https://www.herbiehancock.com/music/discography/?aid=5>`__.
+
 Ascolti guidati
 ---------------
 
@@ -182,6 +184,8 @@ Per improvvisare, su ogni accordo suona la pentatonica minore costruita sulla no
 
 Base per suonare
 ----------------
+
+Segui sulla base lenta i blocchi di quattro battute in cui ogni accordo resta fermo; cambia solo quando cambia la sezione della griglia. Prova prima le fondamentali, poi gli shell e gli accordi per quarte; sul tempo d'uso lascia che il colore del modo si senta senza aggiungere cambi non scritti.
 
 .. BEGIN base: generato da scripts/generate_standards.py, non modificare a mano
 

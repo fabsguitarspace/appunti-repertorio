@@ -44,6 +44,8 @@ Sonny Rollins lo scrisse nei primi anni Cinquanta e lo incise il 29 giugno 1954 
 
 Il titolo viene da *oleomargarine*, la margarina. Miles Davis lo tenne in repertorio a lungo, anche con i gruppi successivi: lo si ascolta dal vivo al Blackhawk di San Francisco nel 1961, molto più veloce. Insieme ad *Anthropology* e *Cotton Tail* è uno dei rhythm changes più suonati nelle jam session.
 
+Fonti: `Sonny Rollins, scheda ufficiale di Bags' Groove e Oleo <https://sonnyrollins.com/bags-groove>`__; `sessionografia Prestige di Miles Davis <https://www.jazzdisco.org/miles-davis/catalog/>`__.
+
 Ascolti guidati
 ---------------
 
@@ -176,6 +178,8 @@ Prima di improvvisare a tempo veloce, suona la linea sulla base di studio finch�
 
 Base per suonare
 ----------------
+
+Parti dalla base lenta e conta le 32 battute AABA; segna l'ingresso del bridge, dove la melodia lascia spazio alle quattro dominanti. Sul tempo d'uso comincia con una frase corta sulle A e una sola idea che attraversa il bridge, senza interrompere la pulsazione veloce.
 
 .. BEGIN base: generato da scripts/generate_standards.py, non modificare a mano
 

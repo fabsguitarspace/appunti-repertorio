@@ -44,6 +44,8 @@ Charlie Parker lo incise il 26 novembre 1945 per la Savoy, nella sua prima sedut
 
 Il riff del tema ebbe una seconda vita fuori dal jazz: nel 1949 divenne *The Hucklebuck*, un successo del rhythm and blues. Nelle jam session Now's the Time è uno dei blues in Fa più suonati, spesso subito dopo il tema, con chorus di assolo su una griglia più semplice.
 
+Fonti: `catalogo Savoy e sessione di Charlie Parker del 26 novembre 1945 <https://www.jazzdisco.org/savoy-records/catalog-45-rpm-4500-5800-8000-300-series/>`__; `Library of Congress, materiali d'archivio su Now's the Time <https://findingaids.loc.gov/repositories/5/top_containers/43121>`__.
+
 Ascolti guidati
 ---------------
 
@@ -155,6 +157,8 @@ Per improvvisare, la scala blues di Fa funziona su quasi tutto il chorus, ma non
 
 Base per suonare
 ----------------
+
+Sulla base lenta canta il riff e conta dodici battute per chorus; ascolta come la stessa figura continua mentre cambiano gli accordi. Sul tempo d'uso alterna il riff a brevi frasi blues, mantenendo lo swing e il punto di rientro del tema.
 
 .. BEGIN base: generato da scripts/generate_standards.py, non modificare a mano
 

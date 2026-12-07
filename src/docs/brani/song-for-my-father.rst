@@ -44,6 +44,8 @@ Horace Silver incise il brano il 26 ottobre 1964 con il suo nuovo quintetto: Car
 
 Il disegno di basso dell'introduzione è diventato famoso anche fuori dal jazz: gli Steely Dan lo ripresero nel 1974 in apertura di *Rikki Don't Lose That Number*.
 
+Fonti: `Blue Note, storia di Song for My Father <https://www.bluenote.com/spotlight/horace-silver-song-for-my-father/>`__; `Blue Note, Carmell Jones e l'incisione originale <https://www.bluenote.com/artist/carmell-jones/>`__.
+
 Ascolti guidati
 ---------------
 
@@ -192,6 +194,8 @@ Suonala prima da sola, poi con la base, poi cantala mentre accompagni con gli sh
 
 Base per suonare
 ----------------
+
+Con la base lenta canta il disegno di basso dell'introduzione e segna l'ingresso delle tre sezioni. Suona le fondamentali seguendo la discesa Fa–Mi♭–Re♭–Do; sul tempo d'uso mantieni il ritmo regolare e lascia che il basso resti percepibile sotto gli accordi.
 
 .. BEGIN base: generato da scripts/generate_standards.py, non modificare a mano
 

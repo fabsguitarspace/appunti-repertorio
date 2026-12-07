@@ -40,6 +40,8 @@ Storia e contesto
 
 Thelonious Monk lo incise in trio per la Prestige nel 1954 e lo riprese moltissime volte, in studio e dal vivo, in formazioni diverse. È diventato uno dei blues più chiamati nelle jam session, anche perché la forma è breve e il tema si impara in fretta.
 
+Fonti: `catalogo della Bibliothèque nationale de France, registrazioni di Blue Monk <https://catalogue.bnf.fr/ark:/12148/cb38000923m>`__; `Thelonious Monk, biografia ufficiale <https://www.theloniousmonkmusic.com/bio/>`__.
+
 Ascolti guidati
 ---------------
 
@@ -163,6 +165,8 @@ Suonala prima da sola, poi con la base, poi cantala mentre accompagni con gli sh
 
 Base per suonare
 ----------------
+
+Con la base lenta conta le dodici battute e ripeti il tema senza perdere il ritorno alla prima. Sulla base d'uso prova a tenere il tempo con attacchi brevi: lascia che il giro del blues resti udibile anche quando smetti di suonare.
 
 .. BEGIN base: generato da scripts/generate_standards.py, non modificare a mano
 

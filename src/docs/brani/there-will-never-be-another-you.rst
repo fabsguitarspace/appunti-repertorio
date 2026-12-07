@@ -40,6 +40,8 @@ Storia e contesto
 
 Harry Warren (musica) e Mack Gordon (testo) lo scrissero per il film *Iceland* (1942). È diventato uno degli standard più suonati dai jazzisti; la versione di Chet Baker in *Chet Baker Sings* (1954) è fra le più conosciute.
 
+Fonti: `AFI Catalog, Iceland (1942) e crediti musicali <https://catalog.afi.com/Catalog/moviedetails/27276>`__; `University of Rochester, edizione per voce e pianoforte <https://www.esm.rochester.edu/sibley/files/US-Sheet-Music_Sub-group-I_Series-5B.pdf#page=983>`__; `catalogo del disco Chet Baker Sings <https://musicbrainz.org/release/dc0bbfac-ccd4-4c43-a6d7-cfd8b167b137>`__.
+
 Ascolti guidati
 ---------------
 
@@ -177,6 +179,8 @@ Suonala prima da sola, poi con la base, poi cantala mentre accompagni con gli sh
 
 Base per suonare
 ----------------
+
+Sulla base lenta conta le quattro sezioni e marca il punto in cui C prende una strada diversa da B. Suona le fondamentali e canta le guide tones prima di improvvisare; sul tempo d'uso mantieni il chorus in movimento con frasi brevi e pause che rendano chiari i cambi di sezione.
 
 .. BEGIN base: generato da scripts/generate_standards.py, non modificare a mano
 

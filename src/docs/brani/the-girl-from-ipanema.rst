@@ -44,6 +44,8 @@ Antonio Carlos Jobim scrisse la musica nel 1962, su un testo in portoghese di Vi
 
 Nel marzo 1963, a New York, il brano fu inciso per la Verve nel disco *Getz/Gilberto*, con il sax tenore di Stan Getz, la voce e la chitarra di João Gilberto e Jobim al pianoforte. Astrud Gilberto cantò la strofa in inglese, e la versione ridotta pubblicata come singolo fu un grande successo nel 1964. Da allora è una delle canzoni più registrate di sempre, e il brano che ha portato la bossa nova nel jazz.
 
+Fonti: `Library of Congress, saggio su The Girl from Ipanema nel National Recording Registry <https://www.loc.gov/static/programs/national-recording-preservation-board/documents/GirlFromIpanema.pdf#page=1>`__; `Bibliothèque nationale de France, catalogo Getz/Gilberto <https://catalogue.bnf.fr/ark:/12148/cb38314410k>`__.
+
 Ascolti guidati
 ---------------
 
@@ -198,6 +200,8 @@ Nel bridge la linea scende quasi sempre: Si♭ su G♭maj7, La su B7 e F♯m7, F
 
 Base per suonare
 ----------------
+
+Usa la base lenta per contare le 40 battute e segnare l'ingresso del bridge; segui il basso che scende Sol–Sol♭–Fa nelle A. Canta la melodia sopra il ritmo di bossa e accompagna con pochi accordi; sul tempo d'uso mantieni la pulsazione senza riempire ogni spazio.
 
 .. BEGIN base: generato da scripts/generate_standards.py, non modificare a mano
 

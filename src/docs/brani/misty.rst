@@ -40,6 +40,8 @@ Storia e contesto
 
 Erroll Garner lo compose e lo incise nel 1954 per l'album *Contrasts*. L'anno dopo Johnny Burke scrisse il testo, e la versione cantata di Johnny Mathis (1959) lo rese popolarissimo. Da allora è una delle ballad più eseguite.
 
+Fonti: `University of Pittsburgh, Erroll Garner e Misty <https://americanmusic.library.pitt.edu/content/garner-erroll>`__; `University of Pittsburgh, Erroll Garner Archive <https://americanmusic.library.pitt.edu/islandora/object/pitt%3AUS-PPiU-ais201509>`__.
+
 Ascolti guidati
 ---------------
 
@@ -178,6 +180,8 @@ Suonala prima da sola, poi con la base, poi cantala mentre accompagni con gli sh
 
 Base per suonare
 ----------------
+
+Con la base lenta conta i quattro movimenti e lascia suonare ogni accordo fino al cambio. Canta il tema sopra il chorus, poi prova le guide tones e ascolta le note comuni; sul tempo d'uso mantieni il fraseggio ampio della ballad invece di riempire le pause.
 
 .. BEGIN base: generato da scripts/generate_standards.py, non modificare a mano
 

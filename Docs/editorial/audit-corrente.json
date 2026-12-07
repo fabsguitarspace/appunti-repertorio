@@ -1,0 +1,717 @@
+{
+  "schema_version": 1,
+  "summary": {
+    "catalog_entries": 24,
+    "sheets_found": 24,
+    "findings_total": 0,
+    "findings_by_priority": {
+      "P1": 0,
+      "P2": 0,
+      "P3": 0
+    },
+    "findings_by_rule": {}
+  },
+  "matrix": [
+    {
+      "slug": "all-of-me",
+      "title": "All of Me",
+      "family": "6-swing-medium",
+      "difficulty_level": 1,
+      "criteria": {
+        "struttura": "conforme",
+        "contenuti_narrativi": "conforme",
+        "fonti_storia": "conforme",
+        "ascolti": "conforme",
+        "rimando_teoria": "conforme",
+        "rimando_pratica": "conforme",
+        "chord_melody": "partitura verificata",
+        "risorse": "conforme",
+        "brani_collegati": "conforme"
+      },
+      "evidence": {
+        "historical_source_links": 2,
+        "reference_listenings": 1,
+        "guitar_listenings": 1,
+        "theory_links": 1,
+        "practice_links": 4,
+        "related_titles": 1,
+        "notes": {
+          "rimando_teoria": "1 rimando/i rilevato/i",
+          "rimando_pratica": "4 rimando/i rilevato/i"
+        }
+      }
+    },
+    {
+      "slug": "all-the-things-you-are",
+      "title": "All the Things You Are",
+      "family": "6-swing-medium",
+      "difficulty_level": 2,
+      "criteria": {
+        "struttura": "conforme",
+        "contenuti_narrativi": "conforme",
+        "fonti_storia": "conforme",
+        "ascolti": "conforme",
+        "rimando_teoria": "conforme",
+        "rimando_pratica": "conforme",
+        "chord_melody": "partitura verificata",
+        "risorse": "conforme",
+        "brani_collegati": "conforme"
+      },
+      "evidence": {
+        "historical_source_links": 1,
+        "reference_listenings": 7,
+        "guitar_listenings": 5,
+        "theory_links": 3,
+        "practice_links": 3,
+        "related_titles": 3,
+        "notes": {
+          "rimando_teoria": "3 rimando/i rilevato/i",
+          "rimando_pratica": "3 rimando/i rilevato/i"
+        }
+      }
+    },
+    {
+      "slug": "autumn-leaves",
+      "title": "Autumn Leaves",
+      "family": "6-swing-medium",
+      "difficulty_level": 1,
+      "criteria": {
+        "struttura": "conforme",
+        "contenuti_narrativi": "conforme",
+        "fonti_storia": "conforme",
+        "ascolti": "conforme",
+        "rimando_teoria": "conforme",
+        "rimando_pratica": "conforme",
+        "chord_melody": "partitura verificata",
+        "risorse": "conforme",
+        "brani_collegati": "conforme"
+      },
+      "evidence": {
+        "historical_source_links": 2,
+        "reference_listenings": 1,
+        "guitar_listenings": 1,
+        "theory_links": 2,
+        "practice_links": 4,
+        "related_titles": 3,
+        "notes": {
+          "rimando_teoria": "2 rimando/i rilevato/i",
+          "rimando_pratica": "4 rimando/i rilevato/i"
+        }
+      }
+    },
+    {
+      "slug": "blue-bossa",
+      "title": "Blue Bossa",
+      "family": "8-latin-bossa",
+      "difficulty_level": 1,
+      "criteria": {
+        "struttura": "conforme",
+        "contenuti_narrativi": "conforme",
+        "fonti_storia": "conforme",
+        "ascolti": "conforme",
+        "rimando_teoria": "conforme",
+        "rimando_pratica": "conforme",
+        "chord_melody": "partitura verificata",
+        "risorse": "conforme",
+        "brani_collegati": "conforme"
+      },
+      "evidence": {
+        "historical_source_links": 2,
+        "reference_listenings": 1,
+        "guitar_listenings": 2,
+        "theory_links": 2,
+        "practice_links": 4,
+        "related_titles": 3,
+        "notes": {
+          "rimando_teoria": "2 rimando/i rilevato/i",
+          "rimando_pratica": "4 rimando/i rilevato/i"
+        }
+      }
+    },
+    {
+      "slug": "blue-monk",
+      "title": "Blue Monk",
+      "family": "5-blues",
+      "difficulty_level": 1,
+      "criteria": {
+        "struttura": "conforme",
+        "contenuti_narrativi": "conforme",
+        "fonti_storia": "conforme",
+        "ascolti": "conforme",
+        "rimando_teoria": "conforme",
+        "rimando_pratica": "conforme",
+        "chord_melody": "partitura verificata",
+        "risorse": "conforme",
+        "brani_collegati": "conforme"
+      },
+      "evidence": {
+        "historical_source_links": 2,
+        "reference_listenings": 1,
+        "guitar_listenings": 1,
+        "theory_links": 2,
+        "practice_links": 4,
+        "related_titles": 1,
+        "notes": {
+          "rimando_teoria": "2 rimando/i rilevato/i",
+          "rimando_pratica": "4 rimando/i rilevato/i"
+        }
+      }
+    },
+    {
+      "slug": "blues-for-alice",
+      "title": "Blues for Alice",
+      "family": "5-blues",
+      "difficulty_level": 3,
+      "criteria": {
+        "struttura": "conforme",
+        "contenuti_narrativi": "conforme",
+        "fonti_storia": "conforme",
+        "ascolti": "conforme",
+        "rimando_teoria": "conforme",
+        "rimando_pratica": "conforme",
+        "chord_melody": "eccezione motivata",
+        "risorse": "conforme",
+        "brani_collegati": "conforme"
+      },
+      "evidence": {
+        "historical_source_links": 1,
+        "reference_listenings": 3,
+        "guitar_listenings": 2,
+        "theory_links": 1,
+        "practice_links": 1,
+        "related_titles": 3,
+        "notes": {
+          "rimando_teoria": "1 rimando/i rilevato/i",
+          "rimando_pratica": "1 rimando/i rilevato/i",
+          "chord_melody": "Il tema è una linea bebop continua che segue gli accordi a ogni battuta; un voicing per cambio ne interromperebbe il profilo melodico. La scheda mantiene guide tones e accompagnamento per studiare la griglia."
+        }
+      }
+    },
+    {
+      "slug": "body-and-soul",
+      "title": "Body and Soul",
+      "family": "7-ballad",
+      "difficulty_level": 3,
+      "criteria": {
+        "struttura": "conforme",
+        "contenuti_narrativi": "conforme",
+        "fonti_storia": "conforme",
+        "ascolti": "conforme",
+        "rimando_teoria": "conforme",
+        "rimando_pratica": "conforme",
+        "chord_melody": "partitura verificata",
+        "risorse": "conforme",
+        "brani_collegati": "conforme"
+      },
+      "evidence": {
+        "historical_source_links": 3,
+        "reference_listenings": 5,
+        "guitar_listenings": 5,
+        "theory_links": 2,
+        "practice_links": 3,
+        "related_titles": 3,
+        "notes": {
+          "rimando_teoria": "2 rimando/i rilevato/i",
+          "rimando_pratica": "3 rimando/i rilevato/i"
+        }
+      }
+    },
+    {
+      "slug": "footprints",
+      "title": "Footprints",
+      "family": "10-modale-moderno",
+      "difficulty_level": 2,
+      "criteria": {
+        "struttura": "conforme",
+        "contenuti_narrativi": "conforme",
+        "fonti_storia": "conforme",
+        "ascolti": "conforme",
+        "rimando_teoria": "conforme",
+        "rimando_pratica": "conforme",
+        "chord_melody": "partitura verificata",
+        "risorse": "conforme",
+        "brani_collegati": "conforme"
+      },
+      "evidence": {
+        "historical_source_links": 2,
+        "reference_listenings": 3,
+        "guitar_listenings": 3,
+        "theory_links": 2,
+        "practice_links": 5,
+        "related_titles": 2,
+        "notes": {
+          "rimando_teoria": "2 rimando/i rilevato/i",
+          "rimando_pratica": "5 rimando/i rilevato/i"
+        }
+      }
+    },
+    {
+      "slug": "honeysuckle-rose",
+      "title": "Honeysuckle Rose",
+      "family": "6-swing-medium",
+      "difficulty_level": 2,
+      "criteria": {
+        "struttura": "conforme",
+        "contenuti_narrativi": "conforme",
+        "fonti_storia": "conforme",
+        "ascolti": "conforme",
+        "rimando_teoria": "conforme",
+        "rimando_pratica": "conforme",
+        "chord_melody": "metodo senza partitura verificata",
+        "risorse": "conforme",
+        "brani_collegati": "conforme"
+      },
+      "evidence": {
+        "historical_source_links": 3,
+        "reference_listenings": 1,
+        "guitar_listenings": 1,
+        "theory_links": 1,
+        "practice_links": 2,
+        "related_titles": 2,
+        "notes": {
+          "rimando_teoria": "1 rimando/i rilevato/i",
+          "rimando_pratica": "2 rimando/i rilevato/i"
+        }
+      }
+    },
+    {
+      "slug": "i-got-rhythm",
+      "title": "I Got Rhythm",
+      "family": "9-bebop-contrafact",
+      "difficulty_level": 3,
+      "criteria": {
+        "struttura": "conforme",
+        "contenuti_narrativi": "conforme",
+        "fonti_storia": "conforme",
+        "ascolti": "conforme",
+        "rimando_teoria": "conforme",
+        "rimando_pratica": "conforme",
+        "chord_melody": "partitura verificata",
+        "risorse": "conforme",
+        "brani_collegati": "conforme"
+      },
+      "evidence": {
+        "historical_source_links": 2,
+        "reference_listenings": 1,
+        "guitar_listenings": 1,
+        "theory_links": 2,
+        "practice_links": 4,
+        "related_titles": 2,
+        "notes": {
+          "rimando_teoria": "2 rimando/i rilevato/i",
+          "rimando_pratica": "4 rimando/i rilevato/i"
+        }
+      }
+    },
+    {
+      "slug": "in-a-sentimental-mood",
+      "title": "In a Sentimental Mood",
+      "family": "7-ballad",
+      "difficulty_level": 2,
+      "criteria": {
+        "struttura": "conforme",
+        "contenuti_narrativi": "conforme",
+        "fonti_storia": "conforme",
+        "ascolti": "conforme",
+        "rimando_teoria": "conforme",
+        "rimando_pratica": "conforme",
+        "chord_melody": "partitura verificata",
+        "risorse": "conforme",
+        "brani_collegati": "conforme"
+      },
+      "evidence": {
+        "historical_source_links": 3,
+        "reference_listenings": 1,
+        "guitar_listenings": 6,
+        "theory_links": 3,
+        "practice_links": 4,
+        "related_titles": 3,
+        "notes": {
+          "rimando_teoria": "3 rimando/i rilevato/i",
+          "rimando_pratica": "4 rimando/i rilevato/i"
+        }
+      }
+    },
+    {
+      "slug": "maiden-voyage",
+      "title": "Maiden Voyage",
+      "family": "10-modale-moderno",
+      "difficulty_level": 2,
+      "criteria": {
+        "struttura": "conforme",
+        "contenuti_narrativi": "conforme",
+        "fonti_storia": "conforme",
+        "ascolti": "conforme",
+        "rimando_teoria": "conforme",
+        "rimando_pratica": "conforme",
+        "chord_melody": "partitura verificata",
+        "risorse": "conforme",
+        "brani_collegati": "conforme"
+      },
+      "evidence": {
+        "historical_source_links": 2,
+        "reference_listenings": 1,
+        "guitar_listenings": 1,
+        "theory_links": 1,
+        "practice_links": 5,
+        "related_titles": 1,
+        "notes": {
+          "rimando_teoria": "1 rimando/i rilevato/i",
+          "rimando_pratica": "5 rimando/i rilevato/i"
+        }
+      }
+    },
+    {
+      "slug": "misty",
+      "title": "Misty",
+      "family": "7-ballad",
+      "difficulty_level": 2,
+      "criteria": {
+        "struttura": "conforme",
+        "contenuti_narrativi": "conforme",
+        "fonti_storia": "conforme",
+        "ascolti": "conforme",
+        "rimando_teoria": "conforme",
+        "rimando_pratica": "conforme",
+        "chord_melody": "partitura verificata",
+        "risorse": "conforme",
+        "brani_collegati": "conforme"
+      },
+      "evidence": {
+        "historical_source_links": 2,
+        "reference_listenings": 1,
+        "guitar_listenings": 1,
+        "theory_links": 1,
+        "practice_links": 4,
+        "related_titles": 3,
+        "notes": {
+          "rimando_teoria": "1 rimando/i rilevato/i",
+          "rimando_pratica": "4 rimando/i rilevato/i"
+        }
+      }
+    },
+    {
+      "slug": "mr-pc",
+      "title": "Mr. P.C.",
+      "family": "5-blues",
+      "difficulty_level": 1,
+      "criteria": {
+        "struttura": "conforme",
+        "contenuti_narrativi": "conforme",
+        "fonti_storia": "conforme",
+        "ascolti": "conforme",
+        "rimando_teoria": "conforme",
+        "rimando_pratica": "conforme",
+        "chord_melody": "partitura verificata",
+        "risorse": "conforme",
+        "brani_collegati": "conforme"
+      },
+      "evidence": {
+        "historical_source_links": 2,
+        "reference_listenings": 1,
+        "guitar_listenings": 1,
+        "theory_links": 1,
+        "practice_links": 5,
+        "related_titles": 3,
+        "notes": {
+          "rimando_teoria": "1 rimando/i rilevato/i",
+          "rimando_pratica": "5 rimando/i rilevato/i"
+        }
+      }
+    },
+    {
+      "slug": "nows-the-time",
+      "title": "Now's the Time",
+      "family": "5-blues",
+      "difficulty_level": 2,
+      "criteria": {
+        "struttura": "conforme",
+        "contenuti_narrativi": "conforme",
+        "fonti_storia": "conforme",
+        "ascolti": "conforme",
+        "rimando_teoria": "conforme",
+        "rimando_pratica": "conforme",
+        "chord_melody": "eccezione motivata",
+        "risorse": "conforme",
+        "brani_collegati": "conforme"
+      },
+      "evidence": {
+        "historical_source_links": 2,
+        "reference_listenings": 1,
+        "guitar_listenings": 3,
+        "theory_links": 2,
+        "practice_links": 1,
+        "related_titles": 4,
+        "notes": {
+          "rimando_teoria": "2 rimando/i rilevato/i",
+          "rimando_pratica": "1 rimando/i rilevato/i",
+          "chord_melody": "Il tema è un riff monofonico ripetuto mentre l'armonia cambia; un voicing per ogni sigla sostituirebbe il riff, che è il principale obiettivo di apprendimento a orecchio."
+        }
+      }
+    },
+    {
+      "slug": "oleo",
+      "title": "Oleo",
+      "family": "9-bebop-contrafact",
+      "difficulty_level": 3,
+      "criteria": {
+        "struttura": "conforme",
+        "contenuti_narrativi": "conforme",
+        "fonti_storia": "conforme",
+        "ascolti": "conforme",
+        "rimando_teoria": "conforme",
+        "rimando_pratica": "conforme",
+        "chord_melody": "eccezione motivata",
+        "risorse": "conforme",
+        "brani_collegati": "conforme"
+      },
+      "evidence": {
+        "historical_source_links": 2,
+        "reference_listenings": 2,
+        "guitar_listenings": 3,
+        "theory_links": 1,
+        "practice_links": 1,
+        "related_titles": 3,
+        "notes": {
+          "rimando_teoria": "1 rimando/i rilevato/i",
+          "rimando_pratica": "1 rimando/i rilevato/i",
+          "chord_melody": "Il tema bebop è rapido e spezzato, con attacchi in levare e pause; un voicing a ogni sigla ne altererebbe il profilo ritmico. La scheda separa lo studio del tema dall'accompagnamento."
+        }
+      }
+    },
+    {
+      "slug": "ornithology",
+      "title": "Ornithology",
+      "family": "9-bebop-contrafact",
+      "difficulty_level": 3,
+      "criteria": {
+        "struttura": "conforme",
+        "contenuti_narrativi": "conforme",
+        "fonti_storia": "conforme",
+        "ascolti": "conforme",
+        "rimando_teoria": "conforme",
+        "rimando_pratica": "conforme",
+        "chord_melody": "eccezione motivata",
+        "risorse": "conforme",
+        "brani_collegati": "conforme"
+      },
+      "evidence": {
+        "historical_source_links": 2,
+        "reference_listenings": 6,
+        "guitar_listenings": 2,
+        "theory_links": 1,
+        "practice_links": 1,
+        "related_titles": 5,
+        "notes": {
+          "rimando_teoria": "1 rimando/i rilevato/i",
+          "rimando_pratica": "1 rimando/i rilevato/i",
+          "chord_melody": "La linea bebop veloce attraversa i cambi di centro tonale; un voicing a ogni sigla interromperebbe il flusso del tema. La scheda mette a fuoco orecchio, forma e guide tones."
+        }
+      }
+    },
+    {
+      "slug": "satin-doll",
+      "title": "Satin Doll",
+      "family": "6-swing-medium",
+      "difficulty_level": 2,
+      "criteria": {
+        "struttura": "conforme",
+        "contenuti_narrativi": "conforme",
+        "fonti_storia": "conforme",
+        "ascolti": "conforme",
+        "rimando_teoria": "conforme",
+        "rimando_pratica": "conforme",
+        "chord_melody": "partitura verificata",
+        "risorse": "conforme",
+        "brani_collegati": "conforme"
+      },
+      "evidence": {
+        "historical_source_links": 3,
+        "reference_listenings": 2,
+        "guitar_listenings": 4,
+        "theory_links": 2,
+        "practice_links": 4,
+        "related_titles": 4,
+        "notes": {
+          "rimando_teoria": "2 rimando/i rilevato/i",
+          "rimando_pratica": "4 rimando/i rilevato/i"
+        }
+      }
+    },
+    {
+      "slug": "so-what",
+      "title": "So What",
+      "family": "10-modale-moderno",
+      "difficulty_level": 1,
+      "criteria": {
+        "struttura": "conforme",
+        "contenuti_narrativi": "conforme",
+        "fonti_storia": "conforme",
+        "ascolti": "conforme",
+        "rimando_teoria": "conforme",
+        "rimando_pratica": "conforme",
+        "chord_melody": "partitura verificata",
+        "risorse": "conforme",
+        "brani_collegati": "conforme"
+      },
+      "evidence": {
+        "historical_source_links": 2,
+        "reference_listenings": 1,
+        "guitar_listenings": 3,
+        "theory_links": 3,
+        "practice_links": 3,
+        "related_titles": 2,
+        "notes": {
+          "rimando_teoria": "3 rimando/i rilevato/i",
+          "rimando_pratica": "3 rimando/i rilevato/i"
+        }
+      }
+    },
+    {
+      "slug": "solar",
+      "title": "Solar",
+      "family": "6-swing-medium",
+      "difficulty_level": 2,
+      "criteria": {
+        "struttura": "conforme",
+        "contenuti_narrativi": "conforme",
+        "fonti_storia": "conforme",
+        "ascolti": "conforme",
+        "rimando_teoria": "conforme",
+        "rimando_pratica": "conforme",
+        "chord_melody": "partitura verificata",
+        "risorse": "conforme",
+        "brani_collegati": "conforme"
+      },
+      "evidence": {
+        "historical_source_links": 2,
+        "reference_listenings": 5,
+        "guitar_listenings": 3,
+        "theory_links": 2,
+        "practice_links": 3,
+        "related_titles": 3,
+        "notes": {
+          "rimando_teoria": "2 rimando/i rilevato/i",
+          "rimando_pratica": "3 rimando/i rilevato/i"
+        }
+      }
+    },
+    {
+      "slug": "song-for-my-father",
+      "title": "Song for My Father",
+      "family": "8-latin-bossa",
+      "difficulty_level": 1,
+      "criteria": {
+        "struttura": "conforme",
+        "contenuti_narrativi": "conforme",
+        "fonti_storia": "conforme",
+        "ascolti": "conforme",
+        "rimando_teoria": "conforme",
+        "rimando_pratica": "conforme",
+        "chord_melody": "partitura verificata",
+        "risorse": "conforme",
+        "brani_collegati": "conforme"
+      },
+      "evidence": {
+        "historical_source_links": 2,
+        "reference_listenings": 2,
+        "guitar_listenings": 2,
+        "theory_links": 2,
+        "practice_links": 4,
+        "related_titles": 2,
+        "notes": {
+          "rimando_teoria": "2 rimando/i rilevato/i",
+          "rimando_pratica": "4 rimando/i rilevato/i"
+        }
+      }
+    },
+    {
+      "slug": "take-the-a-train",
+      "title": "Take the “A” Train",
+      "family": "6-swing-medium",
+      "difficulty_level": 1,
+      "criteria": {
+        "struttura": "conforme",
+        "contenuti_narrativi": "conforme",
+        "fonti_storia": "conforme",
+        "ascolti": "conforme",
+        "rimando_teoria": "conforme",
+        "rimando_pratica": "conforme",
+        "chord_melody": "partitura verificata",
+        "risorse": "conforme",
+        "brani_collegati": "conforme"
+      },
+      "evidence": {
+        "historical_source_links": 2,
+        "reference_listenings": 5,
+        "guitar_listenings": 3,
+        "theory_links": 1,
+        "practice_links": 4,
+        "related_titles": 3,
+        "notes": {
+          "rimando_teoria": "1 rimando/i rilevato/i",
+          "rimando_pratica": "4 rimando/i rilevato/i"
+        }
+      }
+    },
+    {
+      "slug": "the-girl-from-ipanema",
+      "title": "The Girl from Ipanema",
+      "family": "8-latin-bossa",
+      "difficulty_level": 2,
+      "criteria": {
+        "struttura": "conforme",
+        "contenuti_narrativi": "conforme",
+        "fonti_storia": "conforme",
+        "ascolti": "conforme",
+        "rimando_teoria": "conforme",
+        "rimando_pratica": "conforme",
+        "chord_melody": "partitura verificata",
+        "risorse": "conforme",
+        "brani_collegati": "conforme"
+      },
+      "evidence": {
+        "historical_source_links": 2,
+        "reference_listenings": 1,
+        "guitar_listenings": 4,
+        "theory_links": 2,
+        "practice_links": 4,
+        "related_titles": 2,
+        "notes": {
+          "rimando_teoria": "2 rimando/i rilevato/i",
+          "rimando_pratica": "4 rimando/i rilevato/i"
+        }
+      }
+    },
+    {
+      "slug": "there-will-never-be-another-you",
+      "title": "There Will Never Be Another You",
+      "family": "6-swing-medium",
+      "difficulty_level": 2,
+      "criteria": {
+        "struttura": "conforme",
+        "contenuti_narrativi": "conforme",
+        "fonti_storia": "conforme",
+        "ascolti": "conforme",
+        "rimando_teoria": "conforme",
+        "rimando_pratica": "conforme",
+        "chord_melody": "partitura verificata",
+        "risorse": "conforme",
+        "brani_collegati": "conforme"
+      },
+      "evidence": {
+        "historical_source_links": 3,
+        "reference_listenings": 1,
+        "guitar_listenings": 1,
+        "theory_links": 2,
+        "practice_links": 4,
+        "related_titles": 2,
+        "notes": {
+          "rimando_teoria": "2 rimando/i rilevato/i",
+          "rimando_pratica": "4 rimando/i rilevato/i"
+        }
+      }
+    }
+  ],
+  "findings": []
+}

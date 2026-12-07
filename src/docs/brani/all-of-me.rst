@@ -40,6 +40,8 @@ Storia e contesto
 
 Seymour Simons e Gerald Marks lo pubblicarono nel 1931. Fu inciso subito da molte orchestre e cantanti; la versione di Billie Holiday del 1941 è fra le più ascoltate. Oggi è uno dei brani più chiamati nelle jam session e nelle scuole.
 
+Fonti: `Songwriters Hall of Fame <https://www.songhall.org/profiles/all-of-me>`__; `scheda della collezione di spartiti del National Museum of American History <https://sirismm.si.edu/EADpdfs/NMAH.AC.0301.pdf#page=83>`__.
+
 Ascolti guidati
 ---------------
 
@@ -176,6 +178,8 @@ Suonala prima da sola, poi con la base, poi cantala mentre accompagni con gli sh
 
 Base per suonare
 ----------------
+
+Usa la base lenta per seguire le quattro sezioni e ascolta il passaggio da F6 a Fm6 già evidenziato nel piano di studio. Canta il tema senza chitarra; poi, sul tempo d'uso, accompagna con gli shell lasciando spazio nelle pause.
 
 .. BEGIN base: generato da scripts/generate_standards.py, non modificare a mano
 

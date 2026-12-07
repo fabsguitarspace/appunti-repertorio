@@ -44,6 +44,8 @@ Jerome Kern e Oscar Hammerstein II scrissero la canzone per *Very Warm for May*,
 
 Negli anni Quaranta la adottarono i musicisti bebop, attratti dai continui cambi di tonalità. Dizzy Gillespie e Charlie Parker la incisero nel 1945 con un'introduzione su due accordi di dominante, che molti lead sheet riportano ancora oggi. Da allora è uno degli standard più registrati, cantato e suonato in tutti gli stili.
 
+Fonti: `Library of Congress, Jerome Kern e Very Warm for May <https://blogs.loc.gov/nls-music-notes/2019/05/american-composers-and-musicians-from-a-to-z-part-1-kern-jerome/>`__.
+
 Ascolti guidati
 ---------------
 
@@ -244,6 +246,8 @@ Prima di improvvisare, suona la linea sulla base di studio finché i cambi di to
 
 Base per suonare
 ----------------
+
+Con la base di studio conta le 36 battute e marca l'ingresso del bridge e l'ultima A. Pronuncia il centro tonale mentre suoni le fondamentali; quando passi alla base d'uso, canta prima le guide tones per non perdere i cambi fra tonalità.
 
 .. BEGIN base: generato da scripts/generate_standards.py, non modificare a mano
 

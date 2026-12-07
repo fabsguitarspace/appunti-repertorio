@@ -40,6 +40,8 @@ Storia e contesto
 
 George e Ira Gershwin lo scrissero per il musical **Girl Crazy** (1930), dove lo cantava Ethel Merman. I jazzisti ne adottarono presto le armonie, semplificandone la forma: nella versione originale l'ultima A è prolungata di due battute, mentre nella prassi jazz si suona in 32 battute regolari. Su queste armonie sono nati moltissimi **contrafact**, cioè temi nuovi su accordi già esistenti, come *Anthropology*, *Oleo* e *Cotton Tail*.
 
+Fonti: `Kent State University Libraries, catalogo degli spartiti Gershwin <https://www.library.kent.edu/special-collections-and-archives/sheet-music-g>`__; `Library of Congress, collezione di spartiti di George e Ira Gershwin <https://www.loc.gov/collections/george-and-ira-gershwin-collection/about-this-collection/>`__.
+
 Ascolti guidati
 ---------------
 
@@ -173,6 +175,8 @@ Suonala prima da sola, poi con la base, poi cantala mentre accompagni con gli sh
 
 Base per suonare
 ----------------
+
+Usa la base lenta per segnare A, A, bridge e ultima A; recita le sigle prima di suonare, così i cambi rapidi non interrompono la forma. Quando sali al tempo d'uso, mantieni il giro continuo e costruisci frasi brevi che attraversino la fine della sezione senza perdere il primo movimento.
 
 .. BEGIN base: generato da scripts/generate_standards.py, non modificare a mano
 

@@ -40,6 +40,8 @@ Storia e contesto
 
 Joseph Kosma scrisse la musica nel 1945 su un testo di Jacques Prévert: la canzone, *Les feuilles mortes*, compare nel film *Les Portes de la nuit* (1946). Johnny Mercer ne scrisse il testo inglese nel 1947 e da allora è uno degli standard più suonati. Fra le versioni jazz più ascoltate c'è quella di Cannonball Adderley con Miles Davis in *Somethin' Else* (1958).
 
+Fonti: `catalogo della Bibliothèque nationale de France, Les feuilles mortes <https://catalogue.bnf.fr/ark:/12148/cb397181247>`__; `Blue Note, Somethin' Else <https://www.bluenote.com/spotlight/cannonball-adderley-somethin-else/>`__.
+
 Ascolti guidati
 ---------------
 
@@ -178,6 +180,8 @@ Suonala prima da sola, poi con la base, poi cantala mentre accompagni con gli sh
 
 Base per suonare
 ----------------
+
+Sulla base lenta conta le quattro sezioni e canta le fondamentali, notando il passaggio dal centro minore al maggiore. Ripeti il chorus senza fermarti; al tempo d'uso mantieni la pulsazione e lascia che la linea melodica respiri sopra l'accompagnamento.
 
 .. BEGIN base: generato da scripts/generate_standards.py, non modificare a mano
 

@@ -1,0 +1,1314 @@
+{
+  "schema_version": 1,
+  "summary": {
+    "catalog_entries": 24,
+    "sheets_found": 24,
+    "findings_total": 54,
+    "findings_by_priority": {
+      "P1": 0,
+      "P2": 54,
+      "P3": 0
+    },
+    "findings_by_rule": {
+      "CONTENUTO-ASSENTE": 25,
+      "ECCEZIONE-CHORD-MELODY": 4,
+      "RIMANDO-PRATICA": 1,
+      "RIMANDO-TEORIA": 1,
+      "STORIA-FONTI": 23
+    }
+  },
+  "matrix": [
+    {
+      "slug": "all-of-me",
+      "title": "All of Me",
+      "family": "6-swing-medium",
+      "difficulty_level": 1,
+      "criteria": {
+        "struttura": "conforme",
+        "contenuti_narrativi": "lacuna",
+        "fonti_storia": "lacuna",
+        "ascolti": "conforme",
+        "rimando_teoria": "conforme",
+        "rimando_pratica": "conforme",
+        "chord_melody": "partitura verificata",
+        "risorse": "conforme",
+        "brani_collegati": "conforme"
+      },
+      "evidence": {
+        "historical_source_links": 0,
+        "reference_listenings": 1,
+        "guitar_listenings": 1,
+        "theory_links": 1,
+        "practice_links": 4,
+        "related_titles": 1,
+        "notes": {
+          "rimando_teoria": "1 rimando/i rilevato/i",
+          "rimando_pratica": "4 rimando/i rilevato/i"
+        }
+      }
+    },
+    {
+      "slug": "all-the-things-you-are",
+      "title": "All the Things You Are",
+      "family": "6-swing-medium",
+      "difficulty_level": 2,
+      "criteria": {
+        "struttura": "conforme",
+        "contenuti_narrativi": "lacuna",
+        "fonti_storia": "lacuna",
+        "ascolti": "conforme",
+        "rimando_teoria": "conforme",
+        "rimando_pratica": "conforme",
+        "chord_melody": "partitura verificata",
+        "risorse": "conforme",
+        "brani_collegati": "conforme"
+      },
+      "evidence": {
+        "historical_source_links": 0,
+        "reference_listenings": 7,
+        "guitar_listenings": 5,
+        "theory_links": 3,
+        "practice_links": 3,
+        "related_titles": 3,
+        "notes": {
+          "rimando_teoria": "3 rimando/i rilevato/i",
+          "rimando_pratica": "3 rimando/i rilevato/i"
+        }
+      }
+    },
+    {
+      "slug": "autumn-leaves",
+      "title": "Autumn Leaves",
+      "family": "6-swing-medium",
+      "difficulty_level": 1,
+      "criteria": {
+        "struttura": "conforme",
+        "contenuti_narrativi": "lacuna",
+        "fonti_storia": "lacuna",
+        "ascolti": "conforme",
+        "rimando_teoria": "conforme",
+        "rimando_pratica": "conforme",
+        "chord_melody": "partitura verificata",
+        "risorse": "conforme",
+        "brani_collegati": "conforme"
+      },
+      "evidence": {
+        "historical_source_links": 0,
+        "reference_listenings": 1,
+        "guitar_listenings": 1,
+        "theory_links": 2,
+        "practice_links": 4,
+        "related_titles": 3,
+        "notes": {
+          "rimando_teoria": "2 rimando/i rilevato/i",
+          "rimando_pratica": "4 rimando/i rilevato/i"
+        }
+      }
+    },
+    {
+      "slug": "blue-bossa",
+      "title": "Blue Bossa",
+      "family": "8-latin-bossa",
+      "difficulty_level": 1,
+      "criteria": {
+        "struttura": "conforme",
+        "contenuti_narrativi": "lacuna",
+        "fonti_storia": "lacuna",
+        "ascolti": "conforme",
+        "rimando_teoria": "conforme",
+        "rimando_pratica": "conforme",
+        "chord_melody": "partitura verificata",
+        "risorse": "conforme",
+        "brani_collegati": "conforme"
+      },
+      "evidence": {
+        "historical_source_links": 0,
+        "reference_listenings": 1,
+        "guitar_listenings": 2,
+        "theory_links": 2,
+        "practice_links": 4,
+        "related_titles": 3,
+        "notes": {
+          "rimando_teoria": "2 rimando/i rilevato/i",
+          "rimando_pratica": "4 rimando/i rilevato/i"
+        }
+      }
+    },
+    {
+      "slug": "blue-monk",
+      "title": "Blue Monk",
+      "family": "5-blues",
+      "difficulty_level": 1,
+      "criteria": {
+        "struttura": "conforme",
+        "contenuti_narrativi": "lacuna",
+        "fonti_storia": "lacuna",
+        "ascolti": "conforme",
+        "rimando_teoria": "conforme",
+        "rimando_pratica": "conforme",
+        "chord_melody": "partitura verificata",
+        "risorse": "conforme",
+        "brani_collegati": "conforme"
+      },
+      "evidence": {
+        "historical_source_links": 0,
+        "reference_listenings": 1,
+        "guitar_listenings": 1,
+        "theory_links": 2,
+        "practice_links": 4,
+        "related_titles": 1,
+        "notes": {
+          "rimando_teoria": "2 rimando/i rilevato/i",
+          "rimando_pratica": "4 rimando/i rilevato/i"
+        }
+      }
+    },
+    {
+      "slug": "blues-for-alice",
+      "title": "Blues for Alice",
+      "family": "5-blues",
+      "difficulty_level": 3,
+      "criteria": {
+        "struttura": "conforme",
+        "contenuti_narrativi": "lacuna",
+        "fonti_storia": "lacuna",
+        "ascolti": "conforme",
+        "rimando_teoria": "conforme",
+        "rimando_pratica": "lacuna",
+        "chord_melody": "eccezione da motivare",
+        "risorse": "conforme",
+        "brani_collegati": "conforme"
+      },
+      "evidence": {
+        "historical_source_links": 0,
+        "reference_listenings": 3,
+        "guitar_listenings": 2,
+        "theory_links": 1,
+        "practice_links": 0,
+        "related_titles": 3,
+        "notes": {
+          "rimando_teoria": "1 rimando/i rilevato/i",
+          "rimando_pratica": ""
+        }
+      }
+    },
+    {
+      "slug": "body-and-soul",
+      "title": "Body and Soul",
+      "family": "7-ballad",
+      "difficulty_level": 3,
+      "criteria": {
+        "struttura": "conforme",
+        "contenuti_narrativi": "lacuna",
+        "fonti_storia": "lacuna",
+        "ascolti": "conforme",
+        "rimando_teoria": "conforme",
+        "rimando_pratica": "conforme",
+        "chord_melody": "partitura verificata",
+        "risorse": "conforme",
+        "brani_collegati": "conforme"
+      },
+      "evidence": {
+        "historical_source_links": 0,
+        "reference_listenings": 5,
+        "guitar_listenings": 5,
+        "theory_links": 2,
+        "practice_links": 3,
+        "related_titles": 3,
+        "notes": {
+          "rimando_teoria": "2 rimando/i rilevato/i",
+          "rimando_pratica": "3 rimando/i rilevato/i"
+        }
+      }
+    },
+    {
+      "slug": "footprints",
+      "title": "Footprints",
+      "family": "10-modale-moderno",
+      "difficulty_level": 2,
+      "criteria": {
+        "struttura": "conforme",
+        "contenuti_narrativi": "lacuna",
+        "fonti_storia": "lacuna",
+        "ascolti": "conforme",
+        "rimando_teoria": "conforme",
+        "rimando_pratica": "conforme",
+        "chord_melody": "partitura verificata",
+        "risorse": "conforme",
+        "brani_collegati": "conforme"
+      },
+      "evidence": {
+        "historical_source_links": 0,
+        "reference_listenings": 3,
+        "guitar_listenings": 3,
+        "theory_links": 2,
+        "practice_links": 5,
+        "related_titles": 2,
+        "notes": {
+          "rimando_teoria": "2 rimando/i rilevato/i",
+          "rimando_pratica": "5 rimando/i rilevato/i"
+        }
+      }
+    },
+    {
+      "slug": "honeysuckle-rose",
+      "title": "Honeysuckle Rose",
+      "family": "6-swing-medium",
+      "difficulty_level": 2,
+      "criteria": {
+        "struttura": "conforme",
+        "contenuti_narrativi": "conforme",
+        "fonti_storia": "conforme",
+        "ascolti": "conforme",
+        "rimando_teoria": "lacuna",
+        "rimando_pratica": "conforme",
+        "chord_melody": "metodo senza partitura verificata",
+        "risorse": "conforme",
+        "brani_collegati": "conforme"
+      },
+      "evidence": {
+        "historical_source_links": 3,
+        "reference_listenings": 1,
+        "guitar_listenings": 1,
+        "theory_links": 0,
+        "practice_links": 2,
+        "related_titles": 2,
+        "notes": {
+          "rimando_teoria": "",
+          "rimando_pratica": "2 rimando/i rilevato/i"
+        }
+      }
+    },
+    {
+      "slug": "i-got-rhythm",
+      "title": "I Got Rhythm",
+      "family": "9-bebop-contrafact",
+      "difficulty_level": 3,
+      "criteria": {
+        "struttura": "conforme",
+        "contenuti_narrativi": "lacuna",
+        "fonti_storia": "lacuna",
+        "ascolti": "conforme",
+        "rimando_teoria": "conforme",
+        "rimando_pratica": "conforme",
+        "chord_melody": "partitura verificata",
+        "risorse": "conforme",
+        "brani_collegati": "conforme"
+      },
+      "evidence": {
+        "historical_source_links": 0,
+        "reference_listenings": 1,
+        "guitar_listenings": 1,
+        "theory_links": 2,
+        "practice_links": 4,
+        "related_titles": 2,
+        "notes": {
+          "rimando_teoria": "2 rimando/i rilevato/i",
+          "rimando_pratica": "4 rimando/i rilevato/i"
+        }
+      }
+    },
+    {
+      "slug": "in-a-sentimental-mood",
+      "title": "In a Sentimental Mood",
+      "family": "7-ballad",
+      "difficulty_level": 2,
+      "criteria": {
+        "struttura": "conforme",
+        "contenuti_narrativi": "lacuna",
+        "fonti_storia": "lacuna",
+        "ascolti": "conforme",
+        "rimando_teoria": "conforme",
+        "rimando_pratica": "conforme",
+        "chord_melody": "partitura verificata",
+        "risorse": "conforme",
+        "brani_collegati": "conforme"
+      },
+      "evidence": {
+        "historical_source_links": 0,
+        "reference_listenings": 1,
+        "guitar_listenings": 6,
+        "theory_links": 3,
+        "practice_links": 4,
+        "related_titles": 3,
+        "notes": {
+          "rimando_teoria": "3 rimando/i rilevato/i",
+          "rimando_pratica": "4 rimando/i rilevato/i"
+        }
+      }
+    },
+    {
+      "slug": "maiden-voyage",
+      "title": "Maiden Voyage",
+      "family": "10-modale-moderno",
+      "difficulty_level": 2,
+      "criteria": {
+        "struttura": "conforme",
+        "contenuti_narrativi": "lacuna",
+        "fonti_storia": "lacuna",
+        "ascolti": "conforme",
+        "rimando_teoria": "conforme",
+        "rimando_pratica": "conforme",
+        "chord_melody": "partitura verificata",
+        "risorse": "conforme",
+        "brani_collegati": "conforme"
+      },
+      "evidence": {
+        "historical_source_links": 0,
+        "reference_listenings": 1,
+        "guitar_listenings": 1,
+        "theory_links": 1,
+        "practice_links": 5,
+        "related_titles": 1,
+        "notes": {
+          "rimando_teoria": "1 rimando/i rilevato/i",
+          "rimando_pratica": "5 rimando/i rilevato/i"
+        }
+      }
+    },
+    {
+      "slug": "misty",
+      "title": "Misty",
+      "family": "7-ballad",
+      "difficulty_level": 2,
+      "criteria": {
+        "struttura": "conforme",
+        "contenuti_narrativi": "lacuna",
+        "fonti_storia": "lacuna",
+        "ascolti": "conforme",
+        "rimando_teoria": "conforme",
+        "rimando_pratica": "conforme",
+        "chord_melody": "partitura verificata",
+        "risorse": "conforme",
+        "brani_collegati": "conforme"
+      },
+      "evidence": {
+        "historical_source_links": 0,
+        "reference_listenings": 1,
+        "guitar_listenings": 1,
+        "theory_links": 1,
+        "practice_links": 4,
+        "related_titles": 3,
+        "notes": {
+          "rimando_teoria": "1 rimando/i rilevato/i",
+          "rimando_pratica": "4 rimando/i rilevato/i"
+        }
+      }
+    },
+    {
+      "slug": "mr-pc",
+      "title": "Mr. P.C.",
+      "family": "5-blues",
+      "difficulty_level": 1,
+      "criteria": {
+        "struttura": "conforme",
+        "contenuti_narrativi": "lacuna",
+        "fonti_storia": "lacuna",
+        "ascolti": "conforme",
+        "rimando_teoria": "conforme",
+        "rimando_pratica": "conforme",
+        "chord_melody": "partitura verificata",
+        "risorse": "conforme",
+        "brani_collegati": "conforme"
+      },
+      "evidence": {
+        "historical_source_links": 0,
+        "reference_listenings": 1,
+        "guitar_listenings": 1,
+        "theory_links": 1,
+        "practice_links": 5,
+        "related_titles": 3,
+        "notes": {
+          "rimando_teoria": "1 rimando/i rilevato/i",
+          "rimando_pratica": "5 rimando/i rilevato/i"
+        }
+      }
+    },
+    {
+      "slug": "nows-the-time",
+      "title": "Now's the Time",
+      "family": "5-blues",
+      "difficulty_level": 2,
+      "criteria": {
+        "struttura": "conforme",
+        "contenuti_narrativi": "lacuna",
+        "fonti_storia": "lacuna",
+        "ascolti": "conforme",
+        "rimando_teoria": "conforme",
+        "rimando_pratica": "conforme",
+        "chord_melody": "eccezione da motivare",
+        "risorse": "conforme",
+        "brani_collegati": "conforme"
+      },
+      "evidence": {
+        "historical_source_links": 0,
+        "reference_listenings": 1,
+        "guitar_listenings": 3,
+        "theory_links": 2,
+        "practice_links": 1,
+        "related_titles": 4,
+        "notes": {
+          "rimando_teoria": "2 rimando/i rilevato/i",
+          "rimando_pratica": "1 rimando/i rilevato/i"
+        }
+      }
+    },
+    {
+      "slug": "oleo",
+      "title": "Oleo",
+      "family": "9-bebop-contrafact",
+      "difficulty_level": 3,
+      "criteria": {
+        "struttura": "conforme",
+        "contenuti_narrativi": "lacuna",
+        "fonti_storia": "lacuna",
+        "ascolti": "conforme",
+        "rimando_teoria": "conforme",
+        "rimando_pratica": "conforme",
+        "chord_melody": "eccezione da motivare",
+        "risorse": "conforme",
+        "brani_collegati": "conforme"
+      },
+      "evidence": {
+        "historical_source_links": 0,
+        "reference_listenings": 2,
+        "guitar_listenings": 3,
+        "theory_links": 1,
+        "practice_links": 1,
+        "related_titles": 3,
+        "notes": {
+          "rimando_teoria": "1 rimando/i rilevato/i",
+          "rimando_pratica": "1 rimando/i rilevato/i"
+        }
+      }
+    },
+    {
+      "slug": "ornithology",
+      "title": "Ornithology",
+      "family": "9-bebop-contrafact",
+      "difficulty_level": 3,
+      "criteria": {
+        "struttura": "conforme",
+        "contenuti_narrativi": "lacuna",
+        "fonti_storia": "lacuna",
+        "ascolti": "conforme",
+        "rimando_teoria": "conforme",
+        "rimando_pratica": "conforme",
+        "chord_melody": "eccezione da motivare",
+        "risorse": "conforme",
+        "brani_collegati": "conforme"
+      },
+      "evidence": {
+        "historical_source_links": 0,
+        "reference_listenings": 6,
+        "guitar_listenings": 2,
+        "theory_links": 1,
+        "practice_links": 1,
+        "related_titles": 5,
+        "notes": {
+          "rimando_teoria": "1 rimando/i rilevato/i",
+          "rimando_pratica": "1 rimando/i rilevato/i"
+        }
+      }
+    },
+    {
+      "slug": "satin-doll",
+      "title": "Satin Doll",
+      "family": "6-swing-medium",
+      "difficulty_level": 2,
+      "criteria": {
+        "struttura": "conforme",
+        "contenuti_narrativi": "lacuna",
+        "fonti_storia": "lacuna",
+        "ascolti": "conforme",
+        "rimando_teoria": "conforme",
+        "rimando_pratica": "conforme",
+        "chord_melody": "partitura verificata",
+        "risorse": "conforme",
+        "brani_collegati": "conforme"
+      },
+      "evidence": {
+        "historical_source_links": 0,
+        "reference_listenings": 2,
+        "guitar_listenings": 4,
+        "theory_links": 2,
+        "practice_links": 4,
+        "related_titles": 4,
+        "notes": {
+          "rimando_teoria": "2 rimando/i rilevato/i",
+          "rimando_pratica": "4 rimando/i rilevato/i"
+        }
+      }
+    },
+    {
+      "slug": "so-what",
+      "title": "So What",
+      "family": "10-modale-moderno",
+      "difficulty_level": 1,
+      "criteria": {
+        "struttura": "conforme",
+        "contenuti_narrativi": "lacuna",
+        "fonti_storia": "lacuna",
+        "ascolti": "conforme",
+        "rimando_teoria": "conforme",
+        "rimando_pratica": "conforme",
+        "chord_melody": "partitura verificata",
+        "risorse": "conforme",
+        "brani_collegati": "conforme"
+      },
+      "evidence": {
+        "historical_source_links": 0,
+        "reference_listenings": 1,
+        "guitar_listenings": 3,
+        "theory_links": 3,
+        "practice_links": 3,
+        "related_titles": 2,
+        "notes": {
+          "rimando_teoria": "3 rimando/i rilevato/i",
+          "rimando_pratica": "3 rimando/i rilevato/i"
+        }
+      }
+    },
+    {
+      "slug": "solar",
+      "title": "Solar",
+      "family": "6-swing-medium",
+      "difficulty_level": 2,
+      "criteria": {
+        "struttura": "conforme",
+        "contenuti_narrativi": "lacuna",
+        "fonti_storia": "lacuna",
+        "ascolti": "conforme",
+        "rimando_teoria": "conforme",
+        "rimando_pratica": "conforme",
+        "chord_melody": "partitura verificata",
+        "risorse": "conforme",
+        "brani_collegati": "conforme"
+      },
+      "evidence": {
+        "historical_source_links": 0,
+        "reference_listenings": 5,
+        "guitar_listenings": 3,
+        "theory_links": 2,
+        "practice_links": 3,
+        "related_titles": 3,
+        "notes": {
+          "rimando_teoria": "2 rimando/i rilevato/i",
+          "rimando_pratica": "3 rimando/i rilevato/i"
+        }
+      }
+    },
+    {
+      "slug": "song-for-my-father",
+      "title": "Song for My Father",
+      "family": "8-latin-bossa",
+      "difficulty_level": 1,
+      "criteria": {
+        "struttura": "conforme",
+        "contenuti_narrativi": "lacuna",
+        "fonti_storia": "lacuna",
+        "ascolti": "conforme",
+        "rimando_teoria": "conforme",
+        "rimando_pratica": "conforme",
+        "chord_melody": "partitura verificata",
+        "risorse": "conforme",
+        "brani_collegati": "conforme"
+      },
+      "evidence": {
+        "historical_source_links": 0,
+        "reference_listenings": 2,
+        "guitar_listenings": 2,
+        "theory_links": 2,
+        "practice_links": 4,
+        "related_titles": 2,
+        "notes": {
+          "rimando_teoria": "2 rimando/i rilevato/i",
+          "rimando_pratica": "4 rimando/i rilevato/i"
+        }
+      }
+    },
+    {
+      "slug": "take-the-a-train",
+      "title": "Take the “A” Train",
+      "family": "6-swing-medium",
+      "difficulty_level": 1,
+      "criteria": {
+        "struttura": "conforme",
+        "contenuti_narrativi": "lacuna",
+        "fonti_storia": "lacuna",
+        "ascolti": "conforme",
+        "rimando_teoria": "conforme",
+        "rimando_pratica": "conforme",
+        "chord_melody": "partitura verificata",
+        "risorse": "conforme",
+        "brani_collegati": "conforme"
+      },
+      "evidence": {
+        "historical_source_links": 0,
+        "reference_listenings": 5,
+        "guitar_listenings": 3,
+        "theory_links": 1,
+        "practice_links": 4,
+        "related_titles": 3,
+        "notes": {
+          "rimando_teoria": "1 rimando/i rilevato/i",
+          "rimando_pratica": "4 rimando/i rilevato/i"
+        }
+      }
+    },
+    {
+      "slug": "the-girl-from-ipanema",
+      "title": "The Girl from Ipanema",
+      "family": "8-latin-bossa",
+      "difficulty_level": 2,
+      "criteria": {
+        "struttura": "conforme",
+        "contenuti_narrativi": "lacuna",
+        "fonti_storia": "lacuna",
+        "ascolti": "conforme",
+        "rimando_teoria": "conforme",
+        "rimando_pratica": "conforme",
+        "chord_melody": "partitura verificata",
+        "risorse": "conforme",
+        "brani_collegati": "conforme"
+      },
+      "evidence": {
+        "historical_source_links": 0,
+        "reference_listenings": 1,
+        "guitar_listenings": 4,
+        "theory_links": 2,
+        "practice_links": 4,
+        "related_titles": 2,
+        "notes": {
+          "rimando_teoria": "2 rimando/i rilevato/i",
+          "rimando_pratica": "4 rimando/i rilevato/i"
+        }
+      }
+    },
+    {
+      "slug": "there-will-never-be-another-you",
+      "title": "There Will Never Be Another You",
+      "family": "6-swing-medium",
+      "difficulty_level": 2,
+      "criteria": {
+        "struttura": "conforme",
+        "contenuti_narrativi": "lacuna",
+        "fonti_storia": "lacuna",
+        "ascolti": "conforme",
+        "rimando_teoria": "conforme",
+        "rimando_pratica": "conforme",
+        "chord_melody": "partitura verificata",
+        "risorse": "conforme",
+        "brani_collegati": "conforme"
+      },
+      "evidence": {
+        "historical_source_links": 0,
+        "reference_listenings": 1,
+        "guitar_listenings": 1,
+        "theory_links": 2,
+        "practice_links": 4,
+        "related_titles": 2,
+        "notes": {
+          "rimando_teoria": "2 rimando/i rilevato/i",
+          "rimando_pratica": "4 rimando/i rilevato/i"
+        }
+      }
+    }
+  ],
+  "findings": [
+    {
+      "id": "CONTENUTO-ASSENTE:all-of-me",
+      "rule": "CONTENUTO-ASSENTE",
+      "title": "Sezione narrativa vuota o ancora segnaposto",
+      "priority": "P2",
+      "slug": "all-of-me",
+      "file": "src/docs/brani/all-of-me.rst",
+      "line": 177,
+      "evidence": "La sezione «Base per suonare» non contiene prosa redazionale rilevabile o contiene solo un segnaposto.",
+      "action": "Aggiungere contenuto specifico oppure documentare un'eccezione motivata."
+    },
+    {
+      "id": "CONTENUTO-ASSENTE:all-the-things-you-are",
+      "rule": "CONTENUTO-ASSENTE",
+      "title": "Sezione narrativa vuota o ancora segnaposto",
+      "priority": "P2",
+      "slug": "all-the-things-you-are",
+      "file": "src/docs/brani/all-the-things-you-are.rst",
+      "line": 245,
+      "evidence": "La sezione «Base per suonare» non contiene prosa redazionale rilevabile o contiene solo un segnaposto.",
+      "action": "Aggiungere contenuto specifico oppure documentare un'eccezione motivata."
+    },
+    {
+      "id": "CONTENUTO-ASSENTE:autumn-leaves",
+      "rule": "CONTENUTO-ASSENTE",
+      "title": "Sezione narrativa vuota o ancora segnaposto",
+      "priority": "P2",
+      "slug": "autumn-leaves",
+      "file": "src/docs/brani/autumn-leaves.rst",
+      "line": 179,
+      "evidence": "La sezione «Base per suonare» non contiene prosa redazionale rilevabile o contiene solo un segnaposto.",
+      "action": "Aggiungere contenuto specifico oppure documentare un'eccezione motivata."
+    },
+    {
+      "id": "CONTENUTO-ASSENTE:blue-bossa",
+      "rule": "CONTENUTO-ASSENTE",
+      "title": "Sezione narrativa vuota o ancora segnaposto",
+      "priority": "P2",
+      "slug": "blue-bossa",
+      "file": "src/docs/brani/blue-bossa.rst",
+      "line": 180,
+      "evidence": "La sezione «Base per suonare» non contiene prosa redazionale rilevabile o contiene solo un segnaposto.",
+      "action": "Aggiungere contenuto specifico oppure documentare un'eccezione motivata."
+    },
+    {
+      "id": "CONTENUTO-ASSENTE:blue-monk",
+      "rule": "CONTENUTO-ASSENTE",
+      "title": "Sezione narrativa vuota o ancora segnaposto",
+      "priority": "P2",
+      "slug": "blue-monk",
+      "file": "src/docs/brani/blue-monk.rst",
+      "line": 164,
+      "evidence": "La sezione «Base per suonare» non contiene prosa redazionale rilevabile o contiene solo un segnaposto.",
+      "action": "Aggiungere contenuto specifico oppure documentare un'eccezione motivata."
+    },
+    {
+      "id": "CONTENUTO-ASSENTE:blues-for-alice",
+      "rule": "CONTENUTO-ASSENTE",
+      "title": "Sezione narrativa vuota o ancora segnaposto",
+      "priority": "P2",
+      "slug": "blues-for-alice",
+      "file": "src/docs/brani/blues-for-alice.rst",
+      "line": 120,
+      "evidence": "La sezione «Accompagnamento» non contiene prosa redazionale rilevabile o contiene solo un segnaposto.",
+      "action": "Aggiungere contenuto specifico oppure documentare un'eccezione motivata."
+    },
+    {
+      "id": "CONTENUTO-ASSENTE:blues-for-alice",
+      "rule": "CONTENUTO-ASSENTE",
+      "title": "Sezione narrativa vuota o ancora segnaposto",
+      "priority": "P2",
+      "slug": "blues-for-alice",
+      "file": "src/docs/brani/blues-for-alice.rst",
+      "line": 137,
+      "evidence": "La sezione «Linee per improvvisare» non contiene prosa redazionale rilevabile o contiene solo un segnaposto.",
+      "action": "Aggiungere contenuto specifico oppure documentare un'eccezione motivata."
+    },
+    {
+      "id": "CONTENUTO-ASSENTE:blues-for-alice",
+      "rule": "CONTENUTO-ASSENTE",
+      "title": "Sezione narrativa vuota o ancora segnaposto",
+      "priority": "P2",
+      "slug": "blues-for-alice",
+      "file": "src/docs/brani/blues-for-alice.rst",
+      "line": 154,
+      "evidence": "La sezione «Base per suonare» non contiene prosa redazionale rilevabile o contiene solo un segnaposto.",
+      "action": "Aggiungere contenuto specifico oppure documentare un'eccezione motivata."
+    },
+    {
+      "id": "CONTENUTO-ASSENTE:body-and-soul",
+      "rule": "CONTENUTO-ASSENTE",
+      "title": "Sezione narrativa vuota o ancora segnaposto",
+      "priority": "P2",
+      "slug": "body-and-soul",
+      "file": "src/docs/brani/body-and-soul.rst",
+      "line": 230,
+      "evidence": "La sezione «Base per suonare» non contiene prosa redazionale rilevabile o contiene solo un segnaposto.",
+      "action": "Aggiungere contenuto specifico oppure documentare un'eccezione motivata."
+    },
+    {
+      "id": "CONTENUTO-ASSENTE:footprints",
+      "rule": "CONTENUTO-ASSENTE",
+      "title": "Sezione narrativa vuota o ancora segnaposto",
+      "priority": "P2",
+      "slug": "footprints",
+      "file": "src/docs/brani/footprints.rst",
+      "line": 198,
+      "evidence": "La sezione «Base per suonare» non contiene prosa redazionale rilevabile o contiene solo un segnaposto.",
+      "action": "Aggiungere contenuto specifico oppure documentare un'eccezione motivata."
+    },
+    {
+      "id": "CONTENUTO-ASSENTE:i-got-rhythm",
+      "rule": "CONTENUTO-ASSENTE",
+      "title": "Sezione narrativa vuota o ancora segnaposto",
+      "priority": "P2",
+      "slug": "i-got-rhythm",
+      "file": "src/docs/brani/i-got-rhythm.rst",
+      "line": 174,
+      "evidence": "La sezione «Base per suonare» non contiene prosa redazionale rilevabile o contiene solo un segnaposto.",
+      "action": "Aggiungere contenuto specifico oppure documentare un'eccezione motivata."
+    },
+    {
+      "id": "CONTENUTO-ASSENTE:in-a-sentimental-mood",
+      "rule": "CONTENUTO-ASSENTE",
+      "title": "Sezione narrativa vuota o ancora segnaposto",
+      "priority": "P2",
+      "slug": "in-a-sentimental-mood",
+      "file": "src/docs/brani/in-a-sentimental-mood.rst",
+      "line": 210,
+      "evidence": "La sezione «Base per suonare» non contiene prosa redazionale rilevabile o contiene solo un segnaposto.",
+      "action": "Aggiungere contenuto specifico oppure documentare un'eccezione motivata."
+    },
+    {
+      "id": "CONTENUTO-ASSENTE:maiden-voyage",
+      "rule": "CONTENUTO-ASSENTE",
+      "title": "Sezione narrativa vuota o ancora segnaposto",
+      "priority": "P2",
+      "slug": "maiden-voyage",
+      "file": "src/docs/brani/maiden-voyage.rst",
+      "line": 183,
+      "evidence": "La sezione «Base per suonare» non contiene prosa redazionale rilevabile o contiene solo un segnaposto.",
+      "action": "Aggiungere contenuto specifico oppure documentare un'eccezione motivata."
+    },
+    {
+      "id": "CONTENUTO-ASSENTE:misty",
+      "rule": "CONTENUTO-ASSENTE",
+      "title": "Sezione narrativa vuota o ancora segnaposto",
+      "priority": "P2",
+      "slug": "misty",
+      "file": "src/docs/brani/misty.rst",
+      "line": 179,
+      "evidence": "La sezione «Base per suonare» non contiene prosa redazionale rilevabile o contiene solo un segnaposto.",
+      "action": "Aggiungere contenuto specifico oppure documentare un'eccezione motivata."
+    },
+    {
+      "id": "CONTENUTO-ASSENTE:mr-pc",
+      "rule": "CONTENUTO-ASSENTE",
+      "title": "Sezione narrativa vuota o ancora segnaposto",
+      "priority": "P2",
+      "slug": "mr-pc",
+      "file": "src/docs/brani/mr-pc.rst",
+      "line": 169,
+      "evidence": "La sezione «Base per suonare» non contiene prosa redazionale rilevabile o contiene solo un segnaposto.",
+      "action": "Aggiungere contenuto specifico oppure documentare un'eccezione motivata."
+    },
+    {
+      "id": "CONTENUTO-ASSENTE:nows-the-time",
+      "rule": "CONTENUTO-ASSENTE",
+      "title": "Sezione narrativa vuota o ancora segnaposto",
+      "priority": "P2",
+      "slug": "nows-the-time",
+      "file": "src/docs/brani/nows-the-time.rst",
+      "line": 156,
+      "evidence": "La sezione «Base per suonare» non contiene prosa redazionale rilevabile o contiene solo un segnaposto.",
+      "action": "Aggiungere contenuto specifico oppure documentare un'eccezione motivata."
+    },
+    {
+      "id": "CONTENUTO-ASSENTE:oleo",
+      "rule": "CONTENUTO-ASSENTE",
+      "title": "Sezione narrativa vuota o ancora segnaposto",
+      "priority": "P2",
+      "slug": "oleo",
+      "file": "src/docs/brani/oleo.rst",
+      "line": 177,
+      "evidence": "La sezione «Base per suonare» non contiene prosa redazionale rilevabile o contiene solo un segnaposto.",
+      "action": "Aggiungere contenuto specifico oppure documentare un'eccezione motivata."
+    },
+    {
+      "id": "CONTENUTO-ASSENTE:ornithology",
+      "rule": "CONTENUTO-ASSENTE",
+      "title": "Sezione narrativa vuota o ancora segnaposto",
+      "priority": "P2",
+      "slug": "ornithology",
+      "file": "src/docs/brani/ornithology.rst",
+      "line": 193,
+      "evidence": "La sezione «Base per suonare» non contiene prosa redazionale rilevabile o contiene solo un segnaposto.",
+      "action": "Aggiungere contenuto specifico oppure documentare un'eccezione motivata."
+    },
+    {
+      "id": "CONTENUTO-ASSENTE:satin-doll",
+      "rule": "CONTENUTO-ASSENTE",
+      "title": "Sezione narrativa vuota o ancora segnaposto",
+      "priority": "P2",
+      "slug": "satin-doll",
+      "file": "src/docs/brani/satin-doll.rst",
+      "line": 204,
+      "evidence": "La sezione «Base per suonare» non contiene prosa redazionale rilevabile o contiene solo un segnaposto.",
+      "action": "Aggiungere contenuto specifico oppure documentare un'eccezione motivata."
+    },
+    {
+      "id": "CONTENUTO-ASSENTE:so-what",
+      "rule": "CONTENUTO-ASSENTE",
+      "title": "Sezione narrativa vuota o ancora segnaposto",
+      "priority": "P2",
+      "slug": "so-what",
+      "file": "src/docs/brani/so-what.rst",
+      "line": 193,
+      "evidence": "La sezione «Base per suonare» non contiene prosa redazionale rilevabile o contiene solo un segnaposto.",
+      "action": "Aggiungere contenuto specifico oppure documentare un'eccezione motivata."
+    },
+    {
+      "id": "CONTENUTO-ASSENTE:solar",
+      "rule": "CONTENUTO-ASSENTE",
+      "title": "Sezione narrativa vuota o ancora segnaposto",
+      "priority": "P2",
+      "slug": "solar",
+      "file": "src/docs/brani/solar.rst",
+      "line": 204,
+      "evidence": "La sezione «Base per suonare» non contiene prosa redazionale rilevabile o contiene solo un segnaposto.",
+      "action": "Aggiungere contenuto specifico oppure documentare un'eccezione motivata."
+    },
+    {
+      "id": "CONTENUTO-ASSENTE:song-for-my-father",
+      "rule": "CONTENUTO-ASSENTE",
+      "title": "Sezione narrativa vuota o ancora segnaposto",
+      "priority": "P2",
+      "slug": "song-for-my-father",
+      "file": "src/docs/brani/song-for-my-father.rst",
+      "line": 193,
+      "evidence": "La sezione «Base per suonare» non contiene prosa redazionale rilevabile o contiene solo un segnaposto.",
+      "action": "Aggiungere contenuto specifico oppure documentare un'eccezione motivata."
+    },
+    {
+      "id": "CONTENUTO-ASSENTE:take-the-a-train",
+      "rule": "CONTENUTO-ASSENTE",
+      "title": "Sezione narrativa vuota o ancora segnaposto",
+      "priority": "P2",
+      "slug": "take-the-a-train",
+      "file": "src/docs/brani/take-the-a-train.rst",
+      "line": 216,
+      "evidence": "La sezione «Base per suonare» non contiene prosa redazionale rilevabile o contiene solo un segnaposto.",
+      "action": "Aggiungere contenuto specifico oppure documentare un'eccezione motivata."
+    },
+    {
+      "id": "CONTENUTO-ASSENTE:the-girl-from-ipanema",
+      "rule": "CONTENUTO-ASSENTE",
+      "title": "Sezione narrativa vuota o ancora segnaposto",
+      "priority": "P2",
+      "slug": "the-girl-from-ipanema",
+      "file": "src/docs/brani/the-girl-from-ipanema.rst",
+      "line": 199,
+      "evidence": "La sezione «Base per suonare» non contiene prosa redazionale rilevabile o contiene solo un segnaposto.",
+      "action": "Aggiungere contenuto specifico oppure documentare un'eccezione motivata."
+    },
+    {
+      "id": "CONTENUTO-ASSENTE:there-will-never-be-another-you",
+      "rule": "CONTENUTO-ASSENTE",
+      "title": "Sezione narrativa vuota o ancora segnaposto",
+      "priority": "P2",
+      "slug": "there-will-never-be-another-you",
+      "file": "src/docs/brani/there-will-never-be-another-you.rst",
+      "line": 178,
+      "evidence": "La sezione «Base per suonare» non contiene prosa redazionale rilevabile o contiene solo un segnaposto.",
+      "action": "Aggiungere contenuto specifico oppure documentare un'eccezione motivata."
+    },
+    {
+      "id": "ECCEZIONE-CHORD-MELODY:blues-for-alice",
+      "rule": "ECCEZIONE-CHORD-MELODY",
+      "title": "Esclusione del chord melody senza motivazione specifica",
+      "priority": "P2",
+      "slug": "blues-for-alice",
+      "file": "data/brani/blues-for-alice.toml",
+      "line": 18,
+      "evidence": "chord_melody = false; manca il campo chord_melody_escluso_motivo.",
+      "action": "Motivare in modo specifico l'esclusione, senza aggiungere un arrangiamento non verificato."
+    },
+    {
+      "id": "ECCEZIONE-CHORD-MELODY:nows-the-time",
+      "rule": "ECCEZIONE-CHORD-MELODY",
+      "title": "Esclusione del chord melody senza motivazione specifica",
+      "priority": "P2",
+      "slug": "nows-the-time",
+      "file": "data/brani/nows-the-time.toml",
+      "line": 18,
+      "evidence": "chord_melody = false; manca il campo chord_melody_escluso_motivo.",
+      "action": "Motivare in modo specifico l'esclusione, senza aggiungere un arrangiamento non verificato."
+    },
+    {
+      "id": "ECCEZIONE-CHORD-MELODY:oleo",
+      "rule": "ECCEZIONE-CHORD-MELODY",
+      "title": "Esclusione del chord melody senza motivazione specifica",
+      "priority": "P2",
+      "slug": "oleo",
+      "file": "data/brani/oleo.toml",
+      "line": 18,
+      "evidence": "chord_melody = false; manca il campo chord_melody_escluso_motivo.",
+      "action": "Motivare in modo specifico l'esclusione, senza aggiungere un arrangiamento non verificato."
+    },
+    {
+      "id": "ECCEZIONE-CHORD-MELODY:ornithology",
+      "rule": "ECCEZIONE-CHORD-MELODY",
+      "title": "Esclusione del chord melody senza motivazione specifica",
+      "priority": "P2",
+      "slug": "ornithology",
+      "file": "data/brani/ornithology.toml",
+      "line": 18,
+      "evidence": "chord_melody = false; manca il campo chord_melody_escluso_motivo.",
+      "action": "Motivare in modo specifico l'esclusione, senza aggiungere un arrangiamento non verificato."
+    },
+    {
+      "id": "RIMANDO-PRATICA:blues-for-alice",
+      "rule": "RIMANDO-PRATICA",
+      "title": "Manca un rimando esplicito agli Appunti di Pratica",
+      "priority": "P2",
+      "slug": "blues-for-alice",
+      "file": "src/docs/brani/blues-for-alice.rst",
+      "line": 120,
+      "evidence": "Nessun URL al dominio appunti-pratica-per-chitarra-jazz rilevato nella scheda.",
+      "action": "Inserire un rimando puntuale al volume oppure registrare in eccezioni_editoriali una motivazione per l'assenza."
+    },
+    {
+      "id": "RIMANDO-TEORIA:honeysuckle-rose",
+      "rule": "RIMANDO-TEORIA",
+      "title": "Manca un rimando esplicito agli Appunti di Teoria",
+      "priority": "P2",
+      "slug": "honeysuckle-rose",
+      "file": "src/docs/brani/honeysuckle-rose.rst",
+      "line": 104,
+      "evidence": "Nessun URL al dominio appunti-di-teoria-e-armonia-per-chitarra-jazz rilevato nella scheda.",
+      "action": "Inserire un rimando puntuale al volume oppure registrare in eccezioni_editoriali una motivazione per l'assenza."
+    },
+    {
+      "id": "STORIA-FONTI:all-of-me",
+      "rule": "STORIA-FONTI",
+      "title": "Contesto storico senza fonte citata nella sezione",
+      "priority": "P2",
+      "slug": "all-of-me",
+      "file": "src/docs/brani/all-of-me.rst",
+      "line": 41,
+      "evidence": "Storia e contesto: nessun collegamento o blocco Fonti rilevato. Testo: «Seymour Simons e Gerald Marks lo pubblicarono nel 1931. Fu inciso subito da molte orchestre e cantanti; la versione di Billie Holiday del 1941 è fra le più ascoltate. Oggi è uno de».",
+      "action": "Aggiungere una fonte pertinente e verificabile alle affermazioni storiche oppure una nota di eccezione motivata."
+    },
+    {
+      "id": "STORIA-FONTI:all-the-things-you-are",
+      "rule": "STORIA-FONTI",
+      "title": "Contesto storico senza fonte citata nella sezione",
+      "priority": "P2",
+      "slug": "all-the-things-you-are",
+      "file": "src/docs/brani/all-the-things-you-are.rst",
+      "line": 43,
+      "evidence": "Storia e contesto: nessun collegamento o blocco Fonti rilevato. Testo: «Jerome Kern e Oscar Hammerstein II scrissero la canzone per *Very Warm for May*, un musical andato in scena a Broadway nel novembre del 1939. Lo spettacolo ebbe poche repliche, ma ».",
+      "action": "Aggiungere una fonte pertinente e verificabile alle affermazioni storiche oppure una nota di eccezione motivata."
+    },
+    {
+      "id": "STORIA-FONTI:autumn-leaves",
+      "rule": "STORIA-FONTI",
+      "title": "Contesto storico senza fonte citata nella sezione",
+      "priority": "P2",
+      "slug": "autumn-leaves",
+      "file": "src/docs/brani/autumn-leaves.rst",
+      "line": 41,
+      "evidence": "Storia e contesto: nessun collegamento o blocco Fonti rilevato. Testo: «Joseph Kosma scrisse la musica nel 1945 su un testo di Jacques Prévert: la canzone, *Les feuilles mortes*, compare nel film *Les Portes de la nuit* (1946). Johnny Mercer ne scrisse».",
+      "action": "Aggiungere una fonte pertinente e verificabile alle affermazioni storiche oppure una nota di eccezione motivata."
+    },
+    {
+      "id": "STORIA-FONTI:blue-bossa",
+      "rule": "STORIA-FONTI",
+      "title": "Contesto storico senza fonte citata nella sezione",
+      "priority": "P2",
+      "slug": "blue-bossa",
+      "file": "src/docs/brani/blue-bossa.rst",
+      "line": 43,
+      "evidence": "Storia e contesto: nessun collegamento o blocco Fonti rilevato. Testo: «Kenny Dorham scrisse il brano nel 1963 e lo incise come trombettista in *Page One* (Blue Note), il primo disco da leader di Joe Henderson, con McCoy Tyner al pianoforte, Butch Warr».",
+      "action": "Aggiungere una fonte pertinente e verificabile alle affermazioni storiche oppure una nota di eccezione motivata."
+    },
+    {
+      "id": "STORIA-FONTI:blue-monk",
+      "rule": "STORIA-FONTI",
+      "title": "Contesto storico senza fonte citata nella sezione",
+      "priority": "P2",
+      "slug": "blue-monk",
+      "file": "src/docs/brani/blue-monk.rst",
+      "line": 41,
+      "evidence": "Storia e contesto: nessun collegamento o blocco Fonti rilevato. Testo: «Thelonious Monk lo incise in trio per la Prestige nel 1954 e lo riprese moltissime volte, in studio e dal vivo, in formazioni diverse. È diventato uno dei blues più chiamati nelle ».",
+      "action": "Aggiungere una fonte pertinente e verificabile alle affermazioni storiche oppure una nota di eccezione motivata."
+    },
+    {
+      "id": "STORIA-FONTI:blues-for-alice",
+      "rule": "STORIA-FONTI",
+      "title": "Contesto storico senza fonte citata nella sezione",
+      "priority": "P2",
+      "slug": "blues-for-alice",
+      "file": "src/docs/brani/blues-for-alice.rst",
+      "line": 43,
+      "evidence": "Storia e contesto: nessun collegamento o blocco Fonti rilevato. Testo: «Charlie Parker incise *Blues for Alice* l'8 agosto 1951 per la Verve di Norman Granz, con Red Rodney alla tromba, John Lewis al pianoforte, Ray Brown al contrabbasso e Kenny Clarke».",
+      "action": "Aggiungere una fonte pertinente e verificabile alle affermazioni storiche oppure una nota di eccezione motivata."
+    },
+    {
+      "id": "STORIA-FONTI:body-and-soul",
+      "rule": "STORIA-FONTI",
+      "title": "Contesto storico senza fonte citata nella sezione",
+      "priority": "P2",
+      "slug": "body-and-soul",
+      "file": "src/docs/brani/body-and-soul.rst",
+      "line": 43,
+      "evidence": "Storia e contesto: nessun collegamento o blocco Fonti rilevato. Testo: «Johnny Green scrisse *Body and Soul* nel 1930 a Londra, per l'attrice Gertrude Lawrence; il testo è di Edward Heyman, Robert Sour e Frank Eyton. Lo stesso anno la canzone arrivò a ».",
+      "action": "Aggiungere una fonte pertinente e verificabile alle affermazioni storiche oppure una nota di eccezione motivata."
+    },
+    {
+      "id": "STORIA-FONTI:footprints",
+      "rule": "STORIA-FONTI",
+      "title": "Contesto storico senza fonte citata nella sezione",
+      "priority": "P2",
+      "slug": "footprints",
+      "file": "src/docs/brani/footprints.rst",
+      "line": 43,
+      "evidence": "Storia e contesto: nessun collegamento o blocco Fonti rilevato. Testo: «Wayne Shorter lo incise all'inizio del 1966 per *Adam's Apple* (Blue Note), con Herbie Hancock al pianoforte, Reggie Workman al contrabbasso e Joe Chambers alla batteria. Pochi mes».",
+      "action": "Aggiungere una fonte pertinente e verificabile alle affermazioni storiche oppure una nota di eccezione motivata."
+    },
+    {
+      "id": "STORIA-FONTI:i-got-rhythm",
+      "rule": "STORIA-FONTI",
+      "title": "Contesto storico senza fonte citata nella sezione",
+      "priority": "P2",
+      "slug": "i-got-rhythm",
+      "file": "src/docs/brani/i-got-rhythm.rst",
+      "line": 41,
+      "evidence": "Storia e contesto: nessun collegamento o blocco Fonti rilevato. Testo: «George e Ira Gershwin lo scrissero per il musical **Girl Crazy** (1930), dove lo cantava Ethel Merman. I jazzisti ne adottarono presto le armonie, semplificandone la forma: nella v».",
+      "action": "Aggiungere una fonte pertinente e verificabile alle affermazioni storiche oppure una nota di eccezione motivata."
+    },
+    {
+      "id": "STORIA-FONTI:in-a-sentimental-mood",
+      "rule": "STORIA-FONTI",
+      "title": "Contesto storico senza fonte citata nella sezione",
+      "priority": "P2",
+      "slug": "in-a-sentimental-mood",
+      "file": "src/docs/brani/in-a-sentimental-mood.rst",
+      "line": 43,
+      "evidence": "Storia e contesto: nessun collegamento o blocco Fonti rilevato. Testo: «Duke Ellington scrisse il brano nel 1935 e lo incise lo stesso anno con la sua orchestra. Secondo il racconto dello stesso Ellington, la melodia nacque durante una serata a Durham,».",
+      "action": "Aggiungere una fonte pertinente e verificabile alle affermazioni storiche oppure una nota di eccezione motivata."
+    },
+    {
+      "id": "STORIA-FONTI:maiden-voyage",
+      "rule": "STORIA-FONTI",
+      "title": "Contesto storico senza fonte citata nella sezione",
+      "priority": "P2",
+      "slug": "maiden-voyage",
+      "file": "src/docs/brani/maiden-voyage.rst",
+      "line": 43,
+      "evidence": "Storia e contesto: nessun collegamento o blocco Fonti rilevato. Testo: «Herbie Hancock lo incise nel 1965 come brano d'apertura del suo disco *Maiden Voyage* (Blue Note), con Freddie Hubbard alla tromba, George Coleman al sassofono tenore, Ron Carter a».",
+      "action": "Aggiungere una fonte pertinente e verificabile alle affermazioni storiche oppure una nota di eccezione motivata."
+    },
+    {
+      "id": "STORIA-FONTI:misty",
+      "rule": "STORIA-FONTI",
+      "title": "Contesto storico senza fonte citata nella sezione",
+      "priority": "P2",
+      "slug": "misty",
+      "file": "src/docs/brani/misty.rst",
+      "line": 41,
+      "evidence": "Storia e contesto: nessun collegamento o blocco Fonti rilevato. Testo: «Erroll Garner lo compose e lo incise nel 1954 per l'album *Contrasts*. L'anno dopo Johnny Burke scrisse il testo, e la versione cantata di Johnny Mathis (1959) lo rese popolarissim».",
+      "action": "Aggiungere una fonte pertinente e verificabile alle affermazioni storiche oppure una nota di eccezione motivata."
+    },
+    {
+      "id": "STORIA-FONTI:mr-pc",
+      "rule": "STORIA-FONTI",
+      "title": "Contesto storico senza fonte citata nella sezione",
+      "priority": "P2",
+      "slug": "mr-pc",
+      "file": "src/docs/brani/mr-pc.rst",
+      "line": 43,
+      "evidence": "Storia e contesto: nessun collegamento o blocco Fonti rilevato. Testo: «John Coltrane lo incise nel 1959 per *Giant Steps* (Atlantic), con Tommy Flanagan al pianoforte, Paul Chambers al contrabbasso e Art Taylor alla batteria. Il titolo sono le inizial».",
+      "action": "Aggiungere una fonte pertinente e verificabile alle affermazioni storiche oppure una nota di eccezione motivata."
+    },
+    {
+      "id": "STORIA-FONTI:nows-the-time",
+      "rule": "STORIA-FONTI",
+      "title": "Contesto storico senza fonte citata nella sezione",
+      "priority": "P2",
+      "slug": "nows-the-time",
+      "file": "src/docs/brani/nows-the-time.rst",
+      "line": 43,
+      "evidence": "Storia e contesto: nessun collegamento o blocco Fonti rilevato. Testo: «Charlie Parker lo incise il 26 novembre 1945 per la Savoy, nella sua prima seduta come leader, con Miles Davis alla tromba, Curly Russell al contrabbasso e Max Roach alla batteria.».",
+      "action": "Aggiungere una fonte pertinente e verificabile alle affermazioni storiche oppure una nota di eccezione motivata."
+    },
+    {
+      "id": "STORIA-FONTI:oleo",
+      "rule": "STORIA-FONTI",
+      "title": "Contesto storico senza fonte citata nella sezione",
+      "priority": "P2",
+      "slug": "oleo",
+      "file": "src/docs/brani/oleo.rst",
+      "line": 43,
+      "evidence": "Storia e contesto: nessun collegamento o blocco Fonti rilevato. Testo: «Sonny Rollins lo scrisse nei primi anni Cinquanta e lo incise il 29 giugno 1954 per la Prestige con il quintetto di Miles Davis: Horace Silver al pianoforte, Percy Heath al contrab».",
+      "action": "Aggiungere una fonte pertinente e verificabile alle affermazioni storiche oppure una nota di eccezione motivata."
+    },
+    {
+      "id": "STORIA-FONTI:ornithology",
+      "rule": "STORIA-FONTI",
+      "title": "Contesto storico senza fonte citata nella sezione",
+      "priority": "P2",
+      "slug": "ornithology",
+      "file": "src/docs/brani/ornithology.rst",
+      "line": 43,
+      "evidence": "Storia e contesto: nessun collegamento o blocco Fonti rilevato. Testo: «*How High the Moon*, musica di Morgan Lewis e testo di Nancy Hamilton, nacque nel 1940 per la rivista di Broadway *Two for the Show*. Negli anni Quaranta divenne uno dei brani pref».",
+      "action": "Aggiungere una fonte pertinente e verificabile alle affermazioni storiche oppure una nota di eccezione motivata."
+    },
+    {
+      "id": "STORIA-FONTI:satin-doll",
+      "rule": "STORIA-FONTI",
+      "title": "Contesto storico senza fonte citata nella sezione",
+      "priority": "P2",
+      "slug": "satin-doll",
+      "file": "src/docs/brani/satin-doll.rst",
+      "line": 43,
+      "evidence": "Storia e contesto: nessun collegamento o blocco Fonti rilevato. Testo: «Duke Ellington incise *Satin Doll* con la sua orchestra il 6 aprile 1953, per la Capitol; il brano porta anche la firma di Billy Strayhorn, il suo arrangiatore e compositore di fid».",
+      "action": "Aggiungere una fonte pertinente e verificabile alle affermazioni storiche oppure una nota di eccezione motivata."
+    },
+    {
+      "id": "STORIA-FONTI:so-what",
+      "rule": "STORIA-FONTI",
+      "title": "Contesto storico senza fonte citata nella sezione",
+      "priority": "P2",
+      "slug": "so-what",
+      "file": "src/docs/brani/so-what.rst",
+      "line": 43,
+      "evidence": "Storia e contesto: nessun collegamento o blocco Fonti rilevato. Testo: «È il brano che apre *Kind of Blue* (Columbia), registrato nel 1959 da Miles Davis con John Coltrane e Cannonball Adderley ai sassofoni, Bill Evans al pianoforte, Paul Chambers al c».",
+      "action": "Aggiungere una fonte pertinente e verificabile alle affermazioni storiche oppure una nota di eccezione motivata."
+    },
+    {
+      "id": "STORIA-FONTI:solar",
+      "rule": "STORIA-FONTI",
+      "title": "Contesto storico senza fonte citata nella sezione",
+      "priority": "P2",
+      "slug": "solar",
+      "file": "src/docs/brani/solar.rst",
+      "line": 43,
+      "evidence": "Storia e contesto: nessun collegamento o blocco Fonti rilevato. Testo: «Miles Davis incise *Solar* il 3 aprile 1954 per la Prestige, in quintetto con Davey Schildkraut al sax alto, Horace Silver al pianoforte, Percy Heath al contrabbasso e Kenny Clarke».",
+      "action": "Aggiungere una fonte pertinente e verificabile alle affermazioni storiche oppure una nota di eccezione motivata."
+    },
+    {
+      "id": "STORIA-FONTI:song-for-my-father",
+      "rule": "STORIA-FONTI",
+      "title": "Contesto storico senza fonte citata nella sezione",
+      "priority": "P2",
+      "slug": "song-for-my-father",
+      "file": "src/docs/brani/song-for-my-father.rst",
+      "line": 43,
+      "evidence": "Storia e contesto: nessun collegamento o blocco Fonti rilevato. Testo: «Horace Silver incise il brano il 26 ottobre 1964 con il suo nuovo quintetto: Carmell Jones alla tromba, Joe Henderson al sax tenore, Teddy Smith al contrabbasso e Roger Humphries a».",
+      "action": "Aggiungere una fonte pertinente e verificabile alle affermazioni storiche oppure una nota di eccezione motivata."
+    },
+    {
+      "id": "STORIA-FONTI:take-the-a-train",
+      "rule": "STORIA-FONTI",
+      "title": "Contesto storico senza fonte citata nella sezione",
+      "priority": "P2",
+      "slug": "take-the-a-train",
+      "file": "src/docs/brani/take-the-a-train.rst",
+      "line": 43,
+      "evidence": "Storia e contesto: nessun collegamento o blocco Fonti rilevato. Testo: «Il brano è di Billy Strayhorn, il compositore e arrangiatore che dal 1939 lavorò accanto a Duke Ellington per quasi trent'anni. Il titolo viene dalle indicazioni che Ellington gli ».",
+      "action": "Aggiungere una fonte pertinente e verificabile alle affermazioni storiche oppure una nota di eccezione motivata."
+    },
+    {
+      "id": "STORIA-FONTI:the-girl-from-ipanema",
+      "rule": "STORIA-FONTI",
+      "title": "Contesto storico senza fonte citata nella sezione",
+      "priority": "P2",
+      "slug": "the-girl-from-ipanema",
+      "file": "src/docs/brani/the-girl-from-ipanema.rst",
+      "line": 43,
+      "evidence": "Storia e contesto: nessun collegamento o blocco Fonti rilevato. Testo: «Antonio Carlos Jobim scrisse la musica nel 1962, su un testo in portoghese di Vinícius de Moraes: *Garota de Ipanema* racconta una ragazza che passa sulla strada verso la spiaggia ».",
+      "action": "Aggiungere una fonte pertinente e verificabile alle affermazioni storiche oppure una nota di eccezione motivata."
+    },
+    {
+      "id": "STORIA-FONTI:there-will-never-be-another-you",
+      "rule": "STORIA-FONTI",
+      "title": "Contesto storico senza fonte citata nella sezione",
+      "priority": "P2",
+      "slug": "there-will-never-be-another-you",
+      "file": "src/docs/brani/there-will-never-be-another-you.rst",
+      "line": 41,
+      "evidence": "Storia e contesto: nessun collegamento o blocco Fonti rilevato. Testo: «Harry Warren (musica) e Mack Gordon (testo) lo scrissero per il film *Iceland* (1942). È diventato uno degli standard più suonati dai jazzisti; la versione di Chet Baker in *Chet B».",
+      "action": "Aggiungere una fonte pertinente e verificabile alle affermazioni storiche oppure una nota di eccezione motivata."
+    }
+  ]
+}

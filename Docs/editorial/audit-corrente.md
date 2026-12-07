@@ -1,0 +1,45 @@
+# Audit editoriale corrente — Appunti di Repertorio
+
+Generato in modo deterministico da `scripts/audit_repertorio.py`. Il report registra evidenze osservabili; non assegna punteggi e non certifica la correttezza o la qualità musicale.
+
+Schede nel catalogo: **24** · schede RST: **24** · lacune rilevate: **0**.
+
+## Matrice comparativa
+
+`OK` = evidenza oggettiva presente · `LACUNA` = requisito osservabile mancante · `ECCEZIONE` = deroga dichiarata con motivazione · `DA MOTIVARE` = deroga dichiarata senza motivazione specifica.
+
+| Brano | Struttura | Prosa | Fonti storia | Ascolti | Teoria | Pratica | Chord melody | Risorse | Collegati |
+|---|---|---|---|---|---|---|---|---|---|
+| All of Me | OK | OK | OK | OK | OK | OK | PARTITURA OK | OK | OK |
+| All the Things You Are | OK | OK | OK | OK | OK | OK | PARTITURA OK | OK | OK |
+| Autumn Leaves | OK | OK | OK | OK | OK | OK | PARTITURA OK | OK | OK |
+| Blue Bossa | OK | OK | OK | OK | OK | OK | PARTITURA OK | OK | OK |
+| Blue Monk | OK | OK | OK | OK | OK | OK | PARTITURA OK | OK | OK |
+| Blues for Alice | OK | OK | OK | OK | OK | OK | ECCEZIONE | OK | OK |
+| Body and Soul | OK | OK | OK | OK | OK | OK | PARTITURA OK | OK | OK |
+| Footprints | OK | OK | OK | OK | OK | OK | PARTITURA OK | OK | OK |
+| Honeysuckle Rose | OK | OK | OK | OK | OK | OK | DA VERIFICARE | OK | OK |
+| I Got Rhythm | OK | OK | OK | OK | OK | OK | PARTITURA OK | OK | OK |
+| In a Sentimental Mood | OK | OK | OK | OK | OK | OK | PARTITURA OK | OK | OK |
+| Maiden Voyage | OK | OK | OK | OK | OK | OK | PARTITURA OK | OK | OK |
+| Misty | OK | OK | OK | OK | OK | OK | PARTITURA OK | OK | OK |
+| Mr. P.C. | OK | OK | OK | OK | OK | OK | PARTITURA OK | OK | OK |
+| Now's the Time | OK | OK | OK | OK | OK | OK | ECCEZIONE | OK | OK |
+| Oleo | OK | OK | OK | OK | OK | OK | ECCEZIONE | OK | OK |
+| Ornithology | OK | OK | OK | OK | OK | OK | ECCEZIONE | OK | OK |
+| Satin Doll | OK | OK | OK | OK | OK | OK | PARTITURA OK | OK | OK |
+| So What | OK | OK | OK | OK | OK | OK | PARTITURA OK | OK | OK |
+| Solar | OK | OK | OK | OK | OK | OK | PARTITURA OK | OK | OK |
+| Song for My Father | OK | OK | OK | OK | OK | OK | PARTITURA OK | OK | OK |
+| Take the “A” Train | OK | OK | OK | OK | OK | OK | PARTITURA OK | OK | OK |
+| The Girl from Ipanema | OK | OK | OK | OK | OK | OK | PARTITURA OK | OK | OK |
+| There Will Never Be Another You | OK | OK | OK | OK | OK | OK | PARTITURA OK | OK | OK |
+
+## Lacune e priorità
+
+Nessuna lacuna deterministica rilevata.
+## Limiti dell'audit
+
+Il controllo non valuta correttezza armonica o storica, qualità delle fonti, suonabilità, specificità didattica, qualità dell'audio, né se l'esercizio produca davvero l'apprendimento previsto. Le sezioni che passano il controllo strutturale richiedono comunque una revisione musicale indipendente secondo `Docs/editorial/istruzioni-revisore-ai.md`.
+
+Le priorità ordinano le lacune secondo il contratto: P1 riguarda struttura, catalogo o risorse necessarie alla build; P2 riguarda requisiti editoriali osservabili. Non sono voti né misure di qualità.

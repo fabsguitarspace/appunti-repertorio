@@ -42,6 +42,8 @@ Storia e contesto
 
 Kenny Dorham scrisse il brano nel 1963 e lo incise come trombettista in *Page One* (Blue Note), il primo disco da leader di Joe Henderson, con McCoy Tyner al pianoforte, Butch Warren al contrabbasso e Pete La Roca alla batteria. Il titolo riassume il brano: un colore minore vicino al blues sopra un ritmo ispirato alla bossa nova, che in quegli anni entrava nel jazz statunitense. Da allora è uno dei brani più suonati nelle jam.
 
+Fonti: `Blue Note, Joe Henderson e Page One <https://www.bluenote.com/spotlight/joe-hendersons-auspicious-page-one/>`__; `Blue Note, Kenny Dorham e Joe Henderson <https://www.bluenote.com/spotlight/joe-henderson-kenny-dorham-a-profound-pairing/>`__.
+
 Ascolti guidati
 ---------------
 
@@ -179,6 +181,8 @@ Suonala prima da sola, poi con la base, poi cantala mentre accompagni con gli sh
 
 Base per suonare
 ----------------
+
+Conta le due metà del chorus sulla base lenta e non anticipare il passaggio da Cm7 a E♭m7. Mantieni regolari le crome della bossa; poi accompagna sul tempo d'uso con pochi attacchi, conservando lo stesso andamento senza riempire ogni suddivisione.
 
 .. BEGIN base: generato da scripts/generate_standards.py, non modificare a mano
 
