@@ -11,12 +11,12 @@ Schede nel catalogo: **25** · schede RST: **25** · lacune rilevate: **0**.
 | Brano | Struttura | Prosa | Fonti storia | Ascolti | Teoria | Pratica | Chord melody | Risorse | Collegati |
 |---|---|---|---|---|---|---|---|---|---|
 | All of Me | OK | OK | OK | OK | OK | OK | PARTITURA OK | OK | OK |
-| All the Things You Are | OK | OK | OK | OK | OK | OK | PARTITURA OK | OK | OK |
+| All the Things You Are | OK | OK | OK | OK | OK | OK | DA VERIFICARE | OK | OK |
 | Autumn Leaves | OK | OK | OK | OK | OK | OK | PARTITURA OK | OK | OK |
 | Blue Bossa | OK | OK | OK | OK | OK | OK | PARTITURA OK | OK | OK |
 | Blue Monk | OK | OK | OK | OK | OK | OK | PARTITURA OK | OK | OK |
 | Blues for Alice | OK | OK | OK | OK | OK | OK | ECCEZIONE | OK | OK |
-| Body and Soul | OK | OK | OK | OK | OK | OK | PARTITURA OK | OK | OK |
+| Body and Soul | OK | OK | OK | OK | OK | OK | DA VERIFICARE | OK | OK |
 | Footprints | OK | OK | OK | OK | OK | OK | PARTITURA OK | OK | OK |
 | Honeysuckle Rose | OK | OK | OK | OK | OK | OK | DA VERIFICARE | OK | OK |
 | I Got Rhythm | OK | OK | OK | OK | OK | OK | PARTITURA OK | OK | OK |
@@ -29,9 +29,9 @@ Schede nel catalogo: **25** · schede RST: **25** · lacune rilevate: **0**.
 | Ornithology | OK | OK | OK | OK | OK | OK | ECCEZIONE | OK | OK |
 | Satin Doll | OK | OK | OK | OK | OK | OK | PARTITURA OK | OK | OK |
 | So What | OK | OK | OK | OK | OK | OK | PARTITURA OK | OK | OK |
-| Solar | OK | OK | OK | OK | OK | OK | PARTITURA OK | OK | OK |
-| Song for My Father | OK | OK | OK | OK | OK | OK | PARTITURA OK | OK | OK |
-| Stella by Starlight | OK | OK | OK | OK | OK | OK | PARTITURA OK | OK | OK |
+| Solar | OK | OK | OK | OK | OK | OK | DA VERIFICARE | OK | OK |
+| Song for My Father | OK | OK | OK | OK | OK | OK | DA VERIFICARE | OK | OK |
+| Stella by Starlight | OK | OK | OK | OK | OK | OK | DA VERIFICARE | OK | OK |
 | Take the “A” Train | OK | OK | OK | OK | OK | OK | PARTITURA OK | OK | OK |
 | The Girl from Ipanema | OK | OK | OK | OK | OK | OK | PARTITURA OK | OK | OK |
 | There Will Never Be Another You | OK | OK | OK | OK | OK | OK | PARTITURA OK | OK | OK |

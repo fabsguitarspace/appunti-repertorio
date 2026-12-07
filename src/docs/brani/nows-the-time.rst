@@ -26,7 +26,7 @@ Now's the Time
    * - Famiglia
      - :doc:`../5-blues`
    * - Versione seguita
-     - blues bebop in Fa con il diminuito alla sesta battuta e la discesa cromatica di dominanti E7–E♭7–D7 verso Gm7 nelle battute 7 e 8, come nel tema dei fake book. Nei chorus di assolo molti suonano le battute 6–8 più semplici (B♭7, F7, F7). Da confrontare con la registrazione di riferimento.
+     - blues bebop in Fa con il diminuito alla sesta battuta e la discesa cromatica di dominanti E7–E♭7–D7 verso Gm7 nelle battute 7 e 8, come nel tema dei fake book. Nei chorus di assolo molti suonano le battute 6–8 più semplici (B♭7, F7, F7).
 
 .. END identita
 

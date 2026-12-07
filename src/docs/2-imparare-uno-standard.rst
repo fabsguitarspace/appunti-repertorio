@@ -141,7 +141,7 @@ rimanda agli `Appunti di Teoria e Armonia <https://appunti-di-teoria-e-armonia-p
 
 Accompagna il brano con la base della scheda, in tre passi:
 
-#. **Shell**: tre note, un accordo per battuta, attacchi lunghi.
+#. **Shell**: tre note e un attacco per ogni cambio indicato nella griglia.
 #. **Quattro voci**: aggiungi una voce, cercando di muovere le voci il meno possibile.
 #. **Ritmo**: un disegno adatto al feel del brano: swing, bossa, ballad.
 
@@ -152,16 +152,17 @@ L'accompagnamento è la prova più onesta della conoscenza della forma: se
 ti perdi, la base continua senza di te.
 
 Quando tema e accompagnamento sono sicuri, puoi unirli in un **chord
-melody**: il tema sulla voce più acuta, gli accordi sotto. Ogni scheda ti
-guida a costruirlo da solo, ma non contiene l'arrangiamento.
+melody** con il tema sulla voce più acuta e gli accordi sotto. Dove
+la scheda propone voicing statici, usali sui cambi e ricava a orecchio
+il ritmo e le note fra un cambio e l’altro.
 
 7. Improvvisare e memorizzare
 -----------------------------
 
 Improvvisa partendo dalle note bersaglio e dalle guide tones, poi allarga il
-discorso. Ogni scheda conterrà uno studio originale di un chorus, da
-suonare, analizzare e poi trasformare; per ora trovi la linea delle guide
-tones su tutta la forma.
+discorso. Suona la linea delle guide tones su tutta la forma. Al giro
+successivo scegli due battute, cambia il ritmo della linea e ascolta
+se si sente ancora la risoluzione.
 
 Infine mettiti alla prova a memoria:
 

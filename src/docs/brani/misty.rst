@@ -26,7 +26,7 @@ Misty
    * - Famiglia
      - :doc:`../7-ballad`
    * - Versione seguita
-     - griglia d'uso più diffusa in Mi♭. Da confrontare con la registrazione di riferimento.
+     - griglia d'uso più diffusa in Mi♭.
 
 .. END identita
 
@@ -116,7 +116,7 @@ Accompagnamento
 
 Il primo passo sono gli **shell** di tre note sulle corde 6–4–3 o 5–4–3, una forma per accordo, come in `Shell voicings <https://appunti-pratica-per-chitarra-jazz.readthedocs.io/it/latest/6-accordi.html#shell-voicings>`__ negli Appunti di Pratica. Gli accordi semidiminuiti e diminuiti hanno invece quattro note, perché senza la quinta diminuita non si riconoscerebbero. Il voicing di ogni accordo è scelto per muovere la mano il meno possibile rispetto al precedente.
 
-Quando gli shell sono sicuri, passa alle **quattro voci**: aggiungi una quarta voce sulla seconda corda (nona, tredicesima o quinta) e segui la voce più acuta. Il terzo passo è il **ritmo**: in una ballad accompagna con accordi lunghi, a volte arpeggiati, e lascia che la base porti il tempo. Gli esempi scritti di questi due passi saranno aggiunti in seguito; per ora lavora con le indicazioni di `Progressioni <https://appunti-pratica-per-chitarra-jazz.readthedocs.io/it/latest/7-progressioni.html>`__.
+**Quattro voci.** Nelle prime tre battute, da E♭maj7 ad A♭maj7 attraverso B♭m7–E♭7, aggiungi una quarta voce e fai sentire la linea più acuta con attacchi morbidi. Il terzo passo è il **ritmo**: in una ballad accompagna con accordi lunghi, a volte arpeggiati, e lascia che la base porti il tempo. Per sviluppare accompagnamento e ritmo, vedi `Progressioni <https://appunti-pratica-per-chitarra-jazz.readthedocs.io/it/latest/7-progressioni.html>`__.
 
 .. BEGIN accompagnamento: generato da scripts/generate_standards.py, non modificare a mano
 

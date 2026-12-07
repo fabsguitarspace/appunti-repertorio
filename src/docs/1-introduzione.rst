@@ -100,7 +100,7 @@ l'ordine in cui affrontare i brani.
 Che cosa trovi in una scheda
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-Tutte le schede hanno la stessa struttura, così sai sempre dove cercare:
+Le schede seguono la stessa struttura. La sezione **Chord melody** compare dove il materiale si presta al brano.
 
 #. **Carta d'identità**: autori, anno, forma, tonalità, tempo, livello.
 #. **Perché studiarlo**: che cosa ti insegna questo brano.
@@ -109,24 +109,24 @@ Tutte le schede hanno la stessa struttura, così sai sempre dove cercare:
 #. **Imparare la melodia a orecchio**.
 #. **Mappa della forma**: griglia e spartito con le sole sigle.
 #. **Lettura armonica**, con rimandi alla Teoria.
-#. **Accompagnamento** in tre passi: shell, quattro voci, ritmo; per ora
-   spartito, tablatura e audio riguardano gli shell.
-#. **Chord melody**: un metodo per arrangiare da solo il tema imparato a
-   orecchio, senza note pubblicate.
-#. **Linee per improvvisare**: guide tones e note bersaglio; lo studio
-   originale di un chorus sarà aggiunto in seguito.
+#. **Accompagnamento** con shell in spartito, tablatura e audio, seguito
+   da indicazioni per le quattro voci e il ritmo.
+#. **Chord melody**, dove presente: un metodo per arrangiare il tema
+   imparato a orecchio. Le schede verificate possono includere un voicing
+   statico per cambio di accordo, con la nota del tema al canto.
+#. **Linee per improvvisare** con guide tones e note bersaglio.
 #. **Base per suonare**, senza melodia.
-#. **Riarmonizzazioni**, quando sono utili.
-#. **Piano di studio, Compito e Verifica**.
+#. **Piano di studio** con esercizi e indicazioni per verificare il lavoro.
 #. **Brani collegati**.
 
 Perché qui non trovi le melodie
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 Le melodie e i testi della maggior parte degli standard sono ancora
-protetti dal diritto d'autore. Per questo motivo nelle schede **non c'è mai
-la melodia**: né spartito, né tablatura, né audio, nemmeno in forma
-semplificata.
+protetti dal diritto d'autore. Nelle schede il tema si studia dalle
+registrazioni. Nei voicing di chord
+melody si indica solo la nota al canto sul cambio di accordo, senza
+ritmo o note di passaggio.
 
 Non è soltanto un limite. Il tema di uno standard si impara meglio
 dall'ascolto: dalle registrazioni senti fraseggio, articolazione e respiro,

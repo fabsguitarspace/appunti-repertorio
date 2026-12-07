@@ -13,14 +13,14 @@ chiave = "f minor"
 feel = "bossa"
 bpm_uso = 120
 bpm_studio = 60
-versione = "griglia del lead sheet in Fa minore fornito dall'utente: nelle sezioni A il basso scende Fa–Mi♭–Re♭–Do, la sezione B parte da E♭7 e chiude con la stessa discesa, con E♭7 e D♭7 nella stessa battuta. Le sigle sono semplificate alle forme del catalogo: Fm9 diventa Fm7, E♭9, D♭9 e C9 diventano E♭7, D♭7 e C7."
+versione = "griglia del lead sheet in Fa minore di riferimento: nelle sezioni A il basso scende Fa–Mi♭–Re♭–Do, la sezione B parte da E♭7 e chiude con la stessa discesa, con E♭7 e D♭7 nella stessa battuta. Le sigle sono semplificate alle forme del catalogo: Fm9 diventa Fm7, E♭9, D♭9 e C9 diventano E♭7, D♭7 e C7."
 # ADR 0005: note al canto, una per accordo, ad altezza reale (E4 = prima corda a vuoto).
 # "-" = pausa, "?" = da trascrivere. Lo spartito si pubblica solo con canto_verificato = true.
-# Note dal lead sheet fornito dall'utente il 6 dicembre 2026: su ogni accordo la nota lunga, o la prima.
+# Note dal lead sheet ricevuto il 6 dicembre 2026: su ogni accordo la nota lunga, o la prima.
 # Su C7 il tema suona una nota puntata e poi una croma legata alla battuta dopo: si prende la croma,
 # nota dell'accordo (Sol4 nelle A, Si♭4 nella B), perché il Fa4 sarebbe l'undicesima su una dominante
-# e il La♭4 la tredicesima minore. Da controllare a orecchio.
-canto_verificato = true
+# e il La♭4 la tredicesima minore. Verifica a orecchio sulla registrazione di riferimento da documentare.
+canto_verificato = false
 
 [[sezioni]]
 nome = "A"

@@ -26,7 +26,7 @@ Oleo
    * - Famiglia
      - :doc:`../9-bebop-contrafact`
    * - Versione seguita
-     - rhythm changes in Si♭ nella forma di 32 battute, come nel lead sheet: Gm7 alla prima battuta e G7 alla terza, B♭7 alla quinta, E♭maj7–E♭m6 alla sesta, Dm7–G7 alla settima. Nell'ultima battuta della seconda e della terza A il lead sheet scrive Cm7–F7–B♭6 in una sola battuta; qui F7–B♭6, un accordo per metà battuta. Il bridge non ha tema scritto: si improvvisa sulle dominanti D7–G7–C7–F7. Da confrontare con la registrazione di riferimento.
+     - rhythm changes in Si♭ nella forma di 32 battute, come nel lead sheet: Gm7 alla prima battuta e G7 alla terza, B♭7 alla quinta, E♭maj7–E♭m6 alla sesta, Dm7–G7 alla settima. Nell'ultima battuta della seconda e della terza A il lead sheet scrive Cm7–F7–B♭6 in una sola battuta; qui F7–B♭6, un accordo per metà battuta. Il bridge non ha tema scritto: si improvvisa sulle dominanti D7–G7–C7–F7.
 
 .. END identita
 

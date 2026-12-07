@@ -13,7 +13,7 @@ chiave = "f major"
 feel = "medium swing"
 bpm_uso = 160
 bpm_studio = 80
-versione = "blues bebop in Fa con il diminuito alla sesta battuta e la discesa cromatica di dominanti E7–E♭7–D7 verso Gm7 nelle battute 7 e 8, come nel tema dei fake book. Nei chorus di assolo molti suonano le battute 6–8 più semplici (B♭7, F7, F7). Da confrontare con la registrazione di riferimento."
+versione = "blues bebop in Fa con il diminuito alla sesta battuta e la discesa cromatica di dominanti E7–E♭7–D7 verso Gm7 nelle battute 7 e 8, come nel tema dei fake book. Nei chorus di assolo molti suonano le battute 6–8 più semplici (B♭7, F7, F7)."
 # Nessuna sezione Chord melody: il tema è un riff monofonico ripetuto sopra i cambi armonici.
 chord_melody = false
 chord_melody_escluso_motivo = "Il tema è un riff monofonico ripetuto mentre l'armonia cambia; un voicing per ogni sigla sostituirebbe il riff, che è il principale obiettivo di apprendimento a orecchio."

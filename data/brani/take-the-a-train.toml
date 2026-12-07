@@ -13,7 +13,7 @@ chiave = "c major"
 feel = "medium swing"
 bpm_uso = 140
 bpm_studio = 70
-versione = "griglia del lead sheet in Do (Jazz Play-Along, vol. 1). Le sigle sono semplificate alle forme del catalogo: D7(9/♯11) diventa D7 e l'ultima battuta del bridge, G7–G7(♭9), un solo G7. La prima e l'ultima A chiudono con Dm7–G7, la seconda con Gm7–C7, il II–V del Fa del bridge. Da confrontare con la registrazione di riferimento."
+versione = "griglia del lead sheet in Do (Jazz Play-Along, vol. 1). Le sigle sono semplificate alle forme del catalogo: D7(9/♯11) diventa D7 e l'ultima battuta del bridge, G7–G7(♭9), un solo G7. La prima e l'ultima A chiudono con Dm7–G7, la seconda con Gm7–C7, il II–V del Fa del bridge."
 # ADR 0005: note al canto, una per accordo, ad altezza reale (E4 = prima corda a vuoto).
 # "-" = pausa, "?" = da trascrivere. Lo spartito si pubblica solo con canto_verificato = true.
 # Note ricavate dal lead sheet in Do (Jazz Play-Along, vol. 1): su ogni accordo la nota lunga del tema.

@@ -13,15 +13,15 @@ chiave = "af major"
 feel = "medium swing"
 bpm_uso = 140
 bpm_studio = 70
-versione = "griglia del lead sheet in La♭ fornito dall'utente: la prima A in La♭ che arriva a Do, la seconda in Mi♭ che arriva a Sol, il bridge in Sol e in Mi, l'ultima A di dodici battute. Le sigle sono semplificate alle forme del catalogo: E7(♯9) diventa E7, C7(♯5) C7, G♭7(13) G♭7 e C7(♭9) C7. L'introduzione non è riportata; l'ultima battuta, Gm7♭5–C7, è il turnaround fra parentesi del lead sheet. Da confrontare con la registrazione di riferimento."
+versione = "griglia del lead sheet in La♭ di riferimento: la prima A in La♭ che arriva a Do, la seconda in Mi♭ che arriva a Sol, il bridge in Sol e in Mi, l'ultima A di dodici battute. Le sigle sono semplificate alle forme del catalogo: E7(♯9) diventa E7, C7(♯5) C7, G♭7(13) G♭7 e C7(♭9) C7. L'introduzione non è riportata; l'ultima battuta, Gm7♭5–C7, è il turnaround fra parentesi del lead sheet."
 # ADR 0005: note al canto, una per accordo, ad altezza reale (E4 = prima corda a vuoto).
 # "-" = pausa, "?" = da trascrivere. Lo spartito si pubblica solo con canto_verificato = true.
-# Note dal lead sheet fornito dall'utente il 2 dicembre 2026: su ogni accordo la nota lunga del tema,
+# Note dal lead sheet ricevuto il 2 dicembre 2026: su ogni accordo la nota lunga del tema,
 # o la prima se sono tutte uguali. Nella seconda A la frase delle battute 13-16, che nel lead sheet
 # scende fino a Si3, è un'ottava sopra: con Do4 al canto Am7♭5 non ha voicing. Il Sol su E7 resta invece
 # all'altezza scritta, dove la presa è comoda (2 dicembre 2026). Il Re5 su D7 non ha forme comode:
-# il generatore lo porta un'ottava sotto, all'altezza del lead sheet (3 dicembre 2026). Da controllare a orecchio.
-canto_verificato = true
+# il generatore lo porta un'ottava sotto, all'altezza del lead sheet (3 dicembre 2026). Verifica a orecchio sulla registrazione di riferimento da documentare.
+canto_verificato = false
 
 [[sezioni]]
 nome = "A"

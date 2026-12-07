@@ -26,7 +26,7 @@ All of Me
    * - Famiglia
      - :doc:`../6-swing-medium`
    * - Versione seguita
-     - griglia d'uso più diffusa, con C6 come accordo di tonica. Da confrontare con la registrazione di riferimento.
+     - griglia d'uso più diffusa, con C6 come accordo di tonica.
 
 .. END identita
 
@@ -114,7 +114,7 @@ Accompagnamento
 
 Il primo passo sono gli **shell** di tre note sulle corde 6–4–3 o 5–4–3, una forma per accordo, come in `Shell voicings <https://appunti-pratica-per-chitarra-jazz.readthedocs.io/it/latest/6-accordi.html#shell-voicings>`__ negli Appunti di Pratica. Gli accordi semidiminuiti e diminuiti hanno invece quattro note, perché senza la quinta diminuita non si riconoscerebbero. Il voicing di ogni accordo è scelto per muovere la mano il meno possibile rispetto al precedente.
 
-Quando gli shell sono sicuri, passa alle **quattro voci**: aggiungi una quarta voce sulla seconda corda (nona, tredicesima o quinta) e segui la voce più acuta. Il terzo passo è il **ritmo**: nel medium swing suona attacchi brevi sul secondo e sul quarto movimento; nei due accordi lunghi varia il ritmo senza cambiare forma. Gli esempi scritti di questi due passi saranno aggiunti in seguito; per ora lavora con le indicazioni di `Progressioni <https://appunti-pratica-per-chitarra-jazz.readthedocs.io/it/latest/7-progressioni.html>`__.
+**Quattro voci.** Sui primi quattro accordi, da C6 a Dm7, aggiungi una voce agli shell e segui la nota più acuta quando passi da un accordo al successivo. Il terzo passo è il **ritmo**: nel medium swing suona attacchi brevi sul secondo e sul quarto movimento; nei due accordi lunghi varia il ritmo senza cambiare forma. Per sviluppare accompagnamento e ritmo, vedi `Progressioni <https://appunti-pratica-per-chitarra-jazz.readthedocs.io/it/latest/7-progressioni.html>`__.
 
 .. BEGIN accompagnamento: generato da scripts/generate_standards.py, non modificare a mano
 

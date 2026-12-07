@@ -13,15 +13,15 @@ chiave = "c minor"
 feel = "medium swing"
 bpm_uso = 140
 bpm_studio = 70
-versione = "griglia del lead sheet in Do minore fornito dall'utente: l'accordo di tonica per due battute, poi i II–V che portano a Fa, Mi♭ e Re♭ maggiore e il II–V minore che torna a Do. Le sigle sono semplificate alle forme del catalogo: Cm(maj7) diventa Cm6 e G7(♯9) G7. Il lead sheet espone il tema due volte: la seconda cambia solo le prime due battute."
+versione = "griglia del lead sheet in Do minore di riferimento: l'accordo di tonica per due battute, poi i II–V che portano a Fa, Mi♭ e Re♭ maggiore e il II–V minore che torna a Do. Le sigle sono semplificate alle forme del catalogo: Cm(maj7) diventa Cm6 e G7(♯9) G7. Il lead sheet espone il tema due volte: la seconda cambia solo le prime due battute."
 # ADR 0005: note al canto, una per accordo, ad altezza reale (E4 = prima corda a vuoto).
 # "-" = pausa, "?" = da trascrivere. Lo spartito si pubblica solo con canto_verificato = true.
-# Note dal lead sheet fornito dall'utente il 3 dicembre 2026, prima esposizione del tema: su ogni accordo
+# Note dal lead sheet ricevuto il 3 dicembre 2026, prima esposizione del tema: su ogni accordo
 # la nota lunga, o la prima. Dove la nota lunga è cromatica si prende la nota dell'accordo vicina:
 # Do invece del Si naturale su Cm6 (battuta 1), La naturale invece del La♭ su Fmaj7 (battuta 5),
 # Do invece del Re♭ su A♭7 (battuta 10). Nella battuta 6, fra Do4 e Fa4 di uguale durata, Fa4.
-# Da controllare a orecchio.
-canto_verificato = true
+# Verifica a orecchio sulla registrazione di riferimento da documentare.
+canto_verificato = false
 
 [[sezioni]]
 nome = "A"
@@ -86,7 +86,7 @@ compito = "Senza contrabbasso né batteria è la chitarra a tenere la forma: asc
 
 [[collegati]]
 slug = "ornithology"
-motivo = "un altro tema sugli accordi di How High the Moon, in maggiore e a tempo veloce"
+motivo = "un contrafact di 32 battute su How High the Moon, da confrontare per il modo in cui scendono i centri tonali"
 
 [[collegati]]
 slug = "blue-bossa"

@@ -13,7 +13,7 @@ chiave = "c major"
 feel = "medium swing"
 bpm_uso = 120
 bpm_studio = 60
-versione = "griglia del lead sheet in Do. Le sigle sono semplificate alle forme del catalogo: A+7(♭9) diventa A7 e B+7 diventa B7. La prima A chiude con il turnaround cromatico C7–B7–B♭7–A7, la seconda su Cmaj7. Nell'ultima A il lead sheet tiene C7 per due battute e passa alla coda; qui, come nella griglia per gli assoli, la settima battuta è C7 e l'ottava A7, che riporta all'inizio. Da confrontare con la registrazione di riferimento."
+versione = "griglia del lead sheet in Do. Le sigle sono semplificate alle forme del catalogo: A+7(♭9) diventa A7 e B+7 diventa B7. La prima A chiude con il turnaround cromatico C7–B7–B♭7–A7, la seconda su Cmaj7. Nell'ultima A il lead sheet tiene C7 per due battute e passa alla coda; qui, come nella griglia per gli assoli, la settima battuta è C7 e l'ottava A7, che riporta all'inizio."
 # ADR 0005: note al canto, una per accordo, ad altezza reale (E4 = prima corda a vuoto).
 # "-" = pausa, "?" = da trascrivere. Lo spartito si pubblica solo con canto_verificato = true.
 canto_verificato = true

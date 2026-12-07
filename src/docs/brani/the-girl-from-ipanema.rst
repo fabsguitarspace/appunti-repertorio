@@ -26,7 +26,7 @@ The Girl from Ipanema
    * - Famiglia
      - :doc:`../8-latin-bossa`
    * - Versione seguita
-     - griglia del lead sheet in Fa, con il bridge di 16 battute. Le sigle sono semplificate alle forme del catalogo: G7 per G13, G♭7 per G♭7(♭5) e G♭13(♯11), B7 per B9, F♯m7 e Gm7 per i minori con la nona, E♭7 per E♭9, D7 per D9(♯11), C7 per C7(♭9 ♯11). L'ultima battuta della forma, G♭7, riporta all'inizio; nel finale si resta su Fmaj7. Da confrontare con la registrazione di riferimento.
+     - griglia del lead sheet in Fa, con il bridge di 16 battute. Le sigle sono semplificate alle forme del catalogo: G7 per G13, G♭7 per G♭7(♭5) e G♭13(♯11), B7 per B9, F♯m7 e Gm7 per i minori con la nona, E♭7 per E♭9, D7 per D9(♯11), C7 per C7(♭9 ♯11). L'ultima battuta della forma, G♭7, riporta all'inizio; nel finale si resta su Fmaj7.
 
 .. END identita
 

@@ -13,7 +13,7 @@ chiave = "f major"
 feel = "ballad"
 bpm_uso = 60
 bpm_studio = 50
-versione = "griglia del lead sheet in Fa: le sezioni A partono da Re minore e chiudono in Fa, il bridge è in Re♭. Le sigle sono semplificate alle forme del catalogo. Nelle prime battute la discesa cromatica Dm–Dm(maj7)–Dm7–Dm6 diventa Dm7–Dm7–Dm6, e Gm–Gm(maj7)–Gm7 diventa Gm7. Alla quarta battuta Gm7–Gm/F–E7(♭9)–A+7(♭9) diventa Gm7–E7; alla quinta Dm–Dm/C–Bm7(♭5)–B♭maj7 diventa Dm7–Bm7♭5. Alla fine della seconda A, F6/9–E♭m7–A♭7 diventa F6–A♭7; alla fine dell'ultima, F6/9–Em7(♭5)–A+7(♭9) diventa F6–A7. Nell'ultima battuta del bridge C7–B+7–B♭maj7–A+7(♭9) diventa C7–A7. Da confrontare con la registrazione di riferimento."
+versione = "griglia del lead sheet in Fa: le sezioni A partono da Re minore e chiudono in Fa, il bridge è in Re♭. Le sigle sono semplificate alle forme del catalogo. Nelle prime battute la discesa cromatica Dm–Dm(maj7)–Dm7–Dm6 diventa Dm7–Dm7–Dm6, e Gm–Gm(maj7)–Gm7 diventa Gm7. Alla quarta battuta Gm7–Gm/F–E7(♭9)–A+7(♭9) diventa Gm7–E7; alla quinta Dm–Dm/C–Bm7(♭5)–B♭maj7 diventa Dm7–Bm7♭5. Alla fine della seconda A, F6/9–E♭m7–A♭7 diventa F6–A♭7; alla fine dell'ultima, F6/9–Em7(♭5)–A+7(♭9) diventa F6–A7. Nell'ultima battuta del bridge C7–B+7–B♭maj7–A+7(♭9) diventa C7–A7."
 # ADR 0005: note al canto, una per accordo, ad altezza reale (E4 = prima corda a vuoto).
 # "-" = pausa, "?" = da trascrivere. Lo spartito si pubblica solo con canto_verificato = true.
 canto_verificato = true

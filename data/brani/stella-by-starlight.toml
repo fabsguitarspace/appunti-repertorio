@@ -13,14 +13,14 @@ chiave = "bf major"
 feel = "ballad"
 bpm_uso = 60
 bpm_studio = 50
-versione = "griglia del lead sheet in Si♭ fornito dall'utente: 32 battute in quattro sezioni di 8 senza ripetizioni, che partono da Em7♭5–A7, un II–V verso Re minore che non si risolve, e arrivano alla tonica solo alla nona battuta. Le sigle sono semplificate alle forme del catalogo: A+7 e A7(♭9) diventano A7, G+7(♯9) G7, A♭13 e A♭9 A♭7, D7(♭9) D7. Alla dodicesima battuta E♭9sus–E♭7 diventa B♭m7–E♭7; alla ventunesima Ebm(maj7) diventa A♭7, come nei fake book più diffusi; la coda (B♭maj7–E♭9(♯11)–B♭maj9) è omessa. Da confrontare con la registrazione di riferimento."
+versione = "griglia del lead sheet in Si♭ di riferimento: 32 battute in quattro sezioni di 8 senza ripetizioni, che partono da Em7♭5–A7, un II–V verso Re minore che non si risolve, e arrivano alla tonica solo alla nona battuta. Le sigle sono semplificate alle forme del catalogo: A+7 e A7(♭9) diventano A7, G+7(♯9) G7, A♭13 e A♭9 A♭7, D7(♭9) D7. Alla dodicesima battuta E♭9sus–E♭7 diventa B♭m7–E♭7; alla ventunesima Ebm(maj7) diventa A♭7, come nei fake book più diffusi; la coda (B♭maj7–E♭9(♯11)–B♭maj9) è omessa."
 
 # ADR 0005: note al canto, una per accordo, ad altezza reale (E4 = prima corda a vuoto).
 # "-" = pausa, "?" = da trascrivere. Lo spartito si pubblica solo con canto_verificato = true.
-# Note dal lead sheet fornito dall'utente il 7 dicembre 2026: su ogni accordo la nota che suona sull'attacco, anche se legata.
+# Note dal lead sheet ricevuto il 7 dicembre 2026: su ogni accordo la nota che suona sull'attacco, anche se legata.
 # A7 alla decima battuta: sul terzo movimento suona ancora il Re (undicesima); si prende il Mi del quarto, dove il lead sheet mette A7(♭9).
-# Da controllare a orecchio.
-canto_verificato = true
+# Verifica a orecchio sulla registrazione di riferimento da documentare.
+canto_verificato = false
 
 [[sezioni]]
 nome = "A"

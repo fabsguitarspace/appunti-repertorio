@@ -26,7 +26,7 @@ Ornithology
    * - Famiglia
      - :doc:`../9-bebop-contrafact`
    * - Versione seguita
-     - griglia d'uso più diffusa in Sol, quella di How High the Moon: Gmaj7 per due battute, poi i II–V che portano a Fa e a Mi♭, e il ritorno a Sol con Am7♭5–D7. Nella C il turnaround Cm7–F7 è il IV minore con la sua dominante (backdoor). Sigle ricostruite, non ricavate da un lead sheet: da confrontare con la registrazione di riferimento.
+     - griglia d'uso più diffusa in Sol, quella di How High the Moon: Gmaj7 per due battute, poi i II–V che portano a Fa e a Mi♭, e il ritorno a Sol con Am7♭5–D7. Nella C il turnaround Cm7–F7 è il IV minore con la sua dominante (backdoor). Sigle ricostruite, non ricavate da un lead sheet.
 
 .. END identita
 
@@ -241,6 +241,6 @@ Brani collegati
 - :doc:`There Will Never Be Another You <there-will-never-be-another-you>`: la stessa forma ABAC di 32 battute, con un II–V che porta presto a una tonalità vicina.
 - :doc:`Blues for Alice <blues-for-alice>`: un altro tema di Charlie Parker, dove quasi ogni accordo diventa un II–V.
 - :doc:`All the Things You Are <all-the-things-you-are>`: un altro standard che cambia tonalità ogni poche battute, sempre con un II–V.
-- :doc:`Solar <solar>`: un tema a tempo medio sugli stessi accordi di How High the Moon, portati in Do minore.
+- :doc:`Solar <solar>`: in 12 battute e in Do minore, riprende la discesa per toni fra centri maggiori che senti in Ornithology.
 
 .. END collegati

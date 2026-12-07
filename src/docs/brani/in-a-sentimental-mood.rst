@@ -26,7 +26,7 @@ In a Sentimental Mood
    * - Famiglia
      - :doc:`../7-ballad`
    * - Versione seguita
-     - griglia del lead sheet in Fa: le sezioni A partono da Re minore e chiudono in Fa, il bridge è in Re♭. Le sigle sono semplificate alle forme del catalogo. Nelle prime battute la discesa cromatica Dm–Dm(maj7)–Dm7–Dm6 diventa Dm7–Dm7–Dm6, e Gm–Gm(maj7)–Gm7 diventa Gm7. Alla quarta battuta Gm7–Gm/F–E7(♭9)–A+7(♭9) diventa Gm7–E7; alla quinta Dm–Dm/C–Bm7(♭5)–B♭maj7 diventa Dm7–Bm7♭5. Alla fine della seconda A, F6/9–E♭m7–A♭7 diventa F6–A♭7; alla fine dell'ultima, F6/9–Em7(♭5)–A+7(♭9) diventa F6–A7. Nell'ultima battuta del bridge C7–B+7–B♭maj7–A+7(♭9) diventa C7–A7. Da confrontare con la registrazione di riferimento.
+     - griglia del lead sheet in Fa: le sezioni A partono da Re minore e chiudono in Fa, il bridge è in Re♭. Le sigle sono semplificate alle forme del catalogo. Nelle prime battute la discesa cromatica Dm–Dm(maj7)–Dm7–Dm6 diventa Dm7–Dm7–Dm6, e Gm–Gm(maj7)–Gm7 diventa Gm7. Alla quarta battuta Gm7–Gm/F–E7(♭9)–A+7(♭9) diventa Gm7–E7; alla quinta Dm–Dm/C–Bm7(♭5)–B♭maj7 diventa Dm7–Bm7♭5. Alla fine della seconda A, F6/9–E♭m7–A♭7 diventa F6–A♭7; alla fine dell'ultima, F6/9–Em7(♭5)–A+7(♭9) diventa F6–A7. Nell'ultima battuta del bridge C7–B+7–B♭maj7–A+7(♭9) diventa C7–A7.
 
 .. END identita
 

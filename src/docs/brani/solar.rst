@@ -26,7 +26,7 @@ Solar
    * - Famiglia
      - :doc:`../6-swing-medium`
    * - Versione seguita
-     - griglia del lead sheet in Do minore fornito dall'utente: l'accordo di tonica per due battute, poi i II–V che portano a Fa, Mi♭ e Re♭ maggiore e il II–V minore che torna a Do. Le sigle sono semplificate alle forme del catalogo: Cm(maj7) diventa Cm6 e G7(♯9) G7. Il lead sheet espone il tema due volte: la seconda cambia solo le prime due battute.
+     - griglia del lead sheet in Do minore di riferimento: l'accordo di tonica per due battute, poi i II–V che portano a Fa, Mi♭ e Re♭ maggiore e il II–V minore che torna a Do. Le sigle sono semplificate alle forme del catalogo: Cm(maj7) diventa Cm6 e G7(♯9) G7. Il lead sheet espone il tema due volte: la seconda cambia solo le prime due battute.
 
 .. END identita
 
@@ -35,16 +35,16 @@ Perché studiarlo
 
 È un brano di **12 battute che non è un blues**: in un solo chorus passa da Do minore a Fa, Mi♭ e Re♭ maggiore, e torna a Do con un II–V minore. Ogni nuova tonalità arriva con lo stesso gesto: l'accordo maggiore diventa minore e fa da II dell'accordo successivo, un tono sotto.
 
-La forma è corta e i cambi sono veloci, quindi il chorus ricomincia spesso: è un buon esercizio per non perdere il punto della forma. Gli accordi sono quelli di :doc:`Ornithology <ornithology>`, in minore e a un tempo più comodo.
+La forma è corta e i cambi sono veloci, quindi il chorus ricomincia spesso: è un buon esercizio per non perdere il punto della forma. Come in :doc:`Ornithology <ornithology>`, alcuni centri maggiori si susseguono per toni discendenti. Qui la forma dura 12 battute e il ritorno è in Do minore.
 
 Storia e contesto
 -----------------
 
 Miles Davis incise *Solar* il 3 aprile 1954 per la Prestige, in quintetto con Davey Schildkraut al sax alto, Horace Silver al pianoforte, Percy Heath al contrabbasso e Kenny Clarke alla batteria. Il brano uscì poi nell'album *Walkin'*. Il titolo e la firma sono di Davis, ma molti attribuiscono la melodia al chitarrista Chuck Wayne, che l'aveva scritta qualche anno prima con il titolo *Sonny*.
 
-Gli accordi vengono dalle prime battute di *How High the Moon*, la canzone di Broadway del 1940 che i musicisti bebop suonavano in ogni jam session e su cui Charlie Parker scrisse *Ornithology*. Qui l'accordo di partenza è minore e la forma si chiude dopo 12 battute. Bill Evans lo portò nel repertorio del suo trio con Scott LaFaro e Paul Motian, e da allora è uno standard molto suonato anche dai chitarristi.
+Il musicologo Lewis Porter legge *Solar* come una versione abbreviata di *How High the Moon*, la canzone usata anche per *Ornithology*. In *Solar* la forma dura 12 battute e parte da una tonica minore. Bill Evans lo portò nel repertorio del suo trio con Scott LaFaro e Paul Motian, e da allora è uno standard molto suonato anche dai chitarristi.
 
-Fonti: `Library of Congress, Chuck Wayne, Sonny & Solar <https://blogs.loc.gov/music/2012/07/chuck-wayne-sonny-solar/>`__; `catalogo Prestige di Miles Davis <https://www.jazzdisco.org/miles-davis/catalog/>`__.
+Fonti: `Library of Congress, Chuck Wayne, Sonny & Solar <https://blogs.loc.gov/music/2012/07/chuck-wayne-sonny-solar/>`__; `catalogo Prestige di Miles Davis <https://www.jazzdisco.org/miles-davis/catalog/>`__; Jeffrey Magee, `Kinds of Blue: Miles Davis, Afro-Modernism, and the Blues <https://www.tandfonline.com/doi/full/10.1080/17494060601061006>`__, per il confronto proposto da Lewis Porter.
 
 Ascolti guidati
 ---------------
@@ -162,19 +162,15 @@ Chord melody
 
 .. BEGIN chordmelody: generato da scripts/generate_standards.py, non modificare a mano
 
-Il chord melody è il tema suonato da soli, con gli accordi sotto. La scheda propone un voicing per ogni cambio di accordo, senza ritmo e senza le note fra un cambio e l'altro: l'arrangiamento lo completi tu, partendo dal tema imparato a orecchio.
+Il chord melody è il tema suonato da soli, con gli accordi sotto. La scheda non contiene né la melodia né un arrangiamento: lo costruisci tu, partendo dal tema imparato a orecchio, e resta un lavoro tuo.
 
 Il vocabolario è in `Voicing per il chord melody <https://appunti-pratica-per-chitarra-jazz.readthedocs.io/it/latest/6-accordi.html#chord-melody-voicings>`__ negli Appunti di Pratica. L'esempio `Mettere tutto insieme: otto battute <https://appunti-pratica-per-chitarra-jazz.readthedocs.io/it/latest/6-accordi.html#mettere-tutto-insieme-otto-battute>`__ mostra il procedimento su una progressione originale.
 
 #. Trova il tema in Do minore sulle prime tre corde, all'ottava più acuta che ti è comoda: la melodia deve restare sempre sopra gli accordi.
-#. Su ogni cambio di accordo suona il voicing dello spartito qui sotto: ha la nota del tema al canto ed è scelto per muovere la mano il meno possibile. Se una forma non ti è comoda, cercane un'altra drop 2 o drop 3 con la stessa nota in cima, senza la settima al basso, senza stirare la mano su quattro tasti diversi e senza saltare corde fra le voci: si salta solo, come nel drop 3, la corda sopra il basso. Dove nessuna lo permette, lo spartito ripiega, in quest'ordine, su close position, rootless, voicing per quarte, upper structure o una forma aperta con la terza al basso. Se nemmeno così c'è una forma comoda, su un accordo maj7 con la fondamentale al canto suona la sesta al posto della settima; altrimenti porta la nota del tema un'ottava sotto.
+#. Su ogni cambio di accordo cerca un voicing drop 2 o drop 3 che abbia la nota del tema al canto e non la settima al basso. Se la nota del tema non è un suono dell'accordo, è una tensione: la nona (o ♭9, ♯9) prende il posto della fondamentale, l'undicesima o la tredicesima (o ♯11, ♭13) quello della quinta.
 #. Fra un cambio e l'altro suona le note del tema da sole, o con il solo basso sotto.
 #. In 2 battute su 12 gli accordi cambiano a metà battuta: lì scegli forme drop 2 o drop 3 vicine fra loro, per non spostare la mano.
 #. Studialo lento ma in tempo: accordi sui tempi forti e sulle note lunghe, note singole sulle crome.
-
-.. image:: ../_static/music/solar-chord-melody.*
-   :width: 100%
-   :alt: Solar: un voicing per ogni cambio di accordo, con la nota del tema al canto
 
 **Compito.** Arrangia il primo chorus (12 battute), con un accordo su ogni cambio, e suonalo senza base, lentamente e senza fermarti.
 
@@ -236,7 +232,7 @@ Piano di studio
 #. Recita le sigle a tempo, poi suona le fondamentali sulla base a 70 BPM.
 #. Accompagna con gli shell sulla base a 70 BPM; poi canta la linea delle guide tones mentre accompagni.
 #. Canta il tema sulla base di studio, poi trovalo sulla chitarra e confrontalo con la linea delle guide tones.
-#. Suona il chord melody lentamente e senza fermarti, prima con lo spartito e poi a memoria.
+#. Costruisci il chord melody della prima sezione dal tema imparato a orecchio. Suonalo lentamente e controlla che la melodia resti riconoscibile senza la base.
 #. Improvvisa usando la linea come scheletro; passa alla base a 140 BPM quando sai sempre in quale battuta ti trovi.
 
 **Compito.** Suona tre chorus di accompagnamento a memoria sulla base a 140 BPM, senza perdere l'inizio della forma; poi un chorus di chord melody sulla base di studio.
@@ -248,7 +244,7 @@ Brani collegati
 
 .. BEGIN collegati: generato da scripts/generate_standards.py, non modificare a mano
 
-- :doc:`Ornithology <ornithology>`: un altro tema sugli accordi di How High the Moon, in maggiore e a tempo veloce.
+- :doc:`Ornithology <ornithology>`: un contrafact di 32 battute su How High the Moon, da confrontare per il modo in cui scendono i centri tonali.
 - :doc:`Blue Bossa <blue-bossa>`: un altro brano in Do minore che passa per Re♭ maggiore con il II–V Mi♭m7–A♭7.
 - :doc:`All the Things You Are <all-the-things-you-are>`: un altro swing medium di livello 2 che cambia tonalità con un II–V ogni poche battute.
 

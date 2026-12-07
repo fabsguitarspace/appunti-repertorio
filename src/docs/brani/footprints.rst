@@ -26,7 +26,7 @@ Footprints
    * - Famiglia
      - :doc:`../10-modale-moderno`
    * - Versione seguita
-     - blues minore di 24 battute in 3/4, dal lead sheet in Do che scrive la forma in 6/4 (12 battute, qui raddoppiate). Le sigle sono semplificate alle forme del catalogo: Cmi, Fmi, Emi, Dmi e D♭mi diventano accordi minori settima, E♭9 diventa E♭7. Le battute 17–20 seguono il lead sheet (Em7–E♭7–Dm7–D♭m7); molti fake book e la versione di Miles Smiles hanno invece F♯m7♭5–B7–E7–A7 con dominanti alterate. Da confrontare con la registrazione di riferimento.
+     - blues minore di 24 battute in 3/4, dal lead sheet in Do che scrive la forma in 6/4 (12 battute, qui raddoppiate). Le sigle sono semplificate alle forme del catalogo: Cmi, Fmi, Emi, Dmi e D♭mi diventano accordi minori settima, E♭9 diventa E♭7. Le battute 17–20 seguono il lead sheet (Em7–E♭7–Dm7–D♭m7); molti fake book e la versione di Miles Smiles hanno invece F♯m7♭5–B7–E7–A7 con dominanti alterate.
 
 .. END identita
 

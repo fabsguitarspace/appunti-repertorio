@@ -53,7 +53,7 @@
         "ascolti": "conforme",
         "rimando_teoria": "conforme",
         "rimando_pratica": "conforme",
-        "chord_melody": "partitura verificata",
+        "chord_melody": "metodo senza partitura verificata",
         "risorse": "conforme",
         "brani_collegati": "conforme"
       },
@@ -199,7 +199,7 @@
         "ascolti": "conforme",
         "rimando_teoria": "conforme",
         "rimando_pratica": "conforme",
-        "chord_melody": "partitura verificata",
+        "chord_melody": "metodo senza partitura verificata",
         "risorse": "conforme",
         "brani_collegati": "conforme"
       },
@@ -579,12 +579,12 @@
         "ascolti": "conforme",
         "rimando_teoria": "conforme",
         "rimando_pratica": "conforme",
-        "chord_melody": "partitura verificata",
+        "chord_melody": "metodo senza partitura verificata",
         "risorse": "conforme",
         "brani_collegati": "conforme"
       },
       "evidence": {
-        "historical_source_links": 2,
+        "historical_source_links": 3,
         "reference_listenings": 5,
         "guitar_listenings": 3,
         "theory_links": 2,
@@ -608,7 +608,7 @@
         "ascolti": "conforme",
         "rimando_teoria": "conforme",
         "rimando_pratica": "conforme",
-        "chord_melody": "partitura verificata",
+        "chord_melody": "metodo senza partitura verificata",
         "risorse": "conforme",
         "brani_collegati": "conforme"
       },
@@ -637,7 +637,7 @@
         "ascolti": "conforme",
         "rimando_teoria": "conforme",
         "rimando_pratica": "conforme",
-        "chord_melody": "partitura verificata",
+        "chord_melody": "metodo senza partitura verificata",
         "risorse": "conforme",
         "brani_collegati": "conforme"
       },

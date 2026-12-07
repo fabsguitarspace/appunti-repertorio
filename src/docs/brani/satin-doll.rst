@@ -26,7 +26,7 @@ Satin Doll
    * - Famiglia
      - :doc:`../6-swing-medium`
    * - Versione seguita
-     - griglia del lead sheet in Do. Le sigle sono semplificate alle forme del catalogo: A+7(♭9) diventa A7 e B+7 diventa B7. La prima A chiude con il turnaround cromatico C7–B7–B♭7–A7, la seconda su Cmaj7. Nell'ultima A il lead sheet tiene C7 per due battute e passa alla coda; qui, come nella griglia per gli assoli, la settima battuta è C7 e l'ottava A7, che riporta all'inizio. Da confrontare con la registrazione di riferimento.
+     - griglia del lead sheet in Do. Le sigle sono semplificate alle forme del catalogo: A+7(♭9) diventa A7 e B+7 diventa B7. La prima A chiude con il turnaround cromatico C7–B7–B♭7–A7, la seconda su Cmaj7. Nell'ultima A il lead sheet tiene C7 per due battute e passa alla coda; qui, come nella griglia per gli assoli, la settima battuta è C7 e l'ottava A7, che riporta all'inizio.
 
 .. END identita
 

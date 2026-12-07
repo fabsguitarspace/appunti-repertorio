@@ -26,7 +26,7 @@ Mr. P.C.
    * - Famiglia
      - :doc:`../5-blues`
    * - Versione seguita
-     - blues minore in Do con A♭7–G7 nelle battute 9 e 10 e G7 nell'ultima battuta per tornare all'inizio, come si suona comunemente nelle jam. La registrazione originale è molto più veloce. Da confrontare con la registrazione di riferimento.
+     - blues minore in Do con A♭7–G7 nelle battute 9 e 10 e G7 nell'ultima battuta per tornare all'inizio, come si suona comunemente nelle jam. La registrazione originale è molto più veloce.
 
 .. END identita
 

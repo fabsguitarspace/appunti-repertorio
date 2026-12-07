@@ -26,7 +26,7 @@ So What
    * - Famiglia
      - :doc:`../10-modale-moderno`
    * - Versione seguita
-     - forma modale di Kind of Blue: Re dorico nelle sezioni A, Mi♭ dorico nella sezione B. Le sigle Dm7 ed E♭m7 indicano l'area modale, non un accordo da ripetere uguale. Da confrontare con la registrazione di riferimento.
+     - forma modale di Kind of Blue: Re dorico nelle sezioni A, Mi♭ dorico nella sezione B. Le sigle Dm7 ed E♭m7 indicano l'area modale, non un accordo da ripetere uguale.
 
 .. END identita
 

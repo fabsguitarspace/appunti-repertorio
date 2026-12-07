@@ -26,7 +26,7 @@ Blues for Alice
    * - Famiglia
      - :doc:`../5-blues`
    * - Versione seguita
-     - «Bird blues» in Fa dal lead sheet in Do: il primo accordo è F6 e le battute 2–10 sono una catena di II–V che scende fino a Gm7–C7. Le sigle sono semplificate alle forme del catalogo: A7(♭9) diventa A7; la coda finale su Fmaj9 non è riportata. Molti fake book scrivono Fmaj7 al posto di F6 e D7 al posto di Dm7 nell'undicesima battuta. Da confrontare con la registrazione di riferimento.
+     - «Bird blues» in Fa dal lead sheet in Do: il primo accordo è F6 e le battute 2–10 sono una catena di II–V che scende fino a Gm7–C7. Le sigle sono semplificate alle forme del catalogo: A7(♭9) diventa A7; la coda finale su Fmaj9 non è riportata. Molti fake book scrivono Fmaj7 al posto di F6 e D7 al posto di Dm7 nell'undicesima battuta.
 
 .. END identita
 

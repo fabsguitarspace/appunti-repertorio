@@ -26,7 +26,7 @@ Stella by Starlight
    * - Famiglia
      - :doc:`../7-ballad`
    * - Versione seguita
-     - griglia del lead sheet in Si♭ fornito dall'utente: 32 battute in quattro sezioni di 8 senza ripetizioni, che partono da Em7♭5–A7, un II–V verso Re minore che non si risolve, e arrivano alla tonica solo alla nona battuta. Le sigle sono semplificate alle forme del catalogo: A+7 e A7(♭9) diventano A7, G+7(♯9) G7, A♭13 e A♭9 A♭7, D7(♭9) D7. Alla dodicesima battuta E♭9sus–E♭7 diventa B♭m7–E♭7; alla ventunesima Ebm(maj7) diventa A♭7, come nei fake book più diffusi; la coda (B♭maj7–E♭9(♯11)–B♭maj9) è omessa. Da confrontare con la registrazione di riferimento.
+     - griglia del lead sheet in Si♭ di riferimento: 32 battute in quattro sezioni di 8 senza ripetizioni, che partono da Em7♭5–A7, un II–V verso Re minore che non si risolve, e arrivano alla tonica solo alla nona battuta. Le sigle sono semplificate alle forme del catalogo: A+7 e A7(♭9) diventano A7, G+7(♯9) G7, A♭13 e A♭9 A♭7, D7(♭9) D7. Alla dodicesima battuta E♭9sus–E♭7 diventa B♭m7–E♭7; alla ventunesima Ebm(maj7) diventa A♭7, come nei fake book più diffusi; la coda (B♭maj7–E♭9(♯11)–B♭maj9) è omessa.
 
 .. END identita
 
@@ -184,19 +184,15 @@ Chord melody
 
 .. BEGIN chordmelody: generato da scripts/generate_standards.py, non modificare a mano
 
-Il chord melody è il tema suonato da soli, con gli accordi sotto. La scheda propone un voicing per ogni cambio di accordo, senza ritmo e senza le note fra un cambio e l'altro: l'arrangiamento lo completi tu, partendo dal tema imparato a orecchio.
+Il chord melody è il tema suonato da soli, con gli accordi sotto. La scheda non contiene né la melodia né un arrangiamento: lo costruisci tu, partendo dal tema imparato a orecchio, e resta un lavoro tuo.
 
 Il vocabolario è in `Voicing per il chord melody <https://appunti-pratica-per-chitarra-jazz.readthedocs.io/it/latest/6-accordi.html#chord-melody-voicings>`__ negli Appunti di Pratica. L'esempio `Mettere tutto insieme: otto battute <https://appunti-pratica-per-chitarra-jazz.readthedocs.io/it/latest/6-accordi.html#mettere-tutto-insieme-otto-battute>`__ mostra il procedimento su una progressione originale.
 
 #. Trova il tema in Si♭ maggiore sulle prime tre corde, all'ottava più acuta che ti è comoda: la melodia deve restare sempre sopra gli accordi.
-#. Su ogni cambio di accordo suona il voicing dello spartito qui sotto: ha la nota del tema al canto ed è scelto per muovere la mano il meno possibile. Se una forma non ti è comoda, cercane un'altra drop 2 o drop 3 con la stessa nota in cima, senza la settima al basso, senza stirare la mano su quattro tasti diversi e senza saltare corde fra le voci: si salta solo, come nel drop 3, la corda sopra il basso. Dove nessuna lo permette, lo spartito ripiega, in quest'ordine, su close position, rootless, voicing per quarte, upper structure o una forma aperta con la terza al basso. Se nemmeno così c'è una forma comoda, su un accordo maj7 con la fondamentale al canto suona la sesta al posto della settima; altrimenti porta la nota del tema un'ottava sotto.
+#. Su ogni cambio di accordo cerca un voicing drop 2 o drop 3 che abbia la nota del tema al canto e non la settima al basso. Se la nota del tema non è un suono dell'accordo, è una tensione: la nona (o ♭9, ♯9) prende il posto della fondamentale, l'undicesima o la tredicesima (o ♯11, ♭13) quello della quinta.
 #. Fra un cambio e l'altro suona le note del tema da sole, o con il solo basso sotto.
 #. In 3 battute su 32 gli accordi cambiano a metà battuta: lì scegli forme drop 2 o drop 3 vicine fra loro, per non spostare la mano.
 #. In una ballad puoi suonare rubato: arpeggia gli accordi sotto le note lunghe e lascia respirare la fine delle frasi.
-
-.. image:: ../_static/music/stella-by-starlight-chord-melody.*
-   :width: 100%
-   :alt: Stella by Starlight: un voicing per ogni cambio di accordo, con la nota del tema al canto
 
 **Compito.** Arrangia la prima sezione A (8 battute), con un accordo su ogni cambio, e suonala senza base, lentamente e senza fermarti.
 

@@ -26,7 +26,7 @@ Maiden Voyage
    * - Famiglia
      - :doc:`../10-modale-moderno`
    * - Versione seguita
-     - sigle come accordi minori settima con il basso una quinta sotto (Am7/D = D9sus4), secondo l'uso dei fake book. Il secondo accordo della sezione B è letto in modi diversi: C♯m7 in alcune trascrizioni, D♭7sus4 in altre. Da confrontare con la registrazione di riferimento.
+     - sigle come accordi minori settima con il basso una quinta sotto (Am7/D = D9sus4), secondo l'uso dei fake book. Il secondo accordo della sezione B è letto in modi diversi: C♯m7 in alcune trascrizioni, D♭7sus4 in altre.
 
 .. END identita
 

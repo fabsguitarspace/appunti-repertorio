@@ -26,7 +26,7 @@ Blue Bossa
    * - Famiglia
      - :doc:`../8-latin-bossa`
    * - Versione seguita
-     - griglia d'uso più diffusa in Do minore, con il II–V minore nell'ultima battuta per tornare all'inizio. Da confrontare con la registrazione di riferimento.
+     - griglia d'uso più diffusa in Do minore, con il II–V minore nell'ultima battuta per tornare all'inizio.
 
 .. END identita
 

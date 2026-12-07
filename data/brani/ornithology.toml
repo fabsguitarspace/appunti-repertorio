@@ -13,7 +13,7 @@ chiave = "g major"
 feel = "up swing"
 bpm_uso = 200
 bpm_studio = 80
-versione = "griglia d'uso più diffusa in Sol, quella di How High the Moon: Gmaj7 per due battute, poi i II–V che portano a Fa e a Mi♭, e il ritorno a Sol con Am7♭5–D7. Nella C il turnaround Cm7–F7 è il IV minore con la sua dominante (backdoor). Sigle ricostruite, non ricavate da un lead sheet: da confrontare con la registrazione di riferimento."
+versione = "griglia d'uso più diffusa in Sol, quella di How High the Moon: Gmaj7 per due battute, poi i II–V che portano a Fa e a Mi♭, e il ritorno a Sol con Am7♭5–D7. Nella C il turnaround Cm7–F7 è il IV minore con la sua dominante (backdoor). Sigle ricostruite, non ricavate da un lead sheet."
 # Nessuna sezione Chord melody: la linea bebop veloce segue i cambi di centro tonale senza pause.
 chord_melody = false
 chord_melody_escluso_motivo = "La linea bebop veloce attraversa i cambi di centro tonale; un voicing a ogni sigla interromperebbe il flusso del tema. La scheda mette a fuoco orecchio, forma e guide tones."
@@ -107,4 +107,4 @@ motivo = "un altro standard che cambia tonalità ogni poche battute, sempre con 
 
 [[collegati]]
 slug = "solar"
-motivo = "un tema a tempo medio sugli stessi accordi di How High the Moon, portati in Do minore"
+motivo = "in 12 battute e in Do minore, riprende la discesa per toni fra centri maggiori che senti in Ornithology"

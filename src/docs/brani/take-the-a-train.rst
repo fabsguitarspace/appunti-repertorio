@@ -26,7 +26,7 @@ Take the “A” Train
    * - Famiglia
      - :doc:`../6-swing-medium`
    * - Versione seguita
-     - griglia del lead sheet in Do (Jazz Play-Along, vol. 1). Le sigle sono semplificate alle forme del catalogo: D7(9/♯11) diventa D7 e l'ultima battuta del bridge, G7–G7(♭9), un solo G7. La prima e l'ultima A chiudono con Dm7–G7, la seconda con Gm7–C7, il II–V del Fa del bridge. Da confrontare con la registrazione di riferimento.
+     - griglia del lead sheet in Do (Jazz Play-Along, vol. 1). Le sigle sono semplificate alle forme del catalogo: D7(9/♯11) diventa D7 e l'ultima battuta del bridge, G7–G7(♭9), un solo G7. La prima e l'ultima A chiudono con Dm7–G7, la seconda con Gm7–C7, il II–V del Fa del bridge.
 
 .. END identita
 
