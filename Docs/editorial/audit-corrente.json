@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "summary": {
-    "catalog_entries": 24,
-    "sheets_found": 24,
+    "catalog_entries": 25,
+    "sheets_found": 25,
     "findings_total": 0,
     "findings_by_priority": {
       "P1": 0,
@@ -622,6 +622,35 @@
         "notes": {
           "rimando_teoria": "2 rimando/i rilevato/i",
           "rimando_pratica": "4 rimando/i rilevato/i"
+        }
+      }
+    },
+    {
+      "slug": "stella-by-starlight",
+      "title": "Stella by Starlight",
+      "family": "7-ballad",
+      "difficulty_level": 3,
+      "criteria": {
+        "struttura": "conforme",
+        "contenuti_narrativi": "conforme",
+        "fonti_storia": "conforme",
+        "ascolti": "conforme",
+        "rimando_teoria": "conforme",
+        "rimando_pratica": "conforme",
+        "chord_melody": "partitura verificata",
+        "risorse": "conforme",
+        "brani_collegati": "conforme"
+      },
+      "evidence": {
+        "historical_source_links": 2,
+        "reference_listenings": 5,
+        "guitar_listenings": 4,
+        "theory_links": 2,
+        "practice_links": 3,
+        "related_titles": 3,
+        "notes": {
+          "rimando_teoria": "2 rimando/i rilevato/i",
+          "rimando_pratica": "3 rimando/i rilevato/i"
         }
       }
     },

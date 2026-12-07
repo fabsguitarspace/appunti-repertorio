@@ -53,6 +53,10 @@ Per forma
 - :doc:`brani/ornithology`
 - :doc:`brani/there-will-never-be-another-you`
 
+**ABCD 32**
+
+- :doc:`brani/stella-by-starlight`
+
 **blues 12**
 
 - :doc:`brani/blue-monk`
@@ -121,6 +125,7 @@ Per tonalità
 - :doc:`brani/blue-monk`
 - :doc:`brani/i-got-rhythm`
 - :doc:`brani/oleo`
+- :doc:`brani/stella-by-starlight`
 
 **Sol maggiore**
 
@@ -138,6 +143,7 @@ Per tempo e feel
 - :doc:`brani/body-and-soul`
 - :doc:`brani/in-a-sentimental-mood`
 - :doc:`brani/misty`
+- :doc:`brani/stella-by-starlight`
 
 **bossa**
 
@@ -210,5 +216,6 @@ Per livello
 - :doc:`brani/i-got-rhythm`
 - :doc:`brani/oleo`
 - :doc:`brani/ornithology`
+- :doc:`brani/stella-by-starlight`
 
 .. END indici

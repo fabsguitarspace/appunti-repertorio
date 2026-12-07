@@ -13,6 +13,7 @@ Il volume è in costruzione: le schede crescono un brano alla volta.
 7 dicembre 2026
 ~~~~~~~~~~~~~~~
 
+- Nuova scheda: *Stella by Starlight* di Victor Young, una ballad di livello 3 in Si♭ maggiore: 32 battute in quattro sezioni tutte diverse, con la tonica che arriva solo alla nona battuta e una catena di II–V minori che scende di un tono verso la fine. Ci sono nove ascolti guidati, quattro con la chitarra, e lo spartito del chord melody.
 - **Navigazione:** nella barra in alto c'è il collegamento al nuovo volume, gli `Appunti di Storia della Chitarra Jazz <https://appunti-di-storia-della-chitarra-jazz.readthedocs.io>`__.
 
 6 dicembre 2026

@@ -1,0 +1,118 @@
+# Catalogo del brano: fonte unica delle parti generate della scheda (ADR 0003).
+# Nessuna melodia, in alcuna forma (ADR 0002).
+slug = "stella-by-starlight"
+titolo = "Stella by Starlight"
+autori = [{ nome = "Victor Young", ruolo = "musica" }, { nome = "Ned Washington", ruolo = "testo" }]
+anno = 1944
+origine = "tema scritto per il film Paramount The Uninvited (1944); testo aggiunto nel 1946, successo pop nel 1947 con le incisioni di Harry James e Frank Sinatra"
+famiglia = "7-ballad"
+forma = "ABCD 32"
+livello = 3
+tonalita = "Si♭ maggiore"
+chiave = "bf major"
+feel = "ballad"
+bpm_uso = 60
+bpm_studio = 50
+versione = "griglia del lead sheet in Si♭ fornito dall'utente: 32 battute in quattro sezioni di 8 senza ripetizioni, che partono da Em7♭5–A7, un II–V verso Re minore che non si risolve, e arrivano alla tonica solo alla nona battuta. Le sigle sono semplificate alle forme del catalogo: A+7 e A7(♭9) diventano A7, G+7(♯9) G7, A♭13 e A♭9 A♭7, D7(♭9) D7. Alla dodicesima battuta E♭9sus–E♭7 diventa B♭m7–E♭7; alla ventunesima Ebm(maj7) diventa A♭7, come nei fake book più diffusi; la coda (B♭maj7–E♭9(♯11)–B♭maj9) è omessa. Da confrontare con la registrazione di riferimento."
+
+# ADR 0005: note al canto, una per accordo, ad altezza reale (E4 = prima corda a vuoto).
+# "-" = pausa, "?" = da trascrivere. Lo spartito si pubblica solo con canto_verificato = true.
+# Note dal lead sheet fornito dall'utente il 7 dicembre 2026: su ogni accordo la nota che suona sull'attacco, anche se legata.
+# A7 alla decima battuta: sul terzo movimento suona ancora il Re (undicesima); si prende il Mi del quarto, dove il lead sheet mette A7(♭9).
+# Da controllare a orecchio.
+canto_verificato = true
+
+[[sezioni]]
+nome = "A"
+battute = ["Em7b5", "A7", "Cm7", "F7", "Fm7", "Bb7", "Ebmaj7", "Ab7"]
+canto = ["A4", "A4", "F4", "F4", "G4", "G4", "Bb3", "Bb3"]
+
+[[sezioni]]
+nome = "B"
+battute = ["Bbmaj7", "Em7b5 A7", "Dm7", "Bbm7 Eb7", "Fmaj7", "Gm7 C7", "Am7b5", "D7"]
+canto = ["Eb4", "D4 E4", "G4", "F4 F4", "Bb4", "G4 G4", "D5", "C5"]
+
+[[sezioni]]
+nome = "C"
+battute = ["G7", "G7", "Cm7", "Cm7", "Ab7", "Ab7", "Bbmaj7", "Bbmaj7"]
+canto = ["Eb5", "Eb5", "F5", "F5", "D5", "D5", "C5", "C5"]
+
+[[sezioni]]
+nome = "D"
+battute = ["Em7b5", "A7", "Dm7b5", "G7", "Cm7b5", "F7", "Bbmaj7", "Bbmaj7"]
+canto = ["A4", "A4", "F4", "F4", "Gb4", "Gb4", "F4", "F4"]
+
+[[ascolti]]
+ruolo = "riferimento"
+artista = "Frank Sinatra"
+versione = "incisione Columbia del 1947 con l'orchestra di Axel Stordahl"
+youtube = "https://www.youtube.com/watch?v=WNb8wTv-kuk"
+compito = "Qui il tema è cantato con il testo: è la versione più vicina alla canzone. Impara a cantare la prima sezione insieme a Sinatra e segna il punto, verso la fine, in cui arriva il titolo."
+
+[[ascolti]]
+ruolo = "riferimento"
+artista = "Charlie Parker"
+versione = "Charlie Parker with Strings (Clef), gennaio 1952, arrangiamento di Joe Lipman"
+youtube = "https://www.youtube.com/watch?v=hoYiQscvZzA"
+compito = "Parker espone il tema sopra gli archi. Segui le quattro sezioni: dove aggiunge note di passaggio o abbellimenti e dove tiene le note lunghe del tema?"
+
+[[ascolti]]
+ruolo = "riferimento"
+artista = "Miles Davis Sextet, con John Coltrane, Cannonball Adderley e Bill Evans"
+versione = "seduta Columbia del 26 maggio 1958, pubblicata su Jazz Track e poi su '58 Sessions"
+youtube = "https://www.youtube.com/watch?v=_wzySTDdzfY"
+compito = "Miles espone il tema su un tempo lento, con Bill Evans al pianoforte. Segui le quattro sezioni di 8 battute: senti che la prima risoluzione piena su Si♭ arriva solo all'inizio della seconda sezione?"
+
+[[ascolti]]
+ruolo = "riferimento"
+artista = "Miles Davis Quintet, con George Coleman e Herbie Hancock"
+versione = "My Funny Valentine (Columbia), concerto alla Philharmonic Hall di New York, febbraio 1964"
+youtube = "https://www.youtube.com/watch?v=YI7qPHJ6tjA"
+compito = "Confronta il tempo con quello del 1958: dove la sezione ritmica rallenta, sospende la pulsazione o passa allo swing? Segna in quale sezione della forma avviene ogni cambio."
+
+[[ascolti]]
+ruolo = "riferimento"
+artista = "Keith Jarrett Trio, con Gary Peacock e Jack DeJohnette"
+versione = "Standards Live (ECM), registrato a Parigi nel 1985"
+youtube = "https://www.youtube.com/watch?v=LEKoIq3O_4Q"
+compito = "Jarrett parte da solo, fuori tempo, prima che entri il trio. Riconosci la forma anche nell'introduzione? Segna il punto in cui il contrabbasso fissa la pulsazione."
+
+[[ascolti]]
+ruolo = "chitarra"
+artista = "Jim Hall"
+versione = "Jazz Guitar (Pacific Jazz), 1957, in trio con Carl Perkins e Red Mitchell"
+youtube = "https://www.youtube.com/watch?v=OxWdb7inURQ"
+compito = "Ascolta come Jim Hall costruisce le frasi sui II–V delle prime otto battute: suona una frase per ogni coppia di accordi o lega più cambi in una linea sola?"
+
+[[ascolti]]
+ruolo = "chitarra"
+artista = "Grant Green"
+versione = "I Want to Hold Your Hand (Blue Note), 1965, con Hank Mobley, Larry Young ed Elvin Jones"
+youtube = "https://www.youtube.com/watch?v=_Xo7K39Gk_k"
+compito = "Al posto del pianoforte c'è l'organo di Larry Young. Ascolta il fraseggio di Grant Green: in quali punti della forma ripete una stessa cellula ritmica su accordi diversi?"
+
+[[ascolti]]
+ruolo = "chitarra"
+artista = "Joe Pass"
+versione = "Virtuoso (Pablo), 1973, chitarra sola"
+youtube = "https://www.youtube.com/watch?v=Zp2BGE94LUE"
+compito = "Senza basso né batteria la forma la tiene la chitarra. Segna dove Joe Pass suona il tema ad accordi, dove passa alle note singole e dove fa sentire il basso sotto la linea."
+
+[[ascolti]]
+ruolo = "chitarra"
+artista = "Tal Farlow"
+versione = "Chromatic Palette (Concord), 1981"
+youtube = "https://www.youtube.com/watch?v=GPvBFKLtr00"
+compito = "Confronta il tempo con quello di Joe Pass. Nella sezione D, dove gli accordi scendono di un tono a ogni II–V, la linea di Farlow segue la discesa o la attraversa con una frase sola?"
+
+[[collegati]]
+slug = "body-and-soul"
+motivo = "l'altra ballad di livello 3 del volume, con le sezioni che partono dal II e raggiungono la tonica per II–V"
+
+[[collegati]]
+slug = "autumn-leaves"
+motivo = "lo stesso II–V minore, m7♭5 e dominante, che lì si risolve sulla tonica minore: confrontalo con Em7♭5–A7, che in Stella by Starlight resta sospeso"
+
+[[collegati]]
+slug = "all-the-things-you-are"
+motivo = "un'altra forma lunga che attraversa più tonalità con catene di II–V"

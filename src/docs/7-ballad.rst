@@ -31,6 +31,10 @@ Brani
      - AABA 32
      - Mi♭ maggiore
      - 2
+   * - :doc:`brani/stella-by-starlight`
+     - ABCD 32
+     - Si♭ maggiore
+     - 3
 
 .. toctree::
    :hidden:
@@ -38,5 +42,6 @@ Brani
    brani/body-and-soul
    brani/in-a-sentimental-mood
    brani/misty
+   brani/stella-by-starlight
 
 .. END brani
