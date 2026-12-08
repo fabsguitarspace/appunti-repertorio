@@ -6,6 +6,12 @@ Appunti di Repertorio per Chitarra Jazz
 
 :ref:`Scopri come nascono questi appunti <come-nascono-appunti>`.
 
+.. only:: builder_html or builder_dirhtml
+
+   .. raw:: html
+
+      <button id="standard-casuale" type="button" hidden>Scegli uno standard a caso</button>
+
 .. toctree::
   :maxdepth: 2
 

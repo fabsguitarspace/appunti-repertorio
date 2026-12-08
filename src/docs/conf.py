@@ -70,6 +70,7 @@ html_css_files = ["custom.css"]
 html_js_files = [
     "menu-laterale.js",
     ("link-youtube.js", {"defer": "defer"}),
+    ("standard-casuale.js", {"defer": "defer"}),
 ]
 
 latex_engine = 'lualatex'  # gestisce meglio i font Unicode se hai testo musicale

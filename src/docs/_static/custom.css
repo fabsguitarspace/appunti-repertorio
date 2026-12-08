@@ -14,6 +14,27 @@
     margin: 5px 0;
 }
 
+#standard-casuale {
+    margin-bottom: 1.25rem;
+    min-height: 44px;
+    padding: 0.5rem 1rem;
+    border: 1px solid var(--accent-8);
+    border-radius: 0.5rem;
+    background-color: var(--accent-3);
+    color: var(--accent-12);
+    font-weight: 600;
+    cursor: pointer;
+}
+
+#standard-casuale:hover {
+    background-color: var(--accent-4);
+}
+
+#standard-casuale:focus-visible {
+    outline: 2px solid var(--accent-11);
+    outline-offset: 3px;
+}
+
 /* Versione e data di aggiornamento in fondo alla homepage (versione_git.py). */
 .ultimo-aggiornamento {
   margin-top: 3rem;
