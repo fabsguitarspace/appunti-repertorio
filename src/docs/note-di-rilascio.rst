@@ -13,7 +13,8 @@ Il volume è in costruzione: le schede crescono un brano alla volta.
 10 dicembre 2026
 ~~~~~~~~~~~~~~~~
 
-- Nuova scheda: *Black Orpheus* (*Manhã de Carnaval*) di Luiz Bonfá, un brano latin di livello 2 in La minore, nato per il film *Orfeu Negro*: un ABAC di 32 battute in cui il II–V minore torna nove volte e le due sezioni A, dopo le stesse quattro battute, vanno una verso Do maggiore e l'altra verso Re minore. Ci sono tre ascolti guidati, due con la chitarra: Bonfá da solo e Jim Hall con Paul Desmond. Lo spartito del chord melody arriverà dopo la verifica a orecchio delle note.
+- Nuova scheda: *Black Orpheus* (*Manhã de Carnaval*) di Luiz Bonfá, un brano latin di livello 2 in La minore, nato per il film *Orfeu Negro*: un ABAC di 32 battute in cui il II–V di La minore ricorre fino al turnaround e le due sezioni A, dopo le stesse quattro battute, vanno una verso Do maggiore e l'altra verso Re minore. Ci sono tre ascolti guidati, due con la chitarra: Bonfá da solo e Jim Hall con Paul Desmond. Lo spartito del chord melody arriverà dopo la verifica a orecchio delle note.
+- Revisione di *Black Orpheus*. Precisati incisioni, analisi per battute, discese dei bassi e compiti di ascolto. Aggiornati il percorso di accompagnamento e il lavoro di improvvisazione per cellule ritmiche.
 
 7 dicembre 2026
 ~~~~~~~~~~~~~~~

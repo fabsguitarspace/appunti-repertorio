@@ -26,57 +26,95 @@ Black Orpheus (Manhã de Carnaval)
    * - Famiglia
      - :doc:`../8-latin-bossa`
    * - Versione seguita
-     - griglia del lead sheet in La minore di riferimento: 32 battute in quattro sezioni di 8. Le due A cominciano con le stesse quattro battute, Am–Bm7♭5–E7 ripetuto; la prima va poi verso Do maggiore, la seconda verso Re minore con Em7♭5–A7. Le sigle sono semplificate alle forme del catalogo: A- e D- diventano Am7 e Dm7, E7♭9 e A7♭9 diventano E7 e A7, C♯°7 diventa C♯dim7. L'anacrusi del tema e la coda (Am–Dm7–Am7 ripetuti) sono omesse.
+     - Griglia di studio in La minore, in 4/4: 32 battute, ABAC, otto battute per sezione. Due sigle nella stessa battuta durano due movimenti ciascuna. Le triadi minori sono rese come accordi di settima e le dominanti sono riportate senza ♭9. La griglia delle basi comincia dal primo battere del giro e termina con il turnaround, mentre l’anacrusi e la coda appartengono all’esecuzione del tema.
 
 .. END identita
 
 Perché studiarlo
 ----------------
 
-È un brano di livello 2 in **La minore** costruito quasi tutto sul **II–V minore**: **Bm7♭5–E7–Am7** torna nove volte in trentadue battute. Se conosci :doc:`Blue Bossa <blue-bossa>` o :doc:`Autumn Leaves <autumn-leaves>`, qui lo ritrovi in una forma più lunga e più varia.
+Le due A cominciano nello stesso modo. A battuta 5 la prima resta
+ancora su Am7 e poi va verso **Do maggiore**. Nello stesso punto della
+seconda A, a battuta 21, arriva Em7♭5 e il brano si dirige verso
+**Re minore**. Se riesci a riconoscere quella differenza mentre tieni
+la pulsazione della bossa, puoi orientarti nel giro anche senza
+guardare la griglia.
 
-Le due sezioni A cominciano con le stesse quattro battute e poi si separano: la prima va verso **Do maggiore**, la relativa, la seconda verso **Re minore**, il quarto grado. Seguire queste due strade è il lavoro principale del brano. È anche un tema nato sulla chitarra: l'autore, Luiz Bonfá, era un chitarrista, e il tema scende spesso nel registro grave, dove la chitarra può suonarlo con i bassi sotto.
+Bonfá sostiene il tema con il proprio basso. Jim Hall accompagna
+il sax mentre il contrabbasso tiene il registro grave. Usa questi
+due ascolti per studiare sia la chitarra sola sia l'accompagnamento
+in un gruppo.
 
 Storia e contesto
 -----------------
 
-Luiz Bonfá scrisse la musica per *Orfeu Negro*, il film di Marcel Camus del 1959 che sposta il mito di Orfeo ed Euridice nel carnevale di Rio de Janeiro. Il testo portoghese è di Antônio Maria. Nello stesso anno Bonfá incise il brano da solo, per chitarra, in un disco ripubblicato nel 2005 da Smithsonian Folkways come *Solo in Rio 1959*.
+**Manhã de Carnaval** nasce per *Orfeu Negro* (1959), il film di
+Marcel Camus che ambienta il mito di Orfeo ed Euridice nel carnevale
+di Rio de Janeiro. Luiz Bonfá firma la musica della canzone e
+Antônio Maria il testo portoghese. Bonfá e Antônio Carlos Jobim
+contribuiscono entrambi alla colonna sonora del film. Lo stesso
+anno Bonfá registra il brano per chitarra sola nella seduta di
+Emory Cook. La ristampa *Solo in Rio 1959* riunisce il disco
+originale e altre esecuzioni della stessa seduta.
+`The Criterion Collection, Black Orpheus <https://www.criterion.com/films/344>`__,
+`Smithsonian Folkways, Solo in Rio 1959 <https://folkways.si.edu/luiz-bonfa/solo-in-rio-1959/latin-world/music/album/smithsonian>`__,
+`Discografia Brasileira, Manhã de Carnaval <https://discografiabrasileira.com.br/fonograma/141331/manha-de-carnaval-cancao-do-orfeu>`__.
 
-Il film contribuì a far conoscere la musica brasiliana fuori dal Brasile. Nei primi anni Sessanta molti jazzisti statunitensi incisero il tema, spesso con il titolo *Black Orpheus* o *Theme from Black Orpheus*, per esempio Paul Desmond con Jim Hall, nel 1963, e Dexter Gordon, nel 1965.
-
-Fonti: `Smithsonian Folkways, Luiz Bonfá <https://folkways.si.edu/luiz-bonfa-brazilian-bossa-nova-guitarist/latin-world/music/article/smithsonian>`__; per le incisioni di Desmond e Gordon, le discografie del `Jazz Discography Project <https://www.jazzdisco.org/paul-desmond/discography/>`__.
+Il titolo inglese del film passa anche alla canzone. Paul Desmond e
+Jim Hall incidono *The Theme from “Black Orpheus”* nel 1963. Dexter
+Gordon conserva il titolo portoghese in *Gettin' Around*, registrato
+nel 1965 e pubblicato nel 1966. I due dischi fanno sentire come
+cambia lo spazio del sax fra il quartetto con chitarra di Hall e la
+formazione di Gordon con pianoforte e vibrafono.
+`Jazz Discography Project, Desmond <https://www.jazzdisco.org/paul-desmond/discography/>`__,
+`Jazz Discography Project, Gordon <https://www.jazzdisco.org/dexter-gordon/catalog/>`__.
 
 Ascolti guidati
 ---------------
 
 .. BEGIN ascolti: generato da scripts/generate_standards.py, non modificare a mano
 
-- **Luiz Bonfá** — Solo in Rio 1959 (Smithsonian Folkways), chitarra sola, dall'LP pubblicato nel 1959 da Cook Records (versione di riferimento).
+- **Luiz Bonfá** — Manhã de Carnaval, chitarra sola, registrazione del 1959 in Solo in Rio 1959 (Smithsonian Folkways, 2005) (versione per chitarra).
 
   `Ascolta su YouTube <https://www.youtube.com/watch?v=FNK-OaWhwGU>`__
 
-  **Compito.** È l'autore che suona il suo tema, da solo. Ascolta come tiene i bassi con il pollice sotto la melodia, poi conta le battute: riconosci dove le due sezioni A, dopo le stesse quattro battute, prendono strade diverse?
+  **Compito.** Al primo ascolto segui soltanto la voce acuta e canta la frase iniziale. Al secondo segui il basso mentre la frase si prolunga. Nota quali attacchi della chitarra ti fanno sentire il battere prima di cercare il tema sullo strumento.
 
-- **Dexter Gordon** — Gettin' Around (Blue Note), registrazione del 28 maggio 1965, con Bobby Hutcherson al vibrafono, Barry Harris al pianoforte, Bob Cranshaw al contrabbasso e Billy Higgins alla batteria (versione di riferimento).
+- **Dexter Gordon** — Manhã de Carnaval, da Gettin’ Around (Blue Note, 1966), incisa il 28 maggio 1965 al Van Gelder Studio con Bobby Hutcherson al vibrafono, Barry Harris al pianoforte, Bob Cranshaw al contrabbasso e Billy Higgins alla batteria (versione di riferimento).
 
   `Ascolta su YouTube <https://www.youtube.com/watch?v=H7lQYgwDziQ>`__
 
-  **Compito.** Il tema passa al sax tenore su un ritmo di bossa. Durante gli assoli segui la forma di 32 battute e segna ogni volta l'arrivo di Em7♭5–A7, l'unico punto in cui il brano va verso Re minore.
+  **Compito.** Quando entra il tema, conta blocchi di otto battute. Confronta la continuazione della prima A con quella della seconda: segui il contrabbasso e cerca l’arrivo su Re minore nella seconda metà del giro. Rifai il conteggio sotto un assolo e verifica se riconosci lo stesso punto senza il tema.
 
-- **Paul Desmond con Jim Hall** — Take Ten (RCA Victor), registrazione del 10 giugno 1963 alla Webster Hall di New York, con Gene Cherico al contrabbasso e Connie Kay alla batteria (versione per chitarra).
+- **Paul Desmond con Jim Hall** — The Theme from «Black Orpheus», da Take Ten (RCA Victor, 1963), incisa il 10 giugno alla Webster Hall di New York con Gene Cherico al contrabbasso e Connie Kay alla batteria (versione per chitarra).
 
   `Ascolta su YouTube <https://www.youtube.com/watch?v=3CuIwB9YrSc>`__
 
-  **Compito.** Mentre il sax suona il tema, ascolta come Jim Hall accompagna: accordi brevi o note lunghe? Nel suo assolo cerca il Sol♯ sopra E7, la nota che riporta ogni volta a La minore.
+  **Compito.** Sotto il tema del sax segui soltanto la chitarra. Conta un gruppo di quattro battute e nota dove Hall accorcia un accordo o lascia passare una pulsazione. Rifai il conto ascoltando il contrabbasso: la pulsazione prosegue anche nei vuoti della chitarra.
 
 .. END ascolti
 
 Imparare la melodia a orecchio
 ------------------------------
 
-Il tema ha poche note e molte note lunghe: è facile da cantare. Comincia con un'anacrusi, una nota prima della prima battuta. Imparalo per frasi di due battute, che quasi sempre finiscono su una nota tenuta.
-
-Le prime quattro battute delle due sezioni A sono uguali: imparale una volta sola. Nella sezione B ascolta la stessa figura ripetuta tre volte, ogni volta un grado più in basso, sopra Dm7–G7, C6–Fmaj7 e Bm7♭5–E7. Nella sezione C cerca il punto in cui il tema scende nel registro grave, sopra Am7, e poi risale sopra Fmaj7.
+#. Con Bonfá, trova il primo battere sotto il tema e distinguilo
+   dall'anacrusi. Prima di prendere la chitarra, canta la frase
+   iniziale sopra una pulsazione regolare. Tieni il conto anche
+   mentre la voce prolunga una nota o fa una pausa.
+#. Nella griglia, le battute **1–4** e **17–20** hanno gli stessi
+   accordi. Canta l'inizio delle due A di seguito, poi lascia che
+   ciascuna prosegua verso il proprio arrivo. Se ripeti per errore
+   la stessa continuazione, riascolta solo il tratto in cui si
+   separano.
+#. Usa gli attacchi delle sezioni **B** e **C** come altri due punti
+   di partenza. Canta l'inizio della frase, trova sulla chitarra
+   la prima nota e cerca le altre a partire dall'intervallo che
+   hai appena cantato. Conserva le durate prima di cambiare
+   posizione sulla tastiera.
+#. Suona infine il tema sulla base lenta. Segna il primo battere
+   delle battute **1, 9, 17 e 25** e prova a ripartire da ciascuna
+   senza ricominciare il brano. Negli ascolti conta la forma a
+   partire dal tema, dopo l'eventuale introduzione.
 
 Mappa della forma
 -----------------
@@ -112,21 +150,71 @@ Mappa della forma
 Lettura armonica
 ----------------
 
-La tonalità è **La minore**; per due volte il brano si sposta in un'area vicina e poi torna.
+**Battute 1–8.** Bm7♭5–E7 occupa due movimenti per accordo alle
+battute 2 e 4 e riporta ad Am7. Su E7, il **Sol♯** può salire a
+La mentre il **Re** può scendere a Do. Alle battute 6–7 il
+Dm7–G7 risolve invece su Cmaj7. Il C♯dim7 della battuta 8
+collega Do a Re con un basso cromatico. Le sue note corrispondono
+alle voci superiori di A7♭9, perciò l'arrivo su Dm7 si può sentire
+anche come risoluzione di una dominante secondaria.
 
-- **Am7–Bm7♭5–E7**: tonica, poi il II–V minore che la riporta a sé. Il Sol♯ di E7, sensibile di La minore, non appartiene alla scala minore naturale: è la nota che fa sentire la dominante.
-- **Dm7–G7–Cmaj7** nella prima A: un II–V maggiore verso Do, la relativa maggiore di La minore. **C♯dim7** è un diminuito di passaggio: il basso sale cromaticamente Do–Do♯–Re e porta a Dm7, che apre la sezione B.
-- Nella **sezione B** la stessa catena prosegue, Dm7–G7–C6–Fmaj7, e le fondamentali scendono per quinte. Fmaj7 è il sesto grado di La minore e prepara **Bm7♭5–E7–Am7**, il ritorno alla tonica.
-- Nella seconda A, **Em7♭5–A7–Dm7** è un II–V minore verso Re minore, il quarto grado. La sezione C parte da Dm7 con il basso che scende Re–Do–Si, poi **Am7–Am7/G–Fmaj7** continua la discesa La–Sol–Fa e arriva all'ultimo II–V.
+**Battute 9–16.** Dm7–G7–C6 dà un secondo arrivo su Do, questa volta
+con un accordo per battuta. Fmaj7 è il IV di Do e il ♭VI di La
+minore. Il basso passa poi a Si e il II–V di **13–14** riporta
+ad Am7 a **15**. A **16** lo stesso II–V è compresso in una
+battuta e rilancia la seconda A.
 
-Approfondisci la cadenza minore in `Armonia funzionale <https://appunti-di-teoria-e-armonia-per-chitarra-jazz.readthedocs.io/it/latest/6-armonia-funzionale.html>`__ e il diminuito di passaggio in `Armonia cromatica <https://appunti-di-teoria-e-armonia-per-chitarra-jazz.readthedocs.io/it/latest/7-armonia-cromatica.html>`__.
+**Battute 17–24.** Dopo le quattro battute comuni, il passaggio
+**Em7♭5–A7–Dm7** a **21–23** tonicizza Re minore, il iv grado
+di La minore. Cerca il **Do♯** di A7 che sale a Re e il **Sol**
+che scende a Fa. Il Dm7 dura anche a battuta 24 e apre la sezione C.
+
+**Battute 25–32.** Canta prima **Re–Do–Si** da Dm7 a Dm7/C e
+Bm7♭5. Dopo il Mi di E7, segui **La–Sol–Fa** da Am7 a Am7/G
+e Fmaj7. Sono due discese brevi con la dominante in mezzo. Il
+II–V di **29–30** risolve su Am7 a **31**. Quello di **32**
+fa ripartire il giro. Come esercizio di chiusura, fermati
+sull'Am7 di 31 e lascia suonare l'accordo.
+
+La scheda divide il chorus in quattro blocchi da otto. Puoi
+incontrare la stessa forma raggruppata in due metà da sedici,
+e alcune versioni cambiano l'accordo di raccordo alla battuta 8
+o aggiungono una coda. Per esempio, nella griglia raccolta da
+Paul Vachon per lo studio di Ted Greene, le battute 8–9
+collegano un basso di Do♯ a Re attraverso A7♭9. Per lo studio
+con le basi qui il passaggio è C♯dim7–Dm7.
+`Archivio Ted Greene <https://tedgreene.com/fromstudents/ManhaDeCarnaval.asp>`__,
+`Confronto delle griglie <https://jazzchanges.app/black-orpheus/>`__.
+
+Per approfondire i due arrivi minori, vedi
+`Tonalità minore negli Appunti di Teoria <https://appunti-di-teoria-e-armonia-per-chitarra-jazz.readthedocs.io/it/latest/6-armonia-funzionale.html#tonalita-minore-un-sistema-non-stabile>`__.
 
 Accompagnamento
 ---------------
 
-Il primo passo sono gli **shell** di tre note sulle corde 6–4–3 o 5–4–3, una forma per accordo, come in `Shell voicings <https://appunti-pratica-per-chitarra-jazz.readthedocs.io/it/latest/6-accordi.html#shell-voicings>`__ negli Appunti di Pratica. I semidiminuiti Bm7♭5 ed Em7♭5 e il diminuito C♯dim7 hanno invece quattro note, perché senza la quinta diminuita non si riconoscerebbero. Il voicing di ogni accordo è scelto per muovere la mano il meno possibile rispetto al precedente: nel II–V Bm7♭5–E7, che torna di continuo, la forma cambia di poco.
+#. **Segna i cambi.** Nelle prime quattro battute suona Am7
+   sul primo movimento. Alle battute 2 e 4, Bm7♭5 cade sul
+   primo ed E7 sul terzo. Parti dalle durate della TAB, poi
+   accorcia un attacco e lascia passare il resto della battuta.
+   Mantieni le crome dritte e controlla che il cambio successivo
+   cada sempre nello stesso punto.
+#. **Segui una voce.** Nella TAB cerca il Re
+   che resta da Bm7♭5 a E7 e scende al Do di Am7.
+   Nei semidiminuiti e in C♯dim7 la TAB usa quattro note per
+   far sentire anche la quinta diminuita. Una volta sicuro
+   del movimento Re–Do, prova a cantare Sol♯–La mentre accompagni.
+#. **Separa basso e accordi.** A battuta 25 e a battuta 27 la
+   traccia degli shell ripete la presa con la fondamentale.
+   Nella base il basso passa invece a Do su Dm7/C e a Sol su
+   Am7/G. Con la base lascia il grave alla traccia e concentra
+   gli attacchi sulle voci superiori. Da solo, prova un giro
+   del frammento **25–28** con il solo basso, poi aggiungi gli
+   accordi dove riesci a mantenere la discesa in tempo.
 
-Quando gli shell sono sicuri, passa alle **quattro voci**: aggiungi una quarta voce sulla seconda corda e segui la voce più acuta. Su E7 prova la nona minore, Fa, che scende al Mi di Am7. Il terzo passo è il **ritmo**: suona con le dita, il pollice sulla fondamentale al primo e al terzo movimento, le altre dita sulle voci superiori con qualche attacco in levare, come Bonfá nella versione di riferimento. Tieni le crome regolari e non accentare il secondo e il quarto movimento. Gli esempi scritti di questi due passi saranno aggiunti in seguito; per ora lavora con le indicazioni di `Progressioni <https://appunti-pratica-per-chitarra-jazz.readthedocs.io/it/latest/7-progressioni.html>`__.
+Per i voicing a tre voci vedi
+`Shell voicings <https://appunti-pratica-per-chitarra-jazz.readthedocs.io/it/latest/6-accordi.html#shell-voicings>`__.
+Per separare durata, attacco e spazio tra gli accordi, usa la sezione
+`Accompagnare: attacchi e silenzi <https://appunti-pratica-per-chitarra-jazz.readthedocs.io/it/latest/7-progressioni.html#accompagnare-attacchi-e-silenzi>`__.
 
 .. BEGIN accompagnamento: generato da scripts/generate_standards.py, non modificare a mano
 
@@ -163,14 +251,45 @@ Il vocabolario è in `Voicing per il chord melody <https://appunti-pratica-per-c
 
 .. END chordmelody
 
+Quando hai suonato la prima A, prova la seconda fino alla
+battuta 23. Fai sentire il nuovo arrivo su Dm7 mantenendo
+la melodia al canto. Poi prova le battute 25–28 prima con
+tema e basso da soli. Aggiungi le altre voci dove la mano
+rimane comoda e l'attacco del tema resta chiaro.
+
 Linee per improvvisare
 ----------------------
 
-La linea suona per ogni accordo la **terza** o la **settima**, scegliendo sempre la nota più vicina alla precedente. Nelle prime quattro battute oscilla fra Do e Re: Do, terza di Am7, Re, terza di Bm7♭5 e settima di E7. Nella prima A scende poi per semitoni, Do–Si–Si–Si♭, su Dm7, G7, Cmaj7 e C♯dim7.
+La traccia delle guide tones sceglie una voce vicina a ogni
+cambio. A **2–3** si sente **Re–Re–Do**, terza di Bm7♭5,
+settima di E7 e terza di Am7. A **13–15** la voce scende
+**La–Sol♯–Sol**. A **21–23** fa **Sol–Sol–Do**, con un salto
+sul Dm7. Canta ciascun collegamento sopra la base e nota come
+il basso cambia il senso delle note che restano ferme.
 
-Nella sezione B la linea riparte dal Do e scende, Do–Si–La, poi La–Sol♯–Sol; da lì oscilla fra La, Sol♯ e Sol, settima di Bm7♭5, terza di E7 e settima di Am7. Nella seconda A resta sul Sol per Em7♭5 e A7 e sale al Do, settima di Dm7. È la stessa discesa di semitono che trovi in ogni II–V: ascoltala sotto la melodia.
+Per passare dalla linea scritta a un piccolo chorus improvvisato:
 
-Suonala prima da sola, poi con la base, poi cantala mentre accompagni con gli shell. Quando la conosci a memoria, usala come scheletro: parti da quelle note e aggiungi approcci cromatici, arpeggi e pause. Uno studio originale di un chorus completo sarà aggiunto in seguito.
+#. **A, battute 1–8.** Canta una risposta breve, per esempio due
+   attacchi e una pausa, sulla cadenza di 2–3. Ripeti il ritmo
+   alla cadenza di 4–5. Cambia soltanto l'ultima nota. A 7
+   lascia spazio per sentire l'arrivo su Do.
+#. **B, battute 9–16.** Riprendi lo stesso ritmo, una volta
+   iniziando sul battere e una volta sul levare. A 14–15
+   confronta la discesa Sol♯–Sol della traccia con Sol♯–La,
+   che rende udibile l'arrivo sulla fondamentale.
+#. **Seconda A, battute 17–24.** Parti come nella prima A,
+   ma a 22–23 usa la stessa idea ritmica per arrivare a Re
+   sul Dm7. Prova anche Sol–Fa quando vuoi sentire scendere la
+   settima della dominante.
+#. **C, battute 25–32.** Lascia una pausa all'inizio per far
+   sentire il basso. Riprendi la figura a 29–31 e chiudi su
+   una nota dell'Am7. Nel giro successivo sposta un solo
+   attacco mantenendo riconoscibile la frase.
+
+Registra un giro. Verifica se riconosci all'ascolto il ritmo
+che ritorna e se distingui il primo arrivo su Do dal successivo
+arrivo su Re. La nota bersaglio conta soprattutto quando senti
+il punto in cui arriva.
 
 .. BEGIN guide: generato da scripts/generate_standards.py, non modificare a mano
 
@@ -189,7 +308,18 @@ Suonala prima da sola, poi con la base, poi cantala mentre accompagni con gli sh
 Base per suonare
 ----------------
 
-Con la base lenta suona le fondamentali e segna con la voce l'inizio di ogni sezione. Sul tempo d'uso, a 140 BPM, tieni le crome regolari della bossa: il basso su fondamentale e quinta, con l'anticipo in levare. Ascolta come E7 torna ogni volta ad Am7.
+Le basi contano quattro colpi prima della forma in 4/4. Quella
+a **70 BPM** dura un chorus e serve a verificare le entrate.
+Suona una nota di basso per sigla alle battute 25–28, poi
+canta una guida sopra la stessa traccia. Riparti soltanto
+quando riesci a ritrovare il Re della battuta 25.
+
+Quella a **140 BPM** dura due chorus consecutivi, con un solo
+conto all'inizio. Nel primo accompagna con pochi attacchi e
+nel secondo improvvisa con la stessa figura ritmica su due
+cadenze diverse. La battuta **32** ti riporta a **1** senza
+una pausa tra i due giri. Se perdi la posizione, tieni il
+tempo e rientra al prossimo inizio di sezione.
 
 .. BEGIN base: generato da scripts/generate_standards.py, non modificare a mano
 
@@ -214,25 +344,31 @@ Con la base lenta suona le fondamentali e segna con la voce l'inizio di ogni sez
 Piano di studio
 ---------------
 
-#. Ascolta la versione di Luiz Bonfá e quella di Dexter Gordon; segna l'inizio delle quattro sezioni battendo le crome regolari.
-#. Suona le fondamentali sulla base a 70 BPM; canta il basso che scende nella sezione C.
-#. Accompagna con gli shell; senti dove le due sezioni A si separano.
-#. Suona e canta la linea delle guide tones.
-#. Impara il tema a orecchio e cerca di suonarlo con i bassi sotto, come Bonfá.
-#. Accompagna e improvvisa sulla base a 140 BPM.
-#. Trasponi la forma in Re minore.
-
-**Compito.** Suona due chorus di accompagnamento a memoria sulla base a 140 BPM, poi due chorus di improvvisazione che partano sempre dalle guide tones.
-
-**Verifica.** Sai dire, in ogni momento della forma, se il brano sta andando verso Do maggiore, verso Re minore o tornando a La minore? Su ogni E7 la tua linea passa per il Sol♯?
+#. **Ascolto e canto.** Canta l'inizio e la continuazione di
+   ciascuna A. Verifica che il conteggio prosegua anche durante
+   le note lunghe.
+#. **Forma a 70 BPM.** Conta un chorus e chiama le quattro
+   entrate a voce. Nel giro successivo metti in evidenza gli
+   arrivi a **7** (Do), **23** (Re minore) e **31** (La minore).
+#. **Accompagnamento.** Suona **25–28** prima con il solo
+   basso e poi con la base. Registra il passaggio: verifica
+   che si sentano entrambe le discese e che il terzo movimento
+   delle battute a due accordi cada in tempo.
+#. **Dal tema al solo.** Suona il tema a orecchio, poi
+   improvvisa usando la stessa cellula ritmica per collegare
+   E7–Am7 e A7–Dm7. Riascolta se i due arrivi sono distinguibili.
+#. **Due chorus a 140 BPM.** Accompagna il primo e improvvisa
+   il secondo senza fermarti. Se il passaggio tra **32 e 1**
+   fa perdere il tempo, isolalo sulla base lenta prima di
+   riprendere l'intero giro.
 
 Brani collegati
 ---------------
 
 .. BEGIN collegati: generato da scripts/generate_standards.py, non modificare a mano
 
-- :doc:`The Girl from Ipanema <the-girl-from-ipanema>`: l'altra bossa del volume nata in Brasile, in maggiore e con il bridge che si allontana dalla tonalità.
-- :doc:`Blue Bossa <blue-bossa>`: un'altra bossa in minore, con il II–V minore che torna alla tonica.
-- :doc:`Autumn Leaves <autumn-leaves>`: lo standard in minore più diffuso, con lo stesso II–V minore (m7♭5–7) e una tonalità relativa maggiore vicina.
+- :doc:`The Girl from Ipanema <the-girl-from-ipanema>`: confronta il ruolo di basso e accordi in un’altra bossa brasiliana, questa volta con una tonica maggiore.
+- :doc:`Blue Bossa <blue-bossa>`: isola il ritorno alla tonica minore in una forma più breve e confronta come i due brani si allontanano dal centro iniziale.
+- :doc:`Autumn Leaves <autumn-leaves>`: ascolta anche qui la differenza fra l’arrivo sulla relativa maggiore e il II–V che riporta alla tonica minore.
 
 .. END collegati

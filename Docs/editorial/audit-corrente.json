@@ -116,14 +116,14 @@
         "brani_collegati": "conforme"
       },
       "evidence": {
-        "historical_source_links": 2,
-        "reference_listenings": 2,
-        "guitar_listenings": 1,
-        "theory_links": 2,
+        "historical_source_links": 5,
+        "reference_listenings": 1,
+        "guitar_listenings": 2,
+        "theory_links": 1,
         "practice_links": 4,
         "related_titles": 3,
         "notes": {
-          "rimando_teoria": "2 rimando/i rilevato/i",
+          "rimando_teoria": "1 rimando/i rilevato/i",
           "rimando_pratica": "4 rimando/i rilevato/i"
         }
       }
