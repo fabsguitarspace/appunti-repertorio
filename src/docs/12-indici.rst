@@ -50,6 +50,7 @@ Per forma
 **ABAC 32**
 
 - :doc:`brani/all-of-me`
+- :doc:`brani/black-orpheus`
 - :doc:`brani/ornithology`
 - :doc:`brani/there-will-never-be-another-you`
 
@@ -99,6 +100,10 @@ Per tonalità
 
 - :doc:`brani/song-for-my-father`
 
+**La minore**
+
+- :doc:`brani/black-orpheus`
+
 **La♭ maggiore**
 
 - :doc:`brani/all-the-things-you-are`
@@ -147,6 +152,7 @@ Per tempo e feel
 
 **bossa**
 
+- :doc:`brani/black-orpheus`
 - :doc:`brani/blue-bossa`
 - :doc:`brani/song-for-my-father`
 - :doc:`brani/the-girl-from-ipanema`
@@ -198,6 +204,7 @@ Per livello
 **Livello 2**
 
 - :doc:`brani/all-the-things-you-are`
+- :doc:`brani/black-orpheus`
 - :doc:`brani/footprints`
 - :doc:`brani/honeysuckle-rose`
 - :doc:`brani/in-a-sentimental-mood`

@@ -1,0 +1,79 @@
+# Catalogo del brano: fonte unica delle parti generate della scheda (ADR 0003).
+# Nessuna melodia, in alcuna forma (ADR 0002).
+slug = "black-orpheus"
+titolo = "Black Orpheus (Manhã de Carnaval)"
+autori = [{ nome = "Luiz Bonfá", ruolo = "musica" }, { nome = "Antônio Maria", ruolo = "testo" }]
+anno = 1959
+origine = "canzone «Manhã de Carnaval», scritta per il film Orfeu Negro (1959) di Marcel Camus, ambientato a Rio de Janeiro durante il carnevale; nel jazz statunitense circola come tema da Black Orpheus"
+famiglia = "8-latin-bossa"
+forma = "ABAC 32"
+livello = 2
+tonalita = "La minore"
+chiave = "a minor"
+feel = "bossa"
+bpm_uso = 140
+bpm_studio = 70
+versione = "griglia del lead sheet in La minore di riferimento: 32 battute in quattro sezioni di 8. Le due A cominciano con le stesse quattro battute, Am–Bm7♭5–E7 ripetuto; la prima va poi verso Do maggiore, la seconda verso Re minore con Em7♭5–A7. Le sigle sono semplificate alle forme del catalogo: A- e D- diventano Am7 e Dm7, E7♭9 e A7♭9 diventano E7 e A7, C♯°7 diventa C♯dim7. L'anacrusi del tema e la coda (Am–Dm7–Am7 ripetuti) sono omesse."
+
+# ADR 0005: note al canto, una per accordo, ad altezza reale (E4 = prima corda a vuoto).
+# "-" = pausa, "?" = da trascrivere. Lo spartito si pubblica solo con canto_verificato = true.
+# Note dal lead sheet ricevuto il 10 dicembre 2026: su ogni accordo la nota che suona sull'attacco, anche se legata,
+# o la prima attaccata dopo una pausa (Do4 su Am7 alla ventisettesima battuta).
+# E7 nella seconda battuta delle A: sul terzo movimento suona ancora il La (undicesima); si prende il Sol♯ del quarto,
+# come in Body and Soul e Stella by Starlight. Nell'ultima battuta il La legato su E7 è seguito da una pausa: "-".
+# Le note sotto il Mi4 (Re4, Do4, Si3) restano all'altezza del lead sheet.
+# Verifica a orecchio sulla registrazione di riferimento da fare.
+canto_verificato = false
+
+[[sezioni]]
+nome = "A"
+battute = ["Am7", "Bm7b5 E7", "Am7", "Bm7b5 E7", "Am7", "Dm7 G7", "Cmaj7", "C#dim7"]
+canto = ["C5", "A4 G#4", "E4", "E4 E4", "C5", "A4 A4", "E4", "E4"]
+
+[[sezioni]]
+nome = "B"
+battute = ["Dm7", "G7", "C6", "Fmaj7", "Bm7b5", "E7", "Am7", "Bm7b5 E7"]
+canto = ["A4", "D4", "G4", "C4", "F4", "B3", "E4", "E4 E4"]
+
+[[sezioni]]
+nome = "A"
+battute = ["Am7", "Bm7b5 E7", "Am7", "Bm7b5 E7", "Em7b5", "A7", "Dm7", "Dm7"]
+canto = ["C5", "A4 G#4", "E4", "E4 E4", "Bb4", "G4", "A4", "A4"]
+
+[[sezioni]]
+nome = "C"
+battute = ["Dm7 Dm7/C", "Bm7b5 E7", "Am7 Am7/G", "Fmaj7", "Bm7b5", "E7", "Am7", "Bm7b5 E7"]
+canto = ["D4 E4", "B4 B4", "C4 C4", "A4", "E4", "E4", "A4", "A4 -"]
+
+[[ascolti]]
+ruolo = "riferimento"
+artista = "Luiz Bonfá"
+versione = "Solo in Rio 1959 (Smithsonian Folkways), chitarra sola, dall'LP pubblicato nel 1959 da Cook Records"
+youtube = "https://www.youtube.com/watch?v=FNK-OaWhwGU"
+compito = "È l'autore che suona il suo tema, da solo. Ascolta come tiene i bassi con il pollice sotto la melodia, poi conta le battute: riconosci dove le due sezioni A, dopo le stesse quattro battute, prendono strade diverse?"
+
+[[ascolti]]
+ruolo = "riferimento"
+artista = "Dexter Gordon"
+versione = "Gettin' Around (Blue Note), registrazione del 28 maggio 1965, con Bobby Hutcherson al vibrafono, Barry Harris al pianoforte, Bob Cranshaw al contrabbasso e Billy Higgins alla batteria"
+youtube = "https://www.youtube.com/watch?v=H7lQYgwDziQ"
+compito = "Il tema passa al sax tenore su un ritmo di bossa. Durante gli assoli segui la forma di 32 battute e segna ogni volta l'arrivo di Em7♭5–A7, l'unico punto in cui il brano va verso Re minore."
+
+[[ascolti]]
+ruolo = "chitarra"
+artista = "Paul Desmond con Jim Hall"
+versione = "Take Ten (RCA Victor), registrazione del 10 giugno 1963 alla Webster Hall di New York, con Gene Cherico al contrabbasso e Connie Kay alla batteria"
+youtube = "https://www.youtube.com/watch?v=3CuIwB9YrSc"
+compito = "Mentre il sax suona il tema, ascolta come Jim Hall accompagna: accordi brevi o note lunghe? Nel suo assolo cerca il Sol♯ sopra E7, la nota che riporta ogni volta a La minore."
+
+[[collegati]]
+slug = "the-girl-from-ipanema"
+motivo = "l'altra bossa del volume nata in Brasile, in maggiore e con il bridge che si allontana dalla tonalità"
+
+[[collegati]]
+slug = "blue-bossa"
+motivo = "un'altra bossa in minore, con il II–V minore che torna alla tonica"
+
+[[collegati]]
+slug = "autumn-leaves"
+motivo = "lo standard in minore più diffuso, con lo stesso II–V minore (m7♭5–7) e una tonalità relativa maggiore vicina"

@@ -19,6 +19,10 @@ Brani
      - Forma
      - Tonalità
      - Livello
+   * - :doc:`brani/black-orpheus`
+     - ABAC 32
+     - La minore
+     - 2
    * - :doc:`brani/blue-bossa`
      - AB 16
      - Do minore
@@ -35,6 +39,7 @@ Brani
 .. toctree::
    :hidden:
 
+   brani/black-orpheus
    brani/blue-bossa
    brani/song-for-my-father
    brani/the-girl-from-ipanema
