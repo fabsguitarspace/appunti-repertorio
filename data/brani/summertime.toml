@@ -4,7 +4,7 @@ slug = "summertime"
 titolo = "Summertime"
 autori = [{ nome = "George Gershwin", ruolo = "musica" }, { nome = "DuBose Heyward", ruolo = "testo" }]
 anno = 1935
-origine = "ninna nanna cantata da Clara nel primo atto dell'opera Porgy and Bess (1935), su una poesia di DuBose Heyward; dal jazz degli anni Trenta in poi è suonata soprattutto come tema strumentale in minore"
+origine = "ninna nanna di Clara nel primo atto di Porgy and Bess (1935), poi entrata nel repertorio jazz vocale e strumentale"
 famiglia = "6-swing-medium"
 forma = "ABAC 16"
 livello = 1
@@ -13,7 +13,7 @@ chiave = "d minor"
 feel = "medium swing"
 bpm_uso = 120
 bpm_studio = 60
-versione = "Griglia di studio in Re minore, la tonalità del lead sheet usato per la scheda; molte versioni, anche vocali, sono in altre tonalità minori: 16 battute in quattro frasi da quattro, ABAC. Due sigle nella stessa battuta durano due movimenti ciascuna. Le triadi minori sono rese come accordi di settima e le dominanti sono riportate senza ♯9."
+versione = "Griglia di studio in Re minore, in 4/4, con quattro frasi di quattro battute. Ogni sigla dura una battuta intera o due movimenti quando ne compaiono due. I minori sono resi come accordi di settima e le dominanti sono riportate senza ♯9. Le incisioni possono usare tonalità e armonizzazioni diverse."
 
 # ADR 0005: note al canto, una per accordo, ad altezza reale (E4 = prima corda a vuoto).
 # "-" = pausa, "?" = da trascrivere. Lo spartito si pubblica solo con canto_verificato = true.
@@ -48,32 +48,39 @@ canto = ["C4", "A4 F4", "D4", "D4 A4"]
 
 [[ascolti]]
 ruolo = "riferimento"
+artista = "Abbie Mitchell con George Gershwin"
+versione = "Summertime, registrazione della prova di Porgy and Bess del 19 luglio 1935, ripubblicata in Gershwin Performs Gershwin"
+youtube = "https://www.youtube.com/watch?v=zAsWSFF_55o"
+compito = "Canta la prima frase con Mitchell. Riascolta la durata delle note tenute e il respiro prima della frase successiva. Rifai lo stesso passaggio a voce sola e controlla se conservi il ritmo del canto."
+
+[[ascolti]]
+ruolo = "riferimento"
 artista = "Miles Davis e Gil Evans"
-versione = "Summertime, da Porgy and Bess (Columbia, 1959), incisa il 4 agosto 1958 al 30th Street Studio di New York con l'orchestra arrangiata e diretta da Gil Evans, Paul Chambers al contrabbasso e Philly Joe Jones alla batteria"
-youtube = "https://www.youtube.com/watch?v=g7oFAYru2nU"
-compito = "Segui la tromba e conta i giri da sedici battute. Dividi ogni giro in quattro frasi da quattro e segna dove la tromba si ferma su una nota lunga. Poi lascia la tromba e ascolta l'orchestra: canta la figura che ritorna sotto il tema e verifica se la ritrovi anche nei giri successivi."
+versione = "Summertime, da Porgy and Bess (Columbia, 1959), incisa il 4 agosto 1958 al Columbia 30th Street Studio di New York con l'orchestra diretta da Gil Evans, Paul Chambers al contrabbasso e Jimmy Cobb alla batteria"
+youtube = "https://www.youtube.com/watch?v=EPj22GjTUzw"
+compito = "Segui la figura dell'orchestra dietro Miles e prova a canticchiarla quando il solista lascia una pausa. Al secondo ascolto tieni la stessa pulsazione e nota quante note può lasciare sospese la frase mentre l'orchestra continua."
 
 [[ascolti]]
 ruolo = "riferimento"
 artista = "John Coltrane"
-versione = "Summertime, da My Favorite Things (Atlantic, 1961), incisa nell'ottobre 1960 agli Atlantic Studios di New York con McCoy Tyner al pianoforte, Steve Davis al contrabbasso ed Elvin Jones alla batteria"
-youtube = "https://www.youtube.com/watch?v=wG6Is9XXmzw"
-compito = "Il tempo è molto più veloce di quello di Miles Davis. Durante il tema conta soltanto i primi battere delle quattro frasi. Sotto l'assolo segui il contrabbasso e cerca il punto in cui l'armonia si apre verso il maggiore, all'inizio dell'ultima frase (battuta 13 della griglia): se lo ritrovi a ogni chorus, stai tenendo la forma."
+versione = "Summertime, da My Favorite Things (Atlantic, 1961), incisa al sax tenore il 24 ottobre 1960 agli Atlantic Studios di New York con McCoy Tyner, Steve Davis ed Elvin Jones"
+youtube = "https://www.youtube.com/watch?v=0p7HhzzfgyE"
+compito = "Individua l'ingresso del tema dopo l'introduzione. Al secondo passaggio tieni una pulsazione più larga, in due, e segui il contrabbasso quando il tenore infittisce le frasi. Riconosci dove la frase si chiude mentre il gruppo continua a spingere?"
 
 [[ascolti]]
 ruolo = "chitarra"
 artista = "Joe Pass"
-versione = "Summertime, da Catch Me! (Pacific Jazz, 1963), incisa nel luglio 1963 ai Pacific Jazz Studios di Hollywood con Clare Fischer al pianoforte e all'organo"
-youtube = "https://www.youtube.com/watch?v=wjv_TqXgvh0"
-compito = "Ascolta come Pass espone il tema sulla chitarra elettrica: segna le note lunghe di fine frase e nota che cosa suona l'accompagnamento in quei punti. Nell'assolo cerca le battute 7–8 e 14–16, dove la dominante riporta a Re minore, e canta la nota su cui la frase si chiude."
+versione = "Summertime, da Catch Me! (Pacific Jazz, 1963), registrata il 19 luglio ai Pacific Jazz Studios di Los Angeles con Clare Fischer, Albert Stinson e Colin Bailey"
+youtube = "https://www.youtube.com/watch?v=lHtzVHVb9UE"
+compito = "Vai a 5:50, dove inizia il brano. Segui la chitarra mentre espone il tema e scegli una frase con una nota tenuta. Riascoltala seguendo soltanto basso e batteria. Poi prova a cantare la frase sopra la pulsazione che hai sentito, usando lo stesso spazio alla fine."
 
 [[collegati]]
 slug = "autumn-leaves"
-motivo = "allena lo stesso II–V minore (semidiminuito e dominante verso la tonica minore) in una forma di 32 battute che alterna tonica minore e relativa maggiore"
+motivo = "confronta il suono della relativa maggiore e il ritorno alla tonica minore in un giro di 32 battute"
 
 [[collegati]]
 slug = "blue-bossa"
-motivo = "è un'altra forma breve di 16 battute in minore, con un viaggio verso il iv e un II–V che riporta alla tonica"
+motivo = "confronta due forme di sedici battute: entrambe toccano il iv e tornano alla tonica con un II–V minore, ma il cambio di centro nella parte finale cade in un punto diverso"
 
 [[collegati]]
 slug = "black-orpheus"

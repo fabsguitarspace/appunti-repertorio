@@ -14,7 +14,7 @@ Summertime
    * - Anno
      - 1935
    * - Origine
-     - ninna nanna cantata da Clara nel primo atto dell'opera Porgy and Bess (1935), su una poesia di DuBose Heyward; dal jazz degli anni Trenta in poi è suonata soprattutto come tema strumentale in minore
+     - ninna nanna di Clara nel primo atto di Porgy and Bess (1935), poi entrata nel repertorio jazz vocale e strumentale
    * - Forma
      - ABAC 16
    * - Tonalità
@@ -26,90 +26,100 @@ Summertime
    * - Famiglia
      - :doc:`../6-swing-medium`
    * - Versione seguita
-     - Griglia di studio in Re minore, la tonalità del lead sheet usato per la scheda; molte versioni, anche vocali, sono in altre tonalità minori: 16 battute in quattro frasi da quattro, ABAC. Due sigle nella stessa battuta durano due movimenti ciascuna. Le triadi minori sono rese come accordi di settima e le dominanti sono riportate senza ♯9.
+     - Griglia di studio in Re minore, in 4/4, con quattro frasi di quattro battute. Ogni sigla dura una battuta intera o due movimenti quando ne compaiono due. I minori sono resi come accordi di settima e le dominanti sono riportate senza ♯9. Le incisioni possono usare tonalità e armonizzazioni diverse.
 
 .. END identita
 
 Perché studiarlo
 ----------------
 
-Summertime ha soltanto sedici battute e tre centri: **Re minore**,
-**Sol minore** (il iv) e, per una battuta, **Fa maggiore**. Gli
-accordi cambiano poco, perciò hai il tempo di sentire dove ti trovi
-nella forma. Le tre cadenze minori, **Em7♭5–A7** alle battute 7–8,
-14 e 16, ti allenano a preparare la tonica minore con il II–V.
+Nelle sedici battute di *Summertime* puoi far sentire la forma
+con una frase breve e pochi cambi di nota. Le due A partono da
+tre battute di Dm7. La prima, a **4–5**, apre verso Sol minore.
+La seconda, a **12–13**, prepara Fa maggiore. Prova a mantenere
+lo stesso ritmo nei due passaggi e a far sentire quale accordo
+sta arrivando.
 
-È un buon primo brano in minore da suonare in una jam session: la
-griglia si impara in pochi minuti, mentre il lavoro sul suono, sul
-fraseggio e sulle note di arrivo non si esaurisce.
+Sulle battute di Dm7 hai tempo per ripetere una figura e
+variarne l'attacco. Nei raccordi, una nota ben scelta può
+bastare a far sentire dove va la frase.
 
 Storia e contesto
 -----------------
 
-George Gershwin comincia a scrivere **Summertime** alla fine del
-1933 e la completa all'inizio del 1934: è il primo brano finito
-dell'opera *Porgy and Bess*. Il testo è una poesia di DuBose
-Heyward, autore del romanzo *Porgy* da cui nasce l'opera. Nel primo
-atto la canta Clara come ninna nanna al suo bambino. L'opera debutta
-a Boston il 30 settembre 1935 e a New York, all'Alvin Theatre, il
-10 ottobre. La prima incisione è di Abbie Mitchell, la prima Clara,
-il 19 luglio 1935, con Gershwin al pianoforte e alla direzione.
-Gershwin voleva che il brano suonasse come un canto popolare, senza
-citare spiritual esistenti.
-`Wikipedia, Summertime <https://en.wikipedia.org/wiki/Summertime_(George_Gershwin_song)>`__,
-`JazzStandards.com, Summertime <https://www.jazzstandards.com/compositions-0/summertime.htm>`__.
+*Summertime* nasce come ninna nanna di Clara nel primo atto di
+*Porgy and Bess*. La musica è di George Gershwin. Il testo è
+tradizionalmente attribuito a DuBose Heyward, mentre lo spartito
+a stampa del 1935 conservato allo Smithsonian accredita
+DuBose Heyward e Ira Gershwin. Abbie Mitchell, la prima Clara,
+si sente nella registrazione della prova del 19 luglio 1935,
+con Gershwin al pianoforte. L'opera debutta al Colonial Theatre
+di Boston il 30 settembre dello stesso anno.
+`Smithsonian, spartito del 1935 <https://www.si.edu/object/summertime%3Anmah_681466>`__,
+`National Library of New Zealand, registrazione della prova <https://natlib.govt.nz/records/21556128>`__,
+`Library of Congress, Porgy and Bess <https://wwws.loc.gov/exhibits/treasures/tr33a.html>`__.
 
-Nel jazz il brano diventa presto un tema strumentale. Nel 1958 Miles
-Davis e Gil Evans dedicano all'opera un intero album per orchestra,
-*Porgy and Bess*, pubblicato da Columbia nel 1959. Nell'ottobre 1960
-John Coltrane lo incide al tenore in *My Favorite Things*, con un
-tempo molto più veloce e assoli lunghi su una forma di sole sedici
-battute.
-`Wikipedia, Porgy and Bess (Miles Davis) <https://en.wikipedia.org/wiki/Porgy_and_Bess_(Miles_Davis_album)>`__,
-`Wikipedia, My Favorite Things <https://en.wikipedia.org/wiki/My_Favorite_Things_(John_Coltrane_album)>`__.
+Miles Davis e Gil Evans riprendono il brano in *Porgy and Bess*,
+registrato nel 1958. La figura dell'orchestra permette a Miles
+di lasciare spazio fra le frasi. Nel quartetto di Coltrane,
+inciso nel 1960, il tenore lavora sopra una pulsazione più rapida.
+Joe Pass porta il tema sulla chitarra elettrica nel quartetto di
+*Catch Me!* del 1963. I tre ascolti mostrano modi diversi di
+lasciare al tema il proprio respiro.
+`Miles Davis, Porgy and Bess <https://www.milesdavis.com/albums/porgy-and-bess/>`__,
+`Jazz Discography Project, Coltrane <https://www.jazzdisco.org/john-coltrane/discography/>`__,
+`Jazz Discography Project, Pacific Jazz <https://www.jazzdisco.org/pacific-jazz-records/discography-1963-1964/>`__.
 
 Ascolti guidati
 ---------------
 
 .. BEGIN ascolti: generato da scripts/generate_standards.py, non modificare a mano
 
-- **Miles Davis e Gil Evans** — Summertime, da Porgy and Bess (Columbia, 1959), incisa il 4 agosto 1958 al 30th Street Studio di New York con l'orchestra arrangiata e diretta da Gil Evans, Paul Chambers al contrabbasso e Philly Joe Jones alla batteria (versione di riferimento).
+- **Abbie Mitchell con George Gershwin** — Summertime, registrazione della prova di Porgy and Bess del 19 luglio 1935, ripubblicata in Gershwin Performs Gershwin (versione di riferimento).
 
-  `Ascolta su YouTube <https://www.youtube.com/watch?v=g7oFAYru2nU>`__
+  `Ascolta su YouTube <https://www.youtube.com/watch?v=zAsWSFF_55o>`__
 
-  **Compito.** Segui la tromba e conta i giri da sedici battute. Dividi ogni giro in quattro frasi da quattro e segna dove la tromba si ferma su una nota lunga. Poi lascia la tromba e ascolta l'orchestra: canta la figura che ritorna sotto il tema e verifica se la ritrovi anche nei giri successivi.
+  **Compito.** Canta la prima frase con Mitchell. Riascolta la durata delle note tenute e il respiro prima della frase successiva. Rifai lo stesso passaggio a voce sola e controlla se conservi il ritmo del canto.
 
-- **John Coltrane** — Summertime, da My Favorite Things (Atlantic, 1961), incisa nell'ottobre 1960 agli Atlantic Studios di New York con McCoy Tyner al pianoforte, Steve Davis al contrabbasso ed Elvin Jones alla batteria (versione di riferimento).
+- **Miles Davis e Gil Evans** — Summertime, da Porgy and Bess (Columbia, 1959), incisa il 4 agosto 1958 al Columbia 30th Street Studio di New York con l'orchestra diretta da Gil Evans, Paul Chambers al contrabbasso e Jimmy Cobb alla batteria (versione di riferimento).
 
-  `Ascolta su YouTube <https://www.youtube.com/watch?v=wG6Is9XXmzw>`__
+  `Ascolta su YouTube <https://www.youtube.com/watch?v=EPj22GjTUzw>`__
 
-  **Compito.** Il tempo è molto più veloce di quello di Miles Davis. Durante il tema conta soltanto i primi battere delle quattro frasi. Sotto l'assolo segui il contrabbasso e cerca il punto in cui l'armonia si apre verso il maggiore, all'inizio dell'ultima frase (battuta 13 della griglia): se lo ritrovi a ogni chorus, stai tenendo la forma.
+  **Compito.** Segui la figura dell'orchestra dietro Miles e prova a canticchiarla quando il solista lascia una pausa. Al secondo ascolto tieni la stessa pulsazione e nota quante note può lasciare sospese la frase mentre l'orchestra continua.
 
-- **Joe Pass** — Summertime, da Catch Me! (Pacific Jazz, 1963), incisa nel luglio 1963 ai Pacific Jazz Studios di Hollywood con Clare Fischer al pianoforte e all'organo (versione per chitarra).
+- **John Coltrane** — Summertime, da My Favorite Things (Atlantic, 1961), incisa al sax tenore il 24 ottobre 1960 agli Atlantic Studios di New York con McCoy Tyner, Steve Davis ed Elvin Jones (versione di riferimento).
 
-  `Ascolta su YouTube <https://www.youtube.com/watch?v=wjv_TqXgvh0>`__
+  `Ascolta su YouTube <https://www.youtube.com/watch?v=0p7HhzzfgyE>`__
 
-  **Compito.** Ascolta come Pass espone il tema sulla chitarra elettrica: segna le note lunghe di fine frase e nota che cosa suona l'accompagnamento in quei punti. Nell'assolo cerca le battute 7–8 e 14–16, dove la dominante riporta a Re minore, e canta la nota su cui la frase si chiude.
+  **Compito.** Individua l'ingresso del tema dopo l'introduzione. Al secondo passaggio tieni una pulsazione più larga, in due, e segui il contrabbasso quando il tenore infittisce le frasi. Riconosci dove la frase si chiude mentre il gruppo continua a spingere?
+
+- **Joe Pass** — Summertime, da Catch Me! (Pacific Jazz, 1963), registrata il 19 luglio ai Pacific Jazz Studios di Los Angeles con Clare Fischer, Albert Stinson e Colin Bailey (versione per chitarra).
+
+  `Ascolta su YouTube <https://www.youtube.com/watch?v=lHtzVHVb9UE>`__
+
+  **Compito.** Vai a 5:50, dove inizia il brano. Segui la chitarra mentre espone il tema e scegli una frase con una nota tenuta. Riascoltala seguendo soltanto basso e batteria. Poi prova a cantare la frase sopra la pulsazione che hai sentito, usando lo stesso spazio alla fine.
 
 .. END ascolti
 
 Imparare la melodia a orecchio
 ------------------------------
 
-#. Con la versione di Miles Davis canta solo la prima frase, fino
-   alla nota lunga. Conta quattro battute e verifica che la frase,
-   con la sua nota tenuta, le riempia tutte.
-#. Le frasi **A** (battute 1–4 e 9–12) cominciano nello stesso
-   modo. Cantale una dopo l'altra e nota dove la seconda prende
-   un'altra strada. Fai lo stesso con **B** e **C**: B scende verso
-   la dominante, C si apre su Fa maggiore e torna a Re minore.
-#. Un ascolto può essere in un'altra tonalità. Prima di cercare le
-   note sulla chitarra, trova la tonica della registrazione e canta
-   il tema partendo da lì. Poi cercalo in Re minore sulle prime
-   tre corde, sopra la base.
-#. Suona il tema sulla base lenta. Prova a ripartire dalle battute
-   **5, 9 e 13** senza ricominciare dall'inizio: se ritrovi la
-   frase giusta, hai imparato la forma insieme alla melodia.
+#. Ascolta la voce di Abbie Mitchell. Canta la prima frase
+   sulla registrazione, poi ripetila senza accompagnamento.
+   Tieni memoria di quando comincia, di quanto dura la nota
+   tenuta e di quanto spazio resta prima della frase seguente.
+#. In Joe Pass cerca i due inizi che riconosci come A. Canta
+   l'attacco comune e poi, separatamente, il finale di ciascuna
+   frase. Usa il basso e la batteria per tenere il conto anche
+   dove la chitarra lascia spazio.
+#. Prima di suonare sulla base, senti il Re come nota di casa.
+   Canta la frase in rapporto a quel Re e cerca sulla chitarra
+   gli intervalli che hai appena cantato. La registrazione che
+   usi per imparare il tema può essere in un'altra tonalità.
+#. Sulla base lenta prepara quattro ingressi, alle battute
+   **1, 5, 9 e 13**. Nel primo giro canta tutto il tema. Poi
+   lascia passare una frase in silenzio e rientra direttamente
+   su quella successiva.
 
 Mappa della forma
 -----------------
@@ -141,54 +151,67 @@ Mappa della forma
 Lettura armonica
 ----------------
 
-**Battute 1–4.** Re minore per tre battute e mezzo. Sul terzo
-movimento della battuta 4 il Fa di Dm7 sale a **Fa♯**: D7 è la
-dominante di Sol minore e il Fa♯ porta al Sol della battuta 5.
+**Battute 1–5.** Dm7 tiene il centro di Re minore. Sul terzo
+movimento di **4** il Fa sale a **Fa♯** e Dm7 diventa D7.
+La nuova terza può salire ancora a Sol, mentre il Do di D7
+può scendere a Si♭. Il passaggio **D7–Gm7** fa sentire un
+arrivo sul iv di Re minore.
 
-**Battute 5–8.** Due battute di **Gm7**, il iv grado, poi il II–V
-minore **Em7♭5–A7**. Il Do♯ di A7 è la sensibile di Re e risolve
-sul Re della battuta 9; il Sol, settima di A7, scende al Fa, terza
-di Dm7.
+**Battute 5–9.** Dopo due battute di Gm7, il **II–V minore**
+**Em7♭5–A7** prepara il ritorno su Dm7. Il Do♯ di A7 può
+salire a Re e il Sol può scendere a Fa. Canta una risoluzione
+alla volta. Fa♯–Sol a 4–5 e Do♯–Re a 8–9 fanno sentire due
+arrivi diversi con lo stesso movimento di semitono.
 
-**Battute 9–12.** La seconda A ripete la tonica, ma a battuta 12
-la griglia prende un'altra strada: **Gm7–C7** è il II–V di Fa
-maggiore.
+**Battute 9–13.** La seconda A riparte da Dm7. A **12** Gm7
+dura due movimenti e C7 entra sul terzo. È il **II–V di Fa**.
+Su Fmaj7 a **13** il Mi può restare come settima maggiore e
+il Si♭ di C7 può scendere a La. È un passaggio breve sulla
+relativa maggiore.
 
-**Battute 13–16.** **Fmaj7** è la relativa maggiore, l'unico
-accordo maggiore del brano. Subito dopo Em7♭5–A7 riporta a Re
-minore. La battuta 16 ripete lo stesso II–V e rilancia il chorus.
+**Battute 14–16.** Il II–V di **14** risolve su Dm7 a **15**.
+A **16** lo stesso II–V prepara il successivo **1**. Quando
+studi una chiusura, fermati sull'arrivo di **15** e lascia
+risuonare Dm7. Per studiare la ripartenza suona anche il turnaround.
 
-Molte versioni arricchiscono la griglia, per esempio con Dm6 sulla
-tonica, una linea cromatica nelle battute 1–4 o un II–V più fitto
-verso la relativa. La scheda segue la griglia essenziale del lead
-sheet: imparala così, poi confrontala con le versioni che ascolti.
+In altre griglie le due metà sono contate come otto battute
+ciascuna. La versione di iReal Pro riportata da *Jazz Changes*
+inserisce, per esempio, un II–V minore alla seconda e alla
+decima battuta, dove questa scheda tiene Dm7. Prima di
+accompagnare un'incisione, controlla il suo basso e i punti
+d'arrivo. Nelle basi qui la forma è **ABAC**, in quattro
+frasi di quattro battute.
+`Confronto delle griglie <https://jazzchanges.app/summertime/>`__.
 
-Per approfondire il ruolo del II–V e della dominante nella tonalità
-minore, vedi
+Per approfondire il rapporto fra tono minore e dominante, vedi
 `Tonalità minore negli Appunti di Teoria <https://appunti-di-teoria-e-armonia-per-chitarra-jazz.readthedocs.io/it/latest/6-armonia-funzionale.html#tonalita-minore-un-sistema-non-stabile>`__.
 
 Accompagnamento
 ---------------
 
-#. **Una presa per la tonica.** Le prime tre battute usano lo
-   stesso shell di Dm7 sulle corde 5-4-3 (tasti 5-3-5). Suona un
-   attacco sul secondo e uno sul quarto movimento e lascia
-   suonare il resto: in medium swing la pulsazione la tiene il
-   basso.
-#. **Un solo dito per D7.** A battuta 4, da Dm7 a D7 cambia una
-   sola nota: il Fa sulla quarta corda sale al Fa♯ (tasto 4).
-   Canta il Fa♯ mentre lo suoni e senti come chiede il Sol di Gm7.
-#. **II–V con quattro note.** Em7♭5 nella TAB ha quattro voci,
-   per far sentire anche la quinta diminuita. Da Em7♭5 ad A7 il
-   Re scende al Do♯: cerca questo movimento sulla terza corda e
-   ripetilo alle battute 7–8, 14 e 16.
-#. **Battute 12–13.** Gm7–C7–Fmaj7 è l'unico II–V verso il
-   maggiore. Suonalo lento da solo, poi con la base, e verifica
-   che il cambio a metà della battuta 12 cada sul terzo movimento.
+#. **Segna i cambi.** Suona gli shell della TAB sul primo movimento
+   e aggiungi un attacco sul terzo dove ci sono due sigle, a
+   **4, 12, 14 e 16**. Quando i cambi sono in tempo, prova un
+   attacco breve sul secondo o sul quarto nelle battute con un
+   solo accordo. Mantieni il walking bass della base come
+   riferimento anche durante le pause.
+#. **Muovi una nota a 4–5.** Nella TAB Dm7 e D7 sono sulle corde
+   5–4–3. Al passaggio a D7 il Fa sale dal terzo al quarto tasto
+   sulla quarta corda. Nello shell di Gm7 quella stessa corda
+   torna al Fa. Se vuoi sentire Fa♯–Sol, canta il Sol sopra
+   l'accordo di arrivo o ascoltalo nel basso.
+#. **Segui le voci nei due II–V.** Da Em7♭5 ad A7 il Re della
+   terza corda scende a Do♯. Il semidiminuito della TAB ha quattro
+   suoni per includere anche la quinta diminuita. A **12–13**
+   ascolta invece il Si♭ che resta da Gm7 a C7 e scende a La
+   su Fmaj7. Isola la terza corda, poi rimetti le altre voci.
+#. **Lascia spazio al tema.** Mentre lo canti, prova a tenere un
+   accordo sotto una nota lunga e a rispondere con un colpo breve
+   alla fine della frase. Tieni lo stesso tempo nelle due versioni.
 
-Per i voicing a tre voci vedi
+Per le diteggiature essenziali, vedi
 `Shell voicings <https://appunti-pratica-per-chitarra-jazz.readthedocs.io/it/latest/6-accordi.html#shell-voicings>`__.
-Per lavorare su attacchi e pause, usa la sezione
+Per il ritmo dell'accompagnamento, vedi
 `Accompagnare: attacchi e silenzi <https://appunti-pratica-per-chitarra-jazz.readthedocs.io/it/latest/7-progressioni.html#accompagnare-attacchi-e-silenzi>`__.
 
 .. BEGIN accompagnamento: generato da scripts/generate_standards.py, non modificare a mano
@@ -226,31 +249,38 @@ Il vocabolario è in `Voicing per il chord melody <https://appunti-pratica-per-c
 
 .. END chordmelody
 
+Dopo la prima A, collega **4–5** e **12–13** con tema e basso.
+Aggiungi le voci interne sui punti d'arrivo. Nei raccordi con
+due accordi per battuta, studia prima il cambio del basso sul
+terzo movimento. Registra le due frasi e verifica che la
+melodia resti chiara mentre le voci sotto cambiano.
+
 Linee per improvvisare
 ----------------------
 
-La traccia delle guide tones resta quasi ferma. Nella prima A tiene
-il **Fa**, terza di Dm7, e a battuta 4 sale al **Fa♯** di D7. Su
-Gm7 torna al Fa, che ora è la settima. Alle battute 7–8 tiene il
-**Sol**, terza di Em7♭5 e settima di A7, che scende al Fa di Dm7 a
-battuta 9. Nella C la voce scende **Mi–Re–Do♯–Do**, un tono e poi
-due semitoni, da Fmaj7 a Em7♭5, A7 e Dm7.
+La traccia delle guide tones fa sentire tre movimenti utili.
+A **4–5** canta **Fa–Fa♯–Fa**. L'ultimo Fa è la settima di Gm7.
+A **7–9** il **Sol** resta da Em7♭5 ad A7 e scende a **Fa** su
+Dm7. A **12–15** la guida fa **Fa–Mi–Mi–Re–Do♯–Do**. Il Mi
+resta da C7 a Fmaj7. Prova poi **Do♯–Re** al posto di Do♯–Do
+per sentire la risoluzione sulla fondamentale di Dm7.
 
-#. **A, battute 1–4.** Improvvisa con poche note intorno al Fa e
-   lascia spazio. A battuta 4 arriva sul Fa♯ esattamente sul terzo
-   movimento.
-#. **B, battute 5–8.** Su Gm7 riprendi la stessa idea ritmica e
-   chiudi sul Fa. Su A7 cerca il Do♯ e risolvi sul Re della
-   battuta 9.
-#. **A, battute 9–12.** Ripeti la frase della prima A e cambia
-   solo la fine: su C7 arriva al Mi.
-#. **C, battute 13–16.** Su Fmaj7 tieni il Mi, poi scendi Re–Do♯
-   verso il Do o il Re di Dm7. A battuta 16 lascia una pausa
-   prima di ripartire.
+Usa un ritmo che riesci a cantare, per esempio due attacchi
+brevi e una pausa, e portalo attraverso le quattro frasi.
 
-Registra due chorus. Riascoltandoli, verifica di sentire la
-differenza fra la cadenza verso Sol minore (battute 4–5) e quella
-verso Re minore (battute 8–9).
+#. **Prima A.** Fai sentire la cellula su Dm7 e ripetila.
+   A **4–5** cambia la nota d'arrivo e prova Fa♯–Sol.
+#. **B.** Conserva lo stesso ritmo ma lascia una battuta di
+   spazio prima del II–V. Su A7 scegli se far salire Do♯ a Re
+   o far scendere Sol a Fa.
+#. **Seconda A.** Riprendi la cellula di partenza. Tra **12 e
+   13** prova a tenere il Mi sopra il cambio del basso.
+#. **C.** Ripeti la cellula una sola volta e falla arrivare
+   sul Dm7 a **15**. A **16** lascia passare il turnaround,
+   poi riprendi la frase all'inizio del giro seguente.
+
+Registra un chorus. Riascolta se si riconosce la stessa idea
+ritmica e se si distinguono gli arrivi a **5, 9 e 13**.
 
 .. BEGIN guide: generato da scripts/generate_standards.py, non modificare a mano
 
@@ -269,16 +299,16 @@ verso Re minore (battute 8–9).
 Base per suonare
 ----------------
 
-Le basi contano quattro colpi prima della forma. Quella a **60 BPM**
-dura un chorus: suona lo shell di ogni battuta, poi rifai il giro
-cantando la traccia delle guide tones sopra la base. Ascolta il
-basso a battuta 13: è il punto in cui la griglia si apre su Fa
-maggiore.
+Entrambe le basi hanno quattro colpi di conto e la stessa
+forma in 4/4. Quella a **60 BPM** dura un chorus. Nel primo
+passaggio suona i bassi dei cambi. Nel secondo lascia il
+registro grave alla base e canta una voce mentre il basso
+arriva a Sol a **5**, a Re a **9** e a Fa a **13**.
 
-Quella a **120 BPM** dura due chorus senza pause in mezzo. Nel primo
-accompagna, nel secondo improvvisa. Sedici battute passano in fretta:
-se perdi il punto, aspetta la battuta 13 su Fa maggiore e rientra
-alla battuta 1 del chorus successivo.
+Quella a **120 BPM** dura due chorus consecutivi, con un solo
+conto all'inizio. Accompagna il primo e improvvisa il secondo.
+Se perdi la forma, continua a tenere il tempo e cerca
+Gm7–C7–Fmaj7 a **12–13**, poi rientra su **1**.
 
 .. BEGIN base: generato da scripts/generate_standards.py, non modificare a mano
 
@@ -303,29 +333,28 @@ alla battuta 1 del chorus successivo.
 Piano di studio
 ---------------
 
-#. **Ascolto e canto.** Canta la prima frase sulla versione di
-   Miles Davis e conta quattro battute. Riesci a cantare le quattro
-   frasi di seguito senza perdere il conto?
-#. **Forma a 60 BPM.** Suona gli shell sulla base lenta e chiama
-   a voce l'inizio di ogni frase (1, 5, 9, 13). Ci riesci senza
-   guardare la griglia?
-#. **Tema a orecchio.** Suona il tema in Re minore sulla base lenta.
-   Registralo e verifica che le note lunghe cadano alle battute 3–4,
-   7–8, 11–12 e 15–16, come quelle degli ascolti.
-#. **Guide tones.** Suona la traccia delle guide tones e poi
-   improvvisa partendo da ciascuna nota. Fa♯ a battuta 4 e Do♯ alle
-   battute 8, 14 e 16 cadono sul cambio?
-#. **Due chorus a 120 BPM.** Accompagna il primo chorus e improvvisa
-   il secondo senza fermarti. Se il passaggio fra la battuta 16 e la
-   battuta 1 ti fa perdere il tempo, ripetilo sulla base lenta.
+#. **Canta il tema.** Memorizza quattro frasi. Canta una frase
+   alla volta mentre tieni la pulsazione e verifica dove
+   respiri prima di riprendere.
+#. **Riconosci la forma.** Con la base lenta chiama
+   **1, 5, 9 e 13**. Poi riprova entrando direttamente a **5**
+   o a **13** dopo quattro battute di silenzio.
+#. **Accompagna.** Registra un giro di shell. Controlla che la
+   seconda sigla cada sul terzo movimento a **4, 12, 14 e 16**.
+   Ripeti il giro con meno attacchi conservando tutti i cambi.
+#. **Improvvisa.** Usa una sola cellula per le due A. Riascolta
+   come cambia il finale della frase quando vai a Sol minore
+   e quando vai a Fa maggiore.
+#. **Suona due chorus a 120 BPM.** Passa dall'accompagnamento
+   all'improvvisazione senza interrompere il tempo a **16–1**.
 
 Brani collegati
 ---------------
 
 .. BEGIN collegati: generato da scripts/generate_standards.py, non modificare a mano
 
-- :doc:`Autumn Leaves <autumn-leaves>`: allena lo stesso II–V minore (semidiminuito e dominante verso la tonica minore) in una forma di 32 battute che alterna tonica minore e relativa maggiore.
-- :doc:`Blue Bossa <blue-bossa>`: è un'altra forma breve di 16 battute in minore, con un viaggio verso il iv e un II–V che riporta alla tonica.
+- :doc:`Autumn Leaves <autumn-leaves>`: confronta il suono della relativa maggiore e il ritorno alla tonica minore in un giro di 32 battute.
+- :doc:`Blue Bossa <blue-bossa>`: confronta due forme di sedici battute: entrambe toccano il iv e tornano alla tonica con un II–V minore, ma il cambio di centro nella parte finale cade in un punto diverso.
 - :doc:`Black Orpheus (Manhã de Carnaval) <black-orpheus>`: confronta l'arrivo sul iv minore e la relativa maggiore in un altro tema minore, con la stessa catena semidiminuito–dominante–tonica.
 
 .. END collegati
