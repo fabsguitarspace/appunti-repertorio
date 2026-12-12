@@ -215,5 +215,6 @@ Brani collegati
 
 - :doc:`Satin Doll <satin-doll>`: un altro medium swing in forma AABA, utile per confrontare il fraseggio sulle sezioni ripetute.
 - :doc:`I Got Rhythm <i-got-rhythm>`: stessa forma di 32 battute, con un bridge costruito sulla successione di dominanti.
+- :doc:`Scrapple from the Apple <scrapple-from-the-apple>`: il tema di Charlie Parker scritto sugli accordi delle sezioni A, con il bridge dei rhythm changes.
 
 .. END collegati

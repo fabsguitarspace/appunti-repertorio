@@ -1,0 +1,72 @@
+# Catalogo del brano: fonte unica delle parti generate della scheda (ADR 0003).
+# Nessuna melodia, in alcuna forma (ADR 0002).
+slug = "scrapple-from-the-apple"
+titolo = "Scrapple from the Apple"
+autori = [{ nome = "Charlie Parker", ruolo = "musica" }]
+anno = 1947
+origine = "tema bebop con le A sugli accordi di Honeysuckle Rose (Fats Waller, 1929) e il bridge sui rhythm changes, inciso per la Dial dal quintetto di Charlie Parker"
+famiglia = "9-bebop-contrafact"
+forma = "AABA 32"
+livello = 2
+tonalita = "Fa maggiore"
+chiave = "f major"
+feel = "medium swing"
+bpm_uso = 160
+bpm_studio = 80
+versione = "griglia del lead sheet fornito dall'utente, che indica medium swing: nelle A Gm7 e C7 si alternano una battuta ciascuno, poi Fmaj7, B♭6–B°7 e il ritorno a Fa in secondo rivolto. Il C7(♭9) della quarta battuta è scritto C7. Nella settima battuta il lead sheet scrive F6/C–Gm7–C7 in una sola battuta; qui F6/C–C7, un accordo per metà battuta. Sul tema dell'ultima A il lead sheet scrive Bm7♭5 al posto di B°7; nei chorus d'assolo B°7, la versione seguita qui. Il bridge sono le dominanti A7–D7–G7–C7 dei rhythm changes in Fa."
+# Nessuna sezione Chord melody: è un tema bebop di crome continue, come Ornithology e Oleo.
+chord_melody = false
+chord_melody_escluso_motivo = "Le A sono una linea bebop di crome continue, con anticipi e cromatismi fra un accordo e l'altro; un voicing a ogni sigla ne spezzerebbe il flusso, e il bridge non ha tema. La scheda mette a fuoco orecchio, forma e guide tones."
+
+[[sezioni]]
+nome = "A"
+battute = ["Gm7", "C7", "Gm7", "C7", "Fmaj7", "Bb6 Bdim7", "F6/C C7", "Am7 D7"]
+
+[[sezioni]]
+nome = "A"
+battute = ["Gm7", "C7", "Gm7", "C7", "Fmaj7", "Bb6 Bdim7", "F6/C C7", "F6"]
+
+[[sezioni]]
+nome = "B"
+battute = ["A7", "A7", "D7", "D7", "G7", "G7", "C7", "C7"]
+
+[[sezioni]]
+nome = "A"
+battute = ["Gm7", "C7", "Gm7", "C7", "Fmaj7", "Bb6 Bdim7", "F6/C C7", "F6"]
+
+[[ascolti]]
+ruolo = "riferimento"
+artista = "Charlie Parker Quintet"
+versione = "Dial, registrazione del 4 novembre 1947 a New York, con Miles Davis, Duke Jordan, Tommy Potter e Max Roach; in The Dial Masters (Spotlite)"
+youtube = "https://www.youtube.com/watch?v=HSeiIvBdAis"
+compito = "Conta le 32 battute del tema e segna dove inizia il bridge: Parker e Davis lo suonano o lo lasciano all'improvvisazione? Nelle A, senti dove il basso smette di alternare Sol e Do e si ferma su Fa?"
+
+[[ascolti]]
+ruolo = "riferimento"
+artista = "Dexter Gordon"
+versione = "Our Man in Paris (Blue Note), registrazione del 23 maggio 1963 a Parigi, con Bud Powell, Pierre Michelot e Kenny Clarke"
+youtube = "https://www.youtube.com/watch?v=NwqciyqFhoA"
+compito = "Il tempo è più comodo dell'incisione del 1947: canta le fondamentali del bridge insieme al contrabbasso, La, Re, Sol, Do, due battute ciascuna. Durante l'assolo di Gordon segna l'inizio di ogni chorus."
+
+[[ascolti]]
+ruolo = "chitarra"
+artista = "Jim Hall"
+versione = "Jim Hall Live! (Horizon/A&M), registrazione dal vivo del 1975 a Toronto, con Don Thompson al contrabbasso e Terry Clarke alla batteria"
+youtube = "https://www.youtube.com/watch?v=d62pCIkbI1Y"
+compito = "Trio senza pianoforte: gli accordi li mette solo la chitarra. Come espone il tema Jim Hall, a note singole o con accordi? Nell'assolo cerca dove lascia la linea per un accordo e segna in quale sezione della forma lo fa."
+
+[[collegati]]
+slug = "honeysuckle-rose"
+motivo = "la canzone da cui Scrapple prende gli accordi delle A: confronta Gm7–C7 a ogni battuta con l'alternanza di una battuta ciascuno"
+
+[[collegati]]
+slug = "i-got-rhythm"
+motivo = "la canzone da cui viene il bridge: le stesse dominanti per quinte, qui in Fa invece che in Si♭"
+
+[[collegati]]
+slug = "oleo"
+motivo = "un altro contrafact bebop sui rhythm changes, con lo stesso bridge di dominanti ma a tempo più veloce"
+
+[[collegati]]
+slug = "blues-for-alice"
+motivo = "un altro tema di Charlie Parker in Fa, dove il fraseggio bebop corre su una catena di II–V"

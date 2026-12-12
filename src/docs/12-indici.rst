@@ -28,6 +28,7 @@ Per forma
 - :doc:`brani/misty`
 - :doc:`brani/oleo`
 - :doc:`brani/satin-doll`
+- :doc:`brani/scrapple-from-the-apple`
 - :doc:`brani/so-what`
 - :doc:`brani/take-the-a-train`
 
@@ -94,6 +95,7 @@ Per tonalità
 - :doc:`brani/blues-for-alice`
 - :doc:`brani/honeysuckle-rose`
 - :doc:`brani/nows-the-time`
+- :doc:`brani/scrapple-from-the-apple`
 - :doc:`brani/the-girl-from-ipanema`
 
 **Fa maggiore (Re minore)**
@@ -183,6 +185,7 @@ Per tempo e feel
 - :doc:`brani/honeysuckle-rose`
 - :doc:`brani/nows-the-time`
 - :doc:`brani/satin-doll`
+- :doc:`brani/scrapple-from-the-apple`
 - :doc:`brani/so-what`
 - :doc:`brani/solar`
 - :doc:`brani/summertime`
@@ -222,6 +225,7 @@ Per livello
 - :doc:`brani/misty`
 - :doc:`brani/nows-the-time`
 - :doc:`brani/satin-doll`
+- :doc:`brani/scrapple-from-the-apple`
 - :doc:`brani/solar`
 - :doc:`brani/the-girl-from-ipanema`
 - :doc:`brani/there-will-never-be-another-you`

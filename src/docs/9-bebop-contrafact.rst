@@ -31,6 +31,10 @@ Brani
      - ABAC 32
      - Sol maggiore
      - 3
+   * - :doc:`brani/scrapple-from-the-apple`
+     - AABA 32
+     - Fa maggiore
+     - 2
 
 .. toctree::
    :hidden:
@@ -38,5 +42,6 @@ Brani
    brani/i-got-rhythm
    brani/oleo
    brani/ornithology
+   brani/scrapple-from-the-apple
 
 .. END brani

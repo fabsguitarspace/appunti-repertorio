@@ -2,7 +2,7 @@
 
 Generato in modo deterministico da `scripts/audit_repertorio.py`. Il report registra evidenze osservabili; non assegna punteggi e non certifica la correttezza o la qualità musicale.
 
-Schede nel catalogo: **27** · schede RST: **27** · lacune rilevate: **0**.
+Schede nel catalogo: **28** · schede RST: **28** · lacune rilevate: **0**.
 
 ## Matrice comparativa
 
@@ -29,6 +29,7 @@ Schede nel catalogo: **27** · schede RST: **27** · lacune rilevate: **0**.
 | Oleo | OK | OK | OK | OK | OK | OK | ECCEZIONE | OK | OK |
 | Ornithology | OK | OK | OK | OK | OK | OK | ECCEZIONE | OK | OK |
 | Satin Doll | OK | OK | OK | OK | OK | OK | PARTITURA OK | OK | OK |
+| Scrapple from the Apple | OK | OK | OK | OK | OK | OK | ECCEZIONE | OK | OK |
 | So What | OK | OK | OK | OK | OK | OK | PARTITURA OK | OK | OK |
 | Solar | OK | OK | OK | OK | OK | OK | DA VERIFICARE | OK | OK |
 | Song for My Father | OK | OK | OK | OK | OK | OK | DA VERIFICARE | OK | OK |

@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "summary": {
-    "catalog_entries": 27,
-    "sheets_found": 27,
+    "catalog_entries": 28,
+    "sheets_found": 28,
     "findings_total": 0,
     "findings_by_priority": {
       "P1": 0,
@@ -296,7 +296,7 @@
         "guitar_listenings": 1,
         "theory_links": 1,
         "practice_links": 2,
-        "related_titles": 2,
+        "related_titles": 3,
         "notes": {
           "rimando_teoria": "1 rimando/i rilevato/i",
           "rimando_pratica": "2 rimando/i rilevato/i"
@@ -564,6 +564,36 @@
         "notes": {
           "rimando_teoria": "2 rimando/i rilevato/i",
           "rimando_pratica": "4 rimando/i rilevato/i"
+        }
+      }
+    },
+    {
+      "slug": "scrapple-from-the-apple",
+      "title": "Scrapple from the Apple",
+      "family": "9-bebop-contrafact",
+      "difficulty_level": 2,
+      "criteria": {
+        "struttura": "conforme",
+        "contenuti_narrativi": "conforme",
+        "fonti_storia": "conforme",
+        "ascolti": "conforme",
+        "rimando_teoria": "conforme",
+        "rimando_pratica": "conforme",
+        "chord_melody": "eccezione motivata",
+        "risorse": "conforme",
+        "brani_collegati": "conforme"
+      },
+      "evidence": {
+        "historical_source_links": 2,
+        "reference_listenings": 2,
+        "guitar_listenings": 1,
+        "theory_links": 1,
+        "practice_links": 1,
+        "related_titles": 4,
+        "notes": {
+          "rimando_teoria": "1 rimando/i rilevato/i",
+          "rimando_pratica": "1 rimando/i rilevato/i",
+          "chord_melody": "Le A sono una linea bebop di crome continue, con anticipi e cromatismi fra un accordo e l'altro; un voicing a ogni sigla ne spezzerebbe il flusso, e il bridge non ha tema. La scheda mette a fuoco orecchio, forma e guide tones."
         }
       }
     },
