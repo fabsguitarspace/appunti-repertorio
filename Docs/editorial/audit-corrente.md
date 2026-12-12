@@ -2,7 +2,7 @@
 
 Generato in modo deterministico da `scripts/audit_repertorio.py`. Il report registra evidenze osservabili; non assegna punteggi e non certifica la correttezza o la qualità musicale.
 
-Schede nel catalogo: **26** · schede RST: **26** · lacune rilevate: **0**.
+Schede nel catalogo: **27** · schede RST: **27** · lacune rilevate: **0**.
 
 ## Matrice comparativa
 
@@ -33,6 +33,7 @@ Schede nel catalogo: **26** · schede RST: **26** · lacune rilevate: **0**.
 | Solar | OK | OK | OK | OK | OK | OK | DA VERIFICARE | OK | OK |
 | Song for My Father | OK | OK | OK | OK | OK | OK | DA VERIFICARE | OK | OK |
 | Stella by Starlight | OK | OK | OK | OK | OK | OK | DA VERIFICARE | OK | OK |
+| Summertime | OK | OK | OK | OK | OK | OK | DA VERIFICARE | OK | OK |
 | Take the “A” Train | OK | OK | OK | OK | OK | OK | PARTITURA OK | OK | OK |
 | The Girl from Ipanema | OK | OK | OK | OK | OK | OK | PARTITURA OK | OK | OK |
 | There Will Never Be Another You | OK | OK | OK | OK | OK | OK | PARTITURA OK | OK | OK |

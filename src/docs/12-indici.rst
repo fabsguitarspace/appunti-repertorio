@@ -47,6 +47,10 @@ Per forma
 
 - :doc:`brani/blue-bossa`
 
+**ABAC 16**
+
+- :doc:`brani/summertime`
+
 **ABAC 32**
 
 - :doc:`brani/all-of-me`
@@ -117,6 +121,10 @@ Per tonalità
 
 - :doc:`brani/so-what`
 
+**Re minore**
+
+- :doc:`brani/summertime`
+
 **Re sospeso (modale)**
 
 - :doc:`brani/maiden-voyage`
@@ -177,6 +185,7 @@ Per tempo e feel
 - :doc:`brani/satin-doll`
 - :doc:`brani/so-what`
 - :doc:`brani/solar`
+- :doc:`brani/summertime`
 - :doc:`brani/take-the-a-train`
 - :doc:`brani/there-will-never-be-another-you`
 
@@ -199,6 +208,7 @@ Per livello
 - :doc:`brani/mr-pc`
 - :doc:`brani/so-what`
 - :doc:`brani/song-for-my-father`
+- :doc:`brani/summertime`
 - :doc:`brani/take-the-a-train`
 
 **Livello 2**

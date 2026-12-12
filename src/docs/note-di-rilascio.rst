@@ -10,6 +10,11 @@ Qui trovi che cosa è stato aggiunto o cambiato in ogni versione degli Appunti d
 
 Il volume è in costruzione: le schede crescono un brano alla volta.
 
+12 dicembre 2026
+~~~~~~~~~~~~~~~~
+
+- Nuova scheda: *Summertime* di George Gershwin e DuBose Heyward, dall'opera *Porgy and Bess*: uno swing medium di livello 1 in Re minore, sedici battute in quattro frasi, con il iv minore, una sola battuta in Fa maggiore e il II–V minore Em7♭5–A7 che riporta alla tonica. Ci sono tre ascolti guidati: Miles Davis con Gil Evans, John Coltrane e, con la chitarra, Joe Pass. Lo spartito del chord melody arriverà dopo la verifica a orecchio delle note.
+
 10 dicembre 2026
 ~~~~~~~~~~~~~~~~
 

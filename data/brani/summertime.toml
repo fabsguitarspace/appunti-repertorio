@@ -1,0 +1,80 @@
+# Catalogo del brano: fonte unica delle parti generate della scheda (ADR 0003).
+# Nessuna melodia, in alcuna forma (ADR 0002).
+slug = "summertime"
+titolo = "Summertime"
+autori = [{ nome = "George Gershwin", ruolo = "musica" }, { nome = "DuBose Heyward", ruolo = "testo" }]
+anno = 1935
+origine = "ninna nanna cantata da Clara nel primo atto dell'opera Porgy and Bess (1935), su una poesia di DuBose Heyward; dal jazz degli anni Trenta in poi è suonata soprattutto come tema strumentale in minore"
+famiglia = "6-swing-medium"
+forma = "ABAC 16"
+livello = 1
+tonalita = "Re minore"
+chiave = "d minor"
+feel = "medium swing"
+bpm_uso = 120
+bpm_studio = 60
+versione = "Griglia di studio in Re minore, la tonalità del lead sheet usato per la scheda; molte versioni, anche vocali, sono in altre tonalità minori: 16 battute in quattro frasi da quattro, ABAC. Due sigle nella stessa battuta durano due movimenti ciascuna. Le triadi minori sono rese come accordi di settima e le dominanti sono riportate senza ♯9."
+
+# ADR 0005: note al canto, una per accordo, ad altezza reale (E4 = prima corda a vuoto).
+# "-" = pausa, "?" = da trascrivere. Lo spartito si pubblica solo con canto_verificato = true.
+# Note dal lead sheet ricevuto il 12 dicembre 2026 (Re minore): su ogni accordo la nota che suona sull'attacco,
+# anche se legata, o la prima attaccata dopo una pausa (Fa4 su Gm7 alla sesta battuta, Sol4 su Dm7 alla decima).
+# D7 alla quarta battuta e C7 alla dodicesima cadono sul terzo movimento: La4 e La3 sono le note di quel punto.
+# A7 nell'ultima battuta: sul terzo movimento c'è una pausa, si prende il La4 dell'anacrusi che riporta al tema.
+# Alla dodicesima battuta il La3 del lead sheet è troppo grave per tre voci sotto Gm7 e C7: sale a La4 (ADR 0005).
+# Il La3 su Dm7 alla quarta battuta e il Do4 su Fmaj7 restano all'altezza del lead sheet.
+# Verifica a orecchio sulla registrazione di riferimento da fare.
+canto_verificato = false
+
+[[sezioni]]
+nome = "A"
+battute = ["Dm7", "Dm7", "Dm7", "Dm7 D7"]
+canto = ["A4", "A4", "D4", "A3 A4"]
+
+[[sezioni]]
+nome = "B"
+battute = ["Gm7", "Gm7", "Em7b5", "A7"]
+canto = ["G4", "F4", "E4", "E4"]
+
+[[sezioni]]
+nome = "A"
+battute = ["Dm7", "Dm7", "Dm7", "Gm7 C7"]
+canto = ["A4", "G4", "D4", "A4 A4"]
+
+[[sezioni]]
+nome = "C"
+battute = ["Fmaj7", "Em7b5 A7", "Dm7", "Em7b5 A7"]
+canto = ["C4", "A4 F4", "D4", "D4 A4"]
+
+[[ascolti]]
+ruolo = "riferimento"
+artista = "Miles Davis e Gil Evans"
+versione = "Summertime, da Porgy and Bess (Columbia, 1959), incisa il 4 agosto 1958 al 30th Street Studio di New York con l'orchestra arrangiata e diretta da Gil Evans, Paul Chambers al contrabbasso e Philly Joe Jones alla batteria"
+youtube = "https://www.youtube.com/watch?v=g7oFAYru2nU"
+compito = "Segui la tromba e conta i giri da sedici battute. Dividi ogni giro in quattro frasi da quattro e segna dove la tromba si ferma su una nota lunga. Poi lascia la tromba e ascolta l'orchestra: canta la figura che ritorna sotto il tema e verifica se la ritrovi anche nei giri successivi."
+
+[[ascolti]]
+ruolo = "riferimento"
+artista = "John Coltrane"
+versione = "Summertime, da My Favorite Things (Atlantic, 1961), incisa nell'ottobre 1960 agli Atlantic Studios di New York con McCoy Tyner al pianoforte, Steve Davis al contrabbasso ed Elvin Jones alla batteria"
+youtube = "https://www.youtube.com/watch?v=wG6Is9XXmzw"
+compito = "Il tempo è molto più veloce di quello di Miles Davis. Durante il tema conta soltanto i primi battere delle quattro frasi. Sotto l'assolo segui il contrabbasso e cerca il punto in cui l'armonia si apre verso il maggiore, all'inizio dell'ultima frase (battuta 13 della griglia): se lo ritrovi a ogni chorus, stai tenendo la forma."
+
+[[ascolti]]
+ruolo = "chitarra"
+artista = "Joe Pass"
+versione = "Summertime, da Catch Me! (Pacific Jazz, 1963), incisa nel luglio 1963 ai Pacific Jazz Studios di Hollywood con Clare Fischer al pianoforte e all'organo"
+youtube = "https://www.youtube.com/watch?v=wjv_TqXgvh0"
+compito = "Ascolta come Pass espone il tema sulla chitarra elettrica: segna le note lunghe di fine frase e nota che cosa suona l'accompagnamento in quei punti. Nell'assolo cerca le battute 7–8 e 14–16, dove la dominante riporta a Re minore, e canta la nota su cui la frase si chiude."
+
+[[collegati]]
+slug = "autumn-leaves"
+motivo = "allena lo stesso II–V minore (semidiminuito e dominante verso la tonica minore) in una forma di 32 battute che alterna tonica minore e relativa maggiore"
+
+[[collegati]]
+slug = "blue-bossa"
+motivo = "è un'altra forma breve di 16 battute in minore, con un viaggio verso il iv e un II–V che riporta alla tonica"
+
+[[collegati]]
+slug = "black-orpheus"
+motivo = "confronta l'arrivo sul iv minore e la relativa maggiore in un altro tema minore, con la stessa catena semidiminuito–dominante–tonica"

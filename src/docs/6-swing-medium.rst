@@ -43,6 +43,10 @@ Brani
      - A 12
      - Do minore
      - 2
+   * - :doc:`brani/summertime`
+     - ABAC 16
+     - Re minore
+     - 1
    * - :doc:`brani/take-the-a-train`
      - AABA 32
      - Do maggiore
@@ -61,6 +65,7 @@ Brani
    brani/honeysuckle-rose
    brani/satin-doll
    brani/solar
+   brani/summertime
    brani/take-the-a-train
    brani/there-will-never-be-another-you
 
