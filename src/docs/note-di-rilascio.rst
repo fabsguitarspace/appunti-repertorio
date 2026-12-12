@@ -19,6 +19,8 @@ Il volume è in costruzione: le schede crescono un brano alla volta.
 
 - Nuova scheda: *Scrapple from the Apple* di Charlie Parker, un tema bebop di livello 2 in Fa maggiore: le sezioni A vengono da *Honeysuckle Rose*, con Gm7 e C7 una battuta ciascuno prima dell'arrivo su Fa, e il bridge dalle dominanti di *I Got Rhythm*. Ci sono tre ascolti guidati: Parker con Miles Davis nell'incisione Dial del 1947, Dexter Gordon e, con la chitarra, Jim Hall. Come negli altri temi bebop la scheda non ha la sezione di chord melody. La scheda di *Honeysuckle Rose* rimanda al nuovo brano.
 
+- Revisione di *Scrapple from the Apple*. Precisate fonti, incisioni, varianti della griglia e differenze fra shell e base. Riscritti gli ascolti e il percorso di improvvisazione sul bridge.
+
 10 dicembre 2026
 ~~~~~~~~~~~~~~~~
 

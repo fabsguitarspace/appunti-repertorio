@@ -26,57 +26,95 @@ Scrapple from the Apple
    * - Famiglia
      - :doc:`../9-bebop-contrafact`
    * - Versione seguita
-     - griglia del lead sheet fornito dall'utente, che indica medium swing: nelle A Gm7 e C7 si alternano una battuta ciascuno, poi Fmaj7, B♭6–B°7 e il ritorno a Fa in secondo rivolto. Il C7(♭9) della quarta battuta è scritto C7. Nella settima battuta il lead sheet scrive F6/C–Gm7–C7 in una sola battuta; qui F6/C–C7, un accordo per metà battuta. Sul tema dell'ultima A il lead sheet scrive Bm7♭5 al posto di B°7; nei chorus d'assolo B°7, la versione seguita qui. Il bridge sono le dominanti A7–D7–G7–C7 dei rhythm changes in Fa.
+     - Griglia di studio in Fa maggiore, 32 battute in quattro sezioni da otto. Le basi seguono la versione per gli assoli. C7 sostituisce C7(♭9) a battuta 4. Nella settima battuta delle A F6/C e C7 durano due movimenti ciascuno, e il Gm7 del raccordo è omesso. Nell’ultima A la versione del tema può avere Bm7♭5 dove le basi usano Bdim7.
 
 .. END identita
 
 Perché studiarlo
 ----------------
 
-È il **doppio contrafact** del catalogo: le sezioni A vengono da :doc:`Honeysuckle Rose <honeysuckle-rose>`, il bridge da :doc:`I Got Rhythm <i-got-rhythm>`. Se conosci già quelle due schede, qui impari a riconoscerle cucite insieme sotto un tema di Charlie Parker, che è il lavoro di ogni jam session bebop.
+Nelle A puoi ripetere una frase breve su **Gm7–C7** e cambiarne
+solo la fine quando arriva **Fmaj7**, alla quinta battuta di
+ciascuna sezione. Nel bridge cambia il ritmo armonico. Ogni
+dominante dura due battute e la frase può attraversare il cambio
+senza interrompersi.
 
-Rispetto a :doc:`Oleo <oleo>` e :doc:`Ornithology <ornithology>` è un punto d'ingresso più comodo: il lead sheet indica medium swing, e nelle prime quattro battute di ogni A ci sono solo due accordi, Gm7 e C7, una battuta ciascuno. Il II–V resta sospeso per quattro battute prima di risolvere su Fmaj7: è il posto ideale per imparare a suonare frasi bebop su un II–V lungo. Nel bridge del tema non c'è melodia scritta: si improvvisa sulle dominanti fin dal primo chorus.
+La forma mette insieme il percorso delle A di
+:doc:`Honeysuckle Rose <honeysuckle-rose>` e il bridge dei
+:doc:`rhythm changes <i-got-rhythm>`. Il compito è tenere
+riconoscibile la stessa idea ritmica quando cambia il modo in cui
+gli accordi si muovono.
 
 Storia e contesto
 -----------------
 
-Charlie Parker incise *Scrapple from the Apple* il 4 novembre 1947 a New York per la Dial, con Miles Davis alla tromba, Duke Jordan al pianoforte, Tommy Potter al contrabbasso e Max Roach alla batteria. Era tornato a New York dopo il soggiorno in California e il ricovero al Camarillo State Hospital; poiché era sotto contratto anche con la Savoy, il brano compare nei cataloghi di entrambe le etichette. Sono documentate diverse versioni dal vivo degli anni successivi.
+Charlie Parker registra *Scrapple from the Apple* il 4 novembre
+1947 al WOR Studio di New York per la Dial, con Miles Davis alla
+tromba, Duke Jordan al pianoforte, Tommy Potter al contrabbasso e
+Max Roach alla batteria. La seduta conserva una take alternativa e
+il master. Il collegamento qui sotto porta alla ristampa Spotlite
+*The Dial Masters – Original Choice Takes*.
+`Peter Losin, discografia della seduta <https://www.plosin.com/milesahead/BirdSessions.aspx?s=471104>`__.
 
-Il titolo unisce lo *scrapple*, un piatto della cucina della Pennsylvania, e *the Apple*, cioè New York. Le sezioni A usano gli accordi di *Honeysuckle Rose* di Fats Waller, il bridge quelli dei rhythm changes: Parker scriveva spesso temi nuovi su successioni già note ai musicisti. Fra le versioni più conosciute ci sono quelle di Dexter Gordon in *Our Man in Paris* (1963), di Sonny Stitt e, per la chitarra, di Jim Hall nel disco *Jim Hall Live!* (1975).
+Il brano è un *contrafact*: Parker scrive un tema nuovo su
+progressioni riconoscibili. Le A riprendono il percorso di
+*Honeysuckle Rose* di Fats Waller, mentre il bridge usa la catena
+di dominanti dei *rhythm changes*, in Fa. Il confronto riguarda
+il percorso armonico: le sigle e la durata dei singoli accordi
+possono cambiare fra griglie e incisioni.
+`JazzStandards.com, Scrapple from the Apple <https://www.jazzstandards.com/compositions-2/scrapplefromtheapple.htm>`__.
 
-Fonti: `JazzStandards.com, Scrapple from the Apple <https://www.jazzstandards.com/compositions-2/scrapplefromtheapple.htm>`__; `Wikipedia, Scrapple from the Apple <https://en.wikipedia.org/wiki/Scrapple_from_the_Apple>`__.
+Dexter Gordon incide il pezzo nel 1963 a Parigi, con Bud Powell,
+Pierre Michelot e Kenny Clarke. Nel 1975 Jim Hall lo registra dal
+vivo a Toronto in trio. Passando dal quintetto di Parker al trio
+di Hall, ascolta come la stessa forma rimane udibile quando alla
+chitarra spettano sia la linea in primo piano sia gli accordi.
+`Jazz Discography Project, Dexter Gordon <https://www.jazzdisco.org/dexter-gordon/catalog/>`__,
+`Discografia Horizon, Jim Hall Live! <https://www.onamrecords.com/artists/jim-hall/discography/united-states/horizon-records/sp-705/jim-hall-live>`__.
 
 Ascolti guidati
 ---------------
 
 .. BEGIN ascolti: generato da scripts/generate_standards.py, non modificare a mano
 
-- **Charlie Parker Quintet** — Dial, registrazione del 4 novembre 1947 a New York, con Miles Davis, Duke Jordan, Tommy Potter e Max Roach; in The Dial Masters (Spotlite) (versione di riferimento).
+- **Charlie Parker Quintet** — Scrapple from the Apple, seduta Dial del 4 novembre 1947 al WOR Studio di New York con Miles Davis, Duke Jordan, Tommy Potter e Max Roach, dalla ristampa The Dial Masters – Original Choice Takes (Spotlite) (versione di riferimento).
 
   `Ascolta su YouTube <https://www.youtube.com/watch?v=HSeiIvBdAis>`__
 
-  **Compito.** Conta le 32 battute del tema e segna dove inizia il bridge: Parker e Davis lo suonano o lo lasciano all'improvvisazione? Nelle A, senti dove il basso smette di alternare Sol e Do e si ferma su Fa?
+  **Compito.** Conta due A da otto battute. Al ponte ascolta come si apre lo spazio fra i fiati, poi riconosci il ritorno del tema a battuta 25. Riascolta una A seguendo Tommy Potter e cerca l’arrivo su Fa alla quinta battuta della sezione.
 
-- **Dexter Gordon** — Our Man in Paris (Blue Note), registrazione del 23 maggio 1963 a Parigi, con Bud Powell, Pierre Michelot e Kenny Clarke (versione di riferimento).
+- **Dexter Gordon** — Our Man in Paris (Blue Note, 1963), registrazione del 23 maggio 1963 ai CBS Studios di Parigi, con Bud Powell, Pierre Michelot e Kenny Clarke (versione di riferimento).
 
   `Ascolta su YouTube <https://www.youtube.com/watch?v=NwqciyqFhoA>`__
 
-  **Compito.** Il tempo è più comodo dell'incisione del 1947: canta le fondamentali del bridge insieme al contrabbasso, La, Re, Sol, Do, due battute ciascuna. Durante l'assolo di Gordon segna l'inizio di ogni chorus.
+  **Compito.** Segui Pierre Michelot nel bridge e cerca le quattro fondamentali La, Re, Sol e Do, due battute ciascuna. Rifai il conto durante un assolo, poi controlla se riconosci il rientro nell’ultima A.
 
-- **Jim Hall** — Jim Hall Live! (Horizon/A&M), registrazione dal vivo del 1975 a Toronto, con Don Thompson al contrabbasso e Terry Clarke alla batteria (versione per chitarra).
+- **Jim Hall** — Jim Hall Live! (Horizon/A&M, 1975), registrazione dal vivo al Bourbon Street di Toronto nel giugno 1975, con Don Thompson al contrabbasso e Terry Clarke alla batteria (versione per chitarra).
 
   `Ascolta su YouTube <https://www.youtube.com/watch?v=d62pCIkbI1Y>`__
 
-  **Compito.** Trio senza pianoforte: gli accordi li mette solo la chitarra. Come espone il tema Jim Hall, a note singole o con accordi? Nell'assolo cerca dove lascia la linea per un accordo e segna in quale sezione della forma lo fa.
+  **Compito.** Nel trio segui la chitarra quando passa dalla linea a note singole a un accordo o a una pausa. Riascolta lo stesso passaggio seguendo Don Thompson e Terry Clarke. Nota quali punti della forma restano udibili anche quando Hall lascia spazio.
 
 .. END ascolti
 
 Imparare la melodia a orecchio
 ------------------------------
 
-Ascolta il primo chorus della versione di riferimento finché sai cantare le sezioni A senza registrazione. Il tema è una linea di crome con brevi pause: dividila in quattro frasi di due battute e impara una frase alla volta, segnando per ciascuna su quale movimento comincia. Molte frasi partono in levare, dopo una pausa.
-
-Per ogni frase chiediti su quale accordo arriva: le prime due girano su Gm7 e C7, la terza scende verso Fmaj7, la quarta riporta da capo. Impara il tema alla velocità della base di studio, poi cercalo sulla chitarra sulle prime tre corde, all'ottava più acuta che ti è comoda. Nel bridge non c'è tema: canta le fondamentali delle quattro dominanti, La, Re, Sol, Do, per sapere sempre dove sei.
+#. Nell'incisione di Parker individua l'inizio della prima A.
+   Ascolta un frammento breve, fermati e cantalo con lo stesso
+   attacco. Batti il tempo anche durante la pausa prima della
+   frase successiva.
+#. Canta l'intera A e distingui il giro **Gm7–C7** dall'arrivo
+   su Fa nella quinta battuta. Ascolta poi come si chiudono le
+   tre A. Usa gruppi di due battute per orientarti e segui le
+   frasi anche quando attraversano una stanghetta.
+#. Cerca sulla chitarra soltanto il frammento che riesci già a
+   cantare. Trova un registro comodo, poi controlla che gli
+   attacchi anticipati e le pause si sentano anche a 80 BPM.
+#. Sulla base lenta canta le fondamentali **La–Re–Sol–Do**
+   nel bridge, due battute ciascuna. Poi lascia passare tutte
+   e otto le battute in silenzio e riprendi il tema a **25**.
+   Quell'ingresso verifica se hai tenuto la forma.
 
 Mappa della forma
 -----------------
@@ -112,23 +150,71 @@ Mappa della forma
 Lettura armonica
 ----------------
 
-**Sezioni A.** Le prime quattro battute sono un II–V in Fa allungato: **Gm7–C7** si alternano una battuta ciascuno, mentre in :doc:`Honeysuckle Rose <honeysuckle-rose>` cambiano ogni due movimenti. Il lead sheet scrive C7(♭9) alla quarta battuta, per tendere verso la risoluzione. Seguono:
+**A, battute 1–8, 9–16 e 25–32.** Nelle prime quattro battute
+di ciascuna A, **Gm7–C7** si ripete due volte prima di risolvere
+su **Fmaj7** a **5, 13 e 29**. In
+:doc:`Honeysuckle Rose <honeysuckle-rose>` lo stesso movimento
+si sente con i cambi più ravvicinati. Segui una coppia di voci:
+il **Si♭** è comune a Gm7 e C7, il **Fa** scende al **Mi**.
+All'arrivo su Fmaj7 puoi lasciare Mi fermo e far scendere Si♭ a La.
 
-- **Fmaj7** alla quinta battuta: l'arrivo sul I, dopo quattro battute di attesa;
-- **B♭6–B°7** alla sesta: il IV e un **diminuito di passaggio** sul ♯IV; il basso sale per semitoni, Si♭, Si, Do;
-- **F6/C–C7** alla settima: il I in secondo rivolto, con il Do al basso, e la dominante. Il lead sheet scrive F6/C–Gm7–C7, un II–V in mezza battuta; qui resta solo C7;
-- **Am7–D7** nell'ottava battuta della prima A, un II–V verso Gm7 che riporta all'inizio. La seconda e l'ultima A chiudono su F6.
+- A **6, 14 e 30**, **B♭6–Bdim7** passa dal IV al ♯IV diminuito.
+  La linea grave fa **Si♭–Si–Do**, con il Do sotto **F6/C**
+  all'inizio della battuta successiva. Nelle voci superiori,
+  **Sol–La♭–La** permette di sentire lo stesso movimento cromatico.
+- A **7, 15 e 31**, **F6/C–C7** cambia accordo sul terzo
+  movimento mentre il Do rimane il riferimento nel grave.
+- **Am7–D7** a **8** prepara il Gm7 che apre la seconda A.
+  A **16** e **32** trovi **F6**. Da 16 si entra nel bridge,
+  da 32 si ricomincia il chorus oppure si chiude.
 
-Sul tema dell'ultima A il lead sheet scrive Bm7♭5 al posto di B°7: le due sigle condividono Si, Re e Fa e svolgono la stessa funzione di passaggio. Approfondisci il diminuito di passaggio in `Armonia diminuita <https://appunti-di-teoria-e-armonia-per-chitarra-jazz.readthedocs.io/it/latest/8-armonia-diminuita.html>`__.
+**Bridge, battute 17–24.** **A7–D7–G7–C7** dura due battute
+per sigla, come nel bridge di :doc:`I Got Rhythm <i-got-rhythm>`,
+trasportato in Fa. Fra le dominanti, la settima può scendere
+alla terza successiva. Prova **Sol–Fa♯**, **Do–Si** e **Fa–Mi**.
+A **25** il C7 del bridge lascia il posto a Gm7. L'arrivo su
+Fmaj7 avviene a **29**, dentro l'ultima A.
 
-**Bridge.** **A7–D7–G7–C7**, due battute ciascuno: III7–VI7–II7–V7, la catena di dominanti secondarie per quinte di :doc:`I Got Rhythm <i-got-rhythm>`, trasportata in Fa. C7 alle ultime due battute è la dominante che riporta a Gm7, cioè al II dell'ultima A.
+**Varianti.** La versione di studio usa le sigle semplificate
+indicate nella carta d'identità. In particolare, la griglia del
+tema può avere **Bm7♭5** alla sesta battuta dell'ultima A.
+Con **Bdim7** condivide Si, Re e Fa; la settima cambia da La
+a La♭. Il basso cromatico resta riconoscibile in entrambe.
+Per provare una variante, concorda prima quale griglia segue
+la sezione ritmica.
+
+Per il passaggio cromatico, vedi
+`Funzione di accordi diminuiti di passaggio <https://appunti-di-teoria-e-armonia-per-chitarra-jazz.readthedocs.io/it/latest/8-armonia-diminuita.html#funzione-di-accordi-diminuiti-di-passaggio>`__.
 
 Accompagnamento
 ---------------
 
-Il primo passo sono gli **shell** di tre note sulle corde 6–4–3 o 5–4–3, una forma per accordo, come in `Shell voicings <https://appunti-pratica-per-chitarra-jazz.readthedocs.io/it/latest/6-accordi.html#shell-voicings>`__ negli Appunti di Pratica. Il diminuito B°7 ha invece quattro note, perché senza la quinta diminuita non si riconoscerebbe. Il voicing di ogni accordo è scelto per muovere la mano il meno possibile rispetto al precedente: fra Gm7 e C7 il Si♭ resta fermo e il Fa, settima di Gm7, scende al Mi, terza di C7.
+#. **Segna i cambi.** Parti dagli shell della TAB. Suona un
+   attacco sul primo movimento e aggiungine uno sul terzo
+   nelle battute con due sigle. Nelle prime quattro battute
+   della prima A, ascolta il Si♭ fermo sulla terza corda e
+   il Fa–Mi sulla quarta.
+#. **Lascia spazio al tema.** Tieni il primo attacco come
+   riferimento. Poi prova, a parità di pulsazione, a spostarne
+   uno sul levare e a lasciar passare una battuta senza
+   accordi. Controlla se ritrovi Fmaj7 a **5** senza guardare
+   la griglia.
+#. **Distingui le parti del basso.** La TAB degli shell
+   usa una presa con Fa al basso su **F6/C**, mentre la
+   base porta il Do nel grave. Con la base lascia il registro
+   grave alla traccia e concentra gli attacchi sulle voci
+   superiori. Per sentire il passaggio da solo, isola
+   **Si♭–Si–Do** prima di aggiungere gli accordi.
+#. **Collega il bridge.** Suona **17–24** una volta con un
+   attacco per cambio e una volta con accenti brevi. Rientra
+   su Gm7 a **25** senza fermarti. Le due battute per
+   dominante ti danno spazio per ascoltare la sezione
+   ritmica.
 
-Quando gli shell sono sicuri, passa alle **quattro voci**: aggiungi la nona su Gm7 e la nona o la ♭9 su C7, come nel lead sheet alla quarta battuta. Nella sesta battuta fai salire per semitoni anche la voce più acuta, insieme al basso. Il terzo passo è il **ritmo**: nelle prime quattro battute delle A, dove l'accordo dura una battuta intera, suona attacchi brevi in levare e lascia spazio al tema. Gli esempi scritti di questi due passi saranno aggiunti in seguito.
+Per le prese essenziali, vedi
+`Shell voicings <https://appunti-pratica-per-chitarra-jazz.readthedocs.io/it/latest/6-accordi.html#shell-voicings>`__.
+Per il ritmo, vedi
+`Accompagnare: attacchi e silenzi <https://appunti-pratica-per-chitarra-jazz.readthedocs.io/it/latest/7-progressioni.html#accompagnare-attacchi-e-silenzi>`__.
 
 .. BEGIN accompagnamento: generato da scripts/generate_standards.py, non modificare a mano
 
@@ -147,9 +233,32 @@ Quando gli shell sono sicuri, passa alle **quattro voci**: aggiungi la nona su G
 Linee per improvvisare
 ----------------------
 
-La linea suona per ogni accordo la **terza** o la **settima** (la sesta negli accordi di sesta), scegliendo sempre la nota più vicina alla precedente. Nelle prime quattro battute delle A resta ferma sul Si♭: è la terza di Gm7 e la settima di C7, la nota comune fra i due accordi. Poi scende al La di Fmaj7, al Sol di B♭6 e al La♭ di B°7, e risale al La su F6/C e al Si♭ su C7. Nel bridge alterna settime e terze: Sol di A7, Do di D7, Si di G7, Si♭ di C7.
+Nelle prime quattro battute di ciascuna A, la traccia tiene
+**Si♭**, terza di Gm7 e settima di C7. A **5–7** disegna
+**La–Sol–La♭–La–Si♭**, seguendo l'arrivo su Fmaj7 e il
+passaggio cromatico. Nel bridge la guida suona **Sol–Do–Si–Si♭**,
+una nota per dominante. Fra A7 e D7 la traccia fa un salto.
+Prova anche **Sol–Fa♯** per sentire la settima di A7 scendere
+alla terza di D7 e confronta i due collegamenti.
 
-Prima di improvvisare a tempo, suona la linea sulla base di studio finché il bridge non ti sorprende più. Poi usala come scheletro: nelle prime quattro battute delle A puoi pensare a una sola scala, Fa maggiore, e partire o arrivare sul Si♭; nel bridge suona le note della linea e cambia arpeggio ogni due battute. Uno studio originale di un chorus completo sarà aggiunto in seguito.
+Usa una cellula ritmica inventata da te, per esempio due
+attacchi brevi seguiti da una pausa.
+
+#. **Prima A.** Ripeti la cellula fra Gm7 e C7. Conserva il
+   ritmo e falla arrivare sul La di Fmaj7 a **5**.
+#. **Seconda A.** Riparti dalla stessa cellula e sposta il
+   suo primo attacco sul levare. Lascia un po' di spazio su
+   F6 a **16**, prima del bridge.
+#. **Bridge.** Pensa a due battute per volta. Inizia una
+   risposta su A7 e falla arrivare su D7. Ripeti il ritmo
+   da D7 a G7 scegliendo un nuovo punto d'arrivo. Su C7
+   lascia spazio per preparare il rientro.
+#. **Ultima A.** Riprendi la cellula di partenza a **25** e
+   cambiane solo il finale per arrivare a F6 a **32**.
+
+Registra un chorus. Riascolta se riconosci la cellula nelle
+tre A, se l'ultima frase del bridge lascia udire il rientro
+e se F6 a 32 suona come una chiusura.
 
 .. BEGIN guide: generato da scripts/generate_standards.py, non modificare a mano
 
@@ -168,7 +277,17 @@ Prima di improvvisare a tempo, suona la linea sulla base di studio finché il br
 Base per suonare
 ----------------
 
-Parti dalla base lenta e conta le 32 battute AABA; segna l'ingresso del bridge, dove il tema lascia spazio alle quattro dominanti. Sul tempo d'uso comincia con frasi corte nelle A, che arrivano sul Fmaj7 della quinta battuta, e con una sola idea che attraversa il bridge senza interrompere la pulsazione.
+Le basi contano quattro colpi prima di partire. Quella a
+**80 BPM** dura un chorus. Dai un nome alle entrate a
+**1, 9, 17 e 25** e canta il basso dei cambi alla sesta e
+settima battuta di ogni A. Nel giro successivo lascia una A
+in silenzio e prova a rientrare dal punto che segue.
+
+Quella a **160 BPM** dura due chorus consecutivi con un solo
+conto all'inizio. Accompagna il primo. Nel secondo improvvisa
+nel bridge e riprendi il tema a 25. Se perdi la forma, tieni
+la pulsazione e cerca il prossimo arrivo su Fa nella quinta
+battuta della A.
 
 .. BEGIN base: generato da scripts/generate_standards.py, non modificare a mano
 
@@ -193,26 +312,29 @@ Parti dalla base lenta e conta le 32 battute AABA; segna l'ingresso del bridge, 
 Piano di studio
 ---------------
 
-#. Ascolta la versione di riferimento e conta le 32 battute di ogni chorus; segna dove inizia il bridge.
-#. Ripassa le schede di :doc:`Honeysuckle Rose <honeysuckle-rose>` e :doc:`I Got Rhythm <i-got-rhythm>` e trova che cosa Scrapple prende da ciascuna.
-#. Recita le sigle a tempo, poi suona le fondamentali sulla base a 80 BPM.
-#. Accompagna con gli shell sulla base a 80 BPM; poi canta la linea delle guide tones mentre accompagni.
-#. Canta il tema delle A sulla base di studio, una frase di due battute alla volta, poi trovalo sulla chitarra.
-#. Improvvisa nel bridge seguendo la linea; aggiungi le A quando il bridge è sicuro.
-#. Alza il metronomo gradualmente e usa la base a 160 BPM solo quando non perdi più la forma.
-
-**Compito.** Suona un chorus di accompagnamento a memoria sulla base a 160 BPM, poi un chorus in cui improvvisi solo nel bridge e accompagni nelle A.
-
-**Verifica.** Sai dire in ogni momento in quale A ti trovi? Nella sesta battuta senti il basso salire Si♭, Si, Do?
+#. **Ascolto e canto.** Canta a memoria la prima A e verifica
+   con Parker che entrate e pause restino al loro posto.
+#. **Forma a 80 BPM.** Segna le entrate a **1, 9, 17 e 25**.
+   Nel bridge canta La–Re–Sol–Do e rientra direttamente a 25.
+#. **Accompagnamento.** Registra un giro di shell. Controlla
+   i cambi sul terzo movimento e verifica che le pause
+   ritmiche non spostino la battuta seguente.
+#. **Improvvisazione.** Usa la stessa cellula in una A e
+   nel bridge. Riascolta se si distinguono l'arrivo su
+   Fmaj7 e il passaggio da una dominante all'altra.
+#. **Due chorus a 160 BPM.** Accompagna il primo e improvvisa
+   il secondo, mantenendo il riferimento di **17** e **25**.
+   Se il rientro salta, isola **23–26** a tempo lento e prova
+   di nuovo senza interrompere la pulsazione.
 
 Brani collegati
 ---------------
 
 .. BEGIN collegati: generato da scripts/generate_standards.py, non modificare a mano
 
-- :doc:`Honeysuckle Rose <honeysuckle-rose>`: la canzone da cui Scrapple prende gli accordi delle A: confronta Gm7–C7 a ogni battuta con l'alternanza di una battuta ciascuno.
-- :doc:`I Got Rhythm <i-got-rhythm>`: la canzone da cui viene il bridge: le stesse dominanti per quinte, qui in Fa invece che in Si♭.
-- :doc:`Oleo <oleo>`: un altro contrafact bebop sui rhythm changes, con lo stesso bridge di dominanti ma a tempo più veloce.
+- :doc:`Honeysuckle Rose <honeysuckle-rose>`: confronta il ritmo armonico del II–V. In Scrapple Gm7 e C7 durano una battuta ciascuno prima dell’arrivo su Fa.
+- :doc:`I Got Rhythm <i-got-rhythm>`: ascolta la stessa catena di dominanti nelle due tonalità, Fa e Si♭.
+- :doc:`Oleo <oleo>`: trasponi il bridge di dominanti e confronta come le due forme riprendono l’ultima A.
 - :doc:`Blues for Alice <blues-for-alice>`: un altro tema di Charlie Parker in Fa, dove il fraseggio bebop corre su una catena di II–V.
 
 .. END collegati

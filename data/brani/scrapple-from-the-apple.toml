@@ -13,10 +13,10 @@ chiave = "f major"
 feel = "medium swing"
 bpm_uso = 160
 bpm_studio = 80
-versione = "griglia del lead sheet fornito dall'utente, che indica medium swing: nelle A Gm7 e C7 si alternano una battuta ciascuno, poi Fmaj7, B♭6–B°7 e il ritorno a Fa in secondo rivolto. Il C7(♭9) della quarta battuta è scritto C7. Nella settima battuta il lead sheet scrive F6/C–Gm7–C7 in una sola battuta; qui F6/C–C7, un accordo per metà battuta. Sul tema dell'ultima A il lead sheet scrive Bm7♭5 al posto di B°7; nei chorus d'assolo B°7, la versione seguita qui. Il bridge sono le dominanti A7–D7–G7–C7 dei rhythm changes in Fa."
+versione = "Griglia di studio in Fa maggiore, 32 battute in quattro sezioni da otto. Le basi seguono la versione per gli assoli. C7 sostituisce C7(♭9) a battuta 4. Nella settima battuta delle A F6/C e C7 durano due movimenti ciascuno, e il Gm7 del raccordo è omesso. Nell’ultima A la versione del tema può avere Bm7♭5 dove le basi usano Bdim7."
 # Nessuna sezione Chord melody: è un tema bebop di crome continue, come Ornithology e Oleo.
 chord_melody = false
-chord_melody_escluso_motivo = "Le A sono una linea bebop di crome continue, con anticipi e cromatismi fra un accordo e l'altro; un voicing a ogni sigla ne spezzerebbe il flusso, e il bridge non ha tema. La scheda mette a fuoco orecchio, forma e guide tones."
+chord_melody_escluso_motivo = "Nelle A, anticipi e cromatismi collegano gli accordi: una presa a ogni sigla rappresenterebbe male il fraseggio. Nella versione di riferimento il bridge lascia spazio all’improvvisazione."
 
 [[sezioni]]
 nome = "A"
@@ -37,35 +37,35 @@ battute = ["Gm7", "C7", "Gm7", "C7", "Fmaj7", "Bb6 Bdim7", "F6/C C7", "F6"]
 [[ascolti]]
 ruolo = "riferimento"
 artista = "Charlie Parker Quintet"
-versione = "Dial, registrazione del 4 novembre 1947 a New York, con Miles Davis, Duke Jordan, Tommy Potter e Max Roach; in The Dial Masters (Spotlite)"
+versione = "Scrapple from the Apple, seduta Dial del 4 novembre 1947 al WOR Studio di New York con Miles Davis, Duke Jordan, Tommy Potter e Max Roach, dalla ristampa The Dial Masters – Original Choice Takes (Spotlite)"
 youtube = "https://www.youtube.com/watch?v=HSeiIvBdAis"
-compito = "Conta le 32 battute del tema e segna dove inizia il bridge: Parker e Davis lo suonano o lo lasciano all'improvvisazione? Nelle A, senti dove il basso smette di alternare Sol e Do e si ferma su Fa?"
+compito = "Conta due A da otto battute. Al ponte ascolta come si apre lo spazio fra i fiati, poi riconosci il ritorno del tema a battuta 25. Riascolta una A seguendo Tommy Potter e cerca l’arrivo su Fa alla quinta battuta della sezione."
 
 [[ascolti]]
 ruolo = "riferimento"
 artista = "Dexter Gordon"
-versione = "Our Man in Paris (Blue Note), registrazione del 23 maggio 1963 a Parigi, con Bud Powell, Pierre Michelot e Kenny Clarke"
+versione = "Our Man in Paris (Blue Note, 1963), registrazione del 23 maggio 1963 ai CBS Studios di Parigi, con Bud Powell, Pierre Michelot e Kenny Clarke"
 youtube = "https://www.youtube.com/watch?v=NwqciyqFhoA"
-compito = "Il tempo è più comodo dell'incisione del 1947: canta le fondamentali del bridge insieme al contrabbasso, La, Re, Sol, Do, due battute ciascuna. Durante l'assolo di Gordon segna l'inizio di ogni chorus."
+compito = "Segui Pierre Michelot nel bridge e cerca le quattro fondamentali La, Re, Sol e Do, due battute ciascuna. Rifai il conto durante un assolo, poi controlla se riconosci il rientro nell’ultima A."
 
 [[ascolti]]
 ruolo = "chitarra"
 artista = "Jim Hall"
-versione = "Jim Hall Live! (Horizon/A&M), registrazione dal vivo del 1975 a Toronto, con Don Thompson al contrabbasso e Terry Clarke alla batteria"
+versione = "Jim Hall Live! (Horizon/A&M, 1975), registrazione dal vivo al Bourbon Street di Toronto nel giugno 1975, con Don Thompson al contrabbasso e Terry Clarke alla batteria"
 youtube = "https://www.youtube.com/watch?v=d62pCIkbI1Y"
-compito = "Trio senza pianoforte: gli accordi li mette solo la chitarra. Come espone il tema Jim Hall, a note singole o con accordi? Nell'assolo cerca dove lascia la linea per un accordo e segna in quale sezione della forma lo fa."
+compito = "Nel trio segui la chitarra quando passa dalla linea a note singole a un accordo o a una pausa. Riascolta lo stesso passaggio seguendo Don Thompson e Terry Clarke. Nota quali punti della forma restano udibili anche quando Hall lascia spazio."
 
 [[collegati]]
 slug = "honeysuckle-rose"
-motivo = "la canzone da cui Scrapple prende gli accordi delle A: confronta Gm7–C7 a ogni battuta con l'alternanza di una battuta ciascuno"
+motivo = "confronta il ritmo armonico del II–V. In Scrapple Gm7 e C7 durano una battuta ciascuno prima dell’arrivo su Fa"
 
 [[collegati]]
 slug = "i-got-rhythm"
-motivo = "la canzone da cui viene il bridge: le stesse dominanti per quinte, qui in Fa invece che in Si♭"
+motivo = "ascolta la stessa catena di dominanti nelle due tonalità, Fa e Si♭"
 
 [[collegati]]
 slug = "oleo"
-motivo = "un altro contrafact bebop sui rhythm changes, con lo stesso bridge di dominanti ma a tempo più veloce"
+motivo = "trasponi il bridge di dominanti e confronta come le due forme riprendono l’ultima A"
 
 [[collegati]]
 slug = "blues-for-alice"

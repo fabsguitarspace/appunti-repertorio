@@ -584,16 +584,16 @@
         "brani_collegati": "conforme"
       },
       "evidence": {
-        "historical_source_links": 2,
+        "historical_source_links": 4,
         "reference_listenings": 2,
         "guitar_listenings": 1,
         "theory_links": 1,
-        "practice_links": 1,
+        "practice_links": 2,
         "related_titles": 4,
         "notes": {
           "rimando_teoria": "1 rimando/i rilevato/i",
-          "rimando_pratica": "1 rimando/i rilevato/i",
-          "chord_melody": "Le A sono una linea bebop di crome continue, con anticipi e cromatismi fra un accordo e l'altro; un voicing a ogni sigla ne spezzerebbe il flusso, e il bridge non ha tema. La scheda mette a fuoco orecchio, forma e guide tones."
+          "rimando_pratica": "2 rimando/i rilevato/i",
+          "chord_melody": "Nelle A, anticipi e cromatismi collegano gli accordi: una presa a ogni sigla rappresenterebbe male il fraseggio. Nella versione di riferimento il bridge lascia spazio all’improvvisazione."
         }
       }
     },
