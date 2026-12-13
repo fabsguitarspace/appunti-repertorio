@@ -48,6 +48,7 @@ Per forma
 **AB 16**
 
 - :doc:`brani/blue-bossa`
+- :doc:`brani/giant-steps`
 
 **ABAC 16**
 
@@ -137,6 +138,10 @@ Per tonalità
 
 - :doc:`brani/body-and-soul`
 
+**Si maggiore**
+
+- :doc:`brani/giant-steps`
+
 **Si♭ maggiore**
 
 - :doc:`brani/blue-monk`
@@ -197,6 +202,7 @@ Per tempo e feel
 
 **up swing**
 
+- :doc:`brani/giant-steps`
 - :doc:`brani/i-got-rhythm`
 - :doc:`brani/mr-pc`
 - :doc:`brani/oleo`
@@ -238,6 +244,7 @@ Per livello
 
 - :doc:`brani/blues-for-alice`
 - :doc:`brani/body-and-soul`
+- :doc:`brani/giant-steps`
 - :doc:`brani/i-got-rhythm`
 - :doc:`brani/oleo`
 - :doc:`brani/ornithology`

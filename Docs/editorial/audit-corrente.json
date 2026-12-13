@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "summary": {
-    "catalog_entries": 29,
-    "sheets_found": 29,
+    "catalog_entries": 30,
+    "sheets_found": 30,
     "findings_total": 0,
     "findings_by_priority": {
       "P1": 0,
@@ -270,6 +270,35 @@
         "related_titles": 2,
         "notes": {
           "rimando_teoria": "2 rimando/i rilevato/i",
+          "rimando_pratica": "5 rimando/i rilevato/i"
+        }
+      }
+    },
+    {
+      "slug": "giant-steps",
+      "title": "Giant Steps",
+      "family": "10-modale-moderno",
+      "difficulty_level": 3,
+      "criteria": {
+        "struttura": "conforme",
+        "contenuti_narrativi": "conforme",
+        "fonti_storia": "conforme",
+        "ascolti": "conforme",
+        "rimando_teoria": "conforme",
+        "rimando_pratica": "conforme",
+        "chord_melody": "metodo senza partitura verificata",
+        "risorse": "conforme",
+        "brani_collegati": "conforme"
+      },
+      "evidence": {
+        "historical_source_links": 2,
+        "reference_listenings": 2,
+        "guitar_listenings": 1,
+        "theory_links": 1,
+        "practice_links": 5,
+        "related_titles": 3,
+        "notes": {
+          "rimando_teoria": "1 rimando/i rilevato/i",
           "rimando_pratica": "5 rimando/i rilevato/i"
         }
       }

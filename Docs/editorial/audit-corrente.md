@@ -2,7 +2,7 @@
 
 Generato in modo deterministico da `scripts/audit_repertorio.py`. Il report registra evidenze osservabili; non assegna punteggi e non certifica la correttezza o la qualità musicale.
 
-Schede nel catalogo: **29** · schede RST: **29** · lacune rilevate: **0**.
+Schede nel catalogo: **30** · schede RST: **30** · lacune rilevate: **0**.
 
 ## Matrice comparativa
 
@@ -19,6 +19,7 @@ Schede nel catalogo: **29** · schede RST: **29** · lacune rilevate: **0**.
 | Blues for Alice | OK | OK | OK | OK | OK | OK | ECCEZIONE | OK | OK |
 | Body and Soul | OK | OK | OK | OK | OK | OK | DA VERIFICARE | OK | OK |
 | Footprints | OK | OK | OK | OK | OK | OK | PARTITURA OK | OK | OK |
+| Giant Steps | OK | OK | OK | OK | OK | OK | DA VERIFICARE | OK | OK |
 | Honeysuckle Rose | OK | OK | OK | OK | OK | OK | DA VERIFICARE | OK | OK |
 | I Got Rhythm | OK | OK | OK | OK | OK | OK | PARTITURA OK | OK | OK |
 | In a Sentimental Mood | OK | OK | OK | OK | OK | OK | PARTITURA OK | OK | OK |

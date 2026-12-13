@@ -23,6 +23,10 @@ Brani
      - blues 24
      - Do minore
      - 2
+   * - :doc:`brani/giant-steps`
+     - AB 16
+     - Si maggiore
+     - 3
    * - :doc:`brani/maiden-voyage`
      - AABA 32
      - Re sospeso (modale)
@@ -36,6 +40,7 @@ Brani
    :hidden:
 
    brani/footprints
+   brani/giant-steps
    brani/maiden-voyage
    brani/so-what
 

@@ -1,0 +1,68 @@
+# Catalogo del brano: fonte unica delle parti generate della scheda (ADR 0003).
+# Nessuna melodia, in alcuna forma (ADR 0002).
+slug = "giant-steps"
+titolo = "Giant Steps"
+autori = [{ nome = "John Coltrane", ruolo = "musica" }]
+anno = 1959
+origine = "composizione strumentale di John Coltrane, incisa il 5 maggio 1959 agli Atlantic Studios di New York e pubblicata come brano d'apertura dell'album Giant Steps (Atlantic, 1960)"
+famiglia = "10-modale-moderno"
+forma = "AB 16"
+livello = 3
+tonalita = "Si maggiore"
+chiave = "b major"
+feel = "up swing"
+bpm_uso = 200
+bpm_studio = 80
+versione = "griglia del lead sheet in Si maggiore, 16 battute senza introduzione né coda. Le prime otto battute alternano i tre centri Si, Sol e Mi♭, raggiunti da una dominante (D7, B♭7, F♯7) o da un II–V (Am7–D7, Fm7–B♭7); le ultime otto ripetono i II–V verso ciascun centro, due battute per centro. Le sigle sono quelle del lead sheet, già nelle forme del catalogo. La coda del lead sheet (Fm7–B♭7–E♭maj7 alla fine dell'ultimo tema) è omessa: le basi suonano solo il chorus. Nell'incisione originale il tempo supera i 280 BPM; la base d'uso è più lenta."
+# ADR 0005: note al canto, una per accordo, ad altezza reale (E4 = prima corda a vuoto).
+# "-" = pausa, "?" = da trascrivere. Lo spartito si pubblica solo con canto_verificato = true.
+# Note dal lead sheet ricevuto il 13 dicembre 2026 (Si maggiore, 16 battute): su ogni accordo la nota che suona
+# sull'attacco, anche se legata dall'anticipo della battuta precedente (Si♭4 su E♭maj7 alle battute 3 e 9,
+# Fa♯4 su Bmaj7 alla 7, Re5 su Gmaj7 alla 11, Fa♯5 su Bmaj7 alla 13, Si♭5 su E♭maj7 alla 15).
+# Sulle dominanti al terzo movimento la nota spesso non è un suono dell'accordo: Sol su B♭7 (tredicesima),
+# Re♯ su F♯7 (tredicesima). Alla 16 il tema tace su F♯7: "-".
+# Re♯4 su F♯7 alla 6 resta all'altezza del lead sheet. Verifica a orecchio sulla registrazione di riferimento da fare.
+canto_verificato = false
+
+[[sezioni]]
+nome = "A"
+battute = ["Bmaj7 D7", "Gmaj7 Bb7", "Ebmaj7", "Am7 D7", "Gmaj7 Bb7", "Ebmaj7 F#7", "Bmaj7", "Fm7 Bb7"]
+canto = ["F#5 D5", "B4 G4", "Bb4", "B4 A4", "D5 Bb4", "G4 D#4", "F#4", "G4 F4"]
+
+[[sezioni]]
+nome = "B"
+battute = ["Ebmaj7", "Am7 D7", "Gmaj7", "C#m7 F#7", "Bmaj7", "Fm7 Bb7", "Ebmaj7", "C#m7 F#7"]
+canto = ["Bb4", "B4 A4", "D5", "D#5 D#5", "F#5", "G5 G5", "Bb5", "F#5 -"]
+
+[[ascolti]]
+ruolo = "riferimento"
+artista = "John Coltrane"
+versione = "Giant Steps, dall'album Giant Steps (Atlantic, 1960), incisa il 5 maggio 1959 agli Atlantic Studios di New York con Tommy Flanagan al pianoforte, Paul Chambers al contrabbasso e Art Taylor alla batteria"
+youtube = "https://www.youtube.com/watch?v=GaF-bu_0RG8"
+compito = "Al primo ascolto conta le 16 battute del tema e segna dove ricomincia il chorus. Al secondo segui solo il contrabbasso di Chambers nelle prime quattro battute e canta le fondamentali Si–Re–Sol–Si♭–Mi♭: sono i tre centri e le loro dominanti."
+
+[[ascolti]]
+ruolo = "riferimento"
+artista = "John Coltrane"
+versione = "Giant Steps (Alternate, Take 5), dalla seduta del 26 marzo 1959 con Cedar Walton al pianoforte, Paul Chambers al contrabbasso e Lex Humphries alla batteria, pubblicata nella 60th Anniversary Super Deluxe Edition (Rhino Atlantic, 2020)"
+youtube = "https://www.youtube.com/watch?v=ILjgdE3Ce2g"
+compito = "Confronta il tempo con quello della versione pubblicata. Canta il tema insieme al sassofono e fermati su ogni nota lunga per dire su quale centro sei. Poi ascolta il pianoforte di Walton e confronta il suo accompagnamento con quello di Flanagan nella versione del maggio."
+
+[[ascolti]]
+ruolo = "chitarra"
+artista = "Pat Metheny Trio"
+versione = "Giant Steps, dall'album Trio 99→00 (Warner Bros., 2000), con Larry Grenadier al contrabbasso e Bill Stewart alla batteria"
+youtube = "https://www.youtube.com/watch?v=wTuZDVdVXEI"
+compito = "Riconosci il tema all'inizio e conta i chorus dell'assolo di chitarra. Scegli un chorus e segna in quali battute Metheny suona frasi lunghe attraverso i cambi e in quali lascia spazio."
+
+[[collegati]]
+slug = "solar"
+motivo = "un'altra forma breve, senza ritornelli interni, in cui i centri tonali cambiano ogni poche battute attraverso II–V: in Solar i centri si muovono per tono e per quarta, qui per terza maggiore"
+
+[[collegati]]
+slug = "all-the-things-you-are"
+motivo = "nel bridge il centro passa da Sol a Mi, una terza maggiore sotto: è lo stesso salto che Giant Steps ripete di continuo, qui una sola volta e su un tempo più comodo"
+
+[[collegati]]
+slug = "so-what"
+motivo = "l'altro estremo del 1959: So What tiene un accordo per otto battute, Giant Steps cambia centro ogni due movimenti. Suonarli di seguito mostra le due strade del jazz di quell'anno"
