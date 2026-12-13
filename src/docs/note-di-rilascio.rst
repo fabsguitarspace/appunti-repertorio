@@ -17,6 +17,8 @@ Il volume è in costruzione: le schede crescono un brano alla volta.
 
 - Nuova scheda: *Giant Steps* di John Coltrane, un brano di livello 3 in Si maggiore nella famiglia modale e moderna: 16 battute in cui tre centri tonali, Si, Sol e Mi♭, si alternano a distanza di terza maggiore, prima scendendo con le loro dominanti e poi salendo con un II–V per ciascuno. Ci sono tre ascolti guidati: l'incisione del 1959 con Tommy Flanagan, una take alternativa con Cedar Walton e, con la chitarra, il Pat Metheny Trio. Lo spartito del chord melody arriverà dopo la verifica a orecchio delle note.
 
+- Revisione di *Giant Steps*. Corretto il collegamento delle voci fra i maj7 e le dominanti, precisate le fonti storiche e le sedute del 1959, riscritti accompagnamento e improvvisazione con riferimenti puntuali alle battute e alla TAB.
+
 12 dicembre 2026
 ~~~~~~~~~~~~~~~~
 

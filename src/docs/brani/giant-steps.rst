@@ -26,25 +26,49 @@ Giant Steps
    * - Famiglia
      - :doc:`../10-modale-moderno`
    * - Versione seguita
-     - griglia del lead sheet in Si maggiore, 16 battute senza introduzione né coda. Le prime otto battute alternano i tre centri Si, Sol e Mi♭, raggiunti da una dominante (D7, B♭7, F♯7) o da un II–V (Am7–D7, Fm7–B♭7); le ultime otto ripetono i II–V verso ciascun centro, due battute per centro. Le sigle sono quelle del lead sheet, già nelle forme del catalogo. La coda del lead sheet (Fm7–B♭7–E♭maj7 alla fine dell'ultimo tema) è omessa: le basi suonano solo il chorus. Nell'incisione originale il tempo supera i 280 BPM; la base d'uso è più lenta.
+     - griglia del lead sheet in Si maggiore, 16 battute senza introduzione né coda. Le prime otto battute alternano i tre centri Si, Sol e Mi♭, raggiunti da una dominante (D7, B♭7, F♯7) o da un II–V (Am7–D7, Fm7–B♭7); le ultime otto ripetono i II–V verso ciascun centro, due battute per centro. Le sigle sono quelle del lead sheet, già nelle forme del catalogo. La coda del lead sheet (Fm7–B♭7–E♭maj7 alla fine dell'ultimo tema) è omessa: le basi suonano solo il chorus. L'incisione originale è molto più veloce della base d'uso.
 
 .. END identita
 
 Perché studiarlo
 ----------------
 
-È il brano che insegna a **cambiare centro tonale in fretta**. In 16 battute tre tonalità, **Si**, **Sol** e **Mi♭**, si alternano a distanza di terza maggiore, e ogni accordo dura due o quattro movimenti. Non c'è il tempo di pensare la scala: bisogna riconoscere a orecchio dove si arriva e avere già sotto le dita la forma dell'accordo.
+È il brano che insegna a **cambiare centro tonale in fretta**. In 16 battute
+si alternano tre tonalità, **Si**, **Sol** e **Mi♭**, a distanza di terza
+maggiore, e ogni accordo dura due o quattro movimenti. Non c'è tempo per
+pensare la scala: bisogna sentire dove arriva la battuta successiva e avere
+già sotto le dita la forma dell'accordo.
 
-Per questo sta fra i brani modali e moderni anche se è fatto solo di accordi di settima e II–V. Il ciclo per terze maggiori non è una cadenza verso una tonica: divide l'ottava in tre parti uguali, e nessuno dei tre centri prevale sugli altri. Il lavoro è sulla memoria della forma e sulla condotta delle voci, più che sulla scelta delle scale.
+Sta fra i brani modali e moderni anche se è fatto di accordi di settima e di
+II–V. Il ciclo per terze maggiori divide l'ottava in tre parti uguali e non
+porta verso una tonica: nessuno dei tre centri prevale sugli altri. Il lavoro
+riguarda la memoria della forma e il collegamento delle voci, più che la scelta
+delle scale.
 
 Storia e contesto
 -----------------
 
-John Coltrane incise il brano il 5 maggio 1959 agli Atlantic Studios di New York, con Tommy Flanagan al pianoforte, Paul Chambers al contrabbasso e Art Taylor alla batteria. Fu il brano d'apertura dell'album *Giant Steps*, il suo primo per Atlantic, uscito all'inizio del 1960. Un primo tentativo del 26 marzo, con Cedar Walton al pianoforte e Lex Humphries alla batteria, non fu usato per il disco; quelle take sono uscite più tardi nelle raccolte di versioni alternative.
+Coltrane incise il brano agli Atlantic Studios di New York durante le sue
+prime sedute per Atlantic, nel 1959. La versione pubblicata è del **5 maggio**,
+con Tommy Flanagan al pianoforte, Paul Chambers al contrabbasso e Art Taylor
+alla batteria; aprì l'album *Giant Steps*, uscito nel 1960. Due versioni del
+**26 marzo**, con Cedar Walton al pianoforte e Lex Humphries alla batteria,
+sono a un tempo più lento: Walton non prese l'assolo, e quelle take uscirono
+solo più tardi come versioni alternative. A maggio Coltrane portò il brano in
+studio senza prove, e l'assolo di Flanagan, fatto di frasi brevi e interrotte,
+mostra quanto la griglia fosse nuova anche per un pianista esperto.
 
-Il tempo è molto veloce e l'assolo di Flanagan, fatto di frasi brevi e spezzate, mostra quanto la griglia fosse nuova anche per musicisti esperti. Lo stesso ciclo di accordi, oggi chiamato **Coltrane changes**, torna in *Countdown*, sullo stesso disco, e nelle riarmonizzazioni di standard che Coltrane incise in quel periodo. Un precedente è il bridge di *Have You Met Miss Jones* di Rodgers e Hart, che scende anch'esso per terze maggiori. Si legge spesso che Coltrane avesse studiato le divisioni simmetriche dell'ottava nel *Thesaurus of Scales and Melodic Patterns* di Nicolas Slonimsky: è un'ipotesi diffusa, non documentata da una sua dichiarazione.
+Nelle note di copertina Coltrane spiegò il titolo con la **linea di basso**,
+che procede per terze minori e quarte invece che solo per quarte o per
+semitoni. Lo stesso ciclo, oggi chiamato **Coltrane changes**, torna in
+*Countdown* e *Central Park West* e nella sua versione di *But Not for Me*.
 
-Fonti: `Giant Steps (composition), Wikipedia <https://en.wikipedia.org/wiki/Giant_Steps_(composition)>`__; `Giant Steps, JazzStandards.com <https://jazzstandards.com/compositions-2/giantsteps.htm>`__.
+In un'intervista del 2018 Quincy Jones ha sostenuto che il brano derivi da un
+esempio del *Thesaurus of Scales and Melodic Patterns* di Nicolas Slonimsky.
+È l'attribuzione di un testimone, non una dichiarazione di Coltrane: trattala
+come un'ipotesi.
+
+Fonti: `Giant Steps (composition), Wikipedia <https://en.wikipedia.org/wiki/Giant_Steps_(composition)>`__, con le note di copertina di Nat Hentoff e l'intervista a Quincy Jones su *Vulture*; `Giant Steps, JazzStandards.com <https://jazzstandards.com/compositions-2/giantsteps.htm>`__.
 
 Ascolti guidati
 ---------------
@@ -55,13 +79,13 @@ Ascolti guidati
 
   `Ascolta su YouTube <https://www.youtube.com/watch?v=GaF-bu_0RG8>`__
 
-  **Compito.** Al primo ascolto conta le 16 battute del tema e segna dove ricomincia il chorus. Al secondo segui solo il contrabbasso di Chambers nelle prime quattro battute e canta le fondamentali Si–Re–Sol–Si♭–Mi♭: sono i tre centri e le loro dominanti.
+  **Compito.** Al primo ascolto conta le 16 battute del tema e segna dove ricomincia il chorus. Al secondo canta sopra il contrabbasso di Chambers le fondamentali delle battute 1–3, Si–Re–Sol–Si♭–Mi♭: sono i tre centri e le dominanti che li collegano.
 
 - **John Coltrane** — Giant Steps (Alternate, Take 5), dalla seduta del 26 marzo 1959 con Cedar Walton al pianoforte, Paul Chambers al contrabbasso e Lex Humphries alla batteria, pubblicata nella 60th Anniversary Super Deluxe Edition (Rhino Atlantic, 2020) (versione di riferimento).
 
   `Ascolta su YouTube <https://www.youtube.com/watch?v=ILjgdE3Ce2g>`__
 
-  **Compito.** Confronta il tempo con quello della versione pubblicata. Canta il tema insieme al sassofono e fermati su ogni nota lunga per dire su quale centro sei. Poi ascolta il pianoforte di Walton e confronta il suo accompagnamento con quello di Flanagan nella versione del maggio.
+  **Compito.** Il tempo è più lento che nella versione di maggio: canta il tema insieme al sassofono e, su ogni nota lunga, di' su quale centro sei. Poi segui il pianoforte di Walton durante l'assolo di Coltrane e confronta i suoi attacchi con quelli di Flanagan.
 
 - **Pat Metheny Trio** — Giant Steps, dall'album Trio 99→00 (Warner Bros., 2000), con Larry Grenadier al contrabbasso e Bill Stewart alla batteria (versione per chitarra).
 
@@ -74,9 +98,21 @@ Ascolti guidati
 Imparare la melodia a orecchio
 ------------------------------
 
-Il tema è fatto quasi solo di **note lunghe**, una o due per accordo: è più facile da cantare di quanto la velocità faccia pensare. Parti dalla versione alternativa e canta una nota per accordo, tenendola finché non cambia l'accordo sotto.
+Il tema è fatto quasi solo di **note lunghe**, una o due per accordo: si canta
+più facilmente di quanto la velocità faccia pensare. Parti dalla take con
+Cedar Walton, che è più lenta, o abbassa la velocità di riproduzione della
+versione di maggio.
 
-Le prime otto battute scendono a gradini, una frase per ogni centro. Le ultime otto cominciano come le battute 3–4 e poi riprendono una figura già sentita, più in alto. Quando riconosci quel ritorno sai di essere nella seconda metà del chorus. Cerca le note sulla chitarra solo dopo averle cantate: suona ogni frase lenta e controlla che la nota lunga sia la stessa della registrazione.
+#. **Una nota per accordo.** Canta solo la nota che suona all'inizio di ogni
+   accordo e tienila finché l'accordo non cambia. Nelle battute 3, 7, 9, 11, 13
+   e 15 c'è un solo accordo: lì la nota lunga è anche l'arrivo sul nuovo centro.
+#. **Le due metà.** Le battute 9–10 ripetono la frase delle battute 3–4, sugli
+   stessi accordi. Dalla 12 torna una figura simile a quella delle battute 6–8,
+   un'ottava più in alto. Quando la riconosci, sai di essere nella seconda metà
+   del chorus.
+#. **Sullo strumento.** Cerca le note sulla chitarra solo dopo averle cantate.
+   Suona una frase per volta, lenta, e controlla sulla registrazione che la
+   nota lunga sia la stessa.
 
 Mappa della forma
 -----------------
@@ -102,22 +138,73 @@ Mappa della forma
 Lettura armonica
 ----------------
 
-I tre centri sono **Si**, **Sol** e **Mi♭**: le loro fondamentali formano una triade aumentata e dividono l'ottava in tre terze maggiori. Ogni centro è preparato dalla sua dominante (D7 verso Sol, B♭7 verso Mi♭, F♯7 verso Si) o da un II–V (Am7–D7, Fm7–B♭7, C♯m7–F♯7).
+I tre centri sono **Si**, **Sol** e **Mi♭**: le fondamentali formano una
+triade aumentata e dividono l'ottava in tre terze maggiori. Ogni centro arriva
+dalla sua dominante (**D7** verso Sol, **B♭7** verso Mi♭, **F♯7** verso Si) o
+da un II–V (**Am7–D7**, **Fm7–B♭7**, **C♯m7–F♯7**).
 
-- **Battute 1–3**: Bmaj7–D7–Gmaj7–B♭7–E♭maj7. Il ciclo scende per terze maggiori, Si–Sol–Mi♭, con una dominante a ogni passo. Ogni accordo dura due movimenti, finché E♭maj7 resta per una battuta intera.
-- **Battute 4–7**: Am7–D7 riporta a Sol, B♭7 a Mi♭, F♯7 a Si. Lo stesso ciclo di nuovo, questa volta partendo da un II–V.
-- **Battute 8–16**: un II–V–I per ogni centro, due battute per centro: Mi♭ (8–9), Sol (10–11), Si (12–13), Mi♭ (14–15). Qui il ciclo **sale** per terze maggiori, al contrario della prima metà. L'ultimo II–V, C♯m7–F♯7, riporta a Bmaj7 all'inizio del chorus.
+**Battute 1–7: il ciclo scende.** Nelle battute 1–3, Bmaj7–D7–Gmaj7–B♭7–E♭maj7,
+ogni accordo dura due movimenti finché E♭maj7 resta per una battuta intera. Il
+basso fa Si–Re–Sol–Si♭–Mi♭: terza minore in su, quarta in su, ancora terza
+minore e quarta. È la linea a cui Coltrane collegava il titolo. Le battute 4–7
+ripetono il ciclo partendo da un II–V: Am7–D7 verso Sol (5), B♭7 verso Mi♭ (6),
+F♯7 verso Si (7).
 
-Ogni dominante sta una terza minore sopra la tonica che precede: Bmaj7–D7, Gmaj7–B♭7, E♭maj7–F♯7. Collegare le voci è più semplice di quanto sembri: la terza del centro scende di un semitono alla settima della dominante, per esempio Re♯ di Bmaj7 a Do di D7 e Si di Gmaj7 a La♭ di B♭7. È la linea delle guide tones qui sotto.
+**Battute 8–16: il ciclo sale.** Un II–V–I per ogni centro, due battute per
+centro: Mi♭ (8–9), Sol (10–11), Si (12–13), Mi♭ (14–15). Mi♭–Sol–Si sale per
+terze maggiori, al contrario della prima metà. Il II–V della battuta 8 chiude
+la sezione A e prepara la B. C♯m7–F♯7, alla 16, riporta a Bmaj7 all'inizio del
+chorus. Il lead sheet seguito chiude il brano con una coda su **E♭maj7**: anche
+la fine conferma che nessun centro è la tonica dell'intero brano.
 
-Il cambio di centro per terza maggiore è descritto in `Le direzioni più frequenti negli standard <https://appunti-di-teoria-e-armonia-per-chitarra-jazz.readthedocs.io/it/latest/9-modulazione.html#le-direzioni-piu-frequenti-negli-standard>`__ negli Appunti di Teoria. Per riconoscere un II–V verso un nuovo centro vedi `Cambiare centro <https://appunti-pratica-per-chitarra-jazz.readthedocs.io/it/latest/7-progressioni.html#progressioni-centri>`__ negli Appunti di Pratica.
+**Come si collegano le voci.**
+
+- *Dal maj7 alla dominante che segue* (Bmaj7–D7, Gmaj7–B♭7, E♭maj7–F♯7) la
+  dominante sta una terza minore sopra. Una sola nota è comune ai due accordi:
+  la quinta del maj7 diventa la terza della dominante. È Fa♯ fra Bmaj7 e D7, Re
+  fra Gmaj7 e B♭7, Si♭ (La♯) fra E♭maj7 e F♯7. Negli shell, che non hanno la
+  quinta, il collegamento è sempre un salto.
+- *Dalla dominante al maj7* (D7–Gmaj7, B♭7–E♭maj7, F♯7–Bmaj7) la terza della
+  dominante resta ferma e diventa la settima maggiore; la settima scende di un
+  semitono sulla terza. Per esempio, fra D7 e Gmaj7 il Fa♯ resta e il Do scende
+  a Si.
+- *Nel II–V* (Fm7–B♭7) la terza del II resta come settima del V, e la settima
+  del II scende di un semitono alla terza del V: La♭ resta, Mi♭ scende a Re.
+
+Il cambio di centro per terza maggiore è descritto in
+`Le direzioni più frequenti negli standard <https://appunti-di-teoria-e-armonia-per-chitarra-jazz.readthedocs.io/it/latest/9-modulazione.html#le-direzioni-piu-frequenti-negli-standard>`__
+negli Appunti di Teoria. Per riconoscere un II–V verso un nuovo centro, vedi
+`Cambiare centro <https://appunti-pratica-per-chitarra-jazz.readthedocs.io/it/latest/7-progressioni.html#progressioni-centri>`__
+negli Appunti di Pratica.
 
 Accompagnamento
 ---------------
 
-Il primo passo sono gli **shell** di tre note sulle corde 6–4–3 o 5–4–3, una forma per accordo, come in `Shell voicings <https://appunti-pratica-per-chitarra-jazz.readthedocs.io/it/latest/6-accordi.html#shell-voicings>`__ negli Appunti di Pratica. Nell'esempio le prime battute salgono fino al tredicesimo tasto: è la scelta che muove meno le voci. Al tempo d'uso la mano non può saltare lungo il manico, quindi cerca anche una versione che resti in una zona sola, alternando le forme con la fondamentale sulla sesta e sulla quinta corda. Nelle battute 1–3 ogni forma dura due movimenti: suona un attacco per accordo, sul primo e sul terzo movimento.
+#. **Segui la TAB.** Gli shell dell'esempio hanno tre note: fondamentale,
+   terza e settima. Nelle battute 1–6 restano fra il settimo e il tredicesimo
+   tasto; dalla 7 scendono verso la prima posizione: Gmaj7 al terzo tasto alla
+   11, Bmaj7 al secondo alla 13, Fm7 al primo alla 14. Al ritorno del chorus la
+   mano risale da F♯7, al secondo tasto, a Bmaj7, al settimo: prepara quel
+   salto durante la battuta 16.
+#. **Ascolta la voce che resta.** Nei passaggi dalla dominante al maj7 una voce
+   resta sullo stesso tasto. Fra D7 e Gmaj7 alle battute 1–2 il Fa♯ resta
+   all'undicesimo tasto della terza corda. Fra B♭7 ed E♭maj7 alle battute 2–3 il
+   Re resta al dodicesimo della quarta. Fra F♯7 e Bmaj7 alle battute 6–7 il La♯
+   resta all'ottavo della quarta. Suona questi passaggi lenti e lascia suonare la
+   nota comune.
+#. **Un attacco per accordo.** Nelle battute con due sigle suona sul primo e
+   sul terzo movimento; nelle battute con una sigla sola, solo sul primo. Al
+   tempo d'uso tieni gli attacchi brevi, perché il cambio successivo arriva
+   subito.
+#. **Una zona sola.** Quando la TAB è sicura, cerca per le battute 1–8 una
+   versione che resti fra il secondo e l'ottavo tasto, alternando forme con la
+   fondamentale sulla sesta e sulla quinta corda. Confronta le due versioni:
+   quale ti fa arrivare sul cambio senza ritardo?
 
-Quando gli shell sono sicuri, cura il passaggio fra un centro e la sua dominante. Fra Bmaj7 e D7, fra Gmaj7 e B♭7, fra E♭maj7 e F♯7 una voce scende di semitono (la terza del maj7 diventa la settima della dominante). Ascolta quella voce e cerca forme che la tengano sulla stessa corda. Gli esempi scritti di questo passo saranno aggiunti in seguito.
+Per le prese, vedi
+`Shell voicings <https://appunti-pratica-per-chitarra-jazz.readthedocs.io/it/latest/6-accordi.html#shell-voicings>`__.
+Per il ritmo, vedi
+`Accompagnare: attacchi e silenzi <https://appunti-pratica-per-chitarra-jazz.readthedocs.io/it/latest/7-progressioni.html#accompagnare-attacchi-e-silenzi>`__.
 
 .. BEGIN accompagnamento: generato da scripts/generate_standards.py, non modificare a mano
 
@@ -157,9 +244,36 @@ Il vocabolario è in `Voicing per il chord melody <https://appunti-pratica-per-c
 Linee per improvvisare
 ----------------------
 
-La linea suona per ogni accordo la **terza** o la **settima**, scegliendo sempre la nota più vicina alla precedente. Nelle prime battute scende quasi sempre: Re♯–Do–Si–La♭–Sol, cioè terza di Bmaj7, settima di D7, terza di Gmaj7, settima di B♭7, terza di E♭maj7. Nella seconda metà la linea si muove meno: su Fm7–B♭7 resta sul La♭, perché la terza del II e la settima del V sono la stessa nota, e su C♯m7–F♯7–Bmaj7 scende di un semitono e si ferma, Si–La♯–La♯.
+La traccia suona per ogni accordo la **terza** o la **settima**, scegliendo la
+nota più vicina alla precedente. Nelle battute 1–3 fa **Re♯–Do–Si–La♭–Sol**:
+terza di Bmaj7, settima di D7, terza di Gmaj7, settima di B♭7, terza di
+E♭maj7. Fra un maj7 e la dominante che segue la linea salta di una terza
+minore; fra la dominante e il maj7 scende di un semitono o resta ferma. Nella
+seconda metà si muove meno: sui II–V verso Mi♭ (8 e 14) resta sul **La♭**,
+terza di Fm7 e settima di B♭7, e su C♯m7–F♯7–Bmaj7 (12–13) fa **Si–La♯–La♯**.
 
-Per improvvisare, non pensare tre scale: pensa **un arpeggio per accordo**. Comincia con il disegno 1–2–3–5 su ogni maj7 e con terza e settima su ogni dominante. Quando gli arpeggi sono sicuri, unisci due accordi con una frase che arrivi sulla nota della linea qui sotto. Gli arpeggi di settima sono in `Arpeggi <https://appunti-pratica-per-chitarra-jazz.readthedocs.io/it/latest/5-arpeggi.html>`__ negli Appunti di Pratica.
+Non pensare tre scale: parti dagli **arpeggi** e da una cellula ritmica
+inventata da te, per esempio quattro crome seguite da una pausa di semiminima.
+
+#. **Battute 1–3.** Su ogni accordo suona quattro crome dell'arpeggio:
+   fondamentale, nona, terza e quinta sui maj7 (il disegno 1–2–3–5), terza,
+   quinta, settima e nona sulle dominanti. Poi cambia l'ordine delle note perché
+   ogni accordo cominci con la nota della traccia.
+#. **Battute 4–7.** Usa la cellula con la pausa: suona sull'accordo che arriva
+   e taci su quello che lo prepara. Su Gmaj7 (5), E♭maj7 (6) e Bmaj7 (7) la
+   cellula deve cominciare sul primo movimento.
+#. **Battute 8–16.** Ogni centro dura due battute: suona la cellula sul II–V e
+   falla risolvere sul maj7, cambiando solo l'ultima nota. Trasporta la stessa
+   cellula a ogni centro invece di inventarne una nuova.
+#. **Il chorus intero.** Suona un chorus in cui la cellula torna in tutte e tre
+   le tonalità.
+
+Registra un chorus e riascoltalo: senti l'arrivo su E♭maj7 alla 3, su Bmaj7
+alla 7 e alla 13? La cellula resta riconoscibile quando cambia centro?
+
+Gli arpeggi di settima sono in
+`Arpeggi <https://appunti-pratica-per-chitarra-jazz.readthedocs.io/it/latest/5-arpeggi.html>`__
+negli Appunti di Pratica.
 
 .. BEGIN guide: generato da scripts/generate_standards.py, non modificare a mano
 
@@ -178,7 +292,15 @@ Per improvvisare, non pensare tre scale: pensa **un arpeggio per accordo**. Comi
 Base per suonare
 ----------------
 
-Sulla base lenta canta le fondamentali dei tre centri, Si–Sol–Mi♭, e la dominante che li prepara: devi sapere sempre dove arriva la battuta successiva. Sul tempo d'uso suona solo le note della linea delle guide tones, una per accordo; aggiungi le frasi solo quando nessun cambio ti arriva addosso. Le entrate sono sul primo movimento della battuta 1, dopo un conteggio di una battuta.
+Le basi contano quattro colpi prima di partire. Quella a **80 BPM** dura un
+chorus: canta le fondamentali dei tre centri, Si–Sol–Mi♭, e di' a voce il
+nome del centro di arrivo prima che arrivi. Poi suona la traccia delle guide
+tones, una nota per accordo.
+
+Quella a **200 BPM** dura due chorus con un solo conteggio all'inizio.
+Accompagna il primo; nel secondo suona solo le note della traccia, aggiungendo
+la cellula dove il cambio ti lascia tempo. Se perdi la forma, aspetta il
+prossimo Bmaj7 lungo, alla battuta 7 o alla 13, e rientra da lì.
 
 .. BEGIN base: generato da scripts/generate_standards.py, non modificare a mano
 
@@ -203,17 +325,28 @@ Sulla base lenta canta le fondamentali dei tre centri, Si–Sol–Mi♭, e la do
 Piano di studio
 ---------------
 
-#. Ascolta la versione di riferimento e conta le 16 battute del chorus; segna dove torna Bmaj7.
-#. Canta le fondamentali sulla base a 80 BPM, una per accordo, e di' a voce il nome del centro di arrivo prima che arrivi.
-#. Accompagna con gli shell dell'esempio, un attacco per accordo; poi trova una versione che resti in una zona sola del manico.
-#. Suona e canta la linea delle guide tones; poi suonala a memoria senza guardare lo spartito.
-#. Improvvisa con gli arpeggi di ogni accordo, quattro crome per accordo, poi unisci gli accordi con frasi che finiscono sulla nota della linea.
-#. Alza il tempo di 10 BPM alla volta fino alla base d'uso a 200 BPM.
-#. Suona lo stesso ciclo di centri partendo da Do: Do–La♭–Mi, con le stesse dominanti a una terza minore sopra.
+#. **Ascolto e canto.** Ascolta la versione di maggio e conta le 16 battute del
+   chorus; segna dove torna Bmaj7. Canta il tema con la take più lenta, una
+   nota per accordo.
+#. **Forma a 80 BPM.** Canta le fondamentali sulla base lenta e di' il nome del
+   centro prima che arrivi.
+#. **Accompagnamento.** Suona gli shell della TAB, un attacco per accordo, e
+   ascolta la voce che resta ferma fra dominante e maj7. Poi trova la versione
+   che resta fra il secondo e l'ottavo tasto per le battute 1–8.
+#. **Guide tones.** Suona e canta la traccia; poi suonala a memoria.
+#. **Improvvisazione.** Segui i quattro passi delle linee per improvvisare, uno
+   per volta, sulla base lenta.
+#. **Verso il tempo d'uso.** Con il metronomo alza il tempo di 10 BPM alla volta
+   finché non arrivi alla base a 200 BPM.
+#. **Trasposizione.** Suona lo stesso ciclo partendo da Do: Cmaj7–E♭7–A♭maj7–B7–Emaj7,
+   con le dominanti a una terza minore sopra ogni maj7.
 
-**Compito.** Suona quattro chorus di accompagnamento a memoria sulla base a 200 BPM, poi due chorus di improvvisazione in cui ogni accordo delle battute 1–3 riceve almeno una nota del suo arpeggio.
+**Compito.** Suona a memoria due chorus di accompagnamento sulla base a 200 BPM,
+poi un chorus di improvvisazione in cui ogni accordo delle battute 1–3 riceve
+almeno una nota del suo arpeggio sul primo movimento.
 
-**Verifica.** Senza contare a voce, sai dire su quale centro ti trovi a ogni battuta? Arrivi su E♭maj7 alla terza battuta con la mano già sulla forma giusta?
+**Verifica.** Senza contare a voce, sai dire su quale centro ti trovi a ogni
+battuta? Arrivi su E♭maj7 alla battuta 3 con la mano già sulla forma giusta?
 
 Brani collegati
 ---------------
