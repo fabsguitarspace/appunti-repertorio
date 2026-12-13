@@ -10,6 +10,11 @@ Qui trovi che cosa è stato aggiunto o cambiato in ogni versione degli Appunti d
 
 Il volume è in costruzione: le schede crescono un brano alla volta.
 
+13 dicembre 2026
+~~~~~~~~~~~~~~~~
+
+- Nuova scheda su *My Funny Valentine* di Richard Rodgers e Lorenz Hart. La griglia in Do minore ha 36 battute. Le prime due A seguono il basso Do–Si–Si♭–La, il bridge tiene il Si♭ e l'ultima A si estende fino alla cadenza in Mi♭ maggiore. Quattro ascolti guidati con Chet Baker, Ella Fitzgerald, Miles Davis e il duo Bill Evans–Jim Hall, con esercizi su accompagnamento, guide tones e improvvisazione. Lo spartito di chord melody è in attesa di verifica a orecchio delle note al canto.
+
 12 dicembre 2026
 ~~~~~~~~~~~~~~~~
 

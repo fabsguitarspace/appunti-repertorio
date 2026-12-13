@@ -35,6 +35,7 @@ Livello 2
 - :doc:`brani/in-a-sentimental-mood` — AABA 32, ballad
 - :doc:`brani/maiden-voyage` — AABA 32, crome dritte
 - :doc:`brani/misty` — AABA 32, ballad
+- :doc:`brani/my-funny-valentine` — AABA 36, ballad
 - :doc:`brani/nows-the-time` — blues 12, medium swing
 - :doc:`brani/satin-doll` — AABA 32, medium swing
 - :doc:`brani/scrapple-from-the-apple` — AABA 32, medium swing

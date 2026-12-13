@@ -2,7 +2,7 @@
 
 Generato in modo deterministico da `scripts/audit_repertorio.py`. Il report registra evidenze osservabili; non assegna punteggi e non certifica la correttezza o la qualità musicale.
 
-Schede nel catalogo: **28** · schede RST: **28** · lacune rilevate: **0**.
+Schede nel catalogo: **29** · schede RST: **29** · lacune rilevate: **0**.
 
 ## Matrice comparativa
 
@@ -25,6 +25,7 @@ Schede nel catalogo: **28** · schede RST: **28** · lacune rilevate: **0**.
 | Maiden Voyage | OK | OK | OK | OK | OK | OK | PARTITURA OK | OK | OK |
 | Misty | OK | OK | OK | OK | OK | OK | PARTITURA OK | OK | OK |
 | Mr. P.C. | OK | OK | OK | OK | OK | OK | PARTITURA OK | OK | OK |
+| My Funny Valentine | OK | OK | OK | OK | OK | OK | DA VERIFICARE | OK | OK |
 | Now's the Time | OK | OK | OK | OK | OK | OK | ECCEZIONE | OK | OK |
 | Oleo | OK | OK | OK | OK | OK | OK | ECCEZIONE | OK | OK |
 | Ornithology | OK | OK | OK | OK | OK | OK | ECCEZIONE | OK | OK |

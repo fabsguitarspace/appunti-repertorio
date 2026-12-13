@@ -1,0 +1,85 @@
+# Catalogo del brano: fonte unica delle parti generate della scheda (ADR 0003).
+# Nessuna melodia, in alcuna forma (ADR 0002).
+slug = "my-funny-valentine"
+titolo = "My Funny Valentine"
+autori = [{ nome = "Richard Rodgers", ruolo = "musica" }, { nome = "Lorenz Hart", ruolo = "testo" }]
+anno = 1937
+origine = "canzone del musical Babes in Arms (Broadway, 1937), cantata da Mitzi Green; standard jazz dalle incisioni del quartetto di Gerry Mulligan con Chet Baker e di Chet Baker cantante"
+famiglia = "7-ballad"
+forma = "AABA 36"
+livello = 2
+tonalita = "Do minore"
+chiave = "c minor"
+feel = "ballad"
+bpm_uso = 60
+bpm_studio = 50
+versione = "griglia del lead sheet in Do minore: due A di 8 battute, un bridge di 8 in Mi♭ maggiore su pedale di Si♭ e un'ultima A di 12 battute che chiude in Mi♭. Le sigle sono semplificate alle forme del catalogo, con al più due accordi per battuta. Nelle prime due A la linea di basso Do–Si–Si♭–La è realizzata con Cm7–G7/B–Cm7/B♭–Cm6/A. G7/B conserva il Si al basso e dà un colore di dominante al passaggio. All'ultima A resta l'inizio Do–Si e il basso torna su Do alle battute 27–28. Fm9 diventa Fm7, B♭9sus Fm7/B♭, G7(♭9) G7, B♭13(♭9) e B♭7(♭9) B♭7. Nel bridge E♭maj7–D+7(♭9)–G7(♭9) diventa E♭maj7–G7 e Cm7–B13–B♭m9–E♭7(♭9) diventa Cm7–E♭7. Nell'ultima A F7(♯5♯9) diventa F7, B♭m9 B♭m7, A13(♯11) A7, A♭maj7–Gm7–G♭7(♭9) A♭maj7–G♭7; alla battuta 36 il turnaround E♭maj7/B♭–Dm7(♭5)–G7(♭9) è ridotto a E♭maj7/B♭–G7. Le basi seguono questa griglia di studio. Tonalità, introduzioni e finali possono variare nelle incisioni."
+# ADR 0005: note al canto, una per accordo, ad altezza reale (E4 = prima corda a vuoto).
+# "-" = pausa, "?" = da trascrivere. Lo spartito si pubblica solo con canto_verificato = true.
+# Note dal lead sheet ricevuto il 13 dicembre 2026 (Do minore): su ogni accordo la nota che suona sull'attacco,
+# anche se legata (Sol4 su G7 all'ottava battuta, La♭4 su Fm7/B♭ alla sedicesima, Mi♭5 su F7 e A7 alla 31 e alla 32,
+# Mi♭4 su Fm7/B♭ alla 35). Su Gm7 alla tredicesima e su G♭7 alla 33 si prende la nota del terzo movimento.
+# Nel bridge E♭7 alla 22 sostituisce B♭m9–E♭7(♭9) dal terzo movimento: Fa4 è la nota di quel punto.
+# Alla 24 Dm7♭5 cade su una pausa; alla 36 il tema tace e le due sigle restano senza nota al canto.
+# Verifica a orecchio sulla registrazione di riferimento da fare.
+canto_verificato = false
+
+[[sezioni]]
+nome = "A"
+battute = ["Cm7", "G7/B", "Cm7/Bb", "Cm6/A", "Abmaj7", "Fm7", "Dm7b5", "G7"]
+canto = ["C4", "D4", "C4", "D4", "C4", "Bb4", "G4", "G4"]
+
+[[sezioni]]
+nome = "A"
+battute = ["Cm7", "G7/B", "Cm7/Bb", "Cm6/A", "Abmaj7 Gm7", "Fm7", "Fm7b5", "Fm7/Bb Bb7"]
+canto = ["Eb4", "F4", "Eb4", "F4", "Eb4 F4", "D5", "Ab4", "Ab4 G4"]
+
+[[sezioni]]
+nome = "B"
+battute = ["Ebmaj7/Bb Fm7/Bb", "Ebmaj7/Bb Fm7/Bb", "Ebmaj7/Bb Fm7/Bb", "Ebmaj7/Bb Fm7/Bb", "Ebmaj7 G7", "Cm7 Eb7", "Abmaj7", "Dm7b5 G7"]
+canto = ["Bb4 Eb4", "Eb4 Eb4", "C5 Eb4", "Eb4 Eb4", "D5 Eb4", "Eb4 F4", "C5", "- D4"]
+
+[[sezioni]]
+nome = "A"
+battute = ["Cm7", "G7/B", "Cm7", "Cm6", "Abmaj7", "Dm7b5 G7", "Cm7 F7", "Bbm7 A7", "Abmaj7 Gb7", "Fm7 Bb7", "Ebmaj7/Bb Fm7/Bb", "Ebmaj7/Bb G7"]
+canto = ["C4", "D4", "Eb4", "F4", "C5", "D5 D5", "Eb5 Eb5", "Eb5 Eb5", "Eb4 F4", "F4 F4", "Eb4 Eb4", "- -"]
+
+[[ascolti]]
+ruolo = "riferimento"
+artista = "Chet Baker"
+versione = "My Funny Valentine, da Chet Baker Sings (Pacific Jazz, 1954), incisa il 15 febbraio 1954 ai Capitol Melrose Studios di Los Angeles con Russ Freeman al pianoforte, Carson Smith al contrabbasso e Bob Neel alla batteria"
+youtube = "https://www.youtube.com/watch?v=ni9Cp9mOOOg"
+compito = "Canta la prima frase con Baker, poi ripetila durante la pausa dopo la frase. Al secondo ascolto separa il movimento del contrabbasso da quello della voce e segna dove Baker lascia respirare il testo."
+
+[[ascolti]]
+ruolo = "riferimento"
+artista = "Ella Fitzgerald"
+versione = "My Funny Valentine, da Ella Fitzgerald Sings the Rodgers and Hart Song Book (Verve, 1956), con l'orchestra arrangiata e diretta da Buddy Bregman"
+youtube = "https://www.youtube.com/watch?v=RbSFlD8Cktg"
+compito = "Segui le frasi cantate e riconosci il ritorno dopo il bridge. Confronta la chiusura di quella sezione con la fine delle prime due A. Tieni distinto il punto in cui finisce la frase cantata dalla conclusione dell'orchestra."
+
+[[ascolti]]
+ruolo = "riferimento"
+artista = "Miles Davis Quintet"
+versione = "My Funny Valentine, da Cookin' with the Miles Davis Quintet (Prestige, 1957), incisa il 26 ottobre 1956 al Van Gelder Studio di Hackensack con Red Garland al pianoforte, Paul Chambers al contrabbasso e Philly Joe Jones alla batteria"
+youtube = "https://www.youtube.com/watch?v=-3lY1BwwmLM"
+compito = "Segui la tromba con sordina e cerca una frase che riconosci dalla versione cantata. Riascolta lo stesso passaggio seguendo Garland e Chambers. Nota come rendono percepibile il tempo quando la tromba tiene una nota o fa una pausa."
+
+[[ascolti]]
+ruolo = "chitarra"
+artista = "Bill Evans e Jim Hall"
+versione = "My Funny Valentine, da Undercurrent (United Artists, 1962), take dell’LP originale, incisa in duo il 14 maggio 1962 ai Sound Makers di New York"
+youtube = "https://www.youtube.com/watch?v=w6t2SnKJgqg"
+compito = "Tieni il tempo nello swing veloce del duo. Al primo ascolto segui gli attacchi di Hall quando Evans ha la voce principale. Al secondo segui il registro grave quando Hall prende l’iniziativa e senti come i due si dividono il sostegno ritmico."
+
+[[collegati]]
+slug = "in-a-sentimental-mood"
+motivo = "un'altra ballad in cui puoi seguire una voce cromatica nell'armonia minore delle A. Confronta il movimento delle voci prima del cambio di sezione"
+
+[[collegati]]
+slug = "autumn-leaves"
+motivo = "un altro tema che alterna una tonalità minore e la sua relativa maggiore, con il II–V minore che riporta alla tonica: lì Am7♭5–D7 verso Sol minore, qui Dm7♭5–G7 verso Do minore"
+
+[[collegati]]
+slug = "misty"
+motivo = "un'altra ballad AABA. In Misty il Mi♭ maggiore è il centro di partenza, mentre qui è la meta della cadenza finale"

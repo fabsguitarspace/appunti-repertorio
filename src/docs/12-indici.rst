@@ -35,6 +35,7 @@ Per forma
 **AABA 36**
 
 - :doc:`brani/all-the-things-you-are`
+- :doc:`brani/my-funny-valentine`
 
 **AABA 40**
 
@@ -88,6 +89,7 @@ Per tonalità
 - :doc:`brani/blue-bossa`
 - :doc:`brani/footprints`
 - :doc:`brani/mr-pc`
+- :doc:`brani/my-funny-valentine`
 - :doc:`brani/solar`
 
 **Fa maggiore**
@@ -158,6 +160,7 @@ Per tempo e feel
 - :doc:`brani/body-and-soul`
 - :doc:`brani/in-a-sentimental-mood`
 - :doc:`brani/misty`
+- :doc:`brani/my-funny-valentine`
 - :doc:`brani/stella-by-starlight`
 
 **bossa**
@@ -223,6 +226,7 @@ Per livello
 - :doc:`brani/in-a-sentimental-mood`
 - :doc:`brani/maiden-voyage`
 - :doc:`brani/misty`
+- :doc:`brani/my-funny-valentine`
 - :doc:`brani/nows-the-time`
 - :doc:`brani/satin-doll`
 - :doc:`brani/scrapple-from-the-apple`

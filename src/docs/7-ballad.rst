@@ -31,6 +31,10 @@ Brani
      - AABA 32
      - Mi♭ maggiore
      - 2
+   * - :doc:`brani/my-funny-valentine`
+     - AABA 36
+     - Do minore
+     - 2
    * - :doc:`brani/stella-by-starlight`
      - ABCD 32
      - Si♭ maggiore
@@ -42,6 +46,7 @@ Brani
    brani/body-and-soul
    brani/in-a-sentimental-mood
    brani/misty
+   brani/my-funny-valentine
    brani/stella-by-starlight
 
 .. END brani
