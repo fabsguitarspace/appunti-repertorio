@@ -51,12 +51,19 @@ Il brano ha tre versioni dello stesso periodo, tutte di musicisti di Ellington:
 Secondo Mark Cantor, autore del saggio della Library of Congress, rispetto al disco di Bigard le versioni successive aggiungono **un break di quattro battute prima di ogni chorus solista**. Il film e il disco Victor hanno la stessa struttura e differiscono negli assoli. Il brano è accreditato a Ellington. Alcune fonti secondarie fanno risalire il riff a Bigard, ma le fonti citate qui non lo documentano: trattalo come un'ipotesi. Più tardi Bill Katts, Bob Thiele e Ruth Roberts aggiunsero un testo con il titolo *Duke's Place*.
 
 - `Library of Congress, Mark Cantor, saggio sul film Jam Session <https://lcweb2.loc.gov/static/programs/national-film-preservation-board/documents/jam_session.pdf>`__: date delle tre versioni, break di quattro battute, solisti del film.
+- `Fitt Jazz Collection, scheda del disco Bluebird B-11581-A <https://fittcollection.macewan.ca/node/21406>`__: data, luogo, matrice e organico della seduta di Bigard.
 - `Fitt Jazz Collection, scheda del disco Victor 27856 <https://fittcollection.macewan.ca/node/14829>`__: data, luogo, matrice e organico della seduta Victor.
 
 Ascolti guidati
 ---------------
 
 .. BEGIN ascolti: generato da scripts/generate_standards.py, non modificare a mano
+
+- **Barney Bigard and His Orchestra** — C Blues, Bluebird B-11581-A, registrato a Hollywood il 29 settembre 1941 (versione di riferimento).
+
+  `Ascolta su YouTube <https://www.youtube.com/watch?v=69EPGRcKLpI>`__
+
+  **Compito.** Dopo il tema, segui l'ingresso del primo solista e conta le dodici battute del blues. Poi ascolta la Victor del 1942: tieni il piede sul tempo durante il break di quattro battute e marca l'1 quando rientra la sezione ritmica.
 
 - **Duke Ellington and His Famous Orchestra** — The ‘C’ Jam Blues, Victor 27856, registrato a Chicago il 21 gennaio 1942 (versione di riferimento).
 

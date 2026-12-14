@@ -17,6 +17,8 @@ Il volume è in costruzione: le schede crescono un brano alla volta.
 
 - Revisione di :doc:`C Jam Blues <brani/c-jam-blues>`. Verificate le date delle tre versioni del 1941–42 e il break di quattro battute prima degli assoli; il ruolo di Bigard come autore del riff è indicato come ipotesi. Aggiunti il confronto fra il riff e i tre accordi, un esercizio di accompagnamento in domanda e risposta con il tema e i rimandi a Teoria e Pratica sullo sviluppo di una cellula.
 
+- Aggiunto alla scheda di :doc:`C Jam Blues <brani/c-jam-blues>` l’ascolto guidato di *C Blues*, inciso da Barney Bigard nel 1941, con un esercizio per confrontare l’ingresso dei solisti con l’incisione di Ellington del 1942.
+
 - Corretto nella scheda di :doc:`Solar <brani/solar>` il collegamento all'incisione di Miles Davis: puntava al brano *Walkin'*, ora porta a *Solar* dallo stesso album.
 
 13 dicembre 2026
