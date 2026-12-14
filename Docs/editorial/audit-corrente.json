@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "summary": {
-    "catalog_entries": 30,
-    "sheets_found": 30,
+    "catalog_entries": 31,
+    "sheets_found": 31,
     "findings_total": 0,
     "findings_by_priority": {
       "P1": 0,
@@ -242,6 +242,35 @@
         "notes": {
           "rimando_teoria": "2 rimando/i rilevato/i",
           "rimando_pratica": "3 rimando/i rilevato/i"
+        }
+      }
+    },
+    {
+      "slug": "c-jam-blues",
+      "title": "C Jam Blues",
+      "family": "5-blues",
+      "difficulty_level": 1,
+      "criteria": {
+        "struttura": "conforme",
+        "contenuti_narrativi": "conforme",
+        "fonti_storia": "conforme",
+        "ascolti": "conforme",
+        "rimando_teoria": "conforme",
+        "rimando_pratica": "conforme",
+        "chord_melody": "metodo senza partitura verificata",
+        "risorse": "conforme",
+        "brani_collegati": "conforme"
+      },
+      "evidence": {
+        "historical_source_links": 2,
+        "reference_listenings": 3,
+        "guitar_listenings": 1,
+        "theory_links": 3,
+        "practice_links": 5,
+        "related_titles": 3,
+        "notes": {
+          "rimando_teoria": "3 rimando/i rilevato/i",
+          "rimando_pratica": "5 rimando/i rilevato/i"
         }
       }
     },

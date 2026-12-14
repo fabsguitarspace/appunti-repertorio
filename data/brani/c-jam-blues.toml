@@ -1,0 +1,61 @@
+# Catalogo del brano: fonte unica delle parti generate della scheda (ADR 0003).
+slug = "c-jam-blues"
+titolo = "C Jam Blues"
+autori = [{ nome = "Duke Ellington", ruolo = "musica" }]
+anno = 1942
+origine = "blues strumentale, inciso come C Blues nel 1941 dal gruppo di Barney Bigard"
+famiglia = "5-blues"
+forma = "blues 12"
+livello = 1
+tonalita = "Do maggiore"
+chiave = "c major"
+feel = "medium swing"
+bpm_uso = 120
+bpm_studio = 72
+versione = "griglia di studio a tre accordi, con G7–F7 alle battute 9–10 e C7 alle battute 11–12."
+# ADR 0005: il metodo è disponibile; lo spartito richiede una verifica delle note al canto.
+canto_verificato = false
+
+[[sezioni]]
+nome = "A"
+battute = ["C7", "C7", "C7", "C7", "F7", "F7", "C7", "C7", "G7", "F7", "C7", "C7"]
+
+[[ascolti]]
+ruolo = "riferimento"
+artista = "Duke Ellington and His Famous Orchestra"
+versione = "The ‘C’ Jam Blues, Victor 27856, registrato a Chicago il 21 gennaio 1942"
+youtube = "https://www.youtube.com/watch?v=sp8vig6GQW4"
+compito = "Dopo il tema ogni solista entra con un break di quattro battute e poi suona un chorus di dodici. Per ogni solista scrivi lo strumento e conta 4 + 12: riconosci la battuta 1 del chorus quando rientra la sezione ritmica."
+
+[[ascolti]]
+ruolo = "riferimento"
+artista = "Duke Ellington and His Orchestra"
+versione = "Jam Session, Soundie diretto da Josef Berne, colonna sonora registrata a Los Angeles nella settimana del 24 novembre 1941"
+youtube = "https://www.youtube.com/watch?v=velcoBXbJgs"
+compito = "Nel film i solisti entrano uno alla volta. Tieni il piede sui quarti e alza la mano all'inizio di ogni break: confronta l'ordine dei solisti e la durata dei loro interventi con l'incisione Victor."
+
+[[ascolti]]
+ruolo = "riferimento"
+artista = "Oscar Peterson Trio con Ray Brown ed Ed Thigpen"
+versione = "Night Train, Verve, 1963"
+youtube = "https://www.youtube.com/watch?v=PrEcT2Q51lw"
+compito = "Segui il contrabbasso di Ray Brown e segna le battute 5 e 9 di ogni chorus. Durante l'assolo di pianoforte cerca un momento in cui torna una cellula breve: segna su quale movimento comincia ogni volta."
+
+[[ascolti]]
+ruolo = "chitarra"
+artista = "John Pizzarelli con Harry Allen e Aaron Weinstein"
+versione = "Rockin’ in Rhythm: A Tribute to Duke Ellington, Telarc, 2010"
+youtube = "https://www.youtube.com/watch?v=oYjKJM0YcrY"
+compito = "Segui un chorus tenendo il 2 e il 4. Isola una frase della chitarra, poi batti soltanto il ritmo degli attacchi, conservando la pausa dopo la frase."
+
+[[collegati]]
+slug = "blue-monk"
+motivo = "le stesse dodici battute con il IV già alla seconda, il diminuito alla sesta e un II–V nel finale: confronta i punti d'arrivo dopo aver trasposto i due blues nella stessa tonalità"
+
+[[collegati]]
+slug = "satin-doll"
+motivo = "un altro brano del repertorio di Ellington per studiare lo swing con un motivo ricorrente, su una forma di 32 battute invece di 12"
+
+[[collegati]]
+slug = "nows-the-time"
+motivo = "un altro blues costruito su un riff breve, in Fa e con la griglia bebop: confronta come i due temi lasciano spazio fra una frase e l'altra"

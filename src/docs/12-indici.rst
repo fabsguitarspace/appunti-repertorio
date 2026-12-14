@@ -69,6 +69,7 @@ Per forma
 
 - :doc:`brani/blue-monk`
 - :doc:`brani/blues-for-alice`
+- :doc:`brani/c-jam-blues`
 - :doc:`brani/mr-pc`
 - :doc:`brani/nows-the-time`
 
@@ -82,6 +83,7 @@ Per tonalità
 **Do maggiore**
 
 - :doc:`brani/all-of-me`
+- :doc:`brani/c-jam-blues`
 - :doc:`brani/satin-doll`
 - :doc:`brani/take-the-a-train`
 
@@ -190,6 +192,7 @@ Per tempo e feel
 - :doc:`brani/autumn-leaves`
 - :doc:`brani/blue-monk`
 - :doc:`brani/blues-for-alice`
+- :doc:`brani/c-jam-blues`
 - :doc:`brani/honeysuckle-rose`
 - :doc:`brani/nows-the-time`
 - :doc:`brani/satin-doll`
@@ -217,6 +220,7 @@ Per livello
 - :doc:`brani/autumn-leaves`
 - :doc:`brani/blue-bossa`
 - :doc:`brani/blue-monk`
+- :doc:`brani/c-jam-blues`
 - :doc:`brani/mr-pc`
 - :doc:`brani/so-what`
 - :doc:`brani/song-for-my-father`

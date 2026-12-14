@@ -2,7 +2,7 @@
 
 Generato in modo deterministico da `scripts/audit_repertorio.py`. Il report registra evidenze osservabili; non assegna punteggi e non certifica la correttezza o la qualità musicale.
 
-Schede nel catalogo: **30** · schede RST: **30** · lacune rilevate: **0**.
+Schede nel catalogo: **31** · schede RST: **31** · lacune rilevate: **0**.
 
 ## Matrice comparativa
 
@@ -18,6 +18,7 @@ Schede nel catalogo: **30** · schede RST: **30** · lacune rilevate: **0**.
 | Blue Monk | OK | OK | OK | OK | OK | OK | PARTITURA OK | OK | OK |
 | Blues for Alice | OK | OK | OK | OK | OK | OK | ECCEZIONE | OK | OK |
 | Body and Soul | OK | OK | OK | OK | OK | OK | DA VERIFICARE | OK | OK |
+| C Jam Blues | OK | OK | OK | OK | OK | OK | DA VERIFICARE | OK | OK |
 | Footprints | OK | OK | OK | OK | OK | OK | PARTITURA OK | OK | OK |
 | Giant Steps | OK | OK | OK | OK | OK | OK | DA VERIFICARE | OK | OK |
 | Honeysuckle Rose | OK | OK | OK | OK | OK | OK | DA VERIFICARE | OK | OK |

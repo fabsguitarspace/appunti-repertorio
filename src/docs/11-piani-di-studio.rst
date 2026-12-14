@@ -19,6 +19,7 @@ Livello 1
 - :doc:`brani/autumn-leaves` — AABC 32, medium swing
 - :doc:`brani/blue-bossa` — AB 16, bossa
 - :doc:`brani/blue-monk` — blues 12, medium swing
+- :doc:`brani/c-jam-blues` — blues 12, medium swing
 - :doc:`brani/mr-pc` — blues 12, up swing
 - :doc:`brani/so-what` — AABA 32, medium swing
 - :doc:`brani/song-for-my-father` — AAB 24, bossa

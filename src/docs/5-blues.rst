@@ -27,6 +27,10 @@ Brani
      - blues 12
      - Fa maggiore
      - 3
+   * - :doc:`brani/c-jam-blues`
+     - blues 12
+     - Do maggiore
+     - 1
    * - :doc:`brani/mr-pc`
      - blues 12
      - Do minore
@@ -41,6 +45,7 @@ Brani
 
    brani/blue-monk
    brani/blues-for-alice
+   brani/c-jam-blues
    brani/mr-pc
    brani/nows-the-time
 
