@@ -40,18 +40,18 @@ Sulla chitarra puoi isolare due semitoni: Mi–Mi♭ quando il Do diventa minore
 Storia e contesto
 -----------------
 
-John Klenner scrisse la musica e Sam M. Lewis il testo. Red McKenzie and His Orchestra presentarono la canzone nell'ottobre 1931. Nel 1932 la versione di Russ Columbo con l'orchestra di Leonard Joy arrivò in classifica. Le due incisioni conservano il *verse* introduttivo della canzone, che precede il ritornello di 32 battute studiato qui. `JazzStandards.com <https://www.jazzstandards.com/compositions-0/justfriends.htm>`__ documenta la prima diffusione del brano. `Jazz Guitar Comprehensive <https://www.jazzguitarcomprehensive.com/rep/just-friends>`__ distingue il *verse* dalla forma del ritornello.
+John Klenner scrisse la musica e Sam M. Lewis il testo. Red McKenzie and His Orchestra presentarono la canzone nell'ottobre 1931. Nel febbraio 1932 la versione di Russ Columbo con l'orchestra di Leonard Joy arrivò in classifica, fino al quattordicesimo posto; ad aprile la seguì quella di Ben Selvin and His Orchestra. Le due incisioni conservano il *verse* introduttivo della canzone, che precede il ritornello di 32 battute studiato qui. `JazzStandards.com <https://www.jazzstandards.com/compositions-0/justfriends.htm>`__ documenta la prima diffusione del brano. `Jazz Guitar Comprehensive <https://www.jazzguitarcomprehensive.com/rep/just-friends>`__ distingue il *verse* dalla forma del ritornello.
 
-Sarah Vaughan lo incise per Columbia il 7 luglio 1949, come documenta la `discografia di Jazz Archeology <https://www.jazzarcheology.com/artists/sarah_vaughan.pdf#page=8>`__. Il 30 novembre dello stesso anno Charlie Parker lo registrò a New York con l'arrangiamento di Jimmy Carroll per archi, arpa, oboe e sezione ritmica. Il master è la take 319-5, pubblicata nel 1950 su Mercury. Si possono confrontare il `catalogo Mercury <https://www.jazzdisco.org/mercury-records/catalog-35000-jatp-mgc-series/>`__ e la `scheda della seduta <https://www.plosin.com/milesahead/BirdSessions.aspx?s=491130>`__.
+Sarah Vaughan lo incise per Columbia il 7 luglio 1949 con l'orchestra di Joe Lippman, in cui suona anche il chitarrista Al Caiola, come documenta la `discografia di Jazz Archeology <https://www.jazzarcheology.com/artists/sarah_vaughan.pdf#page=8>`__. Il 30 novembre dello stesso anno Charlie Parker lo registrò a New York con l'arrangiamento di Jimmy Carroll per archi, arpa, oboe e sezione ritmica. Il master è la take 319-5, pubblicata nel 1950 su Mercury. Si possono confrontare il `catalogo Mercury <https://www.jazzdisco.org/mercury-records/catalog-35000-jatp-mgc-series/>`__ e la `scheda della seduta <https://www.plosin.com/milesahead/BirdSessions.aspx?s=491130>`__, che elenca cinque take del brano. Secondo Jazz Guitar Comprehensive, Parker considerava questa incisione fra le sue preferite.
 
-Per la chitarra, la `discografia Mosaic <https://www.mosaicrecords.com/the-complete-pacific-joe-pass-quartet-sessions/>`__ colloca l'incisione di Joe Pass nella seduta del 18 luglio 1963. Il `catalogo Pacific Jazz <https://www.jazzdisco.org/pacific-jazz-records/catalog-10000-20000-series/#pj-73>`__ riporta il brano su *Catch Me!* del 1963, ripreso nel 1980 nella raccolta Blue Note *The Complete «Catch Me!» Sessions*. In *El Hombre* Pat Martino suona con l'organo di Trudy Pitts, il flauto di Danny Turner, batteria e percussioni. La `discografia Prestige <https://www.jazzdisco.org/prestige-records/discography-1967/>`__ e la `scheda dell'album di Martino <https://www.patmartino.com/images/AlbumCovers/El_Hombre_1967_2_contents_060527.pdf>`__ confermano la seduta del 1° maggio 1967.
+Per la chitarra, la `discografia Mosaic <https://www.mosaicrecords.com/the-complete-pacific-joe-pass-quartet-sessions/>`__ colloca l'incisione di Joe Pass nella seduta del 18 luglio 1963, con Clare Fischer all'organo invece che al pianoforte. Il `catalogo Pacific Jazz <https://www.jazzdisco.org/pacific-jazz-records/catalog-10000-20000-series/#pj-73>`__ riporta il brano su *Catch Me!* del 1963, ripreso nel 1980 nella raccolta Blue Note *The Complete «Catch Me!» Sessions*. In *El Hombre* Pat Martino suona con l'organo di Trudy Pitts, il flauto di Danny Turner, batteria e percussioni. La `discografia Prestige <https://www.jazzdisco.org/prestige-records/discography-1967/>`__ e la `scheda dell'album di Martino <https://www.patmartino.com/images/AlbumCovers/El_Hombre_1967_2_contents_060527.pdf>`__ confermano la seduta del 1° maggio 1967. Il percorso `Pat Martino <https://appunti-pratica-per-chitarra-jazz.readthedocs.io/it/latest/autori/martino.html>`__ negli Appunti di Pratica parte proprio da questo ascolto.
 
 Ascolti guidati
 ---------------
 
 .. BEGIN ascolti: generato da scripts/generate_standards.py, non modificare a mano
 
-- **Sarah Vaughan** — Just Friends, versione Columbia incisa a New York il 7 luglio 1949 con l'orchestra diretta da Joe Lipman (versione di riferimento).
+- **Sarah Vaughan** — Just Friends, versione Columbia incisa a New York il 7 luglio 1949 con l'orchestra diretta da Joe Lippman e Al Caiola alla chitarra (versione di riferimento).
 
   `Ascolta su YouTube <https://www.youtube.com/watch?v=70eiPAom-Ng>`__
 
@@ -63,7 +63,7 @@ Ascolti guidati
 
   **Compito.** Dopo l'introduzione cerca nel sax le prime due frasi che hai cantato con Vaughan. Conta le battute da quel punto e confronta gli attacchi, la durata delle note e lo spazio che Parker lascia agli archi.
 
-- **Joe Pass** — Just Friends, da Catch Me! (Pacific Jazz, 1963), incisa il 18 luglio 1963 con Clare Fischer, Albert Stinson e Colin Bailey (versione per chitarra).
+- **Joe Pass** — Just Friends, da Catch Me! (Pacific Jazz, 1963), incisa il 18 luglio 1963 con Clare Fischer all'organo, Albert Stinson al contrabbasso e Colin Bailey alla batteria (versione per chitarra).
 
   `Ascolta su YouTube <https://www.youtube.com/watch?v=cBy6SxD4y0U>`__
 
@@ -80,7 +80,7 @@ Ascolti guidati
 Imparare la melodia a orecchio
 ------------------------------
 
-#. Parti da Sarah Vaughan. Trova l'inizio del ritornello e canta le prime quattro battute. Metti in pausa la registrazione e ripetile a voce. Poi rimetti il disco e batti i quarti fra una frase e l'altra. Cerca lo stesso profilo nella frase delle battute 5–8 e canta le due frasi una dopo l'altra.
+#. Parti da Sarah Vaughan. Trova l'inizio del ritornello e canta le prime quattro battute. Metti in pausa la registrazione e ripetile a voce. Poi rimetti il disco e batti i quarti fra una frase e l'altra. Cerca lo stesso profilo nella frase delle battute 5–8, un tono sotto, e canta le due frasi una dopo l'altra.
 #. Trova una frase su una sola corda. Verifica prima le note tenute e poi le note più brevi. Se la registrazione è in un'altra tonalità, canta la frase sul disco e trasferiscila in Sol a partire dagli intervalli. Prova sulla base lenta: il primo accordo è Cmaj7 e il Sol maggiore arriva alla quinta battuta.
 #. Separa i due finali. Canta 9–16 e poi 25–32, facendo partire il conteggio dalla fine della A precedente. Segna il punto in cui il primo finale rimanda a Cmaj7 e quello in cui il secondo si posa su Gmaj7. Con Parker cerca lo stesso profilo melodico dopo l'introduzione, anche quando gli attacchi cambiano.
 
@@ -148,9 +148,11 @@ Le quattro sezioni durano otto battute ciascuna. La forma **ABAC** si può legge
      - Am7–D7 risolve su Gmaj7 alla 31. Dm7–G7 riapre il giro verso Do.
      - Il punto di arrivo è Sol. Se chiudi il brano, puoi tenere la tonica alla 32 dopo aver concordato il finale.
 
+Le battute 5–8 ripetono lo schema un tono sotto. Alle 1–4 il IV maggiore passa a Cm7–F7, che ha la forma di un II–V verso Si♭; alle 5–8 la tonica passa a B♭m7–E♭7, II–V verso La♭. Nessuno dei due risolve dove la forma fa aspettare. `Jazz Guitar Comprehensive <https://www.jazzguitarcomprehensive.com/rep/just-friends>`__ nota che anche la melodia delle prime quattro battute ritorna un tono sotto.
+
 Il minore parallelo porta Mi♭ e Si♭ in Cm7. Su F7 resta il Mi♭ e il La naturale è la terza dell’accordo. La forma di II–V potrebbe far aspettare Si♭, ma qui l'arrivo è Sol maggiore. Suona una volta **D7–Gmaj7**, poi **Cm7–F7–Gmaj7**. Tieni lo stesso Gmaj7 e ascolta come cambia la spinta verso la stessa tonica. Negli Appunti di Teoria trovi le `cadenze di sottodominante minore <https://appunti-di-teoria-e-armonia-per-chitarra-jazz.readthedocs.io/it/latest/7-armonia-cromatica.html#cadenze-di-sottodominante-minore>`__. Negli Appunti di Pratica puoi provare lo stesso meccanismo `in Do maggiore <https://appunti-pratica-per-chitarra-jazz.readthedocs.io/it/latest/7-progressioni.html#progressioni-backdoor>`__.
 
-La mappa segue la `griglia didattica in Sol di Learn Jazz Standards <https://www.learnjazzstandards.com/blog/how-to-find-the-key-to-a-tune/>`__. Il lead sheet di `Aebersold, vol. 34 <https://www.jazzbooks.com/jazz/product/V34DS>`__, trasposto da Fa, conferma i cambi principali e distingue le due chiusure. In quella fonte B7 ha alterazioni diverse nei due passaggi e A7 compare con ♯11 alla 13. Le basi adottano le sigle essenziali della griglia di studio. Il `chart PDF di Learn Jazz Standards <https://cdn.learnjazzstandards.com/wp-content/uploads/chord_charts/Just_Friends_in_G_C_Instruments.pdf>`__ propone un'altra chiusura: D7 alla 15, D♭7 alla 16 e l'arrivo su Gmaj7 a metà della 31. `Niels Dalgaard <https://nielsdalgaard.com/jazz-standards/just-friends/>`__ indica un Gmaj7 alla 11 e G6 alla 31. Le incisioni hanno i loro arrangiamenti. Per gli esercizi e la base usa la mappa di questa scheda.
+La mappa segue la `griglia didattica in Sol di Learn Jazz Standards <https://www.learnjazzstandards.com/blog/how-to-find-the-key-to-a-tune/>`__. Il lead sheet di `Aebersold, vol. 34 <https://www.jazzbooks.com/jazz/product/V34DS>`__, trasposto da Fa, conferma i cambi principali e distingue le due chiusure. In quella fonte B7 ha alterazioni diverse nei due passaggi e A7 compare con ♯11 alla 13. Le basi adottano le sigle essenziali della griglia di studio. Il `chart PDF di Learn Jazz Standards <https://cdn.learnjazzstandards.com/wp-content/uploads/chord_charts/Just_Friends_in_G_C_Instruments.pdf>`__ scrive B7♯9 alla 11 e alla 27 e, alla 16, D7–C♯7 al posto di Dm7–G7: C♯7, sostituto di tritono di G7, scende di un semitono su Cmaj7. `Niels Dalgaard <https://nielsdalgaard.com/jazz-standards/just-friends/>`__ indica un Gmaj7 alla 11 e G6 alla 31. Le incisioni hanno i loro arrangiamenti. Per gli esercizi e la base usa la mappa di questa scheda.
 
 Accompagnamento
 ---------------
@@ -173,7 +175,7 @@ Accompagnamento
 
 **Una voce alla volta.** Con la base puoi far sentire Mi–Mi♭–Mi♭–Re tenendo la linea sulla seconda corda (tasti 5–4–4–3). Sulla terza corda prova Si–Si♭–La–Si (4–3–2–4). Alle battute 7–9 cerca un altro movimento: dal Re♭ di B♭m7 passa al Re♭ di E♭7 e poi al Do di Am7. Il Sol è comune agli ultimi due accordi. Prima canta le due voci separatamente, poi falle sentire sopra il basso.
 
-**Accenti.** Suona gli shell lunghi alle battute 1–5 per ascoltare i cambi. Al giro dopo fai un attacco corto sul 2 e sul 4 quando hai un accordo per battuta. Alla 15, 16, 30 e 32 quegli stessi accenti cadono sui due accordi della battuta. Tieni il piede sul quarto movimento e fai cominciare la battuta successiva senza anticiparla. Per rivedere le posizioni leggi `Shell voicings <https://appunti-pratica-per-chitarra-jazz.readthedocs.io/it/latest/6-accordi.html#shell-voicings>`__.
+**Accenti.** Suona gli shell lunghi alle battute 1–5 per ascoltare i cambi. Al giro dopo fai un attacco corto sul 2 e sul 4 quando hai un accordo per battuta. Alle battute con due sigle (11, 15, 16, 27, 30 e 32) quegli stessi accenti cadono sui due accordi. Tieni il piede sul quarto movimento e fai cominciare la battuta successiva senza anticiparla. Per rivedere le posizioni leggi `Shell voicings <https://appunti-pratica-per-chitarra-jazz.readthedocs.io/it/latest/6-accordi.html#shell-voicings>`__.
 
 Chord melody
 ------------
@@ -268,7 +270,7 @@ Brani collegati
 
 .. BEGIN collegati: generato da scripts/generate_standards.py, non modificare a mano
 
-- :doc:`There Will Never Be Another You <there-will-never-be-another-you>`: confronta l’arrivo diretto da ♭VII7 alla tonica alle battute 10–11. D♭7–E♭maj7 in Mi♭ ha lo stesso movimento di basso di F7–Gmaj7 in Sol.
+- :doc:`There Will Never Be Another You <there-will-never-be-another-you>`: confronta l’arrivo diretto da ♭VII7 alla tonica. D♭7–E♭maj7 alle battute 10–11 di quel brano ha lo stesso movimento di basso di F7–Gmaj7 alle battute 4–5 di questo.
 - :doc:`Ornithology <ornithology>`: confronta due ABAC in Sol con il cambio da maggiore a minore. Lì la coppia costruita sul Sol conduce verso Fa, qui quella costruita sul Do riporta alla tonica Sol.
 
 .. END collegati

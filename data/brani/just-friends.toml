@@ -41,7 +41,7 @@ canto = ["G4", "F#4", "A4 A4", "G4", "E5", "E5 B4", "G4", "G4 -"]
 [[ascolti]]
 ruolo = "riferimento"
 artista = "Sarah Vaughan"
-versione = "Just Friends, versione Columbia incisa a New York il 7 luglio 1949 con l'orchestra diretta da Joe Lipman"
+versione = "Just Friends, versione Columbia incisa a New York il 7 luglio 1949 con l'orchestra diretta da Joe Lippman e Al Caiola alla chitarra"
 youtube = "https://www.youtube.com/watch?v=70eiPAom-Ng"
 compito = "Canta con Vaughan le prime due frasi del ritornello. Poi ritrovale quando il materiale iniziale ritorna con altre parole. Batti il tempo durante le pause, senza anticipare l'attacco successivo."
 
@@ -55,7 +55,7 @@ compito = "Dopo l'introduzione cerca nel sax le prime due frasi che hai cantato 
 [[ascolti]]
 ruolo = "chitarra"
 artista = "Joe Pass"
-versione = "Just Friends, da Catch Me! (Pacific Jazz, 1963), incisa il 18 luglio 1963 con Clare Fischer, Albert Stinson e Colin Bailey"
+versione = "Just Friends, da Catch Me! (Pacific Jazz, 1963), incisa il 18 luglio 1963 con Clare Fischer all'organo, Albert Stinson al contrabbasso e Colin Bailey alla batteria"
 youtube = "https://www.youtube.com/watch?v=cBy6SxD4y0U"
 compito = "Nel primo chorus di assolo conta in gruppi di otto. A ogni nuovo gruppo nota se la frase di Pass inizia prima, sul primo movimento o dopo. Prova a mantenere il conteggio anche quando la chitarra attraversa la stanghetta."
 
@@ -68,7 +68,7 @@ compito = "Durante il solo tieni il due e il quattro. Segui prima l'organo e le 
 
 [[collegati]]
 slug = "there-will-never-be-another-you"
-motivo = "confronta l’arrivo diretto da ♭VII7 alla tonica alle battute 10–11. D♭7–E♭maj7 in Mi♭ ha lo stesso movimento di basso di F7–Gmaj7 in Sol"
+motivo = "confronta l’arrivo diretto da ♭VII7 alla tonica. D♭7–E♭maj7 alle battute 10–11 di quel brano ha lo stesso movimento di basso di F7–Gmaj7 alle battute 4–5 di questo"
 
 [[collegati]]
 slug = "ornithology"
