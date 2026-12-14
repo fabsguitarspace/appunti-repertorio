@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "summary": {
-    "catalog_entries": 31,
-    "sheets_found": 31,
+    "catalog_entries": 32,
+    "sheets_found": 32,
     "findings_total": 0,
     "findings_by_priority": {
       "P1": 0,
@@ -416,6 +416,35 @@
         "notes": {
           "rimando_teoria": "3 rimando/i rilevato/i",
           "rimando_pratica": "4 rimando/i rilevato/i"
+        }
+      }
+    },
+    {
+      "slug": "just-friends",
+      "title": "Just Friends",
+      "family": "6-swing-medium",
+      "difficulty_level": 2,
+      "criteria": {
+        "struttura": "conforme",
+        "contenuti_narrativi": "conforme",
+        "fonti_storia": "conforme",
+        "ascolti": "conforme",
+        "rimando_teoria": "conforme",
+        "rimando_pratica": "conforme",
+        "chord_melody": "metodo senza partitura verificata",
+        "risorse": "conforme",
+        "brani_collegati": "conforme"
+      },
+      "evidence": {
+        "historical_source_links": 9,
+        "reference_listenings": 2,
+        "guitar_listenings": 2,
+        "theory_links": 1,
+        "practice_links": 5,
+        "related_titles": 2,
+        "notes": {
+          "rimando_teoria": "1 rimando/i rilevato/i",
+          "rimando_pratica": "5 rimando/i rilevato/i"
         }
       }
     },

@@ -13,6 +13,8 @@ Il volume è in costruzione: le schede crescono un brano alla volta.
 14 dicembre 2026
 ~~~~~~~~~~~~~~~~
 
+- Nuova scheda su :doc:`Just Friends <brani/just-friends>` di John Klenner e Sam M. Lewis. Il chorus in Sol maggiore parte dal IV grado e torna alla tonica con Cm7–F7. Quattro ascolti guidati, esercizi di condotta delle voci, griglia, shell, note guida e basi a 76 e 144 BPM.
+
 - Nuova scheda su :doc:`C Jam Blues <brani/c-jam-blues>` di Duke Ellington. Dodici battute in Do con tre accordi, ascolti guidati con l'orchestra di Ellington, sul disco Victor e nel film *Jam Session*, con l'Oscar Peterson Trio e con John Pizzarelli alla chitarra, esempi di accompagnamento e un chorus per improvvisare con attacchi, pause e note guida. Le basi sono a 72 e 120 BPM.
 
 - Revisione di :doc:`C Jam Blues <brani/c-jam-blues>`. Verificate le date delle tre versioni del 1941–42 e il break di quattro battute prima degli assoli; il ruolo di Bigard come autore del riff è indicato come ipotesi. Aggiunti il confronto fra il riff e i tre accordi, un esercizio di accompagnamento in domanda e risposta con il tema e i rimandi a Teoria e Pratica sullo sviluppo di una cellula.

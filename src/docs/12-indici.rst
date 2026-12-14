@@ -58,6 +58,7 @@ Per forma
 
 - :doc:`brani/all-of-me`
 - :doc:`brani/black-orpheus`
+- :doc:`brani/just-friends`
 - :doc:`brani/ornithology`
 - :doc:`brani/there-will-never-be-another-you`
 
@@ -153,6 +154,7 @@ Per tonalità
 
 **Sol maggiore**
 
+- :doc:`brani/just-friends`
 - :doc:`brani/ornithology`
 
 **Sol minore**
@@ -203,6 +205,10 @@ Per tempo e feel
 - :doc:`brani/take-the-a-train`
 - :doc:`brani/there-will-never-be-another-you`
 
+**swing medium**
+
+- :doc:`brani/just-friends`
+
 **up swing**
 
 - :doc:`brani/giant-steps`
@@ -234,6 +240,7 @@ Per livello
 - :doc:`brani/footprints`
 - :doc:`brani/honeysuckle-rose`
 - :doc:`brani/in-a-sentimental-mood`
+- :doc:`brani/just-friends`
 - :doc:`brani/maiden-voyage`
 - :doc:`brani/misty`
 - :doc:`brani/my-funny-valentine`

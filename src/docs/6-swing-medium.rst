@@ -35,6 +35,10 @@ Brani
      - AABA 32
      - Fa maggiore
      - 2
+   * - :doc:`brani/just-friends`
+     - ABAC 32
+     - Sol maggiore
+     - 2
    * - :doc:`brani/satin-doll`
      - AABA 32
      - Do maggiore
@@ -63,6 +67,7 @@ Brani
    brani/all-the-things-you-are
    brani/autumn-leaves
    brani/honeysuckle-rose
+   brani/just-friends
    brani/satin-doll
    brani/solar
    brani/summertime

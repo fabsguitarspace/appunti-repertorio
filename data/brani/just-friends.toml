@@ -1,0 +1,75 @@
+# Fonte della griglia: Learn Jazz Standards, «How to Find the Key to a Tune».
+slug = "just-friends"
+titolo = "Just Friends"
+autori = [{ nome = "John Klenner", ruolo = "musica" }, { nome = "Sam M. Lewis", ruolo = "testo" }]
+anno = 1931
+origine = "canzone presentata da Red McKenzie and His Orchestra nel 1931 e portata in classifica da Russ Columbo con l'orchestra di Leonard Joy nel 1932"
+famiglia = "6-swing-medium"
+forma = "ABAC 32"
+livello = 2
+tonalita = "Sol maggiore"
+chiave = "g major"
+feel = "swing medium"
+bpm_uso = 144
+bpm_studio = 76
+versione = "chorus in Sol maggiore di Learn Jazz Standards, dalla griglia nell'articolo sulla tonalità. Due sigle nella stessa battuta indicano due movimenti ciascuna. Dm7–G7 alla 16 e alla 32 prepara il ritorno a Cmaj7. Introduzioni, finali e varianti delle incisioni sono fuori dalla griglia di studio."
+# ADR 0005: note al canto trasposte dal lead sheet in Fa (Aebersold, vol. 34).
+# La nota grave a battute 7–8 e 23–24 è un’ottava sopra per la chitarra.
+# Il turnaround all’ultima battuta ha il tema solo sul primo accordo.
+canto_verificato = false
+
+[[sezioni]]
+nome = "A"
+battute = ["Cmaj7", "Cmaj7", "Cm7", "F7", "Gmaj7", "Gmaj7", "Bbm7", "Eb7"]
+canto = ["B4", "B4", "Eb4", "Eb4", "A4", "A4", "B4", "B4"]
+
+[[sezioni]]
+nome = "B"
+battute = ["Am7", "D7", "F#m7b5 B7", "Em7", "A7", "A7", "Am7 D7", "Dm7 G7"]
+canto = ["G4", "F#4", "F#4 F#4", "E4", "E5", "B4", "B4 A4", "A4 B4"]
+
+[[sezioni]]
+nome = "A"
+battute = ["Cmaj7", "Cmaj7", "Cm7", "F7", "Gmaj7", "Gmaj7", "Bbm7", "Eb7"]
+canto = ["B4", "B4", "Eb4", "Eb4", "A4", "A4", "B4", "B4"]
+
+[[sezioni]]
+nome = "C"
+battute = ["Am7", "D7", "F#m7b5 B7", "Em7", "A7", "Am7 D7", "Gmaj7", "Dm7 G7"]
+canto = ["G4", "F#4", "A4 A4", "G4", "E5", "E5 B4", "G4", "G4 -"]
+
+[[ascolti]]
+ruolo = "riferimento"
+artista = "Sarah Vaughan"
+versione = "Just Friends, versione Columbia incisa a New York il 7 luglio 1949 con l'orchestra diretta da Joe Lipman"
+youtube = "https://www.youtube.com/watch?v=70eiPAom-Ng"
+compito = "Canta con Vaughan le prime due frasi del ritornello. Poi ritrovale quando il materiale iniziale ritorna con altre parole. Batti il tempo durante le pause, senza anticipare l'attacco successivo."
+
+[[ascolti]]
+ruolo = "riferimento"
+artista = "Charlie Parker"
+versione = "Just Friends, master di Charlie Parker with Strings (Mercury, 1950), inciso il 30 novembre 1949 ai Reeves Sound Studios di New York con l'arrangiamento di Jimmy Carroll"
+youtube = "https://www.youtube.com/watch?v=LE5GRvij46U"
+compito = "Dopo l'introduzione cerca nel sax le prime due frasi che hai cantato con Vaughan. Conta le battute da quel punto e confronta gli attacchi, la durata delle note e lo spazio che Parker lascia agli archi."
+
+[[ascolti]]
+ruolo = "chitarra"
+artista = "Joe Pass"
+versione = "Just Friends, da Catch Me! (Pacific Jazz, 1963), incisa il 18 luglio 1963 con Clare Fischer, Albert Stinson e Colin Bailey"
+youtube = "https://www.youtube.com/watch?v=cBy6SxD4y0U"
+compito = "Nel primo chorus di assolo conta in gruppi di otto. A ogni nuovo gruppo nota se la frase di Pass inizia prima, sul primo movimento o dopo. Prova a mantenere il conteggio anche quando la chitarra attraversa la stanghetta."
+
+[[ascolti]]
+ruolo = "chitarra"
+artista = "Pat Martino"
+versione = "Just Friends, da El Hombre (Prestige, 1967), incisa il 1° maggio 1967 al Van Gelder Studio con Trudy Pitts all'organo"
+youtube = "https://www.youtube.com/watch?v=9NovCFNXayc"
+compito = "Durante il solo tieni il due e il quattro. Segui prima l'organo e le percussioni, poi la chitarra. Scegli una frase di Martino e battine il ritmo con la mano, comprese le pause."
+
+[[collegati]]
+slug = "there-will-never-be-another-you"
+motivo = "confronta l’arrivo diretto da ♭VII7 alla tonica alle battute 10–11. D♭7–E♭maj7 in Mi♭ ha lo stesso movimento di basso di F7–Gmaj7 in Sol"
+
+[[collegati]]
+slug = "ornithology"
+motivo = "confronta due ABAC in Sol con il cambio da maggiore a minore. Lì la coppia costruita sul Sol conduce verso Fa, qui quella costruita sul Do riporta alla tonica Sol"
