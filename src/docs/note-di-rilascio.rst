@@ -10,6 +10,11 @@ Qui trovi che cosa è stato aggiunto o cambiato in ogni versione degli Appunti d
 
 Il volume è in costruzione: le schede crescono un brano alla volta.
 
+14 dicembre 2026
+~~~~~~~~~~~~~~~~
+
+- Corretto nella scheda di :doc:`Solar <brani/solar>` il collegamento all'incisione di Miles Davis: puntava al brano *Walkin'*, ora porta a *Solar* dallo stesso album.
+
 13 dicembre 2026
 ~~~~~~~~~~~~~~~~
 

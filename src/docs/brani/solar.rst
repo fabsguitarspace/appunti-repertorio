@@ -53,7 +53,7 @@ Ascolti guidati
 
 - **Miles Davis** — Walkin' (Prestige), registrazione del 3 aprile 1954 con Davey Schildkraut, Horace Silver, Percy Heath e Kenny Clarke (versione di riferimento).
 
-  `Ascolta su YouTube <https://www.youtube.com/watch?v=-CEnBVQoMsA>`__
+  `Ascolta su YouTube <https://www.youtube.com/watch?v=ogHcNpNAlOU>`__
 
   **Compito.** Conta le 12 battute del tema e segna dove ricomincia. Non è un blues, anche se ne ha la lunghezza: senti dove l'accordo minore dell'inizio diventa maggiore?
 
