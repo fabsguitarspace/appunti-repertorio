@@ -1,0 +1,79 @@
+# Catalogo del brano: fonte unica delle parti generate della scheda (ADR 0003).
+# Nessuna melodia, in alcuna forma (ADR 0002).
+# Fonte della griglia: lead sheet in Do fornito dall'utente il 15 dicembre 2026 (arrangiamento © 2002 Corcovado Music Corp.).
+slug = "wave"
+titolo = "Wave"
+autori = [{ nome = "Antônio Carlos Jobim", ruolo = "musica e testo" }]
+anno = 1967
+origine = "tema strumentale («Vou te contar» in portoghese) inciso da Jobim nell'album Wave (A&M, 1967), arrangiato da Claus Ogerman; il testo inglese è dello stesso Jobim"
+famiglia = "8-latin-bossa"
+forma = "AABA 44"
+livello = 3
+tonalita = "Re maggiore"
+chiave = "d major"
+feel = "bossa"
+bpm_uso = 140
+bpm_studio = 70
+versione = "Griglia di studio in Re maggiore dal lead sheet fornito dall'utente: 44 battute, AABA, con A di 12 battute e bridge di 8. Due sigle nella stessa battuta durano due movimenti ciascuna. Le estensioni sono ridotte alle forme del catalogo: Dm9–G9 diventa Dm7–G7, E9sus–E9 diventa E7, F♯13–F♯+7 diventa F♯7, B9–B7(♭9) diventa B7, B♭9–A+9 diventa B♭7–A7, C9/B♭ diventa C7/B♭, B♭9/A♭ diventa B♭7/A♭, A+7(♭9) diventa A7. L'introduzione e la coda su Dm9–G9 sono omesse; l'ultima A chiude su Dm7–G7 come le altre."
+
+# ADR 0005: note al canto, una per accordo, ad altezza reale (E4 = prima corda a vuoto).
+# "-" = pausa, "?" = da trascrivere. Lo spartito si pubblica solo con canto_verificato = true.
+# Note dal lead sheet ricevuto il 15 dicembre 2026: su ogni accordo la nota che suona sull'attacco, anche se legata,
+# o la prima attaccata dopo una pausa (Fa♯5 su B7 all'ottava battuta delle A, Si4 su G7 alla dodicesima della prima A).
+# Dove il lead sheet ha due sigle su una nota tenuta (F♯13–F♯+7, E9sus–E9) la griglia ha un solo accordo.
+# Le note sotto il Mi4 (Re4) restano all'altezza del lead sheet; il La5 della terza e quarta battuta è al limite alto.
+# Verifica a orecchio sulla registrazione di riferimento da fare.
+canto_verificato = false
+
+[[sezioni]]
+nome = "A"
+battute = ["Dmaj7", "Bbdim7", "Dm7", "D7", "Gmaj7", "Gm6", "F#7", "B7", "E7", "Bb7 A7", "Dm7 G7", "Dm7 G7"]
+canto = ["A4", "G4", "A5", "A5", "A5", "G5", "F#5", "F#5", "F#5", "F5 G4", "F4 D4", "D4 B4"]
+
+[[sezioni]]
+nome = "A"
+battute = ["Dmaj7", "Bbdim7", "Dm7", "D7", "Gmaj7", "Gm6", "F#7", "B7", "E7", "Bb7 A7", "Dm7 G7", "Dm7 G7"]
+canto = ["A4", "G4", "A5", "A5", "A5", "G5", "F#5", "F#5", "F#5", "F5 G4", "F4 D4", "D4 D4"]
+
+[[sezioni]]
+nome = "B"
+battute = ["Gm7", "C7/Bb", "Am7", "Am7", "Fm7/Bb", "Bb7/Ab", "Gm7", "A7"]
+canto = ["D5", "G4", "C5", "C5", "C5", "F4", "Bb4", "Bb4"]
+
+[[sezioni]]
+nome = "A"
+battute = ["Dmaj7", "Bbdim7", "Dm7", "D7", "Gmaj7", "Gm6", "F#7", "B7", "E7", "Bb7 A7", "Dm7 G7", "Dm7 G7"]
+canto = ["A4", "G4", "A5", "A5", "A5", "G5", "F#5", "F#5", "F#5", "F5 G4", "F4 D4", "D4 D4"]
+
+[[ascolti]]
+ruolo = "riferimento"
+artista = "Antônio Carlos Jobim"
+versione = "Wave, dall'album Wave (A&M, 1967), inciso al Van Gelder Studio di Englewood Cliffs fra il 22 maggio e il 15 giugno 1967 con l'arrangiamento e la direzione di Claus Ogerman; Jobim suona pianoforte e chitarra"
+youtube = "https://www.youtube.com/watch?v=JGqzKmp_5Bg"
+compito = "Conta le battute dal primo accordo del tema: ogni A dura dodici battute, non otto. Segna dove la frase scende verso il registro grave e dove ricomincia. Al bridge canta le prime quattro battute e cerca lo stesso profilo, un tono sotto, nelle quattro seguenti."
+
+[[ascolti]]
+ruolo = "riferimento"
+artista = "Frank Sinatra e Antônio Carlos Jobim"
+versione = "Wave, incisa a Hollywood l'11 febbraio 1969 con l'arrangiamento di Eumir Deodato per l'album Sinatra–Jobim, poi pubblicata in Sinatra & Company (Reprise)"
+youtube = "https://www.youtube.com/watch?v=FebPXqfHjHw"
+compito = "Canta con Sinatra la prima frase di ogni A. Poi confronta l'ultima frase della A con quella della versione strumentale: nota quanto scende la voce e dove respira. Al bridge batti il tempo sotto le terzine e controlla di rientrare sul primo movimento della battuta seguente."
+
+[[ascolti]]
+ruolo = "chitarra"
+artista = "Joe Pass e Paulinho da Costa"
+versione = "Wave, da Tudo Bem! (Pablo, 1978), incisa a Hollywood l'8 maggio 1978 con Oscar Castro-Neves alla chitarra, Don Grusin alle tastiere, Octavio Bailly al basso e Claudio Slon alla batteria"
+youtube = "https://www.youtube.com/watch?v=FK4Ikbj2Xbk"
+compito = "Sotto il tema segui l'accompagnamento di chitarra e battine il disegno ritmico con la mano. Nell'assolo di Pass conta in blocchi di dodici battute e segna il punto in cui entra il bridge senza guardare la griglia."
+
+[[collegati]]
+slug = "the-girl-from-ipanema"
+motivo = "confronta due bossa di Jobim in maggiore con il bridge costruito per progressione: in The Girl from Ipanema lo schema sale da F♯m7 a Gm7 e ad Am7, in Wave la seconda metà ripete la prima un tono sotto"
+
+[[collegati]]
+slug = "just-friends"
+motivo = "ascolta il IV minore: Gm6 dopo Gmaj7 alle battute 5–6 di Wave fa lo stesso cambio di colore di Cmaj7–Cm7 alle battute 2–3 di Just Friends"
+
+[[collegati]]
+slug = "black-orpheus"
+motivo = "confronta una bossa in minore, con frasi di otto battute, con le A di dodici battute di Wave"

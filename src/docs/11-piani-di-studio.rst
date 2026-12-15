@@ -55,5 +55,6 @@ Livello 3
 - :doc:`brani/oleo` — AABA 32, up swing
 - :doc:`brani/ornithology` — ABAC 32, up swing
 - :doc:`brani/stella-by-starlight` — ABCD 32, ballad
+- :doc:`brani/wave` — AABA 44, bossa
 
 .. END piani

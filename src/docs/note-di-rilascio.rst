@@ -10,6 +10,11 @@ Qui trovi che cosa è stato aggiunto o cambiato in ogni versione degli Appunti d
 
 Il volume è in costruzione: le schede crescono un brano alla volta.
 
+15 dicembre 2026
+~~~~~~~~~~~~~~~~
+
+- Nuova scheda su :doc:`Wave <brani/wave>` di Antônio Carlos Jobim, primo brano latin e bossa di livello 3. Le A di dodici battute in Re maggiore con il diminuito di passaggio, il IV minore e la discesa di dominanti fino al sostituto di tritono, il bridge costruito su due II–V a distanza di un tono. Tre ascolti guidati (Jobim, Sinatra con Jobim, Joe Pass in *Tudo Bem!*), griglia, shell, note guida e basi a 70 e 140 BPM.
+
 14 dicembre 2026
 ~~~~~~~~~~~~~~~~
 

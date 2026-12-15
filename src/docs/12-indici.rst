@@ -41,6 +41,10 @@ Per forma
 
 - :doc:`brani/the-girl-from-ipanema`
 
+**AABA 44**
+
+- :doc:`brani/wave`
+
 **AABC 32**
 
 - :doc:`brani/autumn-leaves`
@@ -129,6 +133,10 @@ Per tonalità
 
 - :doc:`brani/so-what`
 
+**Re maggiore**
+
+- :doc:`brani/wave`
+
 **Re minore**
 
 - :doc:`brani/summertime`
@@ -178,6 +186,7 @@ Per tempo e feel
 - :doc:`brani/blue-bossa`
 - :doc:`brani/song-for-my-father`
 - :doc:`brani/the-girl-from-ipanema`
+- :doc:`brani/wave`
 
 **crome dritte**
 
@@ -260,5 +269,6 @@ Per livello
 - :doc:`brani/oleo`
 - :doc:`brani/ornithology`
 - :doc:`brani/stella-by-starlight`
+- :doc:`brani/wave`
 
 .. END indici

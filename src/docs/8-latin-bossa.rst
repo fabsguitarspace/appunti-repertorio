@@ -35,6 +35,10 @@ Brani
      - AABA 40
      - Fa maggiore
      - 2
+   * - :doc:`brani/wave`
+     - AABA 44
+     - Re maggiore
+     - 3
 
 .. toctree::
    :hidden:
@@ -43,5 +47,6 @@ Brani
    brani/blue-bossa
    brani/song-for-my-father
    brani/the-girl-from-ipanema
+   brani/wave
 
 .. END brani
