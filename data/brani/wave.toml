@@ -1,6 +1,6 @@
 # Catalogo del brano: fonte unica delle parti generate della scheda (ADR 0003).
 # Nessuna melodia, in alcuna forma (ADR 0002).
-# Fonte della griglia: lead sheet in Do fornito dall'utente il 15 dicembre 2026 (arrangiamento © 2002 Corcovado Music Corp.).
+# Fonte della griglia: lead sheet acquisito il 15 dicembre 2026 (arrangiamento © 2002 Corcovado Music Corp.).
 slug = "wave"
 titolo = "Wave"
 autori = [{ nome = "Antônio Carlos Jobim", ruolo = "musica e testo" }]
@@ -14,7 +14,7 @@ chiave = "d major"
 feel = "bossa"
 bpm_uso = 140
 bpm_studio = 70
-versione = "Griglia di studio in Re maggiore dal lead sheet fornito dall'utente: 44 battute, AABA, con A di 12 battute e bridge di 8. Due sigle nella stessa battuta durano due movimenti ciascuna. Le estensioni sono ridotte alle forme del catalogo: Dm9–G9 diventa Dm7–G7, E9sus–E9 diventa E7, F♯13–F♯+7 diventa F♯7, B9–B7(♭9) diventa B7, B♭9–A+9 diventa B♭7–A7, C9/B♭ diventa C7/B♭, B♭9/A♭ diventa B♭7/A♭, A+7(♭9) diventa A7. L'introduzione e la coda su Dm9–G9 sono omesse; l'ultima A chiude su Dm7–G7 come le altre."
+versione = "Griglia di studio in Re maggiore adattata dal lead sheet Corcovado Music Corp. (© 2002): 44 battute in 4/4, AABA, con A di 12 battute e bridge di 8. Due sigle nella stessa battuta durano due movimenti ciascuna. Le estensioni sono ridotte alle forme del catalogo: Dm9–G9 diventa Dm7–G7, E9sus–E9 diventa E7, F♯13–F♯+7 diventa F♯7, B9–B7(♭9) diventa B7, B♭9–A+9 diventa B♭7–A7, C9/B♭ diventa C7/B♭, B♭9/A♭ diventa B♭7/A♭, A+7(♭9) diventa A7. L'introduzione e la coda su Dm9–G9 sono omesse; l'ultima A chiude su Dm7–G7 come le altre, per consentire la ripetizione del chorus. Rispetto ad altre griglie diffuse, questa versione ha Dm7 alla battuta 3 delle A e conserva Am7 e Gm7 come accordi di arrivo nel bridge."
 
 # ADR 0005: note al canto, una per accordo, ad altezza reale (E4 = prima corda a vuoto).
 # "-" = pausa, "?" = da trascrivere. Lo spartito si pubblica solo con canto_verificato = true.
@@ -50,25 +50,25 @@ ruolo = "riferimento"
 artista = "Antônio Carlos Jobim"
 versione = "Wave, dall'album Wave (A&M, 1967), inciso al Van Gelder Studio di Englewood Cliffs fra il 22 maggio e il 15 giugno 1967 con l'arrangiamento e la direzione di Claus Ogerman; Jobim suona pianoforte e chitarra"
 youtube = "https://www.youtube.com/watch?v=JGqzKmp_5Bg"
-compito = "Conta le battute dal primo accordo del tema: ogni A dura dodici battute, non otto. Segna dove la frase scende verso il registro grave e dove ricomincia. Al bridge canta le prime quattro battute e cerca lo stesso profilo, un tono sotto, nelle quattro seguenti."
+compito = "Distingui il vamp introduttivo dall'ingresso del tema su Re maggiore. Conta ogni A in tre gruppi di quattro battute, poi riconosci il cambio di centro del bridge. Segna dove ricomincia il tema; non includere introduzione e coda nel conteggio."
 
 [[ascolti]]
 ruolo = "riferimento"
 artista = "Frank Sinatra e Antônio Carlos Jobim"
 versione = "Wave, incisa a Hollywood l'11 febbraio 1969 con l'arrangiamento di Eumir Deodato per l'album Sinatra–Jobim, poi pubblicata in Sinatra & Company (Reprise)"
 youtube = "https://www.youtube.com/watch?v=FebPXqfHjHw"
-compito = "Canta con Sinatra la prima frase di ogni A. Poi confronta l'ultima frase della A con quella della versione strumentale: nota quanto scende la voce e dove respira. Al bridge batti il tempo sotto le terzine e controlla di rientrare sul primo movimento della battuta seguente."
+compito = "Canta con Sinatra la prima frase di ogni A. Poi confronta l'ultima frase della A con quella della versione strumentale: nota quanto scende la voce e dove respira. Al bridge mantieni la pulsazione anche quando la voce divide diversamente il tempo: confronta gli attacchi, le note tenute e le pause con Jobim, senza imitare necessariamente la sua tonalità."
 
 [[ascolti]]
 ruolo = "chitarra"
 artista = "Joe Pass e Paulinho da Costa"
-versione = "Wave, da Tudo Bem! (Pablo, 1978), incisa a Hollywood l'8 maggio 1978 con Oscar Castro-Neves alla chitarra, Don Grusin alle tastiere, Octavio Bailly al basso e Claudio Slon alla batteria"
+versione = "Wave, da Tudo Bem! (Pablo, 1978), incisa a Los Angeles l'8 maggio 1978; la seduta comprende Don Grusin alle tastiere, Octavio Bailly al basso, Claudio Slon alla batteria e Oscar Castro-Neves alla chitarra"
 youtube = "https://www.youtube.com/watch?v=FK4Ikbj2Xbk"
-compito = "Sotto il tema segui l'accompagnamento di chitarra e battine il disegno ritmico con la mano. Nell'assolo di Pass conta in blocchi di dodici battute e segna il punto in cui entra il bridge senza guardare la griglia."
+compito = "Sotto il tema ascolta il rapporto tra gli attacchi della chitarra, il basso e le percussioni. Nell'assolo di Pass scegli una frase breve, cantane il ritmo e rintraccia il bridge senza guardare la griglia; conserva quel ritmo inventando una frase tua."
 
 [[collegati]]
 slug = "the-girl-from-ipanema"
-motivo = "confronta due bossa di Jobim in maggiore con il bridge costruito per progressione: in The Girl from Ipanema lo schema sale da F♯m7 a Gm7 e ad Am7, in Wave la seconda metà ripete la prima un tono sotto"
+motivo = "confronta due bossa di Jobim in maggiore con il bridge costruito per progressione: in The Girl from Ipanema lo schema sale da F♯m7 a Gm7 e ad Am7, in Wave i primi tre accordi del secondo gruppo richiamano il primo un tono sotto, con una cadenza finale diversa"
 
 [[collegati]]
 slug = "just-friends"

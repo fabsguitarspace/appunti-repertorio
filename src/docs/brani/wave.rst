@@ -26,25 +26,25 @@ Wave
    * - Famiglia
      - :doc:`../8-latin-bossa`
    * - Versione seguita
-     - Griglia di studio in Re maggiore dal lead sheet fornito dall'utente: 44 battute, AABA, con A di 12 battute e bridge di 8. Due sigle nella stessa battuta durano due movimenti ciascuna. Le estensioni sono ridotte alle forme del catalogo: Dm9–G9 diventa Dm7–G7, E9sus–E9 diventa E7, F♯13–F♯+7 diventa F♯7, B9–B7(♭9) diventa B7, B♭9–A+9 diventa B♭7–A7, C9/B♭ diventa C7/B♭, B♭9/A♭ diventa B♭7/A♭, A+7(♭9) diventa A7. L'introduzione e la coda su Dm9–G9 sono omesse; l'ultima A chiude su Dm7–G7 come le altre.
+     - Griglia di studio in Re maggiore adattata dal lead sheet Corcovado Music Corp. (© 2002): 44 battute in 4/4, AABA, con A di 12 battute e bridge di 8. Due sigle nella stessa battuta durano due movimenti ciascuna. Le estensioni sono ridotte alle forme del catalogo: Dm9–G9 diventa Dm7–G7, E9sus–E9 diventa E7, F♯13–F♯+7 diventa F♯7, B9–B7(♭9) diventa B7, B♭9–A+9 diventa B♭7–A7, C9/B♭ diventa C7/B♭, B♭9/A♭ diventa B♭7/A♭, A+7(♭9) diventa A7. L'introduzione e la coda su Dm9–G9 sono omesse; l'ultima A chiude su Dm7–G7 come le altre, per consentire la ripetizione del chorus. Rispetto ad altre griglie diffuse, questa versione ha Dm7 alla battuta 3 delle A e conserva Am7 e Gm7 come accordi di arrivo nel bridge.
 
 .. END identita
 
 Perché studiarlo
 ----------------
 
-Le sezioni A durano dodici battute, non otto. Dopo un inizio che resta vicino al Re, la seconda metà della A scende per dominanti fino ad A7 e chiude su Dm7–G7, senza tornare subito alla tonica. Se ti abitui a contare dodici battute e a riconoscere quella discesa, la forma di 44 battute smette di sembrare irregolare.
+La forma di *Wave* è AABA, ma le tre A durano dodici battute e il bridge otto. Impara a sentire ciascuna A come tre gruppi di quattro: partenza da Re maggiore e passaggio verso Sol (1–4), cambio di colore e catena di dominanti (5–8), ritorno aperto sul vamp Dm7–G7 (9–12). La ripetizione del vamp non va confuso con un nuovo inizio del chorus.
 
-Sulla chitarra il brano mette insieme tre cose che trovi in molte bossa: un diminuito di passaggio (B♭°7 alla seconda battuta), il IV minore (Gmaj7–Gm6) e un sostituto di tritono (B♭7 fra E7 e A7). Le stesse voci scendono di semitono attraverso tutta la seconda metà della A: imparare a sentirle ti serve per accompagnare e per improvvisare.
+Il brano è un ottimo banco di prova per tre collegamenti: il diminuito prima dell'accordo minore, il passaggio da IV maggiore a IV minore (Gmaj7–Gm6) e le dominanti in caduta che terminano con B♭7–A7. L'obiettivo è sentire le singole voci muoversi, mantenendo il ritmo della bossa, senza dover cambiare scala a ogni sigla. Nel bridge ascolta due percorsi armonici simili, il secondo impostato un tono sotto il primo, e riconosci la dominante che riporta in Re.
 
 Storia e contesto
 -----------------
 
-Antônio Carlos Jobim incise *Wave* come brano strumentale nell'album omonimo, registrato al Van Gelder Studio di Englewood Cliffs fra il 22 maggio e il 15 giugno 1967 e pubblicato da A&M con la produzione di Creed Taylor. Arrangiamento e direzione sono di Claus Ogerman; nell'organico ci sono Ron Carter al contrabbasso, Urbie Green e Jimmy Cleveland ai tromboni, flauti, corno e archi, mentre Jobim suona pianoforte e chitarra. La `pagina dell'album su Wikipedia <https://en.wikipedia.org/wiki/Wave_(Ant%C3%B4nio_Carlos_Jobim_album)>`__ riporta date, organico dalle note di copertina e il quinto posto nella classifica dei dischi jazz di *Billboard*.
+*Wave* (*Vou te contar*) è una composizione di Antônio Carlos Jobim del 1967. Il brano dà il titolo al disco strumentale pubblicato da A&M (SP 3002), prodotto da Creed Taylor e arrangiato e diretto da Claus Ogerman. La `discografia CTI di JazzDisco <https://www.jazzdisco.org/cti-records/discography-1967-1968/>`__ documenta le sedute del 22, 23 e 24 maggio e del 15 giugno 1967 al Van Gelder Studio, nel New Jersey. Jobim figura al pianoforte, alla chitarra e al clavicembalo; Ron Carter al contrabbasso, con percussioni, fiati e archi. Il `catalogo delle edizioni A&M <https://www.onamrecords.com/artists/antonio-carlos-jobim/discography/united-states/cti-records/sp-3002/wave>`__ conferma i crediti di Taylor e Ogerman.
 
-Il titolo portoghese è *Vou te contar* («Ti racconterò»). Secondo la `pagina del brano <https://en.wikipedia.org/wiki/Wave_(Ant%C3%B4nio_Carlos_Jobim_song)>`__, il testo inglese è dello stesso Jobim, scritto più tardi nel 1967, e la prima versione pubblicata fu quella cantata da Lani Hall con Sérgio Mendes & Brasil '66 nell'album *Equinox*. Frank Sinatra usò il testo inglese nella seduta dell'11 febbraio 1969 a Hollywood con Jobim e l'arrangiamento di Eumir Deodato. Le registrazioni erano destinate a un secondo album di Sinatra con Jobim, ritirato quando era già pronto e confluito poi nella prima facciata di *Sinatra & Company* (Reprise, 1971), come ricostruisce la `pagina del disco <https://en.wikipedia.org/wiki/Sinatra_%26_Company>`__.
+Il testo inglese è anch'esso di Jobim. Già nel 1967 *Wave* compare in `Equinox di Sérgio Mendes & Brasil '66 <https://www.onamrecords.com/artists/sergio-mendes-brasil-66/discography/united-states/a-m-records/sp-4122/equinox>`__, una testimonianza della circolazione del brano anche come canzone. Sinatra lo incise l'11 febbraio 1969 a Hollywood, con arrangiamento di Eumir Deodato, per le sedute con Jobim; la registrazione fu pubblicata in *Sinatra & Company* (1971), come risulta dai `crediti discografici della registrazione <https://musicbrainz.org/release/49febac4-9bca-3c76-b0bb-3b74db96b6a8>`__.
 
-Per la chitarra, Joe Pass incise il brano a Hollywood l'8 maggio 1978 per *Tudo Bem!* (Pablo), con il percussionista Paulinho da Costa e Oscar Castro-Neves alla chitarra ritmica, come riporta la `pagina dell'album <https://en.wikipedia.org/wiki/Tudo_Bem!>`__. La scheda segue un lead sheet in Re maggiore, la tonalità dell'incisione di Jobim.
+Per la chitarra è significativo *Tudo Bem!* (Pablo 2310-824) di Joe Pass e Paulinho da Costa: la `discografia Pablo <https://www.jazzdisco.org/pablo-records/discography-1977-1978/>`__ colloca la seduta a Los Angeles l'8 maggio 1978, annovera *Wave* fra i brani incisi e documenta l'organico. Pass offre un confronto fra il fraseggio jazz e il tessuto ritmico brasiliano. Le tre registrazioni non costituiscono necessariamente tre esecuzioni della medesima griglia: il lavoro armonico e le basi di questa scheda seguono una specifica versione di studio.
 
 Ascolti guidati
 ---------------
@@ -55,30 +55,31 @@ Ascolti guidati
 
   `Ascolta su YouTube <https://www.youtube.com/watch?v=JGqzKmp_5Bg>`__
 
-  **Compito.** Conta le battute dal primo accordo del tema: ogni A dura dodici battute, non otto. Segna dove la frase scende verso il registro grave e dove ricomincia. Al bridge canta le prime quattro battute e cerca lo stesso profilo, un tono sotto, nelle quattro seguenti.
+  **Compito.** Distingui il vamp introduttivo dall'ingresso del tema su Re maggiore. Conta ogni A in tre gruppi di quattro battute, poi riconosci il cambio di centro del bridge. Segna dove ricomincia il tema; non includere introduzione e coda nel conteggio.
 
 - **Frank Sinatra e Antônio Carlos Jobim** — Wave, incisa a Hollywood l'11 febbraio 1969 con l'arrangiamento di Eumir Deodato per l'album Sinatra–Jobim, poi pubblicata in Sinatra & Company (Reprise) (versione di riferimento).
 
   `Ascolta su YouTube <https://www.youtube.com/watch?v=FebPXqfHjHw>`__
 
-  **Compito.** Canta con Sinatra la prima frase di ogni A. Poi confronta l'ultima frase della A con quella della versione strumentale: nota quanto scende la voce e dove respira. Al bridge batti il tempo sotto le terzine e controlla di rientrare sul primo movimento della battuta seguente.
+  **Compito.** Canta con Sinatra la prima frase di ogni A. Poi confronta l'ultima frase della A con quella della versione strumentale: nota quanto scende la voce e dove respira. Al bridge mantieni la pulsazione anche quando la voce divide diversamente il tempo: confronta gli attacchi, le note tenute e le pause con Jobim, senza imitare necessariamente la sua tonalità.
 
-- **Joe Pass e Paulinho da Costa** — Wave, da Tudo Bem! (Pablo, 1978), incisa a Hollywood l'8 maggio 1978 con Oscar Castro-Neves alla chitarra, Don Grusin alle tastiere, Octavio Bailly al basso e Claudio Slon alla batteria (versione per chitarra).
+- **Joe Pass e Paulinho da Costa** — Wave, da Tudo Bem! (Pablo, 1978), incisa a Los Angeles l'8 maggio 1978; la seduta comprende Don Grusin alle tastiere, Octavio Bailly al basso, Claudio Slon alla batteria e Oscar Castro-Neves alla chitarra (versione per chitarra).
 
   `Ascolta su YouTube <https://www.youtube.com/watch?v=FK4Ikbj2Xbk>`__
 
-  **Compito.** Sotto il tema segui l'accompagnamento di chitarra e battine il disegno ritmico con la mano. Nell'assolo di Pass conta in blocchi di dodici battute e segna il punto in cui entra il bridge senza guardare la griglia.
+  **Compito.** Sotto il tema ascolta il rapporto tra gli attacchi della chitarra, il basso e le percussioni. Nell'assolo di Pass scegli una frase breve, cantane il ritmo e rintraccia il bridge senza guardare la griglia; conserva quel ritmo inventando una frase tua.
 
 .. END ascolti
 
 Imparare la melodia a orecchio
 ------------------------------
 
-#. Parti dall'incisione di Jobim. Canta la prima frase: una nota lunga, poi un arpeggio che sale fino alla nota acuta tenuta nelle battute 3–4. Metti in pausa e ripetila a voce, poi cercala sulla chitarra in Re: la nota lunga iniziale è il La, la quinta di Dmaj7.
-#. Segui la discesa della seconda metà della A. Dalla nota acuta la melodia scende a gradi fino al registro grave delle battute 11–12. Canta tutta la frase in un fiato sulla base lenta e controlla di arrivare in basso proprio su Dm7, alla battuta 11. Se la registrazione che usi è in un'altra tonalità, canta sul disco e trasferisci la frase in Re a partire dagli intervalli.
-#. Impara il bridge in due metà. Canta le battute 25–28, poi cerca lo stesso profilo un tono sotto nelle battute 29–32. Le terzine di semiminime sono il punto in cui la frase rallenta: battile con la mano prima di suonarle.
+#. Parti dall'incisione di Jobim: aspetta che cominci il tema, dopo l'introduzione. Ascolta e canta la prima frase senza chitarra, rispettando le note lunghe e gli attacchi. Solo dopo cercala sullo strumento; nella versione in Re prova a cantare la quinta di Dmaj7 (La) come riferimento e confrontala con l’attacco del tema.
+#. Dividi l'A in gruppi di quattro battute. Canta ogni gruppo, poi collega i gruppi senza fermarti. Nella discesa verso il registro grave prova a conservare la durata delle note: non accelerare per raggiungere il cambio di accordo. Riconosci il vamp Dm7–G7 alle battute 11–12 e canta l'attacco dell'A successiva senza ricominciare a contare dal vamp.
+#. Nel bridge canta prima le battute 25–28, poi le 29–32. Cerca le somiglianze di profilo e il cambio della frase conclusiva. Se senti una suddivisione ternaria sopra la pulsazione binaria, prima battila con la mano, senza cambiare il tempo della bossa.
+#. Confronta la versione strumentale con Sinatra: canta con entrambi, poi conserva la tua articolazione, senza copiare ogni anticipo o ritardo. Se la registrazione è in un'altra tonalità, trasferisci la frase in Re attraverso gli intervalli, non attraverso le posizioni della mano.
 
-**Verifica.** Canta un chorus intero sulla base a 70 BPM senza la registrazione. Devi ritrovare il bridge alla battuta 25 e l'ultima A alla 33 senza contare ad alta voce.
+**Verifica.** Canta un chorus sulla base a 70 BPM senza la registrazione. Individua gli inizi delle sezioni alle battute 1, 13, 25 e 33; poi ripeti su chitarra. Registra il secondo passaggio e verifica che la durata delle frasi e delle pause ti permetta di rientrare sulla forma senza aiuto visivo.
 
 Mappa della forma
 -----------------
@@ -117,7 +118,7 @@ Mappa della forma
 Lettura armonica
 ----------------
 
-Le tre A hanno la stessa griglia di dodici battute; il bridge ne dura otto. I numeri sotto si riferiscono alla mappa in Re.
+Le tre A hanno la stessa armonia nella versione di studio. I numeri 1–12 della tabella si riferiscono alla prima A; si ripetono alle battute 13–24 e 33–44. Nel bridge i numeri sono quelli dell'intero chorus.
 
 .. list-table::
    :header-rows: 1
@@ -127,32 +128,32 @@ Le tre A hanno la stessa griglia di dodici battute; il bridge ne dura otto. I nu
      - Percorso
      - Cosa ascoltare
    * - 1–3
-     - Dmaj7–B♭°7–Dm7. B♭°7 ha le stesse note di C♯°7, diminuito di passaggio verso Dm7.
-     - Il Do♯ (Re♭ nel B♭°7) sale di semitono al Re. Il Fa♯ di Dmaj7 scende a Fa: la tonica diventa minore.
+     - Dmaj7–B♭°7–Dm7. Per enarmonia B♭°7 contiene le stesse altezze di C♯°7, diminuito di sensibile verso Re minore nella versione adottata.
+     - Do♯ sale a Re; Mi scende a Fa. Confronta anche il Fa♯ della tonica maggiore con il Fa di Dm7.
    * - 3–5
-     - Dm7–D7–Gmaj7: il Re diventa dominante del IV.
-     - Fa torna Fa♯ su D7. Il Do, settima di D7, scende al Si di Gmaj7.
+     - Dm7–D7–Gmaj7: D7 è V7/IV in Re, non la tonica.
+     - Fa torna Fa♯ su D7; la settima Do di D7 scende al Si di Gmaj7.
    * - 5–6
-     - Gmaj7–Gm6, IV maggiore e IV minore.
-     - Sul basso Sol, Si scende a Si♭. Il Mi, sesta di Gm6, resta come settima di F♯7.
+     - Gmaj7–Gm6: IV maggiore e IV minore, preso in prestito da Re minore.
+     - Si scende a Si♭, Fa♯ a Mi nella presa di tre note. Il Mi resta come settima di F♯7.
    * - 7–10
-     - F♯7–B7–E7 sono **dominanti in caduta** (V7/VI, V7/II, V7/V). B♭7 sostituisce E7 e scende di semitono su A7.
-     - La linea di terze e settime scende quasi tutta di semitono: Mi, Re♯, Re, Re, Do♯. E7 e B♭7 hanno in comune Re e Sol♯/La♭.
+     - F♯7–B7–E7 sono dominanti in caduta (V7/VI, V7/II, V7/V). B♭7 prolunga la tensione di E7 come SubV/V e risolve su A7.
+     - Segui una voce: Mi–Re♯–Re–Re–Do♯. E7 e B♭7 condividono il tritono Sol♯/La♭–Re; il basso finale B♭–A scende di semitono.
    * - 11–12
-     - Dm7–G7 al posto della tonica attesa dopo A7.
-     - Fa e Si sono un tritono che non risolve: il giro resta aperto e riparte con Dmaj7.
+     - A7 trova Dm7, poi Dm7–G7 si ripete: un II–V verso Do che qui non approda a Do. È il vamp che rinvia il ritorno a Re maggiore.
+     - Fa resta fra Dm7 e G7, Do scende a Si; sul nuovo Dmaj7 Fa può salire a Fa♯. Alla fine della seconda A, invece, il vamp sbocca nel bridge.
    * - 25–28
-     - Gm7–C7/B♭ è un II–V verso Fa che si posa su Am7, il III di Fa.
-     - Il basso fa Sol–Si♭–La. Su Am7 la melodia tiene il Do per due battute.
+     - Gm7–C7/B♭ richiama il II–V di Fa; Am7 (III di Fa) conserva tre note di Fmaj7 e suggerisce l'arrivo senza la fondamentale Fa.
+     - Segui il basso Sol–Si♭–La; nel passaggio C7/B♭–Am7 il Si♭ scende a La.
    * - 29–32
-     - Fm7/B♭–B♭7/A♭ è un II–V verso Mi♭ che si posa su Gm7, il III di Mi♭. A7 riporta a Re.
-     - Il basso scende Si♭–La♭–Sol. Lo schema delle battute 25–28 si ripete un tono sotto.
+     - Fm7/B♭–B♭7/A♭ richiama il II–V di Mi♭; il primo accordo sul basso Si♭ ha anche carattere di B♭9sus. Gm7 (III di Mi♭) è l'arrivo indiretto; A7 prepara Re maggiore.
+     - Il basso Si♭–La♭–Sol differisce dal primo gruppo per la diversa nota al basso di Fm7/B♭. Confronta i due arrivi e canta Sol–Fa♯ fra A7 e Dmaj7.
 
-Il diminuito della seconda battuta si legge meglio cercando la sua fondamentale: delle quattro possibili (B♭, C♯, E, G) quella che sale di semitono sull'accordo seguente è Do♯, che porta a Re. Il procedimento è in `Funzione di accordi diminuiti di passaggio <https://appunti-di-teoria-e-armonia-per-chitarra-jazz.readthedocs.io/it/latest/8-armonia-diminuita.html#funzione-di-accordi-diminuiti-di-passaggio>`__ negli Appunti di Teoria.
+Il diminuito della seconda battuta si può reinterpretare come C♯°7 (Do♯–Mi–Sol–Si♭), ossia le quattro voci superiori di A7(♭9). Non occorre cambiare la sigla o il basso scritto: questa lettura spiega la risoluzione verso Dm7, in particolare il Do♯ che tende verso Re, anche se il basso effettivo è Si♭. Il procedimento è illustrato in `Funzione di accordi diminuiti di passaggio <https://appunti-di-teoria-e-armonia-per-chitarra-jazz.readthedocs.io/it/latest/8-armonia-diminuita.html#funzione-di-accordi-diminuiti-di-passaggio>`__.
 
-Nelle battute 7–10 ogni dominante cade sulla successiva per quinte, finché B♭7 interrompe la catena: è il ♭VI7 di Re, sostituto di tritono di E7, e arriva su A7 scendendo di semitono. Rileggi `Dominanti in caduta <https://appunti-di-teoria-e-armonia-per-chitarra-jazz.readthedocs.io/it/latest/7-armonia-cromatica.html#dominanti-in-caduta>`__ e `Sostituti di tritono secondari <https://appunti-di-teoria-e-armonia-per-chitarra-jazz.readthedocs.io/it/latest/7-armonia-cromatica.html#sostituti-di-tritono-secondari>`__. Per Gmaj7–Gm6 vedi le `cadenze di sottodominante minore <https://appunti-di-teoria-e-armonia-per-chitarra-jazz.readthedocs.io/it/latest/7-armonia-cromatica.html#cadenze-di-sottodominante-minore>`__.
+Il movimento per quinte F♯–B–E prepara A7; l'inserimento di B♭7 non è un'altra quinta, ma una sostituzione di tritono della dominante di La. Rileggi `Dominanti in caduta <https://appunti-di-teoria-e-armonia-per-chitarra-jazz.readthedocs.io/it/latest/7-armonia-cromatica.html#dominanti-in-caduta>`__ e `Sostituti di tritono secondari <https://appunti-di-teoria-e-armonia-per-chitarra-jazz.readthedocs.io/it/latest/7-armonia-cromatica.html#sostituti-di-tritono-secondari>`__. Gmaj7–Gm6 introduce invece il colore della sottodominante minore senza formare da solo una cadenza completa (vedi `Funzione di sottodominante minore <https://appunti-di-teoria-e-armonia-per-chitarra-jazz.readthedocs.io/it/latest/7-armonia-cromatica.html#funzione-di-sottodominante-minore>`__).
 
-Il lead sheet scrive le dominanti con estensioni e alterazioni (F♯13 e F♯+7, B7(♭9), A+9, A+7(♭9)) e le battute 11–12 come Dm9–G9. La griglia di studio tiene gli accordi di settima; le note del tema su queste battute, per esempio la nona Fa♯ su E7 o il Fa naturale, quinta aumentata, che segue il Sol su A7, ti dicono quale tensione aggiungere quando accompagni. Introduzione e coda (Dm9–G9 ripetuto, poi Dmaj9) sono fuori dalla griglia.
+**Varianti.** La versione qui adottata riduce le dominanti estese o alterate alle rispettive settime e conserva il vamp interno alle A. Nella `griglia comparativa in Re di Jazz Changes <https://jazzchanges.app/wave/>`__ si trovano Am7 anziché Dm7 alla terza battuta delle A, Gm7/B♭ alla 25, Fmaj7/A alle 27–28, Fm7/A♭ alla 29 ed E♭maj7/G alla 31. Con Am7–D7–Gmaj7 la prima cadenza è un II–V–I di Sol; Fmaj7/A ed E♭maj7/G rendono espliciti gli arrivi del bridge. Am7 e Fmaj7/A condividono La, Do, Mi, mentre Gm7 ed E♭maj7/G condividono Sol, Si♭, Re: per questo si avverte una parentela, non un'identità. Concorda le sigle prima di suonare con altri; per gli esempi e le basi usa la mappa di questa scheda. Introduzione, coda e finale su Re maggiore restano fuori dal chorus.
 
 Accompagnamento
 ---------------
@@ -171,13 +172,19 @@ Accompagnamento
 
 .. END accompagnamento
 
-**Battute 1–4.** Sulle corde 5–4–3 suona Dmaj7 ai tasti 5–4–6 (Re–Fa♯–Do♯), Dm7 ai tasti 5–3–5 (Re–Fa–Do) e D7 ai tasti 5–4–5 (Re–Fa♯–Do). Il basso resta fermo e cambia una sola voce alla volta. Fra Dmaj7 e Dm7 la TAB usa per B♭°7 una presa di quattro note sulle corde 6–4–3–2, tasti 6–5–6–5, per far sentire tutto il diminuito.
+Lo spartito presenta gli shell come accordi tenuti, non come una trascrizione del ritmo della registrazione. Il suono degli esempi audio è quello del piano elettrico sintetizzato: usa la TAB per trasferire le forme sulla chitarra.
 
-**Battute 5–10.** Gmaj7 (6–4–3, tasti 3–4–4) e Gm6 (tasti 3–2–3) stanno sullo stesso basso; ascolta il Si che scende a Si♭ sulla terza corda. Da F♯7 (2–2–3) a B7 (corde 5–4–3, tasti 2–1–2) la mano resta in seconda posizione. Per E7, B♭7 e A7 la TAB sale in quinta–settima posizione: E7 ai tasti 7–6–7 sulle corde 5–4–3, B♭7 ai tasti 6–6–7 e A7 ai tasti 5–5–6 sulle corde 6–4–3. Fra B♭7 e A7 tutte e tre le voci scendono di un tasto.
+**Battute 1–4.** Sulle corde 5–4–3 suona Dmaj7 ai tasti 5–4–6 (Re–Fa♯–Do♯), Dm7 ai tasti 5–3–5 (Re–Fa–Do) e D7 ai tasti 5–4–5 (Re–Fa♯–Do). Fra il primo e il terzo accordo inserisci B♭°7, quattro note sulle corde 6–4–3–2 ai tasti 6–5–6–5. Confronta Dmaj7 e Dm7 sullo stesso basso: scendono sia terza sia settima; da Dm7 a D7 cambia soltanto la terza.
 
-**Ritmo.** In bossa la base suona crome dritte: il basso alterna fondamentale e quinta, con la quinta anticipata. Suona prima gli shell sul primo movimento di ogni accordo, poi attacca anche sul levare del 2 e lascia suonare. Nelle battute con due sigle (10, 11, 12 e le corrispondenti delle altre A) il secondo accordo cade sul terzo movimento: non anticiparlo.
+**Battute 5–10.** Sulle corde 6–4–3, Gmaj7 (3–4–4) e Gm6 (3–2–3): ascolta il Si che scende a Si♭ sulla terza corda e il Fa♯ che scende a Mi sulla quarta. Da F♯7 (2–2–3, stesse corde) a B7 (2–1–2, corde 5–4–3) entrambe le voci superiori scendono di semitono. E7 (7–6–7, corde 5–4–3) e B♭7 (6–6–7, corde 6–4–3) condividono le due voci superiori; passando ad A7 (5–5–6, corde 6–4–3) tutte e tre le note scendono di un tasto.
 
-**Bridge.** La traccia degli shell suona C7/B♭ e Fm7/B♭ con la fondamentale dell'accordo; nella base il basso fa invece Si♭–La e Si♭–La♭–Sol. Con la base lascia il grave al basso e suona solo le due voci superiori. Per rivedere le posizioni leggi `Shell voicings <https://appunti-pratica-per-chitarra-jazz.readthedocs.io/it/latest/6-accordi.html#shell-voicings>`__ negli Appunti di Pratica.
+**Vamp.** Dm7 (5–3–5, corde 5–4–3) e G7 (3–3–4, corde 6–4–3) condividono il Fa sulla quarta corda, mentre sulla terza il Do scende a Si. Tieni il Fa con lo stesso dito e lascia risuonare solo le corde previste.
+
+**Ritmo.** Conta crome regolari (1 e 2 e 3 e 4 e). Per iniziare attacca gli accordi interi sul battere; poi prova un basso leggero sui movimenti 1 e 3 e gli accordi superiori sul levare del 2 e del 4. Nelle battute 10–12 di ciascuna A fai sentire i due cambi precisamente su 1 e 3; quando il basso della base anticipa il nuovo accordo, non perdere il battere. È un esercizio introduttivo, non l'unico disegno possibile della bossa. Registra quattro battute: il tempo deve restare stabile anche quando gli accordi sono in levare.
+
+**Bridge.** Le sigle con la barra indicano il basso effettivo: nello shell generato resta la fondamentale dell'accordo, mentre nella base il basso esordisce con la nota dopo la barra. Con un bassista puoi omettere il grave dello shell e suonare solo le due voci superiori (Mi–Si♭ su C7/B♭; La♭–Mi♭ su Fm7/B♭; La♭–Re su B♭7/A♭). Da solo, prova C7/B♭ partendo dal Si♭ al basso e aggiungendo Mi e Do in un registro comodo, anche in successione invece che simultaneamente. Per il sus, evita di anticipare il Re della dominante su Fm7/B♭. Il generatore delle basi usa un disegno semplificato di basso, non una trascrizione delle linee di Carter.
+
+Riprendi `Shell voicings <https://appunti-pratica-per-chitarra-jazz.readthedocs.io/it/latest/6-accordi.html#shell-voicings>`__ negli Appunti di Pratica per il lavoro sulle tre voci.
 
 Chord melody
 ------------
@@ -200,9 +207,11 @@ Il vocabolario è in `Voicing per il chord melody <https://appunti-pratica-per-c
 
 .. END chordmelody
 
-Lo spartito del chord melody non è pubblicato: le note al canto ricavate dal lead sheet vanno ancora verificate a orecchio. Parti dalle battute 1–4. La nota lunga sul primo accordo è il La, quinta di Dmaj7; nelle battute 3–4 la melodia tiene il La acuto mentre l'accordo passa da Dm7 a D7. Tieni la nota al canto con il quarto dito e cambia sotto solo il Fa in Fa♯.
+Lo spartito del chord melody non è pubblicato: le note al canto trascritte dal lead sheet devono ancora essere confrontate a orecchio con l'incisione di riferimento. Non basta che il generatore trovi un accordo compatibile con le altezze trascritte.
 
-Nella seconda metà della A la melodia scende verso il registro grave e finisce sotto il Mi della prima corda. Lì suona la frase un'ottava sopra, oppure lascia la melodia da sola e aggiungi solo il basso al cambio di accordo. Registra la A con e senza accordi e controlla che il profilo del tema si riconosca in tutte e due.
+Per la prima A, comincia dalla frase iniziale appresa a orecchio. Nelle battute 3–4, prova a lasciare la nota lunga al canto e a muovere sotto di essa la terza minore di Dm7 verso la terza maggiore di D7. Alle battute 5–6 fai emergere il cambio di colore del IV senza coprire il tema. Quando il tema scende verso il registro grave, prova a costruire l'intera frase un'ottava sopra, oppure lascia la melodia sola e aggiungi il basso soltanto ai cambi d'armonia. Non forzare dita o registro per mettere quattro suoni sotto ogni nota.
+
+Nel bridge prova prima una versione con soli bassi e tema: in particolare rispetta le note dopo la barra. Se una sigla prescrive la settima al basso, come C7/B♭, suonala come basso separato anziché forzare un rivolto nel voicing superiore. Aggiungi una voce interna alla volta e confronta le due metà. Registra l'A o il bridge con e senza accordi: il profilo e il ritmo del tema devono restare riconoscibili, senza esitazioni fra le prese.
 
 Linee per improvvisare
 ----------------------
@@ -221,14 +230,16 @@ Linee per improvvisare
 
 .. END guide
 
-Inizia dallo spartito delle guide tones e cantane una riga di quattro battute. Le battute 7–12 sono il punto più utile: la linea scende di semitono da F♯7 a G7. Le frasi sotto sono esercizi originali sulla griglia di questa scheda.
+Lo spartito propone una linea di note guida, non il tema. Nella prima A la voce alle battute 7–12 procede soprattutto per semitoni: comincia da Mi su F♯7, mantiene Re fra E7 e B♭7 e alterna Do e Si nel vamp. Nella seconda A esplora invece la voce complementare, passando da La♯ su F♯7 a La su B7 e Sol♯/La♭ su E7 e B♭7. Ascolta le due soluzioni prima di inventare la tua.
 
-#. **Il diminuito (1–3).** Su Dmaj7 suona Fa♯ sul primo movimento e Do♯ sul terzo. Su B♭°7 suona Re♭ e Mi, poi risolvi su Re sul primo movimento di Dm7. Ripeti alla seconda A anticipando il Re sul levare del 4.
-#. **IV maggiore e minore (5–6).** Su Gmaj7 tieni il Si per due movimenti, su Gm6 suona Si♭ nello stesso punto. Aggiungi il Mi, sesta di Gm6, sul quarto movimento e portalo al Mi di F♯7 nella battuta seguente.
-#. **La discesa cromatica (7–12).** Suona una nota per accordo sul primo movimento: Mi, Re♯, Re, Re–Do♯, Do–Si, Do–Si. Poi riempi il resto di ogni battuta con due o tre note dell'accordo, tornando sempre alla nota guida del cambio successivo.
-#. **Il bridge in due metà (25–32).** Costruisci una frase di quattro battute sulle note Si♭–Si♭–Do–Do (terze e settime di Gm7, C7/B♭ e Am7) e trasportala un tono sotto: La♭–La♭–Si♭–Si♭ su Fm7/B♭, B♭7/A♭ e Gm7. Chiudi con Sol, settima di A7, che scende a Fa♯ su Dmaj7.
+Gli esercizi seguenti usano materiale originale, ricavato dagli intervalli fra le note degli accordi.
 
-Per variare gli attacchi senza cambiare le note guida, riprendi `il lavoro sul ritmo delle cellule <https://appunti-pratica-per-chitarra-jazz.readthedocs.io/it/latest/strutture-melodiche.html#strutture-ritmo>`__ negli Appunti di Pratica.
+#. **Il diminuito (1–3).** Su Dmaj7 suona Fa♯ sul terzo movimento e Do♯ sul quarto. Su B♭°7 alterna Mi e Do♯, poi raggiungi Re sul primo movimento di Dm7. Alla seconda A ripeti lo stesso ritmo, cambiando la direzione della prima coppia di note. Lascia spazio dopo l'arrivo.
+#. **IV maggiore e minore (5–7).** Tieni il Si di Gmaj7 per due tempi, poi ripeti lo stesso attacco un semitono sotto su Gm6. Aggiungi Mi sul quarto movimento e mantienilo al cambio di F♯7: da sesta di Gm6 diventa settima della dominante.
+#. **Dominanti e vamp (7–12).** Usa una nota per accordo, sui relativi battere: Mi | Re♯ | Re | Re–Do♯ | Do–Si | Do–Si. Alla seconda A scegli un ritmo comune: nelle battute intere una semiminima sul primo movimento, una pausa di croma e una ripetizione della nota sul levare del 2; poi silenzio fino alla battuta seguente; nelle battute a due accordi attacca una nota sul primo e una sul terzo movimento. Conserva il ritmo e aggiungi al massimo una nota d'approccio alla destinazione.
+#. **Bridge (25–32).** Nelle prime due battute usa Si♭–Fa (Gm7) e Si♭–Mi (C7/B♭); su Am7 arriva su Do e lasciagli spazio. Ripeti il disegno un tono sotto: La♭–Mi♭, La♭–Re e Si♭ su Fm7/B♭, B♭7/A♭ e Gm7. Alla 32 non proseguire automaticamente per trasposizione: canta Sol su A7 e risolvi su Fa♯ all'inizio dell'ultima A.
+
+In ciascun esercizio costruisci una domanda breve, lascia una pausa e usa la stessa pulsazione per la risposta. Se la frase non resta riconoscibile cambiando due o tre altezze, torna al solo ritmo battuto con la mano. Per sviluppare questo materiale riprendi `Dare tempo alle note <https://appunti-pratica-per-chitarra-jazz.readthedocs.io/it/latest/strutture-melodiche.html#strutture-ritmo>`__ negli Appunti di Pratica.
 
 Base per suonare
 ----------------
@@ -253,26 +264,29 @@ Base per suonare
 
 .. END base
 
-Entrambe le basi danno quattro quarti di conteggio. Dopo il conteggio entri alla battuta 1 su **Dmaj7**. Come riferimenti usa gli inizi delle sezioni **1, 13, 25, 33**.
+Entrambe le basi danno quattro quarti di conteggio; poi si entra alla battuta 1 su **Dmaj7**, senza vamp introduttivo. I riferimenti sono 1, 13, 25 e 33. La pulsazione è di semiminima; le crome sono regolari, non swingate.
 
-- **70 BPM, un chorus.** Segui le fondamentali e conta le A in tre blocchi di quattro battute. Alla battuta 10 canta il Re su B♭7 e il Do♯ su A7, poi lascia che Dm7–G7 riporti alla tonica. Al bridge canta le terze di Gm7 e di Fm7/B♭ e confronta le due metà.
-- **140 BPM, due chorus.** Accompagna il primo chorus con gli shell e improvvisa sul secondo. Nel secondo chorus lascia vuota la battuta 25 e rientra alla 26: controlla se riconosci il bridge senza guardare la griglia. La base si ferma dopo il G7 dell'ultima battuta; per chiudere da solo suona Dmaj7 alla fine.
+- **70 BPM, un chorus.** Segui le fondamentali e conta le A in tre blocchi di quattro battute. Alla battuta 10 canta Re su B♭7 e Do♯ su A7, poi Do e Si sui due accordi del vamp. Al bridge canta le terze di Gm7 e Fm7/B♭; ascolta separatamente il basso delle sigle con la barra.
+- **140 BPM, due chorus.** Accompagna il primo chorus e improvvisa sul secondo. Lascia vuota la battuta 25 del secondo chorus, poi rientra alla 26: controlla se riconosci il bridge senza guardare la griglia. La base non contiene un accordo conclusivo di tonica: quando termina, risolvi tu su Dmaj7 per chiudere (o non risolvere se vuoi continuare il giro).
+
+Non è necessario raggiungere subito 140 BPM: rimani alla base lenta finché riesci a sostenere la forma anche durante le pause.
 
 Piano di studio
 ---------------
 
-#. **Forma.** Canta le prime due A sulla base lenta contando le battute a voce. Ripeti finché arrivi al bridge alla battuta 25 senza perdere il conto per due volte di seguito.
-#. **Voci delle battute 1–6.** Suona Dmaj7–B♭°7–Dm7–D7–Gmaj7–Gm6 con gli shell e canta la voce che si muove a ogni cambio. Registrati e verifica di aver cantato la nota giusta a ogni accordo.
-#. **Discesa delle battute 7–12.** Suona la linea di semitoni Mi–Re♯–Re–Do♯–Do–Si sulla base lenta, una nota per accordo. Poi suonala sopra gli shell da solo e controlla che il tempo non rallenti fra B♭7 e A7.
-#. **Bridge.** Suona le battute 25–28 e poi 29–32 con la stessa diteggiatura spostata di due tasti. Verifica a orecchio che le due metà suonino come la stessa frase un tono sotto.
-#. **Chorus completo.** Accompagna un chorus a 140 BPM e improvvisa sul secondo usando le note guida. Riascolta e segna i punti in cui hai perso la forma; ripeti solo quelle quattro battute.
+#. **Ascolto e forma.** Canta le prime due A contando in gruppi di quattro battute senza includere l'introduzione. Ripeti finché arrivi alla 25 per due chorus consecutivi senza perdere il conto.
+#. **Melodia.** Canta e suona una A senza spartito, poi collegala al bridge. Confronta il risultato con l'ascolto: verifica attacchi, pause e note lunghe, non soltanto le altezze.
+#. **Accompagnamento.** Suona gli shell delle battute 1–6 e canta la voce che cambia. Poi collega le battute 7–12, rispettando i cambi sui movimenti 1 e 3 nelle ultime tre. Registrati e controlla che la pulsazione resti stabile anche nel cambio fra B♭7 e A7.
+#. **Improvvisazione.** Suona la linea Mi | Re♯ | Re | Re–Do♯ | Do–Si | Do–Si sulle battute 7–12 della prima A; nella seconda A mantieni il disegno ritmico e varia una nota d'approccio. Nel bridge ripeti una frase breve un tono sotto, modificando l'ultima battuta per tornare in Re.
+#. **Chord melody.** Registra la prima A con la melodia imparata a orecchio, poi aggiungi il basso e, solo dove puoi farlo senza interrompere il tema, uno o due suoni interni. Riascolta e confronta la continuità del canto nelle due esecuzioni.
+#. **Chorus completo.** Accompagna il primo chorus della base a 140 BPM e improvvisa sul secondo. Riascolta e annota se hai riconosciuto gli inizi di sezione, mantenuto i cambi e lasciato spazio fra le frasi. Se uno dei tre aspetti manca, torna alla base lenta isolando le quattro battute coinvolte.
 
 Brani collegati
 ---------------
 
 .. BEGIN collegati: generato da scripts/generate_standards.py, non modificare a mano
 
-- :doc:`The Girl from Ipanema <the-girl-from-ipanema>`: confronta due bossa di Jobim in maggiore con il bridge costruito per progressione: in The Girl from Ipanema lo schema sale da F♯m7 a Gm7 e ad Am7, in Wave la seconda metà ripete la prima un tono sotto.
+- :doc:`The Girl from Ipanema <the-girl-from-ipanema>`: confronta due bossa di Jobim in maggiore con il bridge costruito per progressione: in The Girl from Ipanema lo schema sale da F♯m7 a Gm7 e ad Am7, in Wave i primi tre accordi del secondo gruppo richiamano il primo un tono sotto, con una cadenza finale diversa.
 - :doc:`Just Friends <just-friends>`: ascolta il IV minore: Gm6 dopo Gmaj7 alle battute 5–6 di Wave fa lo stesso cambio di colore di Cmaj7–Cm7 alle battute 2–3 di Just Friends.
 - :doc:`Black Orpheus (Manhã de Carnaval) <black-orpheus>`: confronta una bossa in minore, con frasi di otto battute, con le A di dodici battute di Wave.
 
