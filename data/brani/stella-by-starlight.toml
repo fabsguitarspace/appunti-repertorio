@@ -20,7 +20,8 @@ versione = "griglia del lead sheet in Si♭ di riferimento: 32 battute in quattr
 # Note dal lead sheet ricevuto il 7 dicembre 2026: su ogni accordo la nota che suona sull'attacco, anche se legata.
 # A7 alla decima battuta: sul terzo movimento suona ancora il Re (undicesima); si prende il Mi del quarto, dove il lead sheet mette A7(♭9).
 # Verifica a orecchio sulla registrazione di riferimento da documentare.
-canto_verificato = false
+# Pubblicato su richiesta dell'utente il 16 dicembre 2026, prima della verifica a orecchio, che resta da fare.
+canto_verificato = true
 
 [[sezioni]]
 nome = "A"

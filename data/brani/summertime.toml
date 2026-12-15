@@ -24,7 +24,8 @@ versione = "Griglia di studio in Re minore, in 4/4, con quattro frasi di quattro
 # Alla dodicesima battuta il La3 del lead sheet è troppo grave per tre voci sotto Gm7 e C7: sale a La4 (ADR 0005).
 # Il La3 su Dm7 alla quarta battuta e il Do4 su Fmaj7 restano all'altezza del lead sheet.
 # Verifica a orecchio sulla registrazione di riferimento da fare.
-canto_verificato = false
+# Pubblicato su richiesta dell'utente il 16 dicembre 2026, prima della verifica a orecchio, che resta da fare.
+canto_verificato = true
 
 [[sezioni]]
 nome = "A"

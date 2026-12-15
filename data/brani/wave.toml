@@ -23,7 +23,8 @@ versione = "Griglia di studio in Re maggiore adattata dal lead sheet Corcovado M
 # Dove il lead sheet ha due sigle su una nota tenuta (F♯13–F♯+7, E9sus–E9) la griglia ha un solo accordo.
 # Le note sotto il Mi4 (Re4) restano all'altezza del lead sheet; il La5 della terza e quarta battuta è al limite alto.
 # Verifica a orecchio sulla registrazione di riferimento da fare.
-canto_verificato = false
+# Pubblicato su richiesta dell'utente il 16 dicembre 2026, prima della verifica a orecchio, che resta da fare.
+canto_verificato = true
 
 [[sezioni]]
 nome = "A"

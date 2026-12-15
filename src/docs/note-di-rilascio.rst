@@ -10,6 +10,11 @@ Qui trovi che cosa è stato aggiunto o cambiato in ogni versione degli Appunti d
 
 Il volume è in costruzione: le schede crescono un brano alla volta.
 
+16 dicembre 2026
+~~~~~~~~~~~~~~~~
+
+- Gli spartiti di chord melody, un voicing per ogni cambio con la nota del tema al canto, sono ora pubblicati anche in undici schede: :doc:`All the Things You Are <brani/all-the-things-you-are>`, :doc:`Black Orpheus <brani/black-orpheus>`, :doc:`Body and Soul <brani/body-and-soul>`, :doc:`Giant Steps <brani/giant-steps>`, :doc:`Just Friends <brani/just-friends>`, :doc:`My Funny Valentine <brani/my-funny-valentine>`, :doc:`Solar <brani/solar>`, :doc:`Song for My Father <brani/song-for-my-father>`, :doc:`Stella by Starlight <brani/stella-by-starlight>`, :doc:`Summertime <brani/summertime>` e :doc:`Wave <brani/wave>`. Le note al canto vengono dai lead sheet e non sono ancora state confrontate a orecchio con le incisioni: se una nota in cima a un voicing non corrisponde a quella che senti nel disco, fidati del disco.
+
 15 dicembre 2026
 ~~~~~~~~~~~~~~~~
 

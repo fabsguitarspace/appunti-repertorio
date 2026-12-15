@@ -22,7 +22,8 @@ versione = "griglia del lead sheet in Do minore: due A di 8 battute, un bridge d
 # Nel bridge E♭7 alla 22 sostituisce B♭m9–E♭7(♭9) dal terzo movimento: Fa4 è la nota di quel punto.
 # Alla 24 Dm7♭5 cade su una pausa; alla 36 il tema tace e le due sigle restano senza nota al canto.
 # Verifica a orecchio sulla registrazione di riferimento da fare.
-canto_verificato = false
+# Pubblicato su richiesta dell'utente il 16 dicembre 2026, prima della verifica a orecchio, che resta da fare.
+canto_verificato = true
 
 [[sezioni]]
 nome = "A"

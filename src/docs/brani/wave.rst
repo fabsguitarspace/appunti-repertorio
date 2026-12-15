@@ -191,15 +191,19 @@ Chord melody
 
 .. BEGIN chordmelody: generato da scripts/generate_standards.py, non modificare a mano
 
-Il chord melody è il tema suonato da soli, con gli accordi sotto. La scheda non contiene né la melodia né un arrangiamento: lo costruisci tu, partendo dal tema imparato a orecchio, e resta un lavoro tuo.
+Il chord melody è il tema suonato da soli, con gli accordi sotto. La scheda propone un voicing per ogni cambio di accordo, senza ritmo e senza le note fra un cambio e l'altro: l'arrangiamento lo completi tu, partendo dal tema imparato a orecchio.
 
 Il vocabolario è in `Voicing per il chord melody <https://appunti-pratica-per-chitarra-jazz.readthedocs.io/it/latest/6-accordi.html#chord-melody-voicings>`__ negli Appunti di Pratica. L'esempio `Mettere tutto insieme: otto battute <https://appunti-pratica-per-chitarra-jazz.readthedocs.io/it/latest/6-accordi.html#mettere-tutto-insieme-otto-battute>`__ mostra il procedimento su una progressione originale.
 
 #. Trova il tema in Re maggiore sulle prime tre corde, all'ottava più acuta che ti è comoda: la melodia deve restare sempre sopra gli accordi.
-#. Su ogni cambio di accordo cerca un voicing drop 2 o drop 3 che abbia la nota del tema al canto e non la settima al basso. Se la nota del tema non è un suono dell'accordo, è una tensione: la nona (o ♭9, ♯9) prende il posto della fondamentale, l'undicesima o la tredicesima (o ♯11, ♭13) quello della quinta.
+#. Su ogni cambio di accordo suona il voicing dello spartito qui sotto: ha la nota del tema al canto ed è scelto per muovere la mano il meno possibile. Se una forma non ti è comoda, cercane un'altra drop 2 o drop 3 con la stessa nota in cima, senza la settima al basso, senza stirare la mano su quattro tasti diversi e senza saltare corde fra le voci: si salta solo, come nel drop 3, la corda sopra il basso. Dove nessuna lo permette, lo spartito ripiega, in quest'ordine, su close position, rootless, voicing per quarte, upper structure o una forma aperta con la terza al basso. Se nemmeno così c'è una forma comoda, su un accordo maj7 con la fondamentale al canto suona la sesta al posto della settima; altrimenti porta la nota del tema un'ottava sotto.
 #. Fra un cambio e l'altro suona le note del tema da sole, o con il solo basso sotto.
 #. In 9 battute su 44 gli accordi cambiano a metà battuta: lì scegli forme drop 2 o drop 3 vicine fra loro, per non spostare la mano.
 #. In bossa tieni il pollice sui bassi, al primo e al terzo movimento, e la melodia sopra con le altre dita: è il modo più naturale di suonare il brano da solo.
+
+.. image:: ../_static/music/wave-chord-melody.*
+   :width: 100%
+   :alt: Wave: un voicing per ogni cambio di accordo, con la nota del tema al canto
 
 **Compito.** Arrangia la prima sezione A (12 battute), con un accordo su ogni cambio, e suonala senza base, lentamente e senza fermarti.
 
@@ -207,7 +211,7 @@ Il vocabolario è in `Voicing per il chord melody <https://appunti-pratica-per-c
 
 .. END chordmelody
 
-Lo spartito del chord melody non è pubblicato: le note al canto trascritte dal lead sheet devono ancora essere confrontate a orecchio con l'incisione di riferimento. Non basta che il generatore trovi un accordo compatibile con le altezze trascritte.
+Le note al canto dello spartito vengono dal lead sheet e non sono ancora state confrontate a orecchio con l'incisione di riferimento: se una nota in cima a un voicing non corrisponde a quella che senti nel disco, fidati del disco.
 
 Per la prima A, comincia dalla frase iniziale appresa a orecchio. Nelle battute 3–4, prova a lasciare la nota lunga al canto e a muovere sotto di essa la terza minore di Dm7 verso la terza maggiore di D7. Alle battute 5–6 fai emergere il cambio di colore del IV senza coprire il tema. Quando il tema scende verso il registro grave, prova a costruire l'intera frase un'ottava sopra, oppure lascia la melodia sola e aggiungi il basso soltanto ai cambi d'armonia. Non forzare dita o registro per mettere quattro suoni sotto ogni nota.
 

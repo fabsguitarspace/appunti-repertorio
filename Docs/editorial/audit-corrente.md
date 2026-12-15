@@ -11,38 +11,38 @@ Schede nel catalogo: **33** · schede RST: **33** · lacune rilevate: **0**.
 | Brano | Struttura | Prosa | Fonti storia | Ascolti | Teoria | Pratica | Chord melody | Risorse | Collegati |
 |---|---|---|---|---|---|---|---|---|---|
 | All of Me | OK | OK | OK | OK | OK | OK | PARTITURA OK | OK | OK |
-| All the Things You Are | OK | OK | OK | OK | OK | OK | DA VERIFICARE | OK | OK |
+| All the Things You Are | OK | OK | OK | OK | OK | OK | PARTITURA OK | OK | OK |
 | Autumn Leaves | OK | OK | OK | OK | OK | OK | PARTITURA OK | OK | OK |
-| Black Orpheus (Manhã de Carnaval) | OK | OK | OK | OK | OK | OK | DA VERIFICARE | OK | OK |
+| Black Orpheus (Manhã de Carnaval) | OK | OK | OK | OK | OK | OK | PARTITURA OK | OK | OK |
 | Blue Bossa | OK | OK | OK | OK | OK | OK | PARTITURA OK | OK | OK |
 | Blue Monk | OK | OK | OK | OK | OK | OK | PARTITURA OK | OK | OK |
 | Blues for Alice | OK | OK | OK | OK | OK | OK | ECCEZIONE | OK | OK |
-| Body and Soul | OK | OK | OK | OK | OK | OK | DA VERIFICARE | OK | OK |
+| Body and Soul | OK | OK | OK | OK | OK | OK | PARTITURA OK | OK | OK |
 | C Jam Blues | OK | OK | OK | OK | OK | OK | DA VERIFICARE | OK | OK |
 | Footprints | OK | OK | OK | OK | OK | OK | PARTITURA OK | OK | OK |
-| Giant Steps | OK | OK | OK | OK | OK | OK | DA VERIFICARE | OK | OK |
+| Giant Steps | OK | OK | OK | OK | OK | OK | PARTITURA OK | OK | OK |
 | Honeysuckle Rose | OK | OK | OK | OK | OK | OK | DA VERIFICARE | OK | OK |
 | I Got Rhythm | OK | OK | OK | OK | OK | OK | PARTITURA OK | OK | OK |
 | In a Sentimental Mood | OK | OK | OK | OK | OK | OK | PARTITURA OK | OK | OK |
-| Just Friends | OK | OK | OK | OK | OK | OK | DA VERIFICARE | OK | OK |
+| Just Friends | OK | OK | OK | OK | OK | OK | PARTITURA OK | OK | OK |
 | Maiden Voyage | OK | OK | OK | OK | OK | OK | PARTITURA OK | OK | OK |
 | Misty | OK | OK | OK | OK | OK | OK | PARTITURA OK | OK | OK |
 | Mr. P.C. | OK | OK | OK | OK | OK | OK | PARTITURA OK | OK | OK |
-| My Funny Valentine | OK | OK | OK | OK | OK | OK | DA VERIFICARE | OK | OK |
+| My Funny Valentine | OK | OK | OK | OK | OK | OK | PARTITURA OK | OK | OK |
 | Now's the Time | OK | OK | OK | OK | OK | OK | ECCEZIONE | OK | OK |
 | Oleo | OK | OK | OK | OK | OK | OK | ECCEZIONE | OK | OK |
 | Ornithology | OK | OK | OK | OK | OK | OK | ECCEZIONE | OK | OK |
 | Satin Doll | OK | OK | OK | OK | OK | OK | PARTITURA OK | OK | OK |
 | Scrapple from the Apple | OK | OK | OK | OK | OK | OK | ECCEZIONE | OK | OK |
 | So What | OK | OK | OK | OK | OK | OK | PARTITURA OK | OK | OK |
-| Solar | OK | OK | OK | OK | OK | OK | DA VERIFICARE | OK | OK |
-| Song for My Father | OK | OK | OK | OK | OK | OK | DA VERIFICARE | OK | OK |
-| Stella by Starlight | OK | OK | OK | OK | OK | OK | DA VERIFICARE | OK | OK |
-| Summertime | OK | OK | OK | OK | OK | OK | DA VERIFICARE | OK | OK |
+| Solar | OK | OK | OK | OK | OK | OK | PARTITURA OK | OK | OK |
+| Song for My Father | OK | OK | OK | OK | OK | OK | PARTITURA OK | OK | OK |
+| Stella by Starlight | OK | OK | OK | OK | OK | OK | PARTITURA OK | OK | OK |
+| Summertime | OK | OK | OK | OK | OK | OK | PARTITURA OK | OK | OK |
 | Take the “A” Train | OK | OK | OK | OK | OK | OK | PARTITURA OK | OK | OK |
 | The Girl from Ipanema | OK | OK | OK | OK | OK | OK | PARTITURA OK | OK | OK |
 | There Will Never Be Another You | OK | OK | OK | OK | OK | OK | PARTITURA OK | OK | OK |
-| Wave | OK | OK | OK | OK | OK | OK | DA VERIFICARE | OK | OK |
+| Wave | OK | OK | OK | OK | OK | OK | PARTITURA OK | OK | OK |
 
 ## Lacune e priorità
 

@@ -21,7 +21,8 @@ versione = "griglia del lead sheet in Do minore di riferimento: l'accordo di ton
 # Do invece del Si naturale su Cm6 (battuta 1), La naturale invece del La♭ su Fmaj7 (battuta 5),
 # Do invece del Re♭ su A♭7 (battuta 10). Nella battuta 6, fra Do4 e Fa4 di uguale durata, Fa4.
 # Verifica a orecchio sulla registrazione di riferimento da documentare.
-canto_verificato = false
+# Pubblicato su richiesta dell'utente il 16 dicembre 2026, prima della verifica a orecchio, che resta da fare.
+canto_verificato = true
 
 [[sezioni]]
 nome = "A"

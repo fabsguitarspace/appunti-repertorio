@@ -23,7 +23,8 @@ versione = "Griglia di studio in La minore, in 4/4: 32 battute, ABAC, otto battu
 # come in Body and Soul e Stella by Starlight. Nell'ultima battuta il La legato su E7 è seguito da una pausa: "-".
 # Le note sotto il Mi4 (Re4, Do4, Si3) restano all'altezza del lead sheet.
 # Verifica a orecchio sulla registrazione di riferimento da fare.
-canto_verificato = false
+# Pubblicato su richiesta dell'utente il 16 dicembre 2026, prima della verifica a orecchio, che resta da fare.
+canto_verificato = true
 
 [[sezioni]]
 nome = "A"

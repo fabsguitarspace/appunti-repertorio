@@ -22,7 +22,8 @@ versione = "griglia del lead sheet in Si maggiore, 16 battute senza introduzione
 # Sulle dominanti al terzo movimento la nota spesso non è un suono dell'accordo: Sol su B♭7 (tredicesima),
 # Re♯ su F♯7 (tredicesima). Alla 16 il tema tace su F♯7: "-".
 # Re♯4 su F♯7 alla 6 resta all'altezza del lead sheet. Verifica a orecchio sulla registrazione di riferimento da fare.
-canto_verificato = false
+# Pubblicato su richiesta dell'utente il 16 dicembre 2026, prima della verifica a orecchio, che resta da fare.
+canto_verificato = true
 
 [[sezioni]]
 nome = "A"
