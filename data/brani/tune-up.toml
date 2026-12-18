@@ -1,0 +1,75 @@
+# Catalogo del brano: fonte unica delle parti generate della scheda (ADR 0003).
+# Nessuna melodia, in alcuna forma (ADR 0002).
+# Griglia ricostruita senza lead sheet dell'utente: segue le sigle degli assoli di Miles Davis
+# trascritte dal Jazzomat Research Project (solo325), da confrontare con le registrazioni.
+slug = "tune-up"
+titolo = "Tune Up"
+autori = [{ nome = "Eddie «Cleanhead» Vinson", ruolo = "musica (attribuita)" }, { nome = "Miles Davis", ruolo = "accreditato e primo interprete" }]
+anno = 1953
+origine = "tema inciso per la prima volta da Miles Davis per la Prestige il 19 maggio 1953; accreditato a Davis, ma molte discografie lo attribuiscono ad Eddie «Cleanhead» Vinson"
+famiglia = "9-bebop-contrafact"
+forma = "ABAC 32"
+livello = 2
+tonalita = "Re maggiore"
+chiave = "d major"
+feel = "up swing"
+bpm_uso = 200
+bpm_studio = 80
+versione = "Griglia di studio in Re maggiore, 32 battute in quattro sezioni da otto, come la forma degli assoli trascritta dal Jazzomat Research Project per l'incisione del 1953. Le alterazioni dei dominanti (A7♯9 a fine chorus) sono omesse. Molte griglie scrivono la forma come 16 battute ripetute e cambiano le ultime quattro: con B♭maj7 a battuta 12 invece di E♭maj7, oppure con Em7–A7 al posto di Em7–F7."
+# Nessuna sezione Chord melody: le note al canto andrebbero verificate su un lead sheet, che per
+# questo brano non è stato fornito.
+chord_melody = false
+chord_melody_escluso_motivo = "La griglia è ricostruita senza un lead sheet e le note del tema non sono verificate: un arrangiamento pubblicherebbe una melodia non controllata (ADR 0005). Il tema è una frase breve che scende di un tono con le tonalità; la scheda chiede di impararla a orecchio e di trasportarla."
+
+[[sezioni]]
+nome = "A"
+battute = ["Em7", "A7", "Dmaj7", "Dmaj7", "Dm7", "G7", "Cmaj7", "Cmaj7"]
+
+[[sezioni]]
+nome = "B"
+battute = ["Cm7", "F7", "Bbmaj7", "Ebmaj7", "Em7", "F7", "Bbmaj7", "Em7 A7"]
+
+[[sezioni]]
+nome = "A"
+battute = ["Em7", "A7", "Dmaj7", "Dmaj7", "Dm7", "G7", "Cmaj7", "Cmaj7"]
+
+[[sezioni]]
+nome = "C"
+battute = ["Cm7", "F7", "Bbmaj7", "Ebmaj7", "Em7", "A7", "Dmaj7", "Em7 A7"]
+
+[[ascolti]]
+ruolo = "riferimento"
+artista = "Miles Davis Quartet"
+versione = "Tune Up, seduta Prestige del 19 maggio 1953 alla WOR di New York con John Lewis, Percy Heath e Max Roach, dall'album Blue Haze"
+youtube = "https://www.youtube.com/watch?v=_qg38SZtaDI"
+compito = "Conta le quattro sezioni da otto battute e segna dove il tema riparte un tono sotto: da Re a Do a battuta 5, da Do a Si♭ a battuta 9. Ascolta poi Percy Heath e cerca il Mi♭ di battuta 12 e il Fa di battuta 14, le due note che allontanano il brano dalle tre tonalità prima del ritorno su Em7."
+
+[[ascolti]]
+ruolo = "riferimento"
+artista = "Miles Davis Quintet"
+versione = "Tune Up / When Lights Are Low, seduta Prestige del 26 ottobre 1956 al Van Gelder Studio di Hackensack con John Coltrane, Red Garland, Paul Chambers e Philly Joe Jones, dall'album Cookin' with the Miles Davis Quintet"
+youtube = "https://www.youtube.com/watch?v=8KiM-yxrWGw"
+compito = "Confronta il tempo con l'incisione del 1953 e conta un chorus dell'assolo di Coltrane: riconosci i tre arrivi su Re, Do e Si♭ senza guardare la griglia. Nota il punto in cui il brano lascia il posto a When Lights Are Low."
+
+[[ascolti]]
+ruolo = "chitarra"
+artista = "Wes Montgomery"
+versione = "Tune-Up, dall'album Movin' Along (Riverside, 1961), registrato il 12 ottobre 1960 a Los Angeles con James Clay, Victor Feldman, Sam Jones e Louis Hayes"
+youtube = "https://www.youtube.com/watch?v=a7ewNMlh0NQ"
+compito = "Segui la chitarra nell'assolo e cerca dove Montgomery ripete la stessa idea un tono sotto, insieme alla tonalità. Riascolta un chorus seguendo Sam Jones e verifica che i cambi di centro tonale cadano alle battute 3, 7 e 11."
+
+[[collegati]]
+slug = "giant-steps"
+motivo = "Countdown, dallo stesso album di Giant Steps, è una rielaborazione di Tune Up con le sostituzioni di Coltrane: confronta i tre centri tonali a distanza di tono con quelli a distanza di terza maggiore"
+
+[[collegati]]
+slug = "satin-doll"
+motivo = "anche qui i II–V scendono di un tono, ma restano su una sola tonalità di arrivo: confronta le due catene"
+
+[[collegati]]
+slug = "oleo"
+motivo = "un altro tema che il quintetto di Miles Davis incide nella stessa seduta Prestige del 26 ottobre 1956"
+
+[[collegati]]
+slug = "all-the-things-you-are"
+motivo = "un altro standard che attraversa più centri tonali con II–V–I completi: confronta come la forma li collega"

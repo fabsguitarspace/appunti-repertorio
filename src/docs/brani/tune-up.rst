@@ -1,0 +1,323 @@
+.. _brano-tune-up:
+
+Tune Up
+=======
+
+.. BEGIN identita: generato da scripts/generate_standards.py, non modificare a mano
+
+.. list-table::
+   :widths: 25 75
+   :class: scheda-identita
+
+   * - Autori
+     - Eddie «Cleanhead» Vinson (musica (attribuita)); Miles Davis (accreditato e primo interprete)
+   * - Anno
+     - 1953
+   * - Origine
+     - tema inciso per la prima volta da Miles Davis per la Prestige il 19 maggio 1953; accreditato a Davis, ma molte discografie lo attribuiscono ad Eddie «Cleanhead» Vinson
+   * - Forma
+     - ABAC 32
+   * - Tonalità
+     - Re maggiore
+   * - Tempo e feel
+     - up swing; base a 80 e a 200 BPM
+   * - Livello
+     - 2
+   * - Famiglia
+     - :doc:`../9-bebop-contrafact`
+   * - Versione seguita
+     - Griglia di studio in Re maggiore, 32 battute in quattro sezioni da otto, come la forma degli assoli trascritta dal Jazzomat Research Project per l'incisione del 1953. Le alterazioni dei dominanti (A7♯9 a fine chorus) sono omesse. Molte griglie scrivono la forma come 16 battute ripetute e cambiano le ultime quattro: con B♭maj7 a battuta 12 invece di E♭maj7, oppure con Em7–A7 al posto di Em7–F7.
+
+.. END identita
+
+Perché studiarlo
+----------------
+
+È lo standard dei **II–V–I in tre tonalità**. Nelle prime dodici
+battute la stessa cadenza scende di un tono: **Em7–A7–Dmaj7**, poi
+**Dm7–G7–Cmaj7**, poi **Cm7–F7–B♭maj7**. Ogni tonalità dura quattro
+battute, abbastanza per sentirla arrivare e troppo poco per
+dimenticare la prossima.
+
+Il compito è trasportare: la stessa frase, lo stesso shell, la stessa
+nota guida, un tono sotto. Le battute **12–16** e **28–32** escono
+dallo schema e riportano a Re; lì si verifica se hai tenuto la forma.
+
+Storia e contesto
+-----------------
+
+Miles Davis incide *Tune Up* per la prima volta il 19 maggio 1953 alla
+WOR di New York per la Prestige, con John Lewis al pianoforte, Percy
+Heath al contrabbasso e Max Roach alla batteria; il brano esce poi
+nell'album *Blue Haze*. Il 26 ottobre 1956 il quintetto con John
+Coltrane lo registra di nuovo al Van Gelder Studio di Hackensack, in
+un unico brano con *When Lights Are Low*, per l'album *Cookin'*.
+`Peter Losin, seduta del 19 maggio 1953 <https://www.plosin.com/milesAhead/Sessions.aspx?s=530519>`__,
+`Peter Losin, seduta del 26 ottobre 1956 <https://www.plosin.com/milesAhead/Sessions.aspx?s=561026>`__.
+
+Il brano è accreditato a Davis, ma molte fonti lo attribuiscono al
+sassofonista e cantante Eddie «Cleanhead» Vinson: la discografia di
+Losin lo riporta a suo nome. Secondo Jack Chambers lo stesso vale per
+*Four*, e l'accredito non fu contestato per decenni. L'attribuzione
+resta incerta: la scheda riporta Vinson come autore attribuito e Davis
+come primo interprete.
+`Wikipedia, Tune Up <https://en.wikipedia.org/wiki/Tune_Up>`__.
+
+Il 12 ottobre 1960 Wes Montgomery lo incide a Los Angeles per l'album
+*Movin' Along* (Riverside), con James Clay, Victor Feldman, Sam Jones
+e Louis Hayes.
+`Wikipedia, Movin' Along <https://en.wikipedia.org/wiki/Movin%27_Along>`__.
+
+La griglia di questa scheda segue le sigle trascritte dal Jazzomat
+Research Project sotto un assolo di Davis del 1953.
+`Jazzomat, Miles Davis «Tune Up» <https://jazzomat.hfm-weimar.de/dbformat/synopsis/solo325.html>`__.
+
+Ascolti guidati
+---------------
+
+.. BEGIN ascolti: generato da scripts/generate_standards.py, non modificare a mano
+
+- **Miles Davis Quartet** — Tune Up, seduta Prestige del 19 maggio 1953 alla WOR di New York con John Lewis, Percy Heath e Max Roach, dall'album Blue Haze (versione di riferimento).
+
+  `Ascolta su YouTube <https://www.youtube.com/watch?v=_qg38SZtaDI>`__
+
+  **Compito.** Conta le quattro sezioni da otto battute e segna dove il tema riparte un tono sotto: da Re a Do a battuta 5, da Do a Si♭ a battuta 9. Ascolta poi Percy Heath e cerca il Mi♭ di battuta 12 e il Fa di battuta 14, le due note che allontanano il brano dalle tre tonalità prima del ritorno su Em7.
+
+- **Miles Davis Quintet** — Tune Up / When Lights Are Low, seduta Prestige del 26 ottobre 1956 al Van Gelder Studio di Hackensack con John Coltrane, Red Garland, Paul Chambers e Philly Joe Jones, dall'album Cookin' with the Miles Davis Quintet (versione di riferimento).
+
+  `Ascolta su YouTube <https://www.youtube.com/watch?v=8KiM-yxrWGw>`__
+
+  **Compito.** Confronta il tempo con l'incisione del 1953 e conta un chorus dell'assolo di Coltrane: riconosci i tre arrivi su Re, Do e Si♭ senza guardare la griglia. Nota il punto in cui il brano lascia il posto a When Lights Are Low.
+
+- **Wes Montgomery** — Tune-Up, dall'album Movin' Along (Riverside, 1961), registrato il 12 ottobre 1960 a Los Angeles con James Clay, Victor Feldman, Sam Jones e Louis Hayes (versione per chitarra).
+
+  `Ascolta su YouTube <https://www.youtube.com/watch?v=a7ewNMlh0NQ>`__
+
+  **Compito.** Segui la chitarra nell'assolo e cerca dove Montgomery ripete la stessa idea un tono sotto, insieme alla tonalità. Riascolta un chorus seguendo Sam Jones e verifica che i cambi di centro tonale cadano alle battute 3, 7 e 11.
+
+.. END ascolti
+
+Imparare la melodia a orecchio
+------------------------------
+
+#. Nell'incisione del 1953 ascolta le prime quattro battute e canta
+   la frase del tema. Fermati su Dmaj7, a battuta **3**, e controlla
+   su quale nota arriva.
+#. Ascolta le battute **5–8**: la frase torna, un tono sotto, su
+   Dm7–G7–Cmaj7. Cantala senza riascoltarla, poi verifica. Fai lo
+   stesso alle battute **9–12**, su Si♭.
+#. Cerca sulla chitarra la prima frase in una posizione comoda. Poi
+   spostala di due tasti verso il basso per la seconda e la terza: se
+   la mano scende insieme alla frase, il trasporto è corretto.
+#. Impara a orecchio le battute **13–16** e **29–32**, dove il tema
+   non segue più lo schema. Riconosci la differenza fra la fine della
+   prima metà, che riparte, e quella della seconda, che arriva su Re.
+
+Mappa della forma
+-----------------
+
+.. BEGIN forma: generato da scripts/generate_standards.py, non modificare a mano
+
+**A** — 8 battute
+
+    | Em7 | A7 | Dmaj7 | Dmaj7 |
+    | Dm7 | G7 | Cmaj7 | Cmaj7 |
+
+**B** — 8 battute
+
+    | Cm7 | F7 | B♭maj7 | E♭maj7 |
+    | Em7 | F7 | B♭maj7 | Em7 A7 |
+
+**A** — 8 battute
+
+    | Em7 | A7 | Dmaj7 | Dmaj7 |
+    | Dm7 | G7 | Cmaj7 | Cmaj7 |
+
+**C** — 8 battute
+
+    | Cm7 | F7 | B♭maj7 | E♭maj7 |
+    | Em7 | A7 | Dmaj7 | Em7 A7 |
+
+.. image:: ../_static/music/tune-up-griglia.*
+   :width: 100%
+   :alt: Tune Up: forma e sigle, senza melodia
+
+.. END forma
+
+Lettura armonica
+----------------
+
+**Battute 1–12 e 17–24.** Tre cadenze II–V–I complete, a distanza
+di un tono: **Re maggiore** (1–4), **Do maggiore** (5–8),
+**Si♭ maggiore** (9–11). Ogni II minore arriva subito dopo la tonica
+precedente: Dmaj7 diventa Dm7 cambiando solo la terza (Fa♯–Fa),
+Cmaj7 diventa Cm7 (Mi–Mi♭). La terza che scende di un semitono è il
+segnale del nuovo centro tonale.
+
+**Battute 12–16.** **E♭maj7** è il IV di Si♭. Da lì **Em7** sale di
+un semitono e **F7** riporta a Si♭ a **15**. A **16**
+**Em7–A7** riporta la forma a Re.
+
+**Battute 25–32.** Si ripetono le cadenze verso Si♭, ma a **29**
+**Em7–A7** risolve davvero su **Dmaj7** a **31**. **Em7–A7** a
+**32** riparte con il chorus.
+
+Segui una sola voce: la terza del II resta come settima del V e
+scende di un semitono sulla terza della tonica. **Sol–Sol–Fa♯** su
+Em7–A7–Dmaj7, **Fa–Fa–Mi** su Dm7–G7–Cmaj7, **Mi♭–Mi♭–Re** su
+Cm7–F7–B♭maj7: la stessa discesa tre volte, un tono più in basso
+ogni volta.
+
+**Varianti.** La carta d'identità riporta la versione seguita. Molte
+griglie scrivono 16 battute ripetute: alcune mettono **B♭maj7** a
+battuta 12 al posto di E♭maj7, altre usano **Em7–A7** anche alle
+battute 13–14. Concorda la versione con la sezione ritmica prima di
+suonare.
+
+Per i centri tonali, vedi
+`Le direzioni più frequenti negli standard <https://appunti-di-teoria-e-armonia-per-chitarra-jazz.readthedocs.io/it/latest/9-modulazione.html#le-direzioni-piu-frequenti-negli-standard>`__
+e la pratica in
+`Progressioni: centri tonali <https://appunti-pratica-per-chitarra-jazz.readthedocs.io/it/latest/7-progressioni.html#progressioni-centri>`__.
+
+Accompagnamento
+---------------
+
+#. **Shell sulle tre cadenze.** Parti dagli shell della TAB. Nelle
+   battute 1–8 la voce acuta scende **Re–Do♯–Do♯** e poi
+   **Do–Si–Si**: la mano resta nella stessa zona mentre la tonalità
+   cambia.
+#. **Un attacco per battuta.** A 80 BPM suona sul primo movimento e
+   lascia suonare l'accordo. Poi sposta l'attacco sul levare del
+   quattro, anticipando l'accordo successivo.
+#. **Il cambio di tonalità.** Fra **4** e **5** (Dmaj7–Dm7) e fra
+   **8** e **9** (Cmaj7–Cm7) il basso resta fermo e le due voci
+   superiori scendono di un semitono. Suona queste coppie isolate
+   finché il cambio non richiede di guardare la tastiera.
+#. **Le battute 12–16.** Isola **E♭maj7–Em7–F7–B♭maj7–Em7 A7** e
+   suonale in loop; poi rientra su Em7 a **17** senza fermarti.
+
+Per le prese essenziali, vedi
+`Shell voicings <https://appunti-pratica-per-chitarra-jazz.readthedocs.io/it/latest/6-accordi.html#shell-voicings>`__.
+Per il ritmo, vedi
+`Accompagnare: attacchi e silenzi <https://appunti-pratica-per-chitarra-jazz.readthedocs.io/it/latest/7-progressioni.html#accompagnare-attacchi-e-silenzi>`__.
+
+.. BEGIN accompagnamento: generato da scripts/generate_standards.py, non modificare a mano
+
+.. image:: ../_static/music/tune-up-shell.*
+   :width: 100%
+   :alt: Tune Up: accompagnamento con shell
+
+.. raw:: html
+
+   <audio controls class="audio-controls" preload="none" aria-label="Tune Up, accompagnamento con shell a 80 BPM">
+     <source src="../_static/music/tune-up-shell.mp3" type="audio/mpeg">
+   </audio>
+
+.. END accompagnamento
+
+Linee per improvvisare
+----------------------
+
+La traccia dei guide tones scende quasi sempre per semitoni. Nelle
+battute 1–8 suona **Sol–Sol–Fa♯–Fa♯–Fa–Fa–Mi–Mi**: terza di Em7,
+settima di A7, terza di Dmaj7, terza di Dm7, settima di G7, terza di
+Cmaj7. Nella seconda A la traccia passa alle altre note guida:
+**Re–Do♯–Do♯** e **Do–Si–Si**. Una sola nota per accordo basta per
+sentire le tre tonalità.
+
+Usa una cellula inventata da te, per esempio tre crome e una nota
+lunga.
+
+#. **Battute 1–4.** Suona la cellula su Em7–A7 e falla arrivare sul
+   Fa♯ di Dmaj7.
+#. **Battute 5–12.** Trasporta la stessa cellula un tono sotto, poi
+   ancora un tono sotto: deve arrivare sul Mi di Cmaj7 e sul Re di
+   B♭maj7.
+#. **Battute 12–16.** Lascia la cellula e suona solo la nota guida,
+   con note lunghe; riprendi la cellula a **17**.
+#. **Seconda metà.** Ripeti il percorso e cambia solo la fine,
+   per arrivare su Dmaj7 a **31**.
+
+Registra un chorus. Riascolta se la cellula si riconosce nelle tre
+tonalità e se l'arrivo su Re a 31 suona come una chiusura.
+
+Per lo sviluppo di una cellula, vedi
+`Sviluppare una cellula <https://appunti-di-teoria-e-armonia-per-chitarra-jazz.readthedocs.io/it/latest/12-ritmo-sviluppo.html#sviluppare-una-cellula>`__.
+
+.. BEGIN guide: generato da scripts/generate_standards.py, non modificare a mano
+
+.. image:: ../_static/music/tune-up-guide-tones.*
+   :width: 100%
+   :alt: Tune Up: guide tones
+
+.. raw:: html
+
+   <audio controls class="audio-controls" preload="none" aria-label="Tune Up, guide tones a 80 BPM">
+     <source src="../_static/music/tune-up-guide-tones.mp3" type="audio/mpeg">
+   </audio>
+
+.. END guide
+
+Base per suonare
+----------------
+
+Le basi contano quattro colpi prima di partire. Quella a **80 BPM**
+dura un chorus: dai un nome alle entrate a **1, 9, 17 e 25** e canta
+la fondamentale di ogni tonica (Re, Do, Si♭). Nel giro successivo
+lascia passare le battute 12–16 in silenzio e rientra a **17**.
+
+Quella a **200 BPM** dura due chorus con un solo conto all'inizio, al
+tempo delle incisioni. Accompagna il primo con un attacco ogni due
+battute; nel secondo improvvisa sulle sole note guida. Se perdi la
+forma, aspetta l'arrivo su Dmaj7 a **3** del chorus successivo.
+
+.. BEGIN base: generato da scripts/generate_standards.py, non modificare a mano
+
+**Studio, 80 BPM, un chorus.**
+
+.. raw:: html
+
+   <audio controls class="audio-controls" preload="none" aria-label="Tune Up, base a 80 BPM">
+     <source src="../_static/music/tune-up-base-studio.mp3" type="audio/mpeg">
+   </audio>
+
+**Uso, 200 BPM, due chorus.**
+
+.. raw:: html
+
+   <audio controls class="audio-controls" preload="none" aria-label="Tune Up, base a 200 BPM">
+     <source src="../_static/music/tune-up-base.mp3" type="audio/mpeg">
+   </audio>
+
+.. END base
+
+Piano di studio
+---------------
+
+#. **Ascolto e canto.** Canta la frase delle battute 1–4 e trasportala
+   da sola alle battute 5–8 e 9–12. Verifica con l'incisione del 1953.
+#. **Forma a 80 BPM.** Sulla base lenta canta la traccia dei guide
+   tones (Sol, Fa♯, Fa, Mi, Mi♭, Re nelle prime dodici battute).
+   Riesci a tenerla anche alle battute 12–16? Se ti perdi, ricomincia
+   da **17**.
+#. **Accompagnamento.** Registra un chorus di shell con un attacco per
+   battuta. Riascolta e controlla che i cambi a **3**, **7** e **11**
+   cadano sul primo movimento.
+#. **Improvvisazione.** Prepara una frase di due battute su Em7–A7 e
+   trasportala su Dm7–G7 e Cm7–F7. Registra un chorus e verifica che
+   la frase si riconosca nelle tre tonalità.
+#. **Due chorus a 200 BPM.** Accompagna il primo e improvvisa nel
+   secondo con la sola nota guida. Se perdi la forma, cerca l'arrivo
+   su Dmaj7 a **3** o a **31**.
+
+Brani collegati
+---------------
+
+.. BEGIN collegati: generato da scripts/generate_standards.py, non modificare a mano
+
+- :doc:`Giant Steps <giant-steps>`: Countdown, dallo stesso album di Giant Steps, è una rielaborazione di Tune Up con le sostituzioni di Coltrane: confronta i tre centri tonali a distanza di tono con quelli a distanza di terza maggiore.
+- :doc:`Satin Doll <satin-doll>`: anche qui i II–V scendono di un tono, ma restano su una sola tonalità di arrivo: confronta le due catene.
+- :doc:`Oleo <oleo>`: un altro tema che il quintetto di Miles Davis incide nella stessa seduta Prestige del 26 ottobre 1956.
+- :doc:`All the Things You Are <all-the-things-you-are>`: un altro standard che attraversa più centri tonali con II–V–I completi: confronta come la forma li collega.
+
+.. END collegati

@@ -2,7 +2,7 @@
 
 Generato in modo deterministico da `scripts/audit_repertorio.py`. Il report registra evidenze osservabili; non assegna punteggi e non certifica la correttezza o la qualità musicale.
 
-Schede nel catalogo: **33** · schede RST: **33** · lacune rilevate: **0**.
+Schede nel catalogo: **34** · schede RST: **34** · lacune rilevate: **0**.
 
 ## Matrice comparativa
 
@@ -42,6 +42,7 @@ Schede nel catalogo: **33** · schede RST: **33** · lacune rilevate: **0**.
 | Take the “A” Train | OK | OK | OK | OK | OK | OK | PARTITURA OK | OK | OK |
 | The Girl from Ipanema | OK | OK | OK | OK | OK | OK | PARTITURA OK | OK | OK |
 | There Will Never Be Another You | OK | OK | OK | OK | OK | OK | PARTITURA OK | OK | OK |
+| Tune Up | OK | OK | OK | OK | OK | OK | ECCEZIONE | OK | OK |
 | Wave | OK | OK | OK | OK | OK | OK | PARTITURA OK | OK | OK |
 
 ## Lacune e priorità

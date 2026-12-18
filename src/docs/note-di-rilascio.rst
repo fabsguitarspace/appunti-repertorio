@@ -10,6 +10,11 @@ Qui trovi che cosa è stato aggiunto o cambiato in ogni versione degli Appunti d
 
 Il volume è in costruzione: le schede crescono un brano alla volta.
 
+18 dicembre 2026
+~~~~~~~~~~~~~~~~
+
+- Nuova scheda su :doc:`Tune Up <brani/tune-up>`, accreditato a Miles Davis e attribuito a Eddie «Cleanhead» Vinson: lo standard dei II–V–I in tre tonalità, Re, Do e Si♭, un tono l'una dall'altra. Tre ascolti guidati (Miles Davis nel 1953 e in *Cookin'*, Wes Montgomery in *Movin' Along*), esercizi per trasportare frase, shell e note guida, griglia, shell, note guida e basi a 80 e 200 BPM.
+
 16 dicembre 2026
 ~~~~~~~~~~~~~~~~
 

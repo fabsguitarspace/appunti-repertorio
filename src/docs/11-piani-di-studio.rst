@@ -44,6 +44,7 @@ Livello 2
 - :doc:`brani/solar` — A 12, medium swing
 - :doc:`brani/the-girl-from-ipanema` — AABA 40, bossa
 - :doc:`brani/there-will-never-be-another-you` — ABAC 32, medium swing
+- :doc:`brani/tune-up` — ABAC 32, up swing
 
 Livello 3
 ---------

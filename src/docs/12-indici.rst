@@ -65,6 +65,7 @@ Per forma
 - :doc:`brani/just-friends`
 - :doc:`brani/ornithology`
 - :doc:`brani/there-will-never-be-another-you`
+- :doc:`brani/tune-up`
 
 **ABCD 32**
 
@@ -135,6 +136,7 @@ Per tonalità
 
 **Re maggiore**
 
+- :doc:`brani/tune-up`
 - :doc:`brani/wave`
 
 **Re minore**
@@ -225,6 +227,7 @@ Per tempo e feel
 - :doc:`brani/mr-pc`
 - :doc:`brani/oleo`
 - :doc:`brani/ornithology`
+- :doc:`brani/tune-up`
 
 Per livello
 -----------
@@ -259,6 +262,7 @@ Per livello
 - :doc:`brani/solar`
 - :doc:`brani/the-girl-from-ipanema`
 - :doc:`brani/there-will-never-be-another-you`
+- :doc:`brani/tune-up`
 
 **Livello 3**
 

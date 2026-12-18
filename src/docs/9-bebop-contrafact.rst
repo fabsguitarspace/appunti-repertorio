@@ -35,6 +35,10 @@ Brani
      - AABA 32
      - Fa maggiore
      - 2
+   * - :doc:`brani/tune-up`
+     - ABAC 32
+     - Re maggiore
+     - 2
 
 .. toctree::
    :hidden:
@@ -43,5 +47,6 @@ Brani
    brani/oleo
    brani/ornithology
    brani/scrapple-from-the-apple
+   brani/tune-up
 
 .. END brani
