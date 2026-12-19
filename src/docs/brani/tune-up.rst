@@ -26,7 +26,7 @@ Tune Up
    * - Famiglia
      - :doc:`../9-bebop-contrafact`
    * - Versione seguita
-     - Griglia di studio in Re maggiore, 32 battute in quattro sezioni da otto, come la forma degli assoli trascritta dal Jazzomat Research Project per l'incisione del 1953. Le alterazioni dei dominanti (A7♯9 a fine chorus) sono omesse. Molte griglie scrivono la forma come 16 battute ripetute e cambiano le ultime quattro: con B♭maj7 a battuta 12 invece di E♭maj7, oppure con Em7–A7 al posto di Em7–F7.
+     - Griglia di studio in Re maggiore, 32 battute in quattro sezioni da otto, secondo la trascrizione armonica dell'assolo del 1953 del Jazzomat Research Project (solo325; i metadati discografici divergono dalla discografia di Peter Losin). Le alterazioni dei dominanti (A7♯9 a fine chorus) sono omesse. Molte griglie scrivono la forma come 16 battute ripetute e cambiano le ultime quattro: con B♭maj7 a battuta 12 invece di E♭maj7, oppure con Em7–A7 al posto di Em7–F7.
 
 .. END identita
 
@@ -51,7 +51,7 @@ WOR di New York per la Prestige, con John Lewis al pianoforte, Percy
 Heath al contrabbasso e Max Roach alla batteria; il brano esce poi
 nell'album *Blue Haze*. Il 26 ottobre 1956 il quintetto con John
 Coltrane lo registra di nuovo al Van Gelder Studio di Hackensack, in
-un unico brano con *When Lights Are Low*, per l'album *Cookin'*.
+una traccia accoppiata a *When Lights Are Low* nell'album *Cookin'*.
 `Peter Losin, seduta del 19 maggio 1953 <https://www.plosin.com/milesAhead/Sessions.aspx?s=530519>`__,
 `Peter Losin, seduta del 26 ottobre 1956 <https://www.plosin.com/milesAhead/Sessions.aspx?s=561026>`__.
 
@@ -68,8 +68,12 @@ Il 12 ottobre 1960 Wes Montgomery lo incide a Los Angeles per l'album
 e Louis Hayes.
 `Wikipedia, Movin' Along <https://en.wikipedia.org/wiki/Movin%27_Along>`__.
 
-La griglia di questa scheda segue le sigle trascritte dal Jazzomat
-Research Project sotto un assolo di Davis del 1953.
+La griglia segue le sigle trascritte dal Jazzomat Research Project
+sotto un assolo di Davis del 1953 (solo325). La scheda del progetto
+riporta il 19 marzo come data e Art Blakey alla batteria; per la
+discografia dell'incisione Prestige qui si segue invece Peter Losin,
+che indica il 19 maggio e Max Roach. La griglia trascritta è il
+riferimento armonico, non una conferma indipendente dei metadati.
 `Jazzomat, Miles Davis «Tune Up» <https://jazzomat.hfm-weimar.de/dbformat/synopsis/solo325.html>`__.
 
 Ascolti guidati
@@ -147,20 +151,23 @@ Mappa della forma
 Lettura armonica
 ----------------
 
-**Battute 1–12 e 17–24.** Tre cadenze II–V–I complete, a distanza
-di un tono: **Re maggiore** (1–4), **Do maggiore** (5–8),
-**Si♭ maggiore** (9–11). Ogni II minore arriva subito dopo la tonica
-precedente: Dmaj7 diventa Dm7 cambiando solo la terza (Fa♯–Fa),
-Cmaj7 diventa Cm7 (Mi–Mi♭). La terza che scende di un semitono è il
-segnale del nuovo centro tonale.
+**Battute 1–11 e 17–27.** Tre cadenze II–V–I complete, a distanza
+di un tono: **Re maggiore** (1–4 e 17–20), **Do maggiore** (5–8 e
+21–24), **Si♭ maggiore** (9–11 e 25–27). La nuova cadenza parte
+dalla fondamentale della tonica precedente, che diventa il II minore
+del centro successivo. Dmaj7 diventa Dm7 abbassando di un semitono
+sia la terza (Fa♯–Fa) sia la settima (Do♯–Do); Cmaj7 diventa Cm7
+allo stesso modo (Mi–Mi♭ e Si–Si♭). Ascolta entrambe le voci sopra
+il basso immobile.
 
 **Battute 12–16.** **E♭maj7** è il IV di Si♭. Da lì **Em7** sale di
 un semitono e **F7** riporta a Si♭ a **15**. A **16**
-**Em7–A7** riporta la forma a Re.
+**Em7–A7** prepara il nuovo II–V e il ritorno a Re a **19**.
 
-**Battute 25–32.** Si ripetono le cadenze verso Si♭, ma a **29**
-**Em7–A7** risolve davvero su **Dmaj7** a **31**. **Em7–A7** a
-**32** riparte con il chorus.
+**Battute 28–32.** La cadenza verso Si♭ è seguita dal IV
+E♭maj7 a **28**. Da **29** il II–V **Em7–A7** risolve su **Dmaj7**
+a **31**. **Em7–A7** a
+**32** prepara il chorus successivo.
 
 Segui una sola voce: la terza del II resta come settima del V e
 scende di un semitono sulla terza della tonica. **Sol–Sol–Fa♯** su
@@ -187,8 +194,9 @@ Accompagnamento
    **Do–Si–Si**: la mano resta nella stessa zona mentre la tonalità
    cambia.
 #. **Un attacco per battuta.** A 80 BPM suona sul primo movimento e
-   lascia suonare l'accordo. Poi sposta l'attacco sul levare del
-   quattro, anticipando l'accordo successivo.
+   lascia suonare l'accordo; nelle battute 16 e 32 cambia anche sul
+   terzo movimento. Poi prova ad anticipare i cambi sul levare
+   precedente, senza perdere la pulsazione.
 #. **Il cambio di tonalità.** Fra **4** e **5** (Dmaj7–Dm7) e fra
    **8** e **9** (Cmaj7–Cm7) il basso resta fermo e le due voci
    superiori scendono di un semitono. Suona queste coppie isolate
@@ -266,9 +274,11 @@ dura un chorus: dai un nome alle entrate a **1, 9, 17 e 25** e canta
 la fondamentale di ogni tonica (Re, Do, Si♭). Nel giro successivo
 lascia passare le battute 12–16 in silenzio e rientra a **17**.
 
-Quella a **200 BPM** dura due chorus con un solo conto all'inizio, al
-tempo delle incisioni. Accompagna il primo con un attacco ogni due
-battute; nel secondo improvvisa sulle sole note guida. Se perdi la
+Quella a **200 BPM** dura due chorus con un solo conto all'inizio:
+è un tempo di studio avanzato, non una riproduzione esatta delle
+incisioni (Jazzomat misura circa 282 BPM nell'assolo analizzato).
+Accompagna il primo con un attacco per accordo, senza saltare i
+cambi a metà battuta; nel secondo improvvisa sulle sole note guida. Se perdi la
 forma, aspetta l'arrivo su Dmaj7 a **3** del chorus successivo.
 
 .. BEGIN base: generato da scripts/generate_standards.py, non modificare a mano
@@ -301,7 +311,8 @@ Piano di studio
    Riesci a tenerla anche alle battute 12–16? Se ti perdi, ricomincia
    da **17**.
 #. **Accompagnamento.** Registra un chorus di shell con un attacco per
-   battuta. Riascolta e controlla che i cambi a **3**, **7** e **11**
+   accordo, compresi entrambi gli accordi nelle battute 16 e 32. Riascolta e
+   controlla che i cambi a **3**, **7** e **11**
    cadano sul primo movimento.
 #. **Improvvisazione.** Prepara una frase di due battute su Em7–A7 e
    trasportala su Dm7–G7 e Cm7–F7. Registra un chorus e verifica che
@@ -316,7 +327,7 @@ Brani collegati
 .. BEGIN collegati: generato da scripts/generate_standards.py, non modificare a mano
 
 - :doc:`Giant Steps <giant-steps>`: Countdown, dallo stesso album di Giant Steps, è una rielaborazione di Tune Up con le sostituzioni di Coltrane: confronta i tre centri tonali a distanza di tono con quelli a distanza di terza maggiore.
-- :doc:`Satin Doll <satin-doll>`: anche qui i II–V scendono di un tono, ma restano su una sola tonalità di arrivo: confronta le due catene.
+- :doc:`Satin Doll <satin-doll>`: anche qui una cellula si trasporta di un tono, ma i primi due II–V salgono e non risolvono ciascuno sul proprio I: confronta il movimento con le cadenze complete di Tune Up.
 - :doc:`Oleo <oleo>`: un altro tema che il quintetto di Miles Davis incide nella stessa seduta Prestige del 26 ottobre 1956.
 - :doc:`All the Things You Are <all-the-things-you-are>`: un altro standard che attraversa più centri tonali con II–V–I completi: confronta come la forma li collega.
 

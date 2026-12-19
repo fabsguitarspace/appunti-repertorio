@@ -15,7 +15,7 @@ chiave = "d major"
 feel = "up swing"
 bpm_uso = 200
 bpm_studio = 80
-versione = "Griglia di studio in Re maggiore, 32 battute in quattro sezioni da otto, come la forma degli assoli trascritta dal Jazzomat Research Project per l'incisione del 1953. Le alterazioni dei dominanti (A7♯9 a fine chorus) sono omesse. Molte griglie scrivono la forma come 16 battute ripetute e cambiano le ultime quattro: con B♭maj7 a battuta 12 invece di E♭maj7, oppure con Em7–A7 al posto di Em7–F7."
+versione = "Griglia di studio in Re maggiore, 32 battute in quattro sezioni da otto, secondo la trascrizione armonica dell'assolo del 1953 del Jazzomat Research Project (solo325; i metadati discografici divergono dalla discografia di Peter Losin). Le alterazioni dei dominanti (A7♯9 a fine chorus) sono omesse. Molte griglie scrivono la forma come 16 battute ripetute e cambiano le ultime quattro: con B♭maj7 a battuta 12 invece di E♭maj7, oppure con Em7–A7 al posto di Em7–F7."
 # Nessuna sezione Chord melody: le note al canto andrebbero verificate su un lead sheet, che per
 # questo brano non è stato fornito.
 chord_melody = false
@@ -64,7 +64,7 @@ motivo = "Countdown, dallo stesso album di Giant Steps, è una rielaborazione di
 
 [[collegati]]
 slug = "satin-doll"
-motivo = "anche qui i II–V scendono di un tono, ma restano su una sola tonalità di arrivo: confronta le due catene"
+motivo = "anche qui una cellula si trasporta di un tono, ma i primi due II–V salgono e non risolvono ciascuno sul proprio I: confronta il movimento con le cadenze complete di Tune Up"
 
 [[collegati]]
 slug = "oleo"
