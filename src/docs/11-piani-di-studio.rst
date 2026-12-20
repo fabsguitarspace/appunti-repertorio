@@ -52,6 +52,7 @@ Livello 3
 
 - :doc:`brani/blues-for-alice` — blues 12, medium swing
 - :doc:`brani/body-and-soul` — AABA 32, ballad
+- :doc:`brani/confirmation` — AABA 32, up swing
 - :doc:`brani/giant-steps` — AB 16, up swing
 - :doc:`brani/i-got-rhythm` — AABA 32, up swing
 - :doc:`brani/oleo` — AABA 32, up swing

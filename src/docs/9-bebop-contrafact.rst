@@ -19,6 +19,10 @@ Brani
      - Forma
      - Tonalità
      - Livello
+   * - :doc:`brani/confirmation`
+     - AABA 32
+     - Fa maggiore
+     - 3
    * - :doc:`brani/i-got-rhythm`
      - AABA 32
      - Si♭ maggiore
@@ -47,6 +51,7 @@ Brani
 .. toctree::
    :hidden:
 
+   brani/confirmation
    brani/i-got-rhythm
    brani/lady-bird
    brani/oleo

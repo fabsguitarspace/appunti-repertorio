@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "summary": {
-    "catalog_entries": 35,
-    "sheets_found": 35,
+    "catalog_entries": 36,
+    "sheets_found": 36,
     "findings_total": 0,
     "findings_by_priority": {
       "P1": 0,
@@ -271,6 +271,36 @@
         "notes": {
           "rimando_teoria": "3 rimando/i rilevato/i",
           "rimando_pratica": "5 rimando/i rilevato/i"
+        }
+      }
+    },
+    {
+      "slug": "confirmation",
+      "title": "Confirmation",
+      "family": "9-bebop-contrafact",
+      "difficulty_level": 3,
+      "criteria": {
+        "struttura": "conforme",
+        "contenuti_narrativi": "conforme",
+        "fonti_storia": "conforme",
+        "ascolti": "conforme",
+        "rimando_teoria": "conforme",
+        "rimando_pratica": "conforme",
+        "chord_melody": "eccezione motivata",
+        "risorse": "conforme",
+        "brani_collegati": "conforme"
+      },
+      "evidence": {
+        "historical_source_links": 5,
+        "reference_listenings": 2,
+        "guitar_listenings": 2,
+        "theory_links": 2,
+        "practice_links": 3,
+        "related_titles": 4,
+        "notes": {
+          "rimando_teoria": "2 rimando/i rilevato/i",
+          "rimando_pratica": "3 rimando/i rilevato/i",
+          "chord_melody": "Il tema è una linea di crome quasi continua che attraversa due accordi per battuta: un voicing a ogni sigla interromperebbe il fraseggio e non renderebbe riconoscibile il tema. La scheda mette a fuoco orecchio, forma, guide tones e linee sui II–V."
         }
       }
     },

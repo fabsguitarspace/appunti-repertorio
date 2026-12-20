@@ -1,0 +1,79 @@
+# Griglia di studio: chart di JazzAdvice, Confirmation (C Instruments).
+# Nessuna melodia, in alcuna forma (ADR 0002).
+slug = "confirmation"
+titolo = "Confirmation"
+autori = [{ nome = "Charlie Parker", ruolo = "musica" }]
+anno = 1945
+origine = "tema bebop che Parker suonava già nel 1945; prima incisione della band di Dizzy Gillespie per la Dial nel febbraio 1946, senza Parker; unica incisione in studio di Parker per la Clef di Norman Granz nel luglio 1953"
+famiglia = "9-bebop-contrafact"
+forma = "AABA 32"
+livello = 3
+tonalita = "Fa maggiore"
+chiave = "f major"
+feel = "up swing"
+bpm_uso = 200
+bpm_studio = 80
+versione = "griglia di studio in Fa maggiore, 32 battute secondo il chart di JazzAdvice (strumenti in Do): nelle A la catena di II–V che scende da Fmaj7 a B♭7, nella prima A G7 alla settima battuta, nella seconda e nell'ultima Gm7–C7 e il ritorno a Fmaj7; nel bridge i II–V–I di Si♭ e di Re♭. A7(♭9) è semplificato in A7. Due sigle nella stessa battuta indicano due movimenti ciascuna."
+# Nessuna sezione Chord melody: è un tema bebop di crome continue, come Ornithology e Scrapple from the Apple.
+chord_melody = false
+chord_melody_escluso_motivo = "Il tema è una linea di crome quasi continua che attraversa due accordi per battuta: un voicing a ogni sigla interromperebbe il fraseggio e non renderebbe riconoscibile il tema. La scheda mette a fuoco orecchio, forma, guide tones e linee sui II–V."
+
+[[sezioni]]
+nome = "A"
+battute = ["Fmaj7", "Em7b5 A7", "Dm7 G7", "Cm7 F7", "Bb7", "Am7 D7", "G7", "Gm7 C7"]
+
+[[sezioni]]
+nome = "A"
+battute = ["Fmaj7", "Em7b5 A7", "Dm7 G7", "Cm7 F7", "Bb7", "Am7 D7", "Gm7 C7", "Fmaj7"]
+
+[[sezioni]]
+nome = "B"
+battute = ["Cm7", "F7", "Bbmaj7", "Bbmaj7", "Ebm7", "Ab7", "Dbmaj7", "Gm7 C7"]
+
+[[sezioni]]
+nome = "A"
+battute = ["Fmaj7", "Em7b5 A7", "Dm7 G7", "Cm7 F7", "Bb7", "Am7 D7", "Gm7 C7", "Fmaj7"]
+
+[[ascolti]]
+ruolo = "riferimento"
+artista = "Charlie Parker Quartet con Al Haig, Percy Heath e Max Roach"
+versione = "Fulton Recording, New York, 28 luglio 1953 (Clef MGC-157), qui dalla raccolta Bird's Best Bop On Verve"
+youtube = "https://www.youtube.com/watch?v=8J0ZJIqnIQQ"
+compito = "Canta il tema una A alla volta, fermando la registrazione alla fine di ogni sezione. Poi conta un chorus dell'assolo di Parker: segna dove arriva il bridge e se senti il B♭7 alla quinta battuta di ogni A."
+
+[[ascolti]]
+ruolo = "riferimento"
+artista = "Art Blakey Quintet con Clifford Brown, Lou Donaldson, Horace Silver e Curly Russell"
+versione = "dal vivo al Birdland di New York, 21 febbraio 1954, pubblicata in A Night at Birdland (Blue Note); qui dalla raccolta Brownie Speaks"
+youtube = "https://www.youtube.com/watch?v=3sD5sxmSkzY"
+compito = "Confronta tempo e articolazione del tema con l'incisione del 1953. Durante l'assolo di Silver ascolta la mano sinistra: in quali battute del bridge senti l'arrivo a B♭maj7 e a D♭maj7?"
+
+[[ascolti]]
+ruolo = "chitarra"
+artista = "John Scofield Trio con Vicente Archer e Bill Stewart"
+versione = "dal vivo al Deutsches Jazzfestival di Francoforte, 2023 (video di terzi)"
+youtube = "https://www.youtube.com/watch?v=8rcH4BSkJ34"
+compito = "Senza pianoforte la chitarra è sola sopra basso e batteria: osserva come Scofield accompagna con poche note quando non suona il tema. Nel suo assolo cerca una frase che attraversa due II–V senza interrompersi."
+
+[[ascolti]]
+ruolo = "chitarra"
+artista = "Mike Moreno"
+versione = "chitarra sola, video del 2020 per il centenario di Charlie Parker"
+youtube = "https://www.youtube.com/watch?v=ECWMYhAfAmI"
+compito = "Ascolta come la chitarra sola alterna il tema a note singole e qualche accordo sotto le note lunghe. Individua le battute in cui senti il basso muoversi e confrontale con la catena di II–V delle prime quattro battute."
+
+[[collegati]]
+slug = "blues-for-alice"
+motivo = "un blues di Parker in Fa che comincia con la stessa catena di II–V discendenti verso B♭7; qui la catena sta dentro una A di otto battute"
+
+[[collegati]]
+slug = "scrapple-from-the-apple"
+motivo = "un altro tema di Parker in Fa e in forma AABA; confronta il bridge di dominanti di Scrapple con i due II–V–I di Confirmation"
+
+[[collegati]]
+slug = "ornithology"
+motivo = "la stessa famiglia di temi bebop in crome continue, con modulazioni per II–V; utile per lavorare sulla velocità senza perdere la forma"
+
+[[collegati]]
+slug = "tune-up"
+motivo = "i II–V–I portano a tonalità lontane come nel bridge di Confirmation, ma ciascuno dura quattro battute: un passo intermedio prima del ritmo armonico di queste A"

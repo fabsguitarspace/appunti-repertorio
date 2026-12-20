@@ -21,6 +21,7 @@ Per forma
 **AABA 32**
 
 - :doc:`brani/body-and-soul`
+- :doc:`brani/confirmation`
 - :doc:`brani/honeysuckle-rose`
 - :doc:`brani/i-got-rhythm`
 - :doc:`brani/in-a-sentimental-mood`
@@ -106,6 +107,7 @@ Per tonalità
 **Fa maggiore**
 
 - :doc:`brani/blues-for-alice`
+- :doc:`brani/confirmation`
 - :doc:`brani/honeysuckle-rose`
 - :doc:`brani/nows-the-time`
 - :doc:`brani/scrapple-from-the-apple`
@@ -225,6 +227,7 @@ Per tempo e feel
 
 **up swing**
 
+- :doc:`brani/confirmation`
 - :doc:`brani/giant-steps`
 - :doc:`brani/i-got-rhythm`
 - :doc:`brani/mr-pc`
@@ -272,6 +275,7 @@ Per livello
 
 - :doc:`brani/blues-for-alice`
 - :doc:`brani/body-and-soul`
+- :doc:`brani/confirmation`
 - :doc:`brani/giant-steps`
 - :doc:`brani/i-got-rhythm`
 - :doc:`brani/oleo`
