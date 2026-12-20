@@ -52,23 +52,27 @@ Storia e contesto
 Il pianista e arrangiatore Tadd Dameron contribuì alla formazione
 del linguaggio bebop, unendo il lavoro sulle armonie alla cantabilità
 dei temi. La composizione di *Lady Bird* è generalmente datata al 1939;
-la prima incisione documentata risale al 1948, per Blue Note, con Fats
-Navarro. La successione armonica è anche alla base di *Half Nelson*,
+la prima incisione documentata è del Tadd Dameron Sextet, il 13 settembre
+1948 a New York, per Blue Note (78 giri Blue Note 559), con Fats Navarro
+alla tromba. La successione armonica è anche alla base di *Half Nelson*,
 di Miles Davis.
-`AllMusic, Lady Bird <https://www.allmusic.com/song/lady-bird-mt0010698709>`__;
-`Jazz Guitar Comprehensive, Lady Bird <https://www.jazzguitarcomprehensive.com/rep/lady-bird>`__.
+`Jazz Guitar Comprehensive, Lady Bird <https://www.jazzguitarcomprehensive.com/rep/lady-bird>`__;
+`Jazzdisco, discografia di Fats Navarro <https://www.jazzdisco.org/fats-navarro/discography/>`__.
 
-Dameron e Davis suonarono il brano al festival di Parigi nel 1949.
-L'incisione dal vivo è contenuta nell'album Columbia pubblicato nel
-1977.
+Dameron e Davis suonarono il brano l'8 maggio 1949 al Festival
+International de Jazz di Parigi, con James Moody, Barney Spieler e
+Kenny Clarke. L'incisione dal vivo è contenuta nell'album Columbia
+pubblicato nel 1977.
 `Miles Davis, sito ufficiale: Lady Bird (Parigi, maggio 1949) <https://www.milesdavis.com/track/lady-bird-live-at-festival-international-de-jazz-paris-france-may-1949/>`__.
 
 Per ascoltare la chitarra in due contesti differenti, il quintetto
-di Melvin Rhyne con Peter Bernstein è documentato nella discografia
+di Melvin Rhyne con Peter Bernstein, inciso a New York nel dicembre 1994
+e nel dicembre 1995, è documentato nella discografia
 dell'etichetta `Criss Cross Jazz <https://crisscrossjazz.com/album/1137.html>`__,
 mentre l'incisione di Noël Akchoté è disponibile sulla
 `pagina dell'artista <https://noelakchote.bandcamp.com/track/lady-bird-tadd-dameron>`__.
-Il turnaround finale è diventato un modello ricorrente nel jazz.
+Il turnaround finale è noto come *Tadd Dameron turnaround*
+(`Learn Jazz Standards <https://www.learnjazzstandards.com/blog/tadd-dameron-turnaround-chord-progression-workout/>`__).
 Per la griglia di studio si usa il
 `chart di Learn Jazz Standards, strumenti in Do <https://www.learnjazzstandards.com/wp-content/uploads/chord_charts/Lady_Bird_C_Instruments.pdf>`__.
 Non è una trascrizione di tutte le varianti delle incisioni.
@@ -78,25 +82,25 @@ Ascolti guidati
 
 .. BEGIN ascolti: generato da scripts/generate_standards.py, non modificare a mano
 
-- **Tadd Dameron Sextet con Fats Navarro** — incisione Blue Note del 1948, ripubblicata in The Fabulous Fats Navarro, Volume 2 (versione di riferimento).
+- **Tadd Dameron Sextet con Fats Navarro** — incisione Blue Note del 13 settembre 1948 (78 giri BN 559), ripubblicata in The Fabulous Fats Navarro, Volume 2 (versione di riferimento).
 
   `Ascolta su YouTube <https://www.youtube.com/watch?v=kY5EOn3tb1k>`__
 
-  **Compito.** Individua l'inizio del tema. Canta quattro battute alla volta e riconosci il nuovo inizio dopo il turnaround; conta un chorus dell'assolo senza seguire la griglia.
+  **Compito.** Individua il primo movimento del tema, anche se arriva dopo un'introduzione. Canta quattro battute alla volta e riconosci il nuovo inizio dopo il turnaround; conta un chorus dell'assolo senza seguire la griglia.
 
-- **Miles Davis e Tadd Dameron** — In Paris Festival International de Jazz May, 1949 (Columbia, pubblicato nel 1977) (versione di riferimento).
+- **Miles Davis e Tadd Dameron** — Parigi, 8 maggio 1949, in In Paris Festival International de Jazz May, 1949 (Columbia, pubblicato nel 1977) (versione di riferimento).
 
   `Ascolta su YouTube <https://www.youtube.com/watch?v=IYkfZuvWjJw>`__
 
   **Compito.** Confronta attacchi, pause e durata delle note con l'incisione del 1948. Durante un chorus dell'assolo cerca l'arrivo a La♭ a battuta 9 e il ritorno a Do.
 
-- **Melvin Rhyne con Peter Bernstein** — Stick To The Kick (Criss Cross Jazz 1137), sedute 1994–1995 (versione per chitarra).
+- **Melvin Rhyne con Peter Bernstein** — Stick To The Kick (Criss Cross Jazz 1137), sedute del dicembre 1994 e del dicembre 1995 (versione per chitarra).
 
   **Compito.** Segui l'organo e la chitarra: individua dove Bernstein interviene nell'accompagnamento e dove lascia spazio. Conta le battute 15–16 osservando se il basso segue il turnaround della griglia di studio.
 
 - **Noël Akchoté** — Lady Bird, da I Remember You (Chet Baker in the 80's), pubblicazione Bandcamp 2018 (versione per chitarra).
 
-  **Compito.** Ascolta la relazione tra pulsazione e fraseggio; confronta la durata delle frasi con quelle delle incisioni del 1948 e del 1949.
+  **Compito.** Conta le battute di ogni frase del tema e segna se comincia sul primo movimento delle battute 1, 5, 9 e 13 o in levare; poi confronta la lunghezza delle frasi con l'incisione del 1948.
 
 - **Alberto Graziani** — interpretazione per chitarra sola, video del 2020 (versione per chitarra).
 
@@ -179,8 +183,9 @@ come settima comune. Il II–V di Do arriva a Cmaj7 a **15**.
 I–♭III–♭VI–♭II. Le fondamentali salgono di una terza minore,
 poi di due quarte giuste, e infine scendono di un semitono
 tornando a Do al nuovo chorus. Non tutte le voci seguono i salti
-del basso: per esempio Si–Si♭–Do–Do–Si (terze, settime o quinte),
-oppure Mi–Mi♭–Mi♭–Fa–Mi. Il D♭maj7 torna cromaticamente alla
+del basso: per esempio Si–Si♭–Do–Do–Si (settima, quinta, terza,
+settima, settima), oppure Mi–Mi♭–Mi♭–Fa–Mi (terza, fondamentale,
+quinta, terza, terza). Il D♭maj7 torna cromaticamente alla
 tonica, ma non è una dominante sostitutiva in senso stretto:
 non contiene il tritono di D♭7.
 
@@ -368,13 +373,16 @@ forma di sedici battute, senza il tema; non riproducono il particolare
 arrangiamento delle incisioni.
 
 A **72 BPM**, un chorus: conta prima in gruppi di quattro e
-canta i punti di arrivo a 5, 9 e 15. Poi lascia passare le due
-battute di turnaround in silenzio e verifica che tu sappia
-ripartire, ripetendo la base se necessario.
+canta i punti di arrivo a 5, 9 e 15. Al secondo ascolto suona
+soltanto le fondamentali delle battute 15–16 sul primo e sul
+terzo movimento e controlla che il D♭maj7 cada con l'ultimo
+accordo della base.
 
 A **144 BPM**, due chorus: accompagna il primo e improvvisa
-nel secondo, mantenendo una frase riconoscibile durante i cambi
-a 7–9, 12–13 e 15–16. Se il tempo è ancora troppo rapido,
+nel secondo. Il passaggio fra i due chorus è la verifica del
+turnaround: entra nel secondo sul primo movimento, senza
+esitare dopo il D♭maj7. Mantieni una frase riconoscibile
+durante i cambi a 7–9, 12–13 e 15–16. Se il tempo è ancora troppo rapido,
 non aumentare il numero di note; torna alla base lenta.
 
 .. BEGIN base: generato da scripts/generate_standards.py, non modificare a mano
