@@ -2,7 +2,7 @@
 
 Generato in modo deterministico da `scripts/audit_repertorio.py`. Il report registra evidenze osservabili; non assegna punteggi e non certifica la correttezza o la qualità musicale.
 
-Schede nel catalogo: **34** · schede RST: **34** · lacune rilevate: **0**.
+Schede nel catalogo: **35** · schede RST: **35** · lacune rilevate: **0**.
 
 ## Matrice comparativa
 
@@ -25,6 +25,7 @@ Schede nel catalogo: **34** · schede RST: **34** · lacune rilevate: **0**.
 | I Got Rhythm | OK | OK | OK | OK | OK | OK | PARTITURA OK | OK | OK |
 | In a Sentimental Mood | OK | OK | OK | OK | OK | OK | PARTITURA OK | OK | OK |
 | Just Friends | OK | OK | OK | OK | OK | OK | PARTITURA OK | OK | OK |
+| Lady Bird | OK | OK | OK | OK | OK | OK | DA VERIFICARE | OK | OK |
 | Maiden Voyage | OK | OK | OK | OK | OK | OK | PARTITURA OK | OK | OK |
 | Misty | OK | OK | OK | OK | OK | OK | PARTITURA OK | OK | OK |
 | Mr. P.C. | OK | OK | OK | OK | OK | OK | PARTITURA OK | OK | OK |

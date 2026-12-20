@@ -23,6 +23,10 @@ Brani
      - AABA 32
      - Si♭ maggiore
      - 3
+   * - :doc:`brani/lady-bird`
+     - AB 16
+     - Do maggiore
+     - 2
    * - :doc:`brani/oleo`
      - AABA 32
      - Si♭ maggiore
@@ -44,6 +48,7 @@ Brani
    :hidden:
 
    brani/i-got-rhythm
+   brani/lady-bird
    brani/oleo
    brani/ornithology
    brani/scrapple-from-the-apple

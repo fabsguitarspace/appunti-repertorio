@@ -53,6 +53,7 @@ Per forma
 
 - :doc:`brani/blue-bossa`
 - :doc:`brani/giant-steps`
+- :doc:`brani/lady-bird`
 
 **ABAC 16**
 
@@ -90,6 +91,7 @@ Per tonalità
 
 - :doc:`brani/all-of-me`
 - :doc:`brani/c-jam-blues`
+- :doc:`brani/lady-bird`
 - :doc:`brani/satin-doll`
 - :doc:`brani/take-the-a-train`
 
@@ -207,6 +209,7 @@ Per tempo e feel
 - :doc:`brani/blues-for-alice`
 - :doc:`brani/c-jam-blues`
 - :doc:`brani/honeysuckle-rose`
+- :doc:`brani/lady-bird`
 - :doc:`brani/nows-the-time`
 - :doc:`brani/satin-doll`
 - :doc:`brani/scrapple-from-the-apple`
@@ -253,6 +256,7 @@ Per livello
 - :doc:`brani/honeysuckle-rose`
 - :doc:`brani/in-a-sentimental-mood`
 - :doc:`brani/just-friends`
+- :doc:`brani/lady-bird`
 - :doc:`brani/maiden-voyage`
 - :doc:`brani/misty`
 - :doc:`brani/my-funny-valentine`
