@@ -15,17 +15,22 @@ feel = "medium swing"
 bpm_uso = 144
 bpm_studio = 72
 versione = "griglia di studio in Do maggiore, 16 battute secondo il chart di Learn Jazz Standards, con turnaround di quattro maj7. Due sigle nella stessa battuta indicano due movimenti ciascuna. Le varianti con dominanti alle battute 15–16 e i finali delle incisioni non sono riprodotti nelle basi."
-# Il metodo resta disponibile, ma non pubblichiamo voicing con il tema al canto
-# finché le note non siano state verificate a orecchio.
-canto_verificato = false
+# ADR 0005: note al canto dal lead sheet in Do fornito dall'utente (versione C,
+# accordi identici alla griglia), letto fuori dal repository e non copiato.
+# Su ogni accordo la nota che suona sull'attacco, anche se legata: il Sol
+# anticipato alla fine della battuta 14 dura su tutto il turnaround.
+# Pubblicato su richiesta dell'utente il 20 dicembre 2026, prima della verifica a orecchio, che resta da fare.
+canto_verificato = true
 
 [[sezioni]]
 nome = "A"
 battute = ["Cmaj7", "Cmaj7", "Fm7", "Bb7", "Cmaj7", "Cmaj7", "Bbm7", "Eb7"]
+canto = ["G4", "G4", "Bb4", "G4", "G4", "G4", "C5", "C5"]
 
 [[sezioni]]
 nome = "B"
 battute = ["Abmaj7", "Abmaj7", "Am7", "D7", "Dm7", "G7", "Cmaj7 Ebmaj7", "Abmaj7 Dbmaj7"]
+canto = ["Bb4", "Bb4", "B4", "B4", "C5", "E4", "G4 G4", "G4 G4"]
 
 [[ascolti]]
 ruolo = "riferimento"

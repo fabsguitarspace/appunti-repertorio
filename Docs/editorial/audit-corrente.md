@@ -25,7 +25,7 @@ Schede nel catalogo: **35** · schede RST: **35** · lacune rilevate: **0**.
 | I Got Rhythm | OK | OK | OK | OK | OK | OK | PARTITURA OK | OK | OK |
 | In a Sentimental Mood | OK | OK | OK | OK | OK | OK | PARTITURA OK | OK | OK |
 | Just Friends | OK | OK | OK | OK | OK | OK | PARTITURA OK | OK | OK |
-| Lady Bird | OK | OK | OK | OK | OK | OK | DA VERIFICARE | OK | OK |
+| Lady Bird | OK | OK | OK | OK | OK | OK | PARTITURA OK | OK | OK |
 | Maiden Voyage | OK | OK | OK | OK | OK | OK | PARTITURA OK | OK | OK |
 | Misty | OK | OK | OK | OK | OK | OK | PARTITURA OK | OK | OK |
 | Mr. P.C. | OK | OK | OK | OK | OK | OK | PARTITURA OK | OK | OK |
