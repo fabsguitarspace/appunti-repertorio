@@ -1,0 +1,77 @@
+# Griglia di studio: Learn Jazz Standards, Lady Bird (C Instruments).
+# Nessuna nota del tema; ADR 0002 e ADR 0005.
+slug = "lady-bird"
+titolo = "Lady Bird"
+autori = [{ nome = "Tadd Dameron", ruolo = "musica" }]
+anno = 1939
+origine = "composizione strumentale attribuita al 1939; prima incisione documentata nel 1948 per la Blue Note con Fats Navarro"
+famiglia = "9-bebop-contrafact"
+forma = "AB 16"
+livello = 2
+tonalita = "Do maggiore"
+chiave = "c major"
+metro = "4/4"
+feel = "medium swing"
+bpm_uso = 144
+bpm_studio = 72
+versione = "griglia di studio in Do maggiore, 16 battute secondo il chart di Learn Jazz Standards, con turnaround di quattro maj7. Due sigle nella stessa battuta indicano due movimenti ciascuna. Le varianti con dominanti alle battute 15–16 e i finali delle incisioni non sono riprodotti nelle basi."
+# Il metodo resta disponibile, ma non pubblichiamo voicing con il tema al canto
+# finché le note non siano state verificate a orecchio.
+canto_verificato = false
+
+[[sezioni]]
+nome = "A"
+battute = ["Cmaj7", "Cmaj7", "Fm7", "Bb7", "Cmaj7", "Cmaj7", "Bbm7", "Eb7"]
+
+[[sezioni]]
+nome = "B"
+battute = ["Abmaj7", "Abmaj7", "Am7", "D7", "Dm7", "G7", "Cmaj7 Ebmaj7", "Abmaj7 Dbmaj7"]
+
+[[ascolti]]
+ruolo = "riferimento"
+artista = "Tadd Dameron Sextet con Fats Navarro"
+versione = "incisione Blue Note del 13 settembre 1948 (78 giri BN 559), ripubblicata in The Fabulous Fats Navarro, Volume 2"
+youtube = "https://www.youtube.com/watch?v=kY5EOn3tb1k"
+compito = "Individua il primo movimento del tema, anche se arriva dopo un'introduzione. Canta quattro battute alla volta e riconosci il nuovo inizio dopo il turnaround; conta un chorus dell'assolo senza seguire la griglia."
+
+[[ascolti]]
+ruolo = "riferimento"
+artista = "Miles Davis e Tadd Dameron"
+versione = "Parigi, 8 maggio 1949, in In Paris Festival International de Jazz May, 1949 (Columbia, pubblicato nel 1977)"
+youtube = "https://www.youtube.com/watch?v=IYkfZuvWjJw"
+compito = "Confronta attacchi, pause e durata delle note con l'incisione del 1948. Durante un chorus dell'assolo cerca l'arrivo a La♭ a battuta 9 e il ritorno a Do."
+
+[[ascolti]]
+ruolo = "chitarra"
+artista = "Melvin Rhyne con Peter Bernstein"
+versione = "Stick To The Kick (Criss Cross Jazz 1137), sedute del dicembre 1994 e del dicembre 1995"
+compito = "Segui l'organo e la chitarra: individua dove Bernstein interviene nell'accompagnamento e dove lascia spazio. Conta le battute 15–16 osservando se il basso segue il turnaround della griglia di studio."
+
+[[ascolti]]
+ruolo = "chitarra"
+artista = "Noël Akchoté"
+versione = "Lady Bird, da I Remember You (Chet Baker in the 80's), pubblicazione Bandcamp 2018"
+compito = "Conta le battute di ogni frase del tema e segna se comincia sul primo movimento delle battute 1, 5, 9 e 13 o in levare; poi confronta la lunghezza delle frasi con l'incisione del 1948."
+
+[[ascolti]]
+ruolo = "chitarra"
+artista = "Alberto Graziani"
+versione = "interpretazione per chitarra sola, video del 2020"
+youtube = "https://www.youtube.com/watch?v=xaGyyQXj8q4"
+compito = "Riconosci il tema e osserva quando la chitarra suona insieme melodia e accordi. Prima di arrangiare il brano, prova a cantare la melodia mentre ascolti il suo accompagnamento."
+
+[[collegati]]
+slug = "just-friends"
+motivo = "la cadenza Cm7–F7–Gmaj7 ha lo stesso disegno intervallare di Fm7–B♭7–Cmaj7; ascolta il ritorno alla tonica"
+
+[[collegati]]
+slug = "tune-up"
+motivo = "i II–V–I portano a centri tonali differenti; confronta quelli che risolvono con quelli che cambiano direzione"
+
+[[collegati]]
+slug = "solar"
+motivo = "una forma ancora più breve, utile per mantenere la pulsazione e riconoscere il nuovo inizio senza contare continuamente"
+
+[[collegati]]
+slug = "giant-steps"
+motivo = "le fondamentali percorrono salti ampi mentre le voci interne possono muoversi poco; il meccanismo armonico resta diverso"

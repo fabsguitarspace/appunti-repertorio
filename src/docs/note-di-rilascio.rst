@@ -10,6 +10,11 @@ Qui trovi che cosa è stato aggiunto o cambiato in ogni versione degli Appunti d
 
 Il volume è in costruzione: le schede crescono un brano alla volta.
 
+20 dicembre 2026
+~~~~~~~~~~~~~~~~
+
+- Nuova scheda su :doc:`Lady Bird <brani/lady-bird>` di Tadd Dameron: sedici battute in Do maggiore con la backdoor Fm7–B♭7, il II–V–I in La♭ e il turnaround di quattro accordi maj7 che porta il nome di Dameron. Cinque ascolti guidati (il Tadd Dameron Sextet con Fats Navarro nel 1948, Miles Davis e Dameron a Parigi nel 1949, Melvin Rhyne con Peter Bernstein, Noël Akchoté e Alberto Graziani alla chitarra), esercizi su note guida, shell e drop 2 del turnaround, griglia, shell, note guida e basi a 72 e 144 BPM. Lo spartito del chord melody arriverà quando le note del tema saranno verificate.
+
 18 dicembre 2026
 ~~~~~~~~~~~~~~~~
 

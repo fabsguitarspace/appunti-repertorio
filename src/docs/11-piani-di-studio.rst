@@ -35,6 +35,7 @@ Livello 2
 - :doc:`brani/honeysuckle-rose` — AABA 32, medium swing
 - :doc:`brani/in-a-sentimental-mood` — AABA 32, ballad
 - :doc:`brani/just-friends` — ABAC 32, swing medium
+- :doc:`brani/lady-bird` — AB 16, medium swing
 - :doc:`brani/maiden-voyage` — AABA 32, crome dritte
 - :doc:`brani/misty` — AABA 32, ballad
 - :doc:`brani/my-funny-valentine` — AABA 36, ballad
