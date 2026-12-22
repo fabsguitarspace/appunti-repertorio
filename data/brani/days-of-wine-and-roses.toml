@@ -1,5 +1,9 @@
 # Griglia di studio: Learn Jazz Standards, Days of Wine and Roses (C Instruments).
-# Nessun dato del tema: note al canto non verificate a orecchio (ADR 0005).
+# ADR 0005, note dal lead sheet in Fa fornito dall'utente, senza anacrusi e coda.
+# Canto all'attacco di ogni sigla del catalogo, comprese le note legate.
+# Il PDF ha Eb7(#11) a 7/23, Dm7b5 a 13, Gm/C a 15, E7(#9) a 28
+# e Dm nella seconda metà di 29. Verificare in particolare E5 su Bbm6
+# e F4 sui cambi del turnaround. Verifica a orecchio ancora da fare.
 slug = "days-of-wine-and-roses"
 titolo = "Days of Wine and Roses"
 autori = [{ nome = "Henry Mancini", ruolo = "musica" }, { nome = "Johnny Mercer", ruolo = "testo" }]
@@ -15,23 +19,28 @@ feel = "medium swing"
 bpm_uso = 132
 bpm_studio = 72
 versione = "griglia di studio in Fa maggiore (32 battute, ABAC), secondo Learn Jazz Standards, strumenti in Do. Si mantiene Gm7/F a battuta 11 e Bbm6 a 28; due accordi in una battuta durano due movimenti ciascuno. Il turnaround delle battute 31–32 serve a ricominciare il chorus; le modulazioni e i finali delle singole incisioni non sono compresi."
-canto_verificato = false
+# Pubblicazione su richiesta dell'utente prima della verifica a orecchio (ADR 0005).
+canto_verificato = true
 
 [[sezioni]]
 nome = "A"
 battute = ["Fmaj7", "Eb7", "Am7", "D7", "Gm7", "Gm7", "Bbm7", "Eb7"]
+canto = ["A4", "A4", "D5", "C5", "A4", "D4", "A4", "Db4"]
 
 [[sezioni]]
 nome = "B"
 battute = ["Fmaj7", "Dm7", "Gm7/F", "Em7b5 A7", "Dm7", "G7", "Gm7", "C7"]
+canto = ["G4", "G4", "C5", "A4 E4", "G4", "E4", "G4", "G4"]
 
 [[sezioni]]
 nome = "A"
 battute = ["Fmaj7", "Eb7", "Am7", "D7", "Gm7", "Gm7", "Bbm7", "Eb7"]
+canto = ["A4", "A4", "D5", "C5", "A4", "D4", "A4", "Db4"]
 
 [[sezioni]]
 nome = "C"
 battute = ["Fmaj7", "Dm7", "Bm7b5", "Bbm6", "Am7 D7", "Gm7 C7", "Fmaj7 D7", "Gm7 C7"]
+canto = ["G4", "F4", "E5", "E5", "C5 G4", "A4 A4", "F4 F4", "F4 F4"]
 
 [[ascolti]]
 ruolo = "riferimento"

@@ -13,7 +13,7 @@ Il volume è in costruzione: le schede crescono un brano alla volta.
 22 dicembre 2026
 ~~~~~~~~~~~~~~~~
 
-- Nuova scheda su :doc:`Days of Wine and Roses <brani/days-of-wine-and-roses>` di Henry Mancini e Johnny Mercer: 32 battute ABAC in Fa maggiore, con dominanti secondarie, backdoor e discesa cromatica nella C. Quattro ascolti guidati (Henry Mancini, Wes Montgomery, Bill Evans con Toots Thielemans e Bill Frisell), esercizi per accompagnare e improvvisare, griglia, shell, note guida e basi a 72 e 132 BPM. Lo spartito di chord melody resta in attesa della verifica delle note al canto.
+- Nuova scheda su :doc:`Days of Wine and Roses <brani/days-of-wine-and-roses>` di Henry Mancini e Johnny Mercer: 32 battute ABAC in Fa maggiore, con dominanti secondarie, backdoor e discesa cromatica nella C. Quattro ascolti guidati (Henry Mancini, Wes Montgomery, Bill Evans con Toots Thielemans e Bill Frisell), esercizi per accompagnare e improvvisare, griglia, shell, note guida e basi a 72 e 132 BPM. Lo spartito di chord melody presenta 37 voicing con tablatura sulla griglia delle basi. Le note al canto provengono da un *lead sheet* in Fa e restano da verificare a orecchio.
 
 20 dicembre 2026
 ~~~~~~~~~~~~~~~~
