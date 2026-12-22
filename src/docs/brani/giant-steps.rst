@@ -18,7 +18,7 @@ Giant Steps
    * - Forma
      - AB 16
    * - Tonalità
-     - Si maggiore
+     - Tre centri tonali (Si maggiore, Sol maggiore e Mi♭ maggiore)
    * - Tempo e feel
      - up swing; base a 80 e a 200 BPM
    * - Livello
@@ -26,7 +26,7 @@ Giant Steps
    * - Famiglia
      - :doc:`../10-modale-moderno`
    * - Versione seguita
-     - griglia del lead sheet in Si maggiore, 16 battute senza introduzione né coda. Le prime otto battute alternano i tre centri Si, Sol e Mi♭, raggiunti da una dominante (D7, B♭7, F♯7) o da un II–V (Am7–D7, Fm7–B♭7); le ultime otto ripetono i II–V verso ciascun centro, due battute per centro. Le sigle sono quelle del lead sheet, già nelle forme del catalogo. La coda del lead sheet (Fm7–B♭7–E♭maj7 alla fine dell'ultimo tema) è omessa: le basi suonano solo il chorus. L'incisione originale è molto più veloce della base d'uso.
+     - griglia del lead sheet, 16 battute senza introduzione né coda. Le prime otto battute alternano i tre centri Si, Sol e Mi♭, raggiunti da una dominante (D7, B♭7, F♯7) o da un II–V (Am7–D7, Fm7–B♭7); le ultime otto ripetono i II–V verso ciascun centro, due battute per centro. Le sigle sono quelle del lead sheet, già nelle forme del catalogo. La coda del lead sheet (Fm7–B♭7–E♭maj7 alla fine dell'ultimo tema) è omessa: le basi suonano solo il chorus. L'incisione originale è molto più veloce della base d'uso.
 
 .. END identita
 
@@ -229,7 +229,7 @@ Il chord melody è il tema suonato da soli, con gli accordi sotto. La scheda pro
 
 Il vocabolario è in `Voicing per il chord melody <https://appunti-pratica-per-chitarra-jazz.readthedocs.io/it/latest/6-accordi.html#chord-melody-voicings>`__ negli Appunti di Pratica. L'esempio `Mettere tutto insieme: otto battute <https://appunti-pratica-per-chitarra-jazz.readthedocs.io/it/latest/6-accordi.html#mettere-tutto-insieme-otto-battute>`__ mostra il procedimento su una progressione originale.
 
-#. Trova il tema in Si maggiore sulle prime tre corde, all'ottava più acuta che ti è comoda: la melodia deve restare sempre sopra gli accordi.
+#. Trova il tema nei tre centri tonali sulle prime tre corde, all'ottava più acuta che ti è comoda: la melodia deve restare sempre sopra gli accordi.
 #. Su ogni cambio di accordo suona il voicing dello spartito qui sotto: ha la nota del tema al canto ed è scelto per muovere la mano il meno possibile. Se una forma non ti è comoda, cercane un'altra drop 2 o drop 3 con la stessa nota in cima, senza la settima al basso, senza stirare la mano su quattro tasti diversi e senza saltare corde fra le voci: si salta solo, come nel drop 3, la corda sopra il basso. Dove nessuna lo permette, lo spartito ripiega, in quest'ordine, su close position, rootless, voicing per quarte, upper structure o una forma aperta con la terza al basso. Se nemmeno così c'è una forma comoda, su un accordo maj7 con la fondamentale al canto suona la sesta al posto della settima; altrimenti porta la nota del tema un'ottava sotto.
 #. Fra un cambio e l'altro suona le note del tema da sole, o con il solo basso sotto.
 #. In 10 battute su 16 gli accordi cambiano a metà battuta: lì scegli forme drop 2 o drop 3 vicine fra loro, per non spostare la mano.

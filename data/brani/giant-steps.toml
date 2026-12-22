@@ -8,15 +8,17 @@ origine = "composizione strumentale di John Coltrane, incisa il 5 maggio 1959 ag
 famiglia = "10-modale-moderno"
 forma = "AB 16"
 livello = 3
-tonalita = "Si maggiore"
+tonalita = "Tre centri tonali (Si maggiore, Sol maggiore e Mi♭ maggiore)"
+riferimento_tema = "nei tre centri tonali"
+# Armatura degli spartiti, distinta dai tre centri tonali.
 chiave = "b major"
 feel = "up swing"
 bpm_uso = 200
 bpm_studio = 80
-versione = "griglia del lead sheet in Si maggiore, 16 battute senza introduzione né coda. Le prime otto battute alternano i tre centri Si, Sol e Mi♭, raggiunti da una dominante (D7, B♭7, F♯7) o da un II–V (Am7–D7, Fm7–B♭7); le ultime otto ripetono i II–V verso ciascun centro, due battute per centro. Le sigle sono quelle del lead sheet, già nelle forme del catalogo. La coda del lead sheet (Fm7–B♭7–E♭maj7 alla fine dell'ultimo tema) è omessa: le basi suonano solo il chorus. L'incisione originale è molto più veloce della base d'uso."
+versione = "griglia del lead sheet, 16 battute senza introduzione né coda. Le prime otto battute alternano i tre centri Si, Sol e Mi♭, raggiunti da una dominante (D7, B♭7, F♯7) o da un II–V (Am7–D7, Fm7–B♭7); le ultime otto ripetono i II–V verso ciascun centro, due battute per centro. Le sigle sono quelle del lead sheet, già nelle forme del catalogo. La coda del lead sheet (Fm7–B♭7–E♭maj7 alla fine dell'ultimo tema) è omessa: le basi suonano solo il chorus. L'incisione originale è molto più veloce della base d'uso."
 # ADR 0005: note al canto, una per accordo, ad altezza reale (E4 = prima corda a vuoto).
 # "-" = pausa, "?" = da trascrivere. Lo spartito si pubblica solo con canto_verificato = true.
-# Note dal lead sheet ricevuto il 13 dicembre 2026 (Si maggiore, 16 battute): su ogni accordo la nota che suona
+# Note dal lead sheet ricevuto il 13 dicembre 2026 (16 battute): su ogni accordo la nota che suona
 # sull'attacco, anche se legata dall'anticipo della battuta precedente (Si♭4 su E♭maj7 alle battute 3 e 9,
 # Fa♯4 su Bmaj7 alla 7, Re5 su Gmaj7 alla 11, Fa♯5 su Bmaj7 alla 13, Si♭5 su E♭maj7 alla 15).
 # Sulle dominanti al terzo movimento la nota spesso non è un suono dell'accordo: Sol su B♭7 (tredicesima),

@@ -157,10 +157,6 @@ Per tonalità
 
 - :doc:`brani/body-and-soul`
 
-**Si maggiore**
-
-- :doc:`brani/giant-steps`
-
 **Si♭ maggiore**
 
 - :doc:`brani/blue-monk`
@@ -176,6 +172,10 @@ Per tonalità
 **Sol minore**
 
 - :doc:`brani/autumn-leaves`
+
+**Tre centri tonali (Si maggiore, Sol maggiore e Mi♭ maggiore)**
+
+- :doc:`brani/giant-steps`
 
 Per tempo e feel
 ----------------

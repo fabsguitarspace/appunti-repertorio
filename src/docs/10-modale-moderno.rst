@@ -25,7 +25,7 @@ Brani
      - 2
    * - :doc:`brani/giant-steps`
      - AB 16
-     - Si maggiore
+     - Tre centri tonali (Si maggiore, Sol maggiore e Mi♭ maggiore)
      - 3
    * - :doc:`brani/maiden-voyage`
      - AABA 32

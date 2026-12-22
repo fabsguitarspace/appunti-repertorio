@@ -994,8 +994,9 @@ def block_chordmelody(t, bars):
     if run >= 4:
         rhythm.append(f"Dove un accordo dura fino a {run} battute di fila, cambia voicing sotto le note "
                       'lunghe invece di ripetere la stessa forma.')
+    riferimento = t.get('riferimento_tema', f"in {t['tonalita']}")
     steps = [
-        f"Trova il tema in {t['tonalita']} sulle prime tre corde, all'ottava più acuta che ti è comoda: "
+        f"Trova il tema {riferimento} sulle prime tre corde, all'ottava più acuta che ti è comoda: "
         'la melodia deve restare sempre sopra gli accordi.',
         ('Su ogni cambio di accordo suona il voicing dello spartito qui sotto: ha la nota del tema al '
          'canto ed è scelto per muovere la mano il meno possibile. Se una forma non ti è comoda, cercane '
