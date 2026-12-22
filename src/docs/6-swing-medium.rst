@@ -31,6 +31,10 @@ Brani
      - AABC 32
      - Sol minore
      - 1
+   * - :doc:`brani/days-of-wine-and-roses`
+     - ABAC 32
+     - Fa maggiore
+     - 2
    * - :doc:`brani/honeysuckle-rose`
      - AABA 32
      - Fa maggiore
@@ -66,6 +70,7 @@ Brani
    brani/all-of-me
    brani/all-the-things-you-are
    brani/autumn-leaves
+   brani/days-of-wine-and-roses
    brani/honeysuckle-rose
    brani/just-friends
    brani/satin-doll

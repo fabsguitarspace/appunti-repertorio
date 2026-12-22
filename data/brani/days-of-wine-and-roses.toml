@@ -1,0 +1,74 @@
+# Griglia di studio: Learn Jazz Standards, Days of Wine and Roses (C Instruments).
+# Nessun dato del tema: note al canto non verificate a orecchio (ADR 0005).
+slug = "days-of-wine-and-roses"
+titolo = "Days of Wine and Roses"
+autori = [{ nome = "Henry Mancini", ruolo = "musica" }, { nome = "Johnny Mercer", ruolo = "testo" }]
+anno = 1962
+origine = "canzone per il film omonimo del 1962; Oscar per la migliore canzone nel 1963"
+famiglia = "6-swing-medium"
+forma = "ABAC 32"
+livello = 2
+tonalita = "Fa maggiore"
+chiave = "f major"
+metro = "4/4"
+feel = "medium swing"
+bpm_uso = 132
+bpm_studio = 72
+versione = "griglia di studio in Fa maggiore (32 battute, ABAC), secondo Learn Jazz Standards, strumenti in Do. Si mantiene Gm7/F a battuta 11 e Bbm6 a 28; due accordi in una battuta durano due movimenti ciascuno. Il turnaround delle battute 31–32 serve a ricominciare il chorus; le modulazioni e i finali delle singole incisioni non sono compresi."
+canto_verificato = false
+
+[[sezioni]]
+nome = "A"
+battute = ["Fmaj7", "Eb7", "Am7", "D7", "Gm7", "Gm7", "Bbm7", "Eb7"]
+
+[[sezioni]]
+nome = "B"
+battute = ["Fmaj7", "Dm7", "Gm7/F", "Em7b5 A7", "Dm7", "G7", "Gm7", "C7"]
+
+[[sezioni]]
+nome = "A"
+battute = ["Fmaj7", "Eb7", "Am7", "D7", "Gm7", "Gm7", "Bbm7", "Eb7"]
+
+[[sezioni]]
+nome = "C"
+battute = ["Fmaj7", "Dm7", "Bm7b5", "Bbm6", "Am7 D7", "Gm7 C7", "Fmaj7 D7", "Gm7 C7"]
+
+[[ascolti]]
+ruolo = "riferimento"
+artista = "Henry Mancini, orchestra e coro"
+versione = "Our Man in Hollywood (RCA Victor, 1962)"
+youtube = "https://www.youtube.com/watch?v=8u6p_Y60YbA"
+compito = "Isola la linea cantata; ripeti ogni frase con le sue pause prima di cercarla sullo strumento. Confronta la prima metà con la seconda e riconosci la conclusione."
+
+[[ascolti]]
+ruolo = "chitarra"
+artista = "Wes Montgomery"
+versione = "Boss Guitar (Riverside, 1963), con Mel Rhyne all'organo e Jimmy Cobb alla batteria"
+youtube = "https://www.youtube.com/watch?v=lTsao5gjbZo"
+compito = "Usa questa versione come riferimento jazzistico: segui il tema, poi conta un chorus. Ascolta il rapporto fra attacchi della chitarra, pulsazione dell'organo e batteria; prova a riconoscere il ritorno alla A prima di guardare la griglia."
+
+[[ascolti]]
+ruolo = "riferimento"
+artista = "Bill Evans con Toots Thielemans"
+versione = "Affinity (Warner Bros., pubblicato nel 1979)"
+youtube = "https://www.youtube.com/watch?v=005iMoObqAQ"
+compito = "Cerca il passaggio a un nuovo centro tonale nella seconda metà; canta la frase anche quando cambia tonalità. Questa versione non segue integralmente la griglia di studio."
+
+[[ascolti]]
+ruolo = "chitarra"
+artista = "Bill Frisell"
+versione = "East/West (Nonesuch, 2005), dal vivo al Village Vanguard nel dicembre 2003"
+youtube = "https://www.youtube.com/watch?v=UcAIi_LN_yE"
+compito = "Ascolta come la chitarra lascia risuonare le note e usa il silenzio. Riconosci una frase del tema anche se mutano timbro, ritmo o accompagnamento; confrontala con la versione di Montgomery."
+
+[[collegati]]
+slug = "lady-bird"
+motivo = "la backdoor Fm7–B♭7–Cmaj7 ha lo stesso movimento di B♭m7–E♭7–Fmaj7: confronta come risolvono le voci"
+
+[[collegati]]
+slug = "just-friends"
+motivo = "il ritorno alla tonica dopo il IV minore e il ♭VII7 offre un altro contesto in cui riconoscere la cadenza backdoor"
+
+[[collegati]]
+slug = "there-will-never-be-another-you"
+motivo = "altra forma ABAC di 32 battute: confronta i finali B e C senza affidarti all'ordine delle sole sigle"

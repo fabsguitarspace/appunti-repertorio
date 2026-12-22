@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "summary": {
-    "catalog_entries": 36,
-    "sheets_found": 36,
+    "catalog_entries": 37,
+    "sheets_found": 37,
     "findings_total": 0,
     "findings_by_priority": {
       "P1": 0,
@@ -301,6 +301,35 @@
           "rimando_teoria": "2 rimando/i rilevato/i",
           "rimando_pratica": "3 rimando/i rilevato/i",
           "chord_melody": "Il tema è una linea di crome quasi continua che attraversa due accordi per battuta: un voicing a ogni sigla interromperebbe il fraseggio e non renderebbe riconoscibile il tema. La scheda mette a fuoco orecchio, forma, guide tones e linee sui II–V."
+        }
+      }
+    },
+    {
+      "slug": "days-of-wine-and-roses",
+      "title": "Days of Wine and Roses",
+      "family": "6-swing-medium",
+      "difficulty_level": 2,
+      "criteria": {
+        "struttura": "conforme",
+        "contenuti_narrativi": "conforme",
+        "fonti_storia": "conforme",
+        "ascolti": "conforme",
+        "rimando_teoria": "conforme",
+        "rimando_pratica": "conforme",
+        "chord_melody": "metodo senza partitura verificata",
+        "risorse": "conforme",
+        "brani_collegati": "conforme"
+      },
+      "evidence": {
+        "historical_source_links": 6,
+        "reference_listenings": 2,
+        "guitar_listenings": 2,
+        "theory_links": 3,
+        "practice_links": 4,
+        "related_titles": 3,
+        "notes": {
+          "rimando_teoria": "3 rimando/i rilevato/i",
+          "rimando_pratica": "4 rimando/i rilevato/i"
         }
       }
     },

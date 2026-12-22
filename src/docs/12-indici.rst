@@ -64,6 +64,7 @@ Per forma
 
 - :doc:`brani/all-of-me`
 - :doc:`brani/black-orpheus`
+- :doc:`brani/days-of-wine-and-roses`
 - :doc:`brani/just-friends`
 - :doc:`brani/ornithology`
 - :doc:`brani/there-will-never-be-another-you`
@@ -108,6 +109,7 @@ Per tonalità
 
 - :doc:`brani/blues-for-alice`
 - :doc:`brani/confirmation`
+- :doc:`brani/days-of-wine-and-roses`
 - :doc:`brani/honeysuckle-rose`
 - :doc:`brani/nows-the-time`
 - :doc:`brani/scrapple-from-the-apple`
@@ -210,6 +212,7 @@ Per tempo e feel
 - :doc:`brani/blue-monk`
 - :doc:`brani/blues-for-alice`
 - :doc:`brani/c-jam-blues`
+- :doc:`brani/days-of-wine-and-roses`
 - :doc:`brani/honeysuckle-rose`
 - :doc:`brani/lady-bird`
 - :doc:`brani/nows-the-time`
@@ -255,6 +258,7 @@ Per livello
 
 - :doc:`brani/all-the-things-you-are`
 - :doc:`brani/black-orpheus`
+- :doc:`brani/days-of-wine-and-roses`
 - :doc:`brani/footprints`
 - :doc:`brani/honeysuckle-rose`
 - :doc:`brani/in-a-sentimental-mood`
