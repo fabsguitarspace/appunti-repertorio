@@ -1,0 +1,59 @@
+# Lead sheet in Re minore fornito dall’utente, Alone Together.pdf, p. 1.
+# Note al canto sui cambi, comprese le legature. Anacrusi e coda escluse.
+slug = "alone-together"
+titolo = "Alone Together"
+autori = [{ nome = "Arthur Schwartz", ruolo = "musica" }, { nome = "Howard Dietz", ruolo = "testo" }]
+anno = 1932
+origine = "canzone presentata da Jean Sargent nella rivista di Broadway Flying Colors"
+famiglia = "6-swing-medium"
+forma = "AABA′ 44"
+livello = 3
+tonalita = "Re minore"
+chiave = "d minor"
+feel = "medium swing"
+bpm_uso = 126
+bpm_studio = 72
+versione = "riduzione del lead sheet in Re minore a 126 BPM. Le due A durano 14 battute ciascuna, il ponte e la ripresa otto ciascuno. I minori senza settima diventano m7 e le dominanti perdono le alterazioni della nona. Due sigle si dividono la battuta a metà. Le basi ripetono il giro senza anacrusi né coda."
+canto_verificato = false
+
+[[sezioni]]
+nome = "A"
+battute = ["Dm7","Em7b5 A7","Dm7","Em7b5 A7","Dm7","Am7b5 D7","Gm7","Gm7","Bm7 E7","Gm7 C7","Fmaj7","Em7 A7","Dmaj7","Dmaj7"]
+canto = ["F4","E4 E4","E4","A4 A4","A4","A4 A4","A4","D5","E5 E5","C5 C5","A4","A4 A4","F#4","F#4"]
+
+[[sezioni]]
+nome = "A"
+battute = ["Dm7","Em7b5 A7","Dm7","Em7b5 A7","Dm7","Am7b5 D7","Gm7","Gm7","Bm7 E7","Gm7 C7","Fmaj7","Em7 A7","Dmaj7","Dmaj7"]
+canto = ["F4","E4 E4","E4","A4 A4","A4","A4 A4","A4","D5","E5 E5","C5 C5","A4","A4 A4","F#4","F#4"]
+
+[[sezioni]]
+nome = "B"
+battute = ["Am7b5","D7","Gm7","Gm7","Gm7b5","C7","Fmaj7","Em7b5 A7"]
+canto = ["C5","C5","Bb4","Bb4","Bb4","Bb4","A4","G4 G4"]
+
+[[sezioni]]
+nome = "A′"
+battute = ["Dm7","Em7b5 A7","Dm7","Em7b5 A7","Dm7","Bb7 A7","Dm7","E7 A7"]
+canto = ["F4","E4 E4","E4","A4 A4","A4","F5 F5","D5","D5 -"]
+
+[[ascolti]]
+ruolo = "riferimento"
+artista = "Chet Baker"
+versione = "Alone Together, da Chet (Riverside, 1959), versione mono rimasterizzata nel 2023"
+youtube = "https://www.youtube.com/watch?v=EssmF0evMlk"
+compito = "Parti dal primo tempo del tema. Canta la chiusa della prima A e batti due volte il primo movimento delle battute in Re maggiore. Che cosa senti al posto della ripartenza in minore dopo la seconda A?"
+
+[[ascolti]]
+ruolo = "chitarra"
+artista = "Jim Hall e Ron Carter"
+versione = "Alone Together (Live), dall’album Alone Together (Milestone, 1973)"
+youtube = "https://www.youtube.com/watch?v=L8ydrWnTRuM"
+compito = "Segui il contrabbasso fino all’arrivo in Sol minore nel ponte. Riascolta le stesse quattro battute concentrandoti sulla chitarra. Batti soltanto gli attacchi degli accordi di Hall e conserva le pause."
+
+[[collegati]]
+slug = "autumn-leaves"
+motivo = "confronta le cadenze nel relativo maggiore e nella tonalità minore con l’arrivo inatteso in Re maggiore alla battuta 13 di Alone Together"
+
+[[collegati]]
+slug = "just-friends"
+motivo = "suona il passaggio da Cmaj7 a Cm7 e trasportalo un tono sopra per ritrovare la giunzione fra le due A"

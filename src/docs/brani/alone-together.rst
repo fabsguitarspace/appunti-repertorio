@@ -1,0 +1,221 @@
+.. _brano-alone-together:
+
+Alone Together
+==============
+
+.. BEGIN identita: generato da scripts/generate_standards.py, non modificare a mano
+
+.. list-table::
+   :widths: 25 75
+   :class: scheda-identita
+
+   * - Autori
+     - Arthur Schwartz (musica); Howard Dietz (testo)
+   * - Anno
+     - 1932
+   * - Origine
+     - canzone presentata da Jean Sargent nella rivista di Broadway Flying Colors
+   * - Forma
+     - AABA′ 44
+   * - Tonalità
+     - Re minore
+   * - Tempo e feel
+     - medium swing; base a 72 e a 126 BPM
+   * - Livello
+     - 3
+   * - Famiglia
+     - :doc:`../6-swing-medium`
+   * - Versione seguita
+     - riduzione del lead sheet in Re minore a 126 BPM. Le due A durano 14 battute ciascuna, il ponte e la ripresa otto ciascuno. I minori senza settima diventano m7 e le dominanti perdono le alterazioni della nona. Due sigle si dividono la battuta a metà. Le basi ripetono il giro senza anacrusi né coda.
+
+.. END identita
+
+Perché studiarlo
+----------------
+
+Suona la prima A e fermati quando senti di essere tornato a casa. Se sei sul Re maggiore della battuta 13, hai ancora due battute da suonare prima che ricominci il tema in Re minore. Imparare a distinguere questi due arrivi ti permette di orientarti senza contare fino a 44.
+
+Storia e contesto
+-----------------
+
+Il 15 settembre 1932, all’Imperial Theatre di New York, Jean Sargent presentò *Alone Together* nella rivista *Flying Colors*. Mentre cantava, Clifton Webb e Tamara Geva ballavano. Per la storia del debutto vedi `JazzStandards.com <https://www.jazzstandards.com/compositions-0/alonetogether.htm>`__.
+
+Nei due ascolti qui sotto cambia il modo di seguire il dialogo fra le voci. Con Baker cerca dove finisce la frase della tromba. Nel duo di Hall e Carter prova a seguire la linea del basso anche quando la chitarra prende la parola.
+
+Ascolti guidati
+---------------
+
+.. BEGIN ascolti: generato da scripts/generate_standards.py, non modificare a mano
+
+- **Chet Baker** — Alone Together, da Chet (Riverside, 1959), versione mono rimasterizzata nel 2023 (versione di riferimento).
+
+  `Ascolta su YouTube <https://www.youtube.com/watch?v=EssmF0evMlk>`__
+
+  **Compito.** Parti dal primo tempo del tema. Canta la chiusa della prima A e batti due volte il primo movimento delle battute in Re maggiore. Che cosa senti al posto della ripartenza in minore dopo la seconda A?
+
+- **Jim Hall e Ron Carter** — Alone Together (Live), dall’album Alone Together (Milestone, 1973) (versione per chitarra).
+
+  `Ascolta su YouTube <https://www.youtube.com/watch?v=L8ydrWnTRuM>`__
+
+  **Compito.** Segui il contrabbasso fino all’arrivo in Sol minore nel ponte. Riascolta le stesse quattro battute concentrandoti sulla chitarra. Batti soltanto gli attacchi degli accordi di Hall e conserva le pause.
+
+.. END ascolti
+
+Imparare la melodia a orecchio
+------------------------------
+
+Canta l’attacco con Baker. Isola la breve levare e appoggia il piede sul primo tempo che segue. Cerca la frase su una corda sola, poi spegni il disco e ripetila conservando le pause.
+
+Dividi la prima A in **4 + 4 + 4 + 2**. Canta le ultime due battute prima con la ripartenza della seconda A e poi con l’ingresso del ponte. Nel ponte batti i quarti mentre canti le terzine. Alla ripresa, dopo quattro battute, prova a cantare il finale senza tornare alla frase lunga della prima A.
+
+Mappa della forma
+-----------------
+
+.. BEGIN forma: generato da scripts/generate_standards.py, non modificare a mano
+
+**A** — 14 battute
+
+    | Dm7 | Em7♭5 A7 | Dm7 | Em7♭5 A7 |
+    | Dm7 | Am7♭5 D7 | Gm7 | Gm7 |
+    | Bm7 E7 | Gm7 C7 | Fmaj7 | Em7 A7 |
+    | Dmaj7 | Dmaj7 |
+
+**A** — 14 battute
+
+    | Dm7 | Em7♭5 A7 | Dm7 | Em7♭5 A7 |
+    | Dm7 | Am7♭5 D7 | Gm7 | Gm7 |
+    | Bm7 E7 | Gm7 C7 | Fmaj7 | Em7 A7 |
+    | Dmaj7 | Dmaj7 |
+
+**B** — 8 battute
+
+    | Am7♭5 | D7 | Gm7 | Gm7 |
+    | Gm7♭5 | C7 | Fmaj7 | Em7♭5 A7 |
+
+**A′** — 8 battute
+
+    | Dm7 | Em7♭5 A7 | Dm7 | Em7♭5 A7 |
+    | Dm7 | B♭7 A7 | Dm7 | E7 A7 |
+
+.. image:: ../_static/music/alone-together-griglia.*
+   :width: 100%
+   :alt: Alone Together: forma e sigle, senza melodia
+
+.. END forma
+
+Lettura armonica
+----------------
+
+**Battute 1–8.** Em7♭5–A7 torna due volte a Dm7. Alla 6 trasporta la coppia una quarta sopra. Am7♭5–D7 porta a Gm7, dove il basso si ferma per due battute. Sulla chitarra segui il Fa♯ di D7 che sale a Sol.
+
+**Battute 9–14 e 23–28.** Bm7–E7 suggerisce un arrivo in La. Invece il Sol♯ di E7 scende a Sol e parte Gm7–C7 verso Fmaj7. Su Em7–A7 il Si naturale prepara il modo maggiore. Ascolta il Fa♯ di Dmaj7 e abbassalo a Fa quando ricomincia Dm7 alla 15. Alla 29 lo stesso punto della forma apre il ponte con Am7♭5.
+
+**Ponte, battute 29–36.** Am7♭5–D7 occupa due battute intere per arrivare a Gm7. Alla 33 abbassa il Re a Re♭ per ottenere Gm7♭5. Il successivo C7 risolve su Fmaj7. Confronta il Si♭ di Em7♭5 alla 36 con il Si naturale di Em7 alla 12. Per approfondire vedi `La tonalità minore <https://appunti-di-teoria-e-armonia-per-chitarra-jazz.readthedocs.io/it/latest/6-armonia-funzionale.html#tonalita-minore-un-sistema-non-stabile>`__ negli Appunti di Teoria.
+
+**Ripresa, battute 37–44.** Alla 42 il basso scende da Si♭ a La e Dm7 arriva già alla 43. E7–A7 rilancia il giro. Per finire senza coda, tieni il Re minore della 43 anche alla 44.
+
+**Variante.** La `griglia di Learn Jazz Standards <https://www.learnjazzstandards.com/wp-content/uploads/chord_charts/Alone_Together_C_Instruments.pdf>`__ usa Em7♭5–A7 anche alla 12 e alla 26 e lascia Dmaj7 già alla 14 per preparare la ripresa. Nelle basi della scheda il Re maggiore dura due battute in entrambe le A.
+
+Accompagnamento
+---------------
+
+.. BEGIN accompagnamento: generato da scripts/generate_standards.py, non modificare a mano
+
+.. image:: ../_static/music/alone-together-shell.*
+   :width: 100%
+   :alt: Alone Together: accompagnamento con shell
+
+.. raw:: html
+
+   <audio controls class="audio-controls" preload="none" aria-label="Alone Together, accompagnamento con shell a 72 BPM">
+     <source src="../_static/music/alone-together-shell.mp3" type="audio/mpeg">
+   </audio>
+
+.. END accompagnamento
+
+Alle battute 5–8 suona sul primo movimento e aggiungi un attacco sul terzo soltanto alla 6. Tieni il Do in una voce interna da Am7♭5 a D7, poi scendi a Si♭ su Gm7. Ripeti il gesto alle 29–31, lasciando quattro movimenti a ogni accordo.
+
+Chord melody
+------------
+
+.. BEGIN chordmelody: generato da scripts/generate_standards.py, non modificare a mano
+
+Il chord melody è il tema suonato da soli, con gli accordi sotto. La scheda non contiene né la melodia né un arrangiamento: lo costruisci tu, partendo dal tema imparato a orecchio, e resta un lavoro tuo.
+
+Il vocabolario è in `Voicing per il chord melody <https://appunti-pratica-per-chitarra-jazz.readthedocs.io/it/latest/6-accordi.html#chord-melody-voicings>`__ negli Appunti di Pratica. L'esempio `Mettere tutto insieme: otto battute <https://appunti-pratica-per-chitarra-jazz.readthedocs.io/it/latest/6-accordi.html#mettere-tutto-insieme-otto-battute>`__ mostra il procedimento su una progressione originale.
+
+#. Trova il tema in Re minore sulle prime tre corde, all'ottava più acuta che ti è comoda: la melodia deve restare sempre sopra gli accordi.
+#. Su ogni cambio di accordo cerca un voicing drop 2 o drop 3 che abbia la nota del tema al canto e non la settima al basso. Se la nota del tema non è un suono dell'accordo, è una tensione: la nona (o ♭9, ♯9) prende il posto della fondamentale, l'undicesima o la tredicesima (o ♯11, ♭13) quello della quinta.
+#. Fra un cambio e l'altro suona le note del tema da sole, o con il solo basso sotto.
+#. In 17 battute su 44 gli accordi cambiano a metà battuta: lì scegli forme drop 2 o drop 3 vicine fra loro, per non spostare la mano.
+#. Studialo lento ma in tempo: accordi sui tempi forti e sulle note lunghe, note singole sulle crome.
+
+**Compito.** Arrangia la prima sezione A (14 battute), con un accordo su ogni cambio, e suonala senza base, lentamente e senza fermarti.
+
+**Verifica.** La nota più acuta di ogni accordo è sempre quella del tema? Chi ascolta riconosce il brano senza la base?
+
+.. END chordmelody
+
+Prova prima le battute 12–15. Lascia risuonare il Fa♯ sulle due battute di Dmaj7. Alleggerisci le voci interne per far sentire la levare che riporta al Fa naturale. Alla 42 prova a tenere il Fa acuto mentre il basso scende da Si♭ a La. Su A7 quel Fa è la tredicesima minore.
+
+Linee per improvvisare
+----------------------
+
+.. BEGIN guide: generato da scripts/generate_standards.py, non modificare a mano
+
+.. image:: ../_static/music/alone-together-guide-tones.*
+   :width: 100%
+   :alt: Alone Together: guide tones
+
+.. raw:: html
+
+   <audio controls class="audio-controls" preload="none" aria-label="Alone Together, guide tones a 72 BPM">
+     <source src="../_static/music/alone-together-guide-tones.mp3" type="audio/mpeg">
+   </audio>
+
+.. END guide
+
+Alla battuta 6 suona Sol e Fa♯ come due minime, poi atterra su Sol alla 7. Sono la settima di Am7♭5, la terza di D7 e la fondamentale di Gm7. Nel ponte allarga la stessa cellula a tre battute, dalla 29 alla 31. Alla 33 riparti un tono sotto con Fa–Mi e chiudi su Fa alla 35. Ripeti anticipando il Mi di una croma.
+
+Base per suonare
+----------------
+
+.. BEGIN base: generato da scripts/generate_standards.py, non modificare a mano
+
+**Studio, 72 BPM, un chorus.**
+
+.. raw:: html
+
+   <audio controls class="audio-controls" preload="none" aria-label="Alone Together, base a 72 BPM">
+     <source src="../_static/music/alone-together-base-studio.mp3" type="audio/mpeg">
+   </audio>
+
+**Uso, 126 BPM, due chorus.**
+
+.. raw:: html
+
+   <audio controls class="audio-controls" preload="none" aria-label="Alone Together, base a 126 BPM">
+     <source src="../_static/music/alone-together-base.mp3" type="audio/mpeg">
+   </audio>
+
+.. END base
+
+Dopo la battuta di conteggio entra sul primo Dm7. A 72 BPM canta le fondamentali solo nei punti di arrivo, alle battute 7, 11 e 13 di ciascuna A lunga. A 126 BPM accompagna il primo chorus e improvvisa sul secondo. Usa E7–A7 alla 44 come segnale per cambiare ruolo.
+
+Piano di studio
+---------------
+
+#. **Forma.** Canta sul disco e indica con la mano gli ingressi alle battute 15, 29 e 37. Ripeti senza griglia e controlla che il ponte inizi dopo la seconda chiusa maggiore.
+#. **Accordi.** Registra le battute 9–16 a 72 BPM. Riascolta il passaggio da Fa♯ a Fa e verifica che la nuova A parta dopo otto pulsazioni di Dmaj7.
+#. **Ponte.** Suona le battute 29–36 tenendo il piede sui quarti. Canta le terzine sopra gli accordi e controlla che il Re minore cada sul primo tempo della 37.
+#. **Due chorus.** Alterna accompagnamento e assolo a 126 BPM. Riascolta la registrazione e individua entrambe le discese Si♭–La della battuta 42.
+
+Brani collegati
+---------------
+
+.. BEGIN collegati: generato da scripts/generate_standards.py, non modificare a mano
+
+- :doc:`Autumn Leaves <autumn-leaves>`: confronta le cadenze nel relativo maggiore e nella tonalità minore con l’arrivo inatteso in Re maggiore alla battuta 13 di Alone Together.
+- :doc:`Just Friends <just-friends>`: suona il passaggio da Cmaj7 a Cm7 e trasportalo un tono sopra per ritrovare la giunzione fra le due A.
+
+.. END collegati

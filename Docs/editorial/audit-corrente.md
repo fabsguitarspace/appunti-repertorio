@@ -2,7 +2,7 @@
 
 Generato in modo deterministico da `scripts/audit_repertorio.py`. Il report registra evidenze osservabili; non assegna punteggi e non certifica la correttezza o la qualità musicale.
 
-Schede nel catalogo: **37** · schede RST: **37** · lacune rilevate: **0**.
+Schede nel catalogo: **38** · schede RST: **38** · lacune rilevate: **0**.
 
 ## Matrice comparativa
 
@@ -12,6 +12,7 @@ Schede nel catalogo: **37** · schede RST: **37** · lacune rilevate: **0**.
 |---|---|---|---|---|---|---|---|---|---|
 | All of Me | OK | OK | OK | OK | OK | OK | PARTITURA OK | OK | OK |
 | All the Things You Are | OK | OK | OK | OK | OK | OK | PARTITURA OK | OK | OK |
+| Alone Together | OK | OK | OK | OK | OK | OK | DA VERIFICARE | OK | OK |
 | Autumn Leaves | OK | OK | OK | OK | OK | OK | PARTITURA OK | OK | OK |
 | Black Orpheus (Manhã de Carnaval) | OK | OK | OK | OK | OK | OK | PARTITURA OK | OK | OK |
 | Blue Bossa | OK | OK | OK | OK | OK | OK | PARTITURA OK | OK | OK |

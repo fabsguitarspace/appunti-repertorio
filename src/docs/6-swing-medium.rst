@@ -27,6 +27,10 @@ Brani
      - AABA 36
      - La♭ maggiore
      - 2
+   * - :doc:`brani/alone-together`
+     - AABA′ 44
+     - Re minore
+     - 3
    * - :doc:`brani/autumn-leaves`
      - AABC 32
      - Sol minore
@@ -69,6 +73,7 @@ Brani
 
    brani/all-of-me
    brani/all-the-things-you-are
+   brani/alone-together
    brani/autumn-leaves
    brani/days-of-wine-and-roses
    brani/honeysuckle-rose

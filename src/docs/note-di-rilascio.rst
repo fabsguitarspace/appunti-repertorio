@@ -10,6 +10,11 @@ Qui trovi che cosa è stato aggiunto o cambiato in ogni versione degli Appunti d
 
 Il volume è in costruzione: le schede crescono un brano alla volta.
 
+23 dicembre 2026
+~~~~~~~~~~~~~~~~
+
+- :doc:`Alone Together <brani/alone-together>` di Arthur Schwartz e Howard Dietz. Forma di 44 battute in Re minore, ascolti di Chet Baker e del duo Jim Hall e Ron Carter, esercizi sulle due chiuse in maggiore e basi a 72 e 126 BPM.
+
 22 dicembre 2026
 ~~~~~~~~~~~~~~~~
 

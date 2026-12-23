@@ -46,6 +46,10 @@ Per forma
 
 - :doc:`brani/wave`
 
+**AABA′ 44**
+
+- :doc:`brani/alone-together`
+
 **AABC 32**
 
 - :doc:`brani/autumn-leaves`
@@ -147,6 +151,7 @@ Per tonalità
 
 **Re minore**
 
+- :doc:`brani/alone-together`
 - :doc:`brani/summertime`
 
 **Re sospeso (modale)**
@@ -208,6 +213,7 @@ Per tempo e feel
 
 - :doc:`brani/all-of-me`
 - :doc:`brani/all-the-things-you-are`
+- :doc:`brani/alone-together`
 - :doc:`brani/autumn-leaves`
 - :doc:`brani/blue-monk`
 - :doc:`brani/blues-for-alice`
@@ -277,6 +283,7 @@ Per livello
 
 **Livello 3**
 
+- :doc:`brani/alone-together`
 - :doc:`brani/blues-for-alice`
 - :doc:`brani/body-and-soul`
 - :doc:`brani/confirmation`

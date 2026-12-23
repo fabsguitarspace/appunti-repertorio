@@ -51,6 +51,7 @@ Livello 2
 Livello 3
 ---------
 
+- :doc:`brani/alone-together` — AABA′ 44, medium swing
 - :doc:`brani/blues-for-alice` — blues 12, medium swing
 - :doc:`brani/body-and-soul` — AABA 32, ballad
 - :doc:`brani/confirmation` — AABA 32, up swing
