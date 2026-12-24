@@ -2,7 +2,7 @@
 
 Generato in modo deterministico da `scripts/audit_repertorio.py`. Il report registra evidenze osservabili; non assegna punteggi e non certifica la correttezza o la qualità musicale.
 
-Schede nel catalogo: **38** · schede RST: **38** · lacune rilevate: **0**.
+Schede nel catalogo: **40** · schede RST: **40** · lacune rilevate: **0**.
 
 ## Matrice comparativa
 
@@ -20,6 +20,7 @@ Schede nel catalogo: **38** · schede RST: **38** · lacune rilevate: **0**.
 | Blues for Alice | OK | OK | OK | OK | OK | OK | ECCEZIONE | OK | OK |
 | Body and Soul | OK | OK | OK | OK | OK | OK | PARTITURA OK | OK | OK |
 | C Jam Blues | OK | OK | OK | OK | OK | OK | DA VERIFICARE | OK | OK |
+| Christmas Time Is Here | OK | OK | OK | OK | OK | OK | DA VERIFICARE | OK | OK |
 | Confirmation | OK | OK | OK | OK | OK | OK | ECCEZIONE | OK | OK |
 | Days of Wine and Roses | OK | OK | OK | OK | OK | OK | PARTITURA OK | OK | OK |
 | Footprints | OK | OK | OK | OK | OK | OK | PARTITURA OK | OK | OK |
@@ -44,6 +45,7 @@ Schede nel catalogo: **38** · schede RST: **38** · lacune rilevate: **0**.
 | Stella by Starlight | OK | OK | OK | OK | OK | OK | PARTITURA OK | OK | OK |
 | Summertime | OK | OK | OK | OK | OK | OK | PARTITURA OK | OK | OK |
 | Take the “A” Train | OK | OK | OK | OK | OK | OK | PARTITURA OK | OK | OK |
+| The Christmas Song | OK | OK | OK | OK | OK | OK | DA VERIFICARE | OK | OK |
 | The Girl from Ipanema | OK | OK | OK | OK | OK | OK | PARTITURA OK | OK | OK |
 | There Will Never Be Another You | OK | OK | OK | OK | OK | OK | PARTITURA OK | OK | OK |
 | Tune Up | OK | OK | OK | OK | OK | OK | ECCEZIONE | OK | OK |

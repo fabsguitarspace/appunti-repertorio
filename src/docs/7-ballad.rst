@@ -23,6 +23,10 @@ Brani
      - AABA 32
      - Re♭ maggiore
      - 3
+   * - :doc:`brani/christmas-time-is-here`
+     - AABA 32
+     - Fa maggiore
+     - 2
    * - :doc:`brani/in-a-sentimental-mood`
      - AABA 32
      - Fa maggiore (Re minore)
@@ -39,14 +43,20 @@ Brani
      - ABCD 32
      - Si♭ maggiore
      - 3
+   * - :doc:`brani/the-christmas-song`
+     - AABA 32
+     - Fa maggiore
+     - 3
 
 .. toctree::
    :hidden:
 
    brani/body-and-soul
+   brani/christmas-time-is-here
    brani/in-a-sentimental-mood
    brani/misty
    brani/my-funny-valentine
    brani/stella-by-starlight
+   brani/the-christmas-song
 
 .. END brani

@@ -31,6 +31,7 @@ Livello 2
 
 - :doc:`brani/all-the-things-you-are` — AABA 36, medium swing
 - :doc:`brani/black-orpheus` — ABAC 32, bossa
+- :doc:`brani/christmas-time-is-here` — AABA 32, jazz waltz
 - :doc:`brani/days-of-wine-and-roses` — ABAC 32, medium swing
 - :doc:`brani/footprints` — blues 24, jazz waltz
 - :doc:`brani/honeysuckle-rose` — AABA 32, medium swing
@@ -60,6 +61,7 @@ Livello 3
 - :doc:`brani/oleo` — AABA 32, up swing
 - :doc:`brani/ornithology` — ABAC 32, up swing
 - :doc:`brani/stella-by-starlight` — ABCD 32, ballad
+- :doc:`brani/the-christmas-song` — AABA 32, ballad
 - :doc:`brani/wave` — AABA 44, bossa
 
 .. END piani

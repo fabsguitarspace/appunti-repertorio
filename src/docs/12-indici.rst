@@ -21,6 +21,7 @@ Per forma
 **AABA 32**
 
 - :doc:`brani/body-and-soul`
+- :doc:`brani/christmas-time-is-here`
 - :doc:`brani/confirmation`
 - :doc:`brani/honeysuckle-rose`
 - :doc:`brani/i-got-rhythm`
@@ -32,6 +33,7 @@ Per forma
 - :doc:`brani/scrapple-from-the-apple`
 - :doc:`brani/so-what`
 - :doc:`brani/take-the-a-train`
+- :doc:`brani/the-christmas-song`
 
 **AABA 36**
 
@@ -112,11 +114,13 @@ Per tonalità
 **Fa maggiore**
 
 - :doc:`brani/blues-for-alice`
+- :doc:`brani/christmas-time-is-here`
 - :doc:`brani/confirmation`
 - :doc:`brani/days-of-wine-and-roses`
 - :doc:`brani/honeysuckle-rose`
 - :doc:`brani/nows-the-time`
 - :doc:`brani/scrapple-from-the-apple`
+- :doc:`brani/the-christmas-song`
 - :doc:`brani/the-girl-from-ipanema`
 
 **Fa maggiore (Re minore)**
@@ -192,6 +196,7 @@ Per tempo e feel
 - :doc:`brani/misty`
 - :doc:`brani/my-funny-valentine`
 - :doc:`brani/stella-by-starlight`
+- :doc:`brani/the-christmas-song`
 
 **bossa**
 
@@ -207,6 +212,7 @@ Per tempo e feel
 
 **jazz waltz**
 
+- :doc:`brani/christmas-time-is-here`
 - :doc:`brani/footprints`
 
 **medium swing**
@@ -264,6 +270,7 @@ Per livello
 
 - :doc:`brani/all-the-things-you-are`
 - :doc:`brani/black-orpheus`
+- :doc:`brani/christmas-time-is-here`
 - :doc:`brani/days-of-wine-and-roses`
 - :doc:`brani/footprints`
 - :doc:`brani/honeysuckle-rose`
@@ -292,6 +299,7 @@ Per livello
 - :doc:`brani/oleo`
 - :doc:`brani/ornithology`
 - :doc:`brani/stella-by-starlight`
+- :doc:`brani/the-christmas-song`
 - :doc:`brani/wave`
 
 .. END indici

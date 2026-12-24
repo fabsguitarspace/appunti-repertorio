@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "summary": {
-    "catalog_entries": 38,
-    "sheets_found": 38,
+    "catalog_entries": 40,
+    "sheets_found": 40,
     "findings_total": 0,
     "findings_by_priority": {
       "P1": 0,
@@ -300,6 +300,35 @@
         "notes": {
           "rimando_teoria": "3 rimando/i rilevato/i",
           "rimando_pratica": "5 rimando/i rilevato/i"
+        }
+      }
+    },
+    {
+      "slug": "christmas-time-is-here",
+      "title": "Christmas Time Is Here",
+      "family": "7-ballad",
+      "difficulty_level": 2,
+      "criteria": {
+        "struttura": "conforme",
+        "contenuti_narrativi": "conforme",
+        "fonti_storia": "conforme",
+        "ascolti": "conforme",
+        "rimando_teoria": "conforme",
+        "rimando_pratica": "conforme",
+        "chord_melody": "metodo senza partitura verificata",
+        "risorse": "conforme",
+        "brani_collegati": "conforme"
+      },
+      "evidence": {
+        "historical_source_links": 2,
+        "reference_listenings": 2,
+        "guitar_listenings": 1,
+        "theory_links": 1,
+        "practice_links": 2,
+        "related_titles": 2,
+        "notes": {
+          "rimando_teoria": "1 rimando/i rilevato/i",
+          "rimando_pratica": "2 rimando/i rilevato/i"
         }
       }
     },
@@ -1001,6 +1030,35 @@
         "notes": {
           "rimando_teoria": "1 rimando/i rilevato/i",
           "rimando_pratica": "4 rimando/i rilevato/i"
+        }
+      }
+    },
+    {
+      "slug": "the-christmas-song",
+      "title": "The Christmas Song",
+      "family": "7-ballad",
+      "difficulty_level": 3,
+      "criteria": {
+        "struttura": "conforme",
+        "contenuti_narrativi": "conforme",
+        "fonti_storia": "conforme",
+        "ascolti": "conforme",
+        "rimando_teoria": "conforme",
+        "rimando_pratica": "conforme",
+        "chord_melody": "metodo senza partitura verificata",
+        "risorse": "conforme",
+        "brani_collegati": "conforme"
+      },
+      "evidence": {
+        "historical_source_links": 1,
+        "reference_listenings": 1,
+        "guitar_listenings": 1,
+        "theory_links": 1,
+        "practice_links": 2,
+        "related_titles": 2,
+        "notes": {
+          "rimando_teoria": "1 rimando/i rilevato/i",
+          "rimando_pratica": "2 rimando/i rilevato/i"
         }
       }
     },

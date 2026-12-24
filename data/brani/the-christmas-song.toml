@@ -1,0 +1,60 @@
+# Hal Leonard, Jazz Play-Along 66, C version, pp. 6–7, solo esposizione.
+# Attacchi e note tenute sui cambi. Il trattino indica silenzio.
+slug = "the-christmas-song"
+titolo = "The Christmas Song"
+autori = [{nome = "Mel Tormé", ruolo = "musica e testo"}, {nome = "Robert Wells", ruolo = "musica e testo"}]
+anno = 1945
+origine = "canzone natalizia nota anche come Chestnuts Roasting on an Open Fire, incisa da Nat King Cole nel 1946"
+famiglia = "7-ballad"
+forma = "AABA 32"
+livello = 3
+tonalita = "Fa maggiore"
+chiave = "f major"
+feel = "ballad"
+bpm_studio = 52
+bpm_uso = 68
+versione = "riduzione per lo studio del primo chorus per strumenti in Do (C Version, Hal Leonard, Jazz Play-Along 66, pp. 6–7), in Fa maggiore. Il foglio indica slow swing. Le basi adottano il basso in due e tempi scelti per lo studio. Sono esclusi il solo sul ponte e il finale esteso."
+canto_verificato = false
+
+[[sezioni]]
+nome = "A1"
+battute = ["F6 Bb7","Am7 Gm7 C7","F6 Em7b5 A7","Dm7 Bm7b5 Bbm6","Dm7/A Bbm6","Am7 Bm7b5 E7","Amaj7 Bbm7 Eb7","Abmaj7 Gm7 C7"]
+movimenti = {"4" = [1,1,2]}
+canto = ["F4 E5","A4 A4 A4","F4 C5 A4","F4 F4 F4","F4 G4","A4 E5 D5","C#5 Eb5 C5","C5 C5 A4"]
+
+[[sezioni]]
+nome = "A2"
+battute = ["Bm7b5 Bb7","Am7 Gm7 C7","F6 Em7b5 A7","Bbmaj7 Bbm7/Eb","Dm7 Eb7","Dm7 Bm7b5 E7","Am7 D7 Gm7 Gm7/C","F6"]
+canto = ["F4 E5","A4 A4 A4","F4 C5 A4","F4 F4","F4 G4","A4 E5 F5","C5 D5 F4 F4","F4"]
+
+[[sezioni]]
+nome = "B"
+battute = ["Cm7 F7","Dm7 G7","Cm7 F7","Bbmaj7","Bbm7 Eb7","Abmaj7","Dm7/G G7","Gm7/C C7"]
+canto = ["Eb5 Eb5","C5 C5","Eb5 Eb5","C5","Db5 Db5","Bb4","G4 G4","G4 G4"]
+
+[[sezioni]]
+nome = "A3"
+battute = ["F6 Bb7","Am7 Gm7 C7","F6 Em7b5 A7","Bbmaj7 Bbm7/Eb","Dm7 Eb7","Dm7 Bm7b5 E7","Am7 D7 Gm7 C7","F6"]
+canto = ["F4 E5","A4 A4 A4","F4 C5 A4","F4 F4","- G4","A4 E5 F5","C5 F4 F4 G4","F4"]
+
+[[ascolti]]
+ruolo = "riferimento"
+artista = "Nat King Cole"
+versione = "The Christmas Song (Merry Christmas to You), versione stereo del 1961 con l’orchestra diretta da Ralph Carmichael"
+youtube = "https://www.youtube.com/watch?v=oGoFhyVtQfE"
+compito = "Parti dalla voce. Al secondo attacco del tema continua a cantare mentalmente la prima A e alza la mano quando le due frasi si separano. Ripeti il confronto fra la seconda A e l’ultima, ascoltando la durata della nota finale."
+
+[[ascolti]]
+ruolo = "chitarra"
+artista = "Richie Zellon"
+versione = "The Christmas Song, Chord Melody Tutorial (2020), arrangiamento per chitarra sola"
+youtube = "https://www.youtube.com/watch?v=-HQgfcTkdzc"
+compito = "Nell’esecuzione scegli una nota lunga del canto. Conta quanti attacchi senti sotto quella nota. Riascolta battendo con la mano soltanto il ritmo del basso, poi prova a cantare sopra quel ritmo."
+
+[[collegati]]
+slug = "misty"
+motivo = "confronta il passaggio dalla sottodominante maggiore alla minore con il cambio di colore fra le battute 20 e 21"
+
+[[collegati]]
+slug = "days-of-wine-and-roses"
+motivo = "resta in Fa maggiore e confronta la funzione di E♭7 nelle due canzoni, ascoltando soprattutto quale accordo segue"

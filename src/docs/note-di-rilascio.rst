@@ -10,6 +10,12 @@ Qui trovi che cosa è stato aggiunto o cambiato in ogni versione degli Appunti d
 
 Il volume è in costruzione: le schede crescono un brano alla volta.
 
+24 dicembre 2026
+~~~~~~~~~~~~~~~~
+
+- :doc:`Christmas Time Is Here <brani/christmas-time-is-here>` di Vince Guaraldi e Lee Mendelson. Valzer in Fa maggiore con esercizi sui cambi di basso in tre, confronto fra coro e trio e basi a 66 e 90 BPM.
+- :doc:`The Christmas Song <brani/the-christmas-song>` di Mel Tormé e Robert Wells. Le tre A a confronto, la linea cromatica del ponte e le basi a 52 e 68 BPM. La griglia mostra anche i cambi su ogni quarto.
+
 23 dicembre 2026
 ~~~~~~~~~~~~~~~~
 

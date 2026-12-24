@@ -159,9 +159,13 @@ def bars_of(tune):
     for section in tune['sezioni']:
         for i, bar in enumerate(section['battute']):
             symbols = bar.split()
-            if len(symbols) not in (1, 2):
+            if not 1 <= len(symbols) <= full or (full == 3 and len(symbols) > 2):
                 raise ValueError(f"{tune['slug']}: battuta con {len(symbols)} accordi: {bar}")
-            beats = (full,) if len(symbols) == 1 else SPLIT[full]
+            defaults = {1: (full,), 2: SPLIT[full], 3: (2, 1, 1), 4: (1, 1, 1, 1)}
+            beats = section.get('movimenti', {}).get(str(i + 1), defaults[len(symbols)])
+            if (len(beats) != len(symbols) or any(type(b) is not int or b < 1 for b in beats)
+                    or sum(beats) != full):
+                raise ValueError(f"{tune['slug']}: durate non valide per {bar}: {beats}")
             out.append(dict(chords=[(Chord.parse(s), b) for s, b in zip(symbols, beats)],
                             section=section['nome'] if i == 0 else None, beats=full))
     return out
@@ -983,12 +987,12 @@ def longest_run(bars):
 def block_chordmelody(t, bars):
     """Metodo per il chord melody; con note al canto verificate, anche lo spartito dei voicing (ADR 0005)."""
     published = chord_melody_published(t)
-    split = sum(len(b['chords']) == 2 for b in bars)
+    split = sum(len(b['chords']) > 1 for b in bars)
     run = longest_run(bars)
     rhythm = []
     if split:
         where = 'una battuta' if split == 1 else f'{split} battute'
-        inside = 'a metà battuta' if meter(t) == 4 else 'dentro la battuta'
+        inside = 'a metà battuta' if all(len(b['chords']) == 1 or [n for _, n in b['chords']] == [2, 2] for b in bars) else 'dentro la battuta'
         rhythm.append(f"In {where} su {len(bars)} gli accordi cambiano {inside}: "
                       'lì scegli forme drop 2 o drop 3 vicine fra loro, per non spostare la mano.')
     if run >= 4:
