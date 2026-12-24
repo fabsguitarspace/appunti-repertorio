@@ -171,7 +171,7 @@ def test_chord_melody():
     # ADR 0005: un voicing drop 2 o drop 3 per accordo, con la nota indicata al canto.
     # Dati sintetici (terze, settime e tensioni), nessuna melodia reale.
     g = generator()
-    tune = {'slug': 'prova', 'sezioni': [{'nome': 'A',
+    tune = {'slug': 'prova', 'titolo': 'Prova', 'feel': 'ballad', 'tonalita': 'Do maggiore', 'sezioni': [{'nome': 'A',
             'battute': ['Cmaj7', 'Dm7 G7', 'Em7b5 A7', 'Ebdim7', 'F6', 'Am7/D', 'Bb7', 'Cm6', 'Fm7', 'Abmaj7',
                         'Fmaj7'],
             'canto': ['B4', 'F4 A4', 'Bb4 C#5', 'A4', 'D5', 'G4', '-', 'Eb5', 'F5', 'C4', 'F4']}]}
@@ -226,9 +226,18 @@ def test_chord_melody():
         except ValueError:
             continue
         raise AssertionError(bad)
-    # Bozza non verificata: lo spartito non si pubblica.
-    assert not g.chord_melody_published(tune)
-    assert g.chord_melody_published(dict(tune, canto_verificato=True))
+    # La verifica a orecchio è indipendente dalla pubblicazione. "-" è una pausa.
+    assert g.chord_melody_published(tune)
+    for verified in (False, True):
+        song = dict(tune, canto_verificato=verified)
+        assert g.chord_melody_published(song)
+        card = g.block_chordmelody(song, g.bars_of(song))
+        assert ('da verificare a orecchio' in card) == (not verified)
+        section = song['sezioni'][0]
+        partial = dict(section, canto=['?'] + section['canto'][1:])
+        assert not g.chord_melody_published(dict(song, sezioni=[partial]))
+    assert not g.chord_melody_published(dict(tune, chord_melody=False))
+    assert not g.chord_melody_published(dict(tune, sezioni=[{'battute': ['Cmaj7']}]))
 
 
 def test_metro():

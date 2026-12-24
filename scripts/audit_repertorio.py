@@ -287,9 +287,9 @@ def audit(root: Path = ROOT) -> dict:
                 f"Dati chord melody non validabili dal generatore: {error}.",
                 "Correggere il catalogo secondo ADR 0005 e il generatore.")
         if tune.get("chord_melody", True) is not False and published_cm:
-            criteria["chord_melody"] = "partitura verificata"
+            criteria["chord_melody"] = "partitura pubblicata"
         elif tune.get("chord_melody", True) is not False:
-            criteria["chord_melody"] = "metodo senza partitura verificata"
+            criteria["chord_melody"] = "metodo senza partitura"
         if published_cm:
             required_assets["chord melody"] = ("chord-melody.svg",)
         missing_assets = []
@@ -346,8 +346,8 @@ def render_markdown(report: dict) -> str:
     ]
     keys = ["struttura", "contenuti_narrativi", "fonti_storia", "ascolti", "rimando_teoria", "rimando_pratica", "chord_melody", "risorse", "brani_collegati"]
     labels = {
-        "conforme": "OK", "partitura verificata": "PARTITURA OK",
-        "metodo senza partitura verificata": "DA VERIFICARE",
+        "conforme": "OK", "partitura pubblicata": "PUBBLICATA",
+        "metodo senza partitura": "SOLO METODO",
         "eccezione motivata": "ECCEZIONE", "eccezione da motivare": "DA MOTIVARE", "lacuna": "LACUNA",
     }
     for row in report["matrix"]:

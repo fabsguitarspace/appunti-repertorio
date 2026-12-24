@@ -35,7 +35,7 @@ La selezione rende visibile la sequenza delle note al canto sui cambi, cioè uno
 2. I voicing sono **statici**: sigla e forma, in notazione e TAB, senza ritmo, durate, note di passaggio o legature di frase. Ogni voicing occupa la stessa durata grafica.
 3. **Non si pubblicano** l'audio della sequenza, le note del tema fra un cambio e l'altro, né lead sheet, pentagramma o TAB della melodia. Il resto dell'ADR 0002 resta in vigore: niente melodia in alcuna forma fuori da questa eccezione, ascolti tramite YouTube.
 4. Il catalogo può avere un campo **`canto`**: una nota per ogni accordo della griglia, nell'ordine delle sigle. Restano vietate le chiavi `melodia`, `melody` e `tema_note`.
-5. Ogni valore di `canto` va **verificato a orecchio** sulla versione di riferimento della scheda prima della pubblicazione. Un brano non ancora verificato non pubblica la selezione.
+5. Dal 24 dicembre 2026, per decisione dell’utente, il generatore pubblica subito gli spartiti con il canto completo. La verifica a orecchio sulla versione di riferimento resta un controllo editoriale successivo.
 6. Il generatore sceglie, fra le forme drop 2 e drop 3 con quella nota in cima, quella che muove meno la mano rispetto alla precedente. Nessuna forma si sceglie a mano (ADR 0001).
 
 ## Conseguenze
@@ -49,13 +49,13 @@ La selezione rende visibile la sequenza delle note al canto sui cambi, cioè uno
 ## Verifica
 
 - I test automatici del punto Test passano.
-- La revisione editoriale conferma, brano per brano, che i valori di `canto` sono stati verificati a orecchio e che lo spartito non mostra ritmo né note di passaggio.
+- La revisione editoriale controlla le note al canto sulla versione di riferimento e verifica che lo spartito non mostri ritmo né note di passaggio.
 
 ## Attuazione (2026-11-15)
 
 - **Formato.** In ogni sezione del catalogo, `canto` è parallelo a `battute`: una stringa per battuta, con una nota per accordo separata da spazi. Le note sono ad altezza reale con ottava (`E4` = prima corda a vuoto, `G4` = prima corda al terzo tasto). `-` indica una pausa sull'attacco dell'accordo, `?` una nota ancora da trascrivere.
 - **Quale nota.** La nota che suona sull'attacco dell'accordo, anche se tenuta o anticipata dalla battuta precedente. Se lì il tema tace, la prima nota attaccata mentre dura l'accordo; `-` solo se il tema tace per tutto l'accordo. L'ottava si sceglie per la chitarra: dove una nota è troppo grave per tre voci sotto, si sposta all'ottava superiore.
-- **Verifica.** Ogni brano ha `canto_verificato`. Il generatore pubblica lo spartito `<slug>-chord-melody` solo con `canto_verificato = true` e nessun `?`; altrimenti la sezione resta il solo metodo e un eventuale spartito precedente viene cancellato.
+- **Pubblicazione.** Il generatore pubblica lo spartito quando la sezione è abilitata e il campo `canto` è presente e completo. Il trattino indica una pausa valida. Un `?` mantiene la scheda senza spartito. Se `canto_verificato` manca o è falso, la scheda segnala la verifica a orecchio ancora da fare. Le precedenti eccezioni alla regola di pubblicazione sono documentate nelle note storiche.
 - **Voicing.** Quattro voci sulle corde 4-3-2-1 o 5-4-3-2 (drop 2) e 6-4-3-2 o 5-3-2-1 (drop 3), tasti 1–15, estensione massima di quattro tasti, terza e settima sempre presenti. Una tensione al canto sostituisce la fondamentale (nona, ♭9, ♯9) o la quinta (11, ♯11, 13, ♭13); nei m7♭5 e dim7 sostituisce sempre la fondamentale. Fra le forme valide si sceglie la più vicina alla precedente. Dal 2026-11-18 senza settima al basso e con le famiglie di ripiego: vedi la sezione dedicata.
 - **Test.** `test_chord_melody` verifica, con dati sintetici e nessuna melodia reale, corde, nota in cima, struttura drop, terza e settima, estensione e rifiuto dei formati errati. `test_nessuna_melodia` vieta MP3 e MIDI `*-chord-melody` e ora controlla davvero i file TOML (prima cercava file YAML, assenti).
 

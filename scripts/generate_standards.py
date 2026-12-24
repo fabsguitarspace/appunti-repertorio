@@ -322,11 +322,8 @@ def has_chord_melody(tune):
 
 
 def chord_melody_published(tune):
-    if not has_chord_melody(tune) or canto_of(tune) is None or tune.get('canto_verificato') is not True:
-        return False
-    if not canto_complete(tune):
-        raise ValueError(f"{tune['slug']}: canto_verificato = true ma ci sono note da trascrivere ('?')")
-    return True
+    """Pubblica il canto completo anche prima della verifica a orecchio (ADR 0005)."""
+    return has_chord_melody(tune) and canto_of(tune) is not None and canto_complete(tune)
 
 
 def cm_pitch_classes(chord, top):
@@ -683,15 +680,19 @@ def chord_melody_source(tune, bars, voicings):
             tokens.append(voicing_token(v, '1', chord) if v else f'r1^{chord.markup()}')
         return ' '.join(tokens)
     out = []
+    # Con molti cambi ravvicinati distribuisci ciascuna sezione di otto in 3 + 3 + 2.
+    dense = any(len(bar['chords']) == 4 for bar in bars)
+    systems = 1
     for i, bar in enumerate(bars):
         prefix = ''
         if bar['section']:
             prefix = (r'\section ' if i else '') + rf'\sectionLabel "{bar["section"]}" '
         line = prefix + render(i, bar) + r' \bar "|" \nuovaBattuta'
-        if (i + 1) % 4 == 0 and i + 1 < len(bars):
+        end_line = (i + 1) % 8 in (3, 6, 0) if dense else (i + 1) % 4 == 0
+        if end_line and i + 1 < len(bars):
+            systems += 1
             line += r' \break'
         out.append(line)
-    systems = math.ceil(len(bars) / 4)
     music = '\n  '.join(out)
     return '\n'.join([
         header(tune['titolo'], 'Chord melody: un voicing per cambio, nota del tema al canto'),
@@ -867,7 +868,7 @@ def write_sources(tune):
         if canto_of(tune) is not None:
             chord_melody_voicings(tune, chords)      # la bozza va comunque risolta, anche se non pubblicata
         if stale.exists():
-            stale.unlink()                           # bozza non verificata: niente spartito
+            stale.unlink()                           # canto assente o incompleto
         for suffix in ('.pdf', '.svg', '.midi', '.mid', '.mp3'):
             artifact = MUSIC / f'{slug}-chord-melody{suffix}'
             if artifact.exists():
@@ -1031,6 +1032,8 @@ def block_chordmelody(t, bars):
            'Il chord melody è il tema suonato da soli, con gli accordi sotto. La scheda non contiene né la '
            'melodia né un arrangiamento: lo costruisci tu, partendo dal tema imparato a orecchio, e resta '
            'un lavoro tuo.\n\n')
+        + ("**Note al canto da verificare a orecchio.** Confronta la voce più acuta della tablatura "
+           "con l’ascolto di riferimento.\n\n" if published and t.get('canto_verificato') is not True else '')
         + f"Il vocabolario è in `Voicing per il chord melody <{PRATICA_ACCORDI}#chord-melody-voicings>`__ "
         'negli Appunti di Pratica. L\'esempio '
         f"`Mettere tutto insieme: otto battute <{PRATICA_ACCORDI}#mettere-tutto-insieme-otto-battute>`__ "

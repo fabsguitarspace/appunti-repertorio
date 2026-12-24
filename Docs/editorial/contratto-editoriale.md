@@ -20,7 +20,7 @@ Le intestazioni e il loro ordine sono fissi. La sezione **Chord melody** è l'un
 | Mappa della forma | Tutte le sezioni, battute e sigle coerenti con il catalogo e con la versione dichiarata. La validazione numerica è automatica; l'armonia va confrontata con le fonti e gli ascolti. |
 | Lettura armonica | Funzioni, risoluzioni, centri tonali, collegamenti fra voci e varianti che caratterizzano questo standard. Separare le varianti e dichiarare quale versione guida la scheda. |
 | Accompagnamento | Indicazioni eseguibili per shell, voci superiori e ritmo, con esempi riferiti a punti riconoscibili della forma. Gli asset generati non dimostrano che le diteggiature siano musicalmente efficaci. |
-| Chord melody | Procedura per costruire un arrangiamento dal tema appreso a orecchio. Pubblicare un voicing solo quando il dato è verificato secondo ADR 0005; la scheda non pubblica melodia o audio/MIDI di chord melody. |
+| Chord melody | Procedura per costruire un arrangiamento dal tema appreso a orecchio. Pubblicare subito lo spartito con il canto completo e segnalare la verifica a orecchio ancora da fare secondo ADR 0005; la scheda non pubblica melodia o audio/MIDI di chord melody. |
 | Linee per improvvisare | Collegamenti specifici tra accordi, note guida, intervalli, ritmo e sviluppo di una cellula. Rendere esplicito il rapporto fra esempio e armonia del brano. |
 | Base per suonare | Uso distinto della base lenta e di quella a tempo; indicazioni di forma, entrate e compiti d'ascolto. |
 | Piano di studio | Sequenza progressiva di esercizi con un'azione osservabile e un modo per verificare se è riuscita. |

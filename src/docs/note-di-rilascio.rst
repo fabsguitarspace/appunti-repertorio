@@ -13,6 +13,7 @@ Il volume è in costruzione: le schede crescono un brano alla volta.
 24 dicembre 2026
 ~~~~~~~~~~~~~~~~
 
+- Gli spartiti di chord melody con tablatura sono disponibili appena le note al canto sono complete. Per *Alone Together*, *The Christmas Song* e *Christmas Time Is Here* la verifica a orecchio è ancora da fare.
 - :doc:`Christmas Time Is Here <brani/christmas-time-is-here>` di Vince Guaraldi e Lee Mendelson. Valzer in Fa maggiore con esercizi sui cambi di basso in tre, confronto fra coro e trio e basi a 66 e 90 BPM.
 - :doc:`The Christmas Song <brani/the-christmas-song>` di Mel Tormé e Robert Wells. Le tre A a confronto, la linea cromatica del ponte e le basi a 52 e 68 BPM. La griglia mostra anche i cambi su ogni quarto.
 
