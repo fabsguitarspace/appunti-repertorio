@@ -66,6 +66,53 @@ Ascolti guidati
 Imparare la melodia a orecchio
 ------------------------------
 
+.. BEGIN tema: generato da scripts/generate_standards.py, non modificare a mano
+
+**Melodia e accordi**
+
+Quattro click danno il tempo. Il primo è accentato.
+
+Ascolta una frase a velocità di studio. Ferma l’audio e cantala senza chitarra. Cercala sullo strumento, poi riascolta e confronta gli attacchi, le pause e la durata dell’ultima nota. Quando riesci a unire due frasi, suonale sulla base senza melodia.
+
+**Studio, 90 BPM.**
+
+.. raw:: html
+
+   <audio controls class="audio-controls" preload="none" aria-label="Mr. P.C., melodia e accordi a 90 BPM">
+     <source src="../_static/music/mr-pc-tema-studio.mp3" type="audio/mpeg">
+   </audio>
+
+**A tempo, 180 BPM.**
+
+.. raw:: html
+
+   <audio controls class="audio-controls" preload="none" aria-label="Mr. P.C., melodia e accordi a 180 BPM">
+     <source src="../_static/music/mr-pc-tema.mp3" type="audio/mpeg">
+   </audio>
+
+.. raw:: html
+
+   <details class="tema-tab"><summary>Mostra la tablatura della melodia</summary>
+   <p>Prova prima a orecchio. La prima corda (Mi cantino) è in alto. I numeri indicano i tasti, la curva ⌒ prolunga la nota precedente e il trattino indica una pausa. Segui l’audio per il ritmo. Le sigle si riferiscono a questa esecuzione.</p>
+   <div class="tema-sezione">A · battuta 1</div><div class="tema-righe">
+   <div class="tema-misura" role="img" aria-label="1 Cm. corda 3 tasto 5, corda 3 tasto 5, corda 3 tasto 7, corda 3 tasto 7, corda 3 tasto 8, corda 3 tasto 8, corda 2 tasto 6, corda 2 tasto 6"><div class="tema-sigle"><small>1</small>Cm</div><div class="tema-corde"><span><b style="--corda:3">5</b></span><span><b style="--corda:3">5</b></span><span><b style="--corda:3">7</b></span><span><b style="--corda:3">7</b></span><span><b style="--corda:3">8</b></span><span><b style="--corda:3">8</b></span><span><b style="--corda:2">6</b></span><span><b style="--corda:2">6</b></span></div></div>
+   <div class="tema-misura" role="img" aria-label="2 Cm. corda 2 tasto 8, corda 2 tasto 6, corda 3 tasto 8, corda 3 tasto 5, corda 4 tasto 8"><div class="tema-sigle"><small>2</small>Cm</div><div class="tema-corde"><span><b style="--corda:2">8</b></span><span><b style="--corda:2">6</b></span><span><b style="--corda:3">8</b></span><span><b style="--corda:3">5</b></span><span><b style="--corda:4">8</b></span></div></div>
+   <div class="tema-misura" role="img" aria-label="3 Cm. corda 3 tasto 5, corda 4 tasto 8, corda 3 tasto 5"><div class="tema-sigle"><small>3</small>Cm</div><div class="tema-corde"><span><b style="--corda:3">5</b></span><span><b style="--corda:4">8</b></span><span><b style="--corda:3">5</b></span></div></div>
+   <div class="tema-misura" role="img" aria-label="4 Cm. prolunga la nota precedente"><div class="tema-sigle"><small>4</small>Cm</div><div class="tema-corde"><span><b style="--corda:3">⌒</b></span></div></div>
+   <div class="tema-misura" role="img" aria-label="5 Fm. corda 2 tasto 6, corda 2 tasto 6, corda 2 tasto 8, corda 2 tasto 8, corda 2 tasto 9, corda 2 tasto 9, corda 1 tasto 6, corda 1 tasto 6"><div class="tema-sigle"><small>5</small>Fm</div><div class="tema-corde"><span><b style="--corda:2">6</b></span><span><b style="--corda:2">6</b></span><span><b style="--corda:2">8</b></span><span><b style="--corda:2">8</b></span><span><b style="--corda:2">9</b></span><span><b style="--corda:2">9</b></span><span><b style="--corda:1">6</b></span><span><b style="--corda:1">6</b></span></div></div>
+   <div class="tema-misura" role="img" aria-label="6 Fm. corda 1 tasto 8, corda 1 tasto 6, corda 2 tasto 8, corda 2 tasto 6, corda 3 tasto 8"><div class="tema-sigle"><small>6</small>Fm</div><div class="tema-corde"><span><b style="--corda:1">8</b></span><span><b style="--corda:1">6</b></span><span><b style="--corda:2">8</b></span><span><b style="--corda:2">6</b></span><span><b style="--corda:3">8</b></span></div></div>
+   <div class="tema-misura" role="img" aria-label="7 Cm. corda 3 tasto 5, corda 4 tasto 8, corda 3 tasto 5"><div class="tema-sigle"><small>7</small>Cm</div><div class="tema-corde"><span><b style="--corda:3">5</b></span><span><b style="--corda:4">8</b></span><span><b style="--corda:3">5</b></span></div></div>
+   <div class="tema-misura" role="img" aria-label="8 Cm. prolunga la nota precedente, corda 3 tasto 8, corda 3 tasto 5, corda 3 tasto 8, corda 2 tasto 7"><div class="tema-sigle"><small>8</small>Cm</div><div class="tema-corde"><span><b style="--corda:3">⌒</b></span><span><b style="--corda:3">8</b></span><span><b style="--corda:3">5</b></span><span><b style="--corda:3">8</b></span><span><b style="--corda:2">7</b></span></div></div>
+   <div class="tema-misura" role="img" aria-label="9 A♭7. prolunga la nota precedente, corda 2 tasto 6, corda 2 tasto 7"><div class="tema-sigle"><small>9</small>A♭7</div><div class="tema-corde"><span><b style="--corda:2">⌒</b></span><span><b style="--corda:2">6</b></span><span><b style="--corda:2">7</b></span></div></div>
+   <div class="tema-misura" role="img" aria-label="10 G7. prolunga la nota precedente, corda 2 tasto 6, corda 3 tasto 8, corda 2 tasto 6, corda 3 tasto 8"><div class="tema-sigle"><small>10</small>G7</div><div class="tema-corde"><span><b style="--corda:2">⌒</b></span><span><b style="--corda:2">6</b></span><span><b style="--corda:3">8</b></span><span><b style="--corda:2">6</b></span><span><b style="--corda:3">8</b></span></div></div>
+   <div class="tema-misura" role="img" aria-label="11 Cm. corda 3 tasto 5, corda 4 tasto 8, corda 3 tasto 5"><div class="tema-sigle"><small>11</small>Cm</div><div class="tema-corde"><span><b style="--corda:3">5</b></span><span><b style="--corda:4">8</b></span><span><b style="--corda:3">5</b></span></div></div>
+   <div class="tema-misura" role="img" aria-label="12 Cm. prolunga la nota precedente"><div class="tema-sigle"><small>12</small>Cm</div><div class="tema-corde"><span><b style="--corda:3">⌒</b></span></div></div>
+   </div></details>
+
+.. END tema
+
+Canta la frase delle battute 1–2 e ascolta come si sposta alla quinta. Il tema chiude in Do minore. La base usa G7 nell’ultima battuta per riportarti all’inizio.
+
 Il tema è costruito su un'idea breve, ripetuta e adattata ai cambi d'accordo. Ascolta la versione di riferimento a velocità ridotta, se il tuo lettore lo permette, e canta una frase per volta.
 
 Segna tre punti: l'inizio del chorus su Cm7, l'arrivo di Fm7 alla quinta battuta e la discesa A♭7–G7 alla nona. Se riesci a cantare la melodia in quei tre punti, la forma è sotto controllo anche a tempo veloce.

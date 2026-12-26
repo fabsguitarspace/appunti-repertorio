@@ -78,6 +78,82 @@ Ascolti guidati
 Imparare la melodia a orecchio
 ------------------------------
 
+.. BEGIN tema: generato da scripts/generate_standards.py, non modificare a mano
+
+**Melodia e accordi**
+
+Quattro click danno il tempo. Il primo è accentato. Nella battuta di levare i click proseguono più piano fino al primo accordo.
+
+Ascolta una frase a velocità di studio. Ferma l’audio e cantala senza chitarra. Cercala sullo strumento, poi riascolta e confronta gli attacchi, le pause e la durata dell’ultima nota. Quando riesci a unire due frasi, suonale sulla base senza melodia.
+
+**Studio, 68 BPM.**
+
+.. raw:: html
+
+   <audio controls class="audio-controls" preload="none" aria-label="So What, melodia e accordi a 68 BPM">
+     <source src="../_static/music/so-what-tema-studio.mp3" type="audio/mpeg">
+   </audio>
+
+**A tempo, 136 BPM.**
+
+.. raw:: html
+
+   <audio controls class="audio-controls" preload="none" aria-label="So What, melodia e accordi a 136 BPM">
+     <source src="../_static/music/so-what-tema.mp3" type="audio/mpeg">
+   </audio>
+
+.. raw:: html
+
+   <details class="tema-tab"><summary>Mostra la tablatura della melodia</summary>
+   <p>Prova prima a orecchio. La prima corda (Mi cantino) è in alto. I numeri indicano i tasti, la curva ⌒ prolunga la nota precedente e il trattino indica una pausa. Segui l’audio per il ritmo. Le sigle si riferiscono a questa esecuzione.</p>
+   <div class="tema-sezione">Levare</div><div class="tema-righe">
+   <div class="tema-misura" role="img" aria-label="↗ . corda 5 tasto 5, corda 4 tasto 7, corda 3 tasto 4, corda 3 tasto 5, corda 3 tasto 7, corda 2 tasto 5, corda 3 tasto 5"><div class="tema-sigle"><small>↗</small></div><div class="tema-corde"><span><b style="--corda:5">5</b></span><span><b style="--corda:4">7</b></span><span><b style="--corda:3">4</b></span><span><b style="--corda:3">5</b></span><span><b style="--corda:3">7</b></span><span><b style="--corda:2">5</b></span><span><b style="--corda:3">5</b></span></div></div>
+   </div>
+   <div class="tema-sezione">A · battuta 1</div><div class="tema-righe">
+   <div class="tema-misura" role="img" aria-label="1 Em7add4 Dm7add4. corda 3 tasto 7"><div class="tema-sigle"><small>1</small>Em7add4 Dm7add4</div><div class="tema-corde"><span><b style="--corda:3">7</b></span></div></div>
+   <div class="tema-misura" role="img" aria-label="2 N.C.. corda 5 tasto 5, corda 4 tasto 7, corda 3 tasto 4, corda 3 tasto 5, corda 3 tasto 7, corda 2 tasto 5, corda 3 tasto 5"><div class="tema-sigle"><small>2</small>N.C.</div><div class="tema-corde"><span><b style="--corda:5">5</b></span><span><b style="--corda:4">7</b></span><span><b style="--corda:3">4</b></span><span><b style="--corda:3">5</b></span><span><b style="--corda:3">7</b></span><span><b style="--corda:2">5</b></span><span><b style="--corda:3">5</b></span></div></div>
+   <div class="tema-misura" role="img" aria-label="3 Em7add4 Dm7add4. corda 3 tasto 7, corda 4 tasto 7"><div class="tema-sigle"><small>3</small>Em7add4 Dm7add4</div><div class="tema-corde"><span><b style="--corda:3">7</b></span><span><b style="--corda:4">7</b></span></div></div>
+   <div class="tema-misura" role="img" aria-label="4 N.C.. corda 5 tasto 5, corda 4 tasto 7, corda 3 tasto 4, corda 3 tasto 5, corda 3 tasto 7, corda 2 tasto 5, corda 3 tasto 5"><div class="tema-sigle"><small>4</small>N.C.</div><div class="tema-corde"><span><b style="--corda:5">5</b></span><span><b style="--corda:4">7</b></span><span><b style="--corda:3">4</b></span><span><b style="--corda:3">5</b></span><span><b style="--corda:3">7</b></span><span><b style="--corda:2">5</b></span><span><b style="--corda:3">5</b></span></div></div>
+   <div class="tema-misura" role="img" aria-label="5 Em7add4 Dm7add4. corda 3 tasto 7"><div class="tema-sigle"><small>5</small>Em7add4 Dm7add4</div><div class="tema-corde"><span><b style="--corda:3">7</b></span></div></div>
+   <div class="tema-misura" role="img" aria-label="6 N.C.. corda 2 tasto 5, corda 2 tasto 5, corda 2 tasto 5"><div class="tema-sigle"><small>6</small>N.C.</div><div class="tema-corde"><span><b style="--corda:2">5</b></span><span><b style="--corda:2">5</b></span><span><b style="--corda:2">5</b></span></div></div>
+   <div class="tema-misura" role="img" aria-label="7 Em7add4 Dm7add4. corda 3 tasto 7, corda 4 tasto 7"><div class="tema-sigle"><small>7</small>Em7add4 Dm7add4</div><div class="tema-corde"><span><b style="--corda:3">7</b></span><span><b style="--corda:4">7</b></span></div></div>
+   <div class="tema-misura" role="img" aria-label="8 N.C.. corda 5 tasto 5, corda 4 tasto 7, corda 3 tasto 4, corda 3 tasto 5, corda 3 tasto 7, corda 2 tasto 5, corda 3 tasto 5"><div class="tema-sigle"><small>8</small>N.C.</div><div class="tema-corde"><span><b style="--corda:5">5</b></span><span><b style="--corda:4">7</b></span><span><b style="--corda:3">4</b></span><span><b style="--corda:3">5</b></span><span><b style="--corda:3">7</b></span><span><b style="--corda:2">5</b></span><span><b style="--corda:3">5</b></span></div></div>
+   </div>
+   <div class="tema-sezione">A · battuta 9</div><div class="tema-righe">
+   <div class="tema-misura" role="img" aria-label="9 Em7add4 Dm7add4. corda 3 tasto 7"><div class="tema-sigle"><small>9</small>Em7add4 Dm7add4</div><div class="tema-corde"><span><b style="--corda:3">7</b></span></div></div>
+   <div class="tema-misura" role="img" aria-label="10 N.C.. corda 5 tasto 5, corda 4 tasto 7, corda 3 tasto 4, corda 3 tasto 5, corda 3 tasto 7, corda 2 tasto 5, corda 3 tasto 5"><div class="tema-sigle"><small>10</small>N.C.</div><div class="tema-corde"><span><b style="--corda:5">5</b></span><span><b style="--corda:4">7</b></span><span><b style="--corda:3">4</b></span><span><b style="--corda:3">5</b></span><span><b style="--corda:3">7</b></span><span><b style="--corda:2">5</b></span><span><b style="--corda:3">5</b></span></div></div>
+   <div class="tema-misura" role="img" aria-label="11 Em7add4 Dm7add4. corda 3 tasto 7, corda 4 tasto 7"><div class="tema-sigle"><small>11</small>Em7add4 Dm7add4</div><div class="tema-corde"><span><b style="--corda:3">7</b></span><span><b style="--corda:4">7</b></span></div></div>
+   <div class="tema-misura" role="img" aria-label="12 N.C.. corda 5 tasto 5, corda 4 tasto 7, corda 3 tasto 4, corda 3 tasto 5, corda 3 tasto 7, corda 2 tasto 5, corda 3 tasto 5"><div class="tema-sigle"><small>12</small>N.C.</div><div class="tema-corde"><span><b style="--corda:5">5</b></span><span><b style="--corda:4">7</b></span><span><b style="--corda:3">4</b></span><span><b style="--corda:3">5</b></span><span><b style="--corda:3">7</b></span><span><b style="--corda:2">5</b></span><span><b style="--corda:3">5</b></span></div></div>
+   <div class="tema-misura" role="img" aria-label="13 Em7add4 Dm7add4. corda 3 tasto 7"><div class="tema-sigle"><small>13</small>Em7add4 Dm7add4</div><div class="tema-corde"><span><b style="--corda:3">7</b></span></div></div>
+   <div class="tema-misura" role="img" aria-label="14 N.C.. corda 2 tasto 5, corda 2 tasto 5, corda 2 tasto 5"><div class="tema-sigle"><small>14</small>N.C.</div><div class="tema-corde"><span><b style="--corda:2">5</b></span><span><b style="--corda:2">5</b></span><span><b style="--corda:2">5</b></span></div></div>
+   <div class="tema-misura" role="img" aria-label="15 Em7add4 Dm7add4. corda 3 tasto 7, corda 4 tasto 7"><div class="tema-sigle"><small>15</small>Em7add4 Dm7add4</div><div class="tema-corde"><span><b style="--corda:3">7</b></span><span><b style="--corda:4">7</b></span></div></div>
+   <div class="tema-misura" role="img" aria-label="16 N.C.. corda 5 tasto 6, corda 4 tasto 8, corda 3 tasto 5, corda 3 tasto 6, corda 3 tasto 8, corda 2 tasto 6, corda 3 tasto 6"><div class="tema-sigle"><small>16</small>N.C.</div><div class="tema-corde"><span><b style="--corda:5">6</b></span><span><b style="--corda:4">8</b></span><span><b style="--corda:3">5</b></span><span><b style="--corda:3">6</b></span><span><b style="--corda:3">8</b></span><span><b style="--corda:2">6</b></span><span><b style="--corda:3">6</b></span></div></div>
+   </div>
+   <div class="tema-sezione">B · battuta 17</div><div class="tema-righe">
+   <div class="tema-misura" role="img" aria-label="17 Fm7add4 E♭m7add4. corda 3 tasto 8"><div class="tema-sigle"><small>17</small>Fm7add4 E♭m7add4</div><div class="tema-corde"><span><b style="--corda:3">8</b></span></div></div>
+   <div class="tema-misura" role="img" aria-label="18 N.C.. corda 5 tasto 6, corda 4 tasto 8, corda 3 tasto 5, corda 3 tasto 6, corda 3 tasto 8, corda 2 tasto 6, corda 3 tasto 6"><div class="tema-sigle"><small>18</small>N.C.</div><div class="tema-corde"><span><b style="--corda:5">6</b></span><span><b style="--corda:4">8</b></span><span><b style="--corda:3">5</b></span><span><b style="--corda:3">6</b></span><span><b style="--corda:3">8</b></span><span><b style="--corda:2">6</b></span><span><b style="--corda:3">6</b></span></div></div>
+   <div class="tema-misura" role="img" aria-label="19 Fm7add4 E♭m7add4. corda 3 tasto 8, corda 4 tasto 8"><div class="tema-sigle"><small>19</small>Fm7add4 E♭m7add4</div><div class="tema-corde"><span><b style="--corda:3">8</b></span><span><b style="--corda:4">8</b></span></div></div>
+   <div class="tema-misura" role="img" aria-label="20 N.C.. corda 5 tasto 6, corda 4 tasto 8, corda 3 tasto 5, corda 3 tasto 6, corda 3 tasto 8, corda 2 tasto 6, corda 3 tasto 6"><div class="tema-sigle"><small>20</small>N.C.</div><div class="tema-corde"><span><b style="--corda:5">6</b></span><span><b style="--corda:4">8</b></span><span><b style="--corda:3">5</b></span><span><b style="--corda:3">6</b></span><span><b style="--corda:3">8</b></span><span><b style="--corda:2">6</b></span><span><b style="--corda:3">6</b></span></div></div>
+   <div class="tema-misura" role="img" aria-label="21 Fm7add4 E♭m7add4. corda 3 tasto 8"><div class="tema-sigle"><small>21</small>Fm7add4 E♭m7add4</div><div class="tema-corde"><span><b style="--corda:3">8</b></span></div></div>
+   <div class="tema-misura" role="img" aria-label="22 N.C.. corda 5 tasto 6, corda 4 tasto 8, corda 3 tasto 5, corda 3 tasto 6, corda 3 tasto 8, corda 2 tasto 6, corda 3 tasto 6"><div class="tema-sigle"><small>22</small>N.C.</div><div class="tema-corde"><span><b style="--corda:5">6</b></span><span><b style="--corda:4">8</b></span><span><b style="--corda:3">5</b></span><span><b style="--corda:3">6</b></span><span><b style="--corda:3">8</b></span><span><b style="--corda:2">6</b></span><span><b style="--corda:3">6</b></span></div></div>
+   <div class="tema-misura" role="img" aria-label="23 Fm7add4 E♭m7add4. corda 3 tasto 8, corda 4 tasto 8"><div class="tema-sigle"><small>23</small>Fm7add4 E♭m7add4</div><div class="tema-corde"><span><b style="--corda:3">8</b></span><span><b style="--corda:4">8</b></span></div></div>
+   <div class="tema-misura" role="img" aria-label="24 N.C.. corda 5 tasto 5, corda 4 tasto 7, corda 3 tasto 4, corda 3 tasto 5, corda 3 tasto 7, corda 2 tasto 5, corda 3 tasto 5"><div class="tema-sigle"><small>24</small>N.C.</div><div class="tema-corde"><span><b style="--corda:5">5</b></span><span><b style="--corda:4">7</b></span><span><b style="--corda:3">4</b></span><span><b style="--corda:3">5</b></span><span><b style="--corda:3">7</b></span><span><b style="--corda:2">5</b></span><span><b style="--corda:3">5</b></span></div></div>
+   </div>
+   <div class="tema-sezione">A · battuta 25</div><div class="tema-righe">
+   <div class="tema-misura" role="img" aria-label="25 Em7add4 Dm7add4. corda 3 tasto 7"><div class="tema-sigle"><small>25</small>Em7add4 Dm7add4</div><div class="tema-corde"><span><b style="--corda:3">7</b></span></div></div>
+   <div class="tema-misura" role="img" aria-label="26 N.C.. corda 5 tasto 5, corda 4 tasto 7, corda 3 tasto 4, corda 3 tasto 5, corda 3 tasto 7, corda 2 tasto 5, corda 3 tasto 5"><div class="tema-sigle"><small>26</small>N.C.</div><div class="tema-corde"><span><b style="--corda:5">5</b></span><span><b style="--corda:4">7</b></span><span><b style="--corda:3">4</b></span><span><b style="--corda:3">5</b></span><span><b style="--corda:3">7</b></span><span><b style="--corda:2">5</b></span><span><b style="--corda:3">5</b></span></div></div>
+   <div class="tema-misura" role="img" aria-label="27 Em7add4 Dm7add4. corda 3 tasto 7, corda 4 tasto 7"><div class="tema-sigle"><small>27</small>Em7add4 Dm7add4</div><div class="tema-corde"><span><b style="--corda:3">7</b></span><span><b style="--corda:4">7</b></span></div></div>
+   <div class="tema-misura" role="img" aria-label="28 N.C.. corda 5 tasto 5, corda 4 tasto 7, corda 3 tasto 4, corda 3 tasto 5, corda 3 tasto 7, corda 2 tasto 5, corda 3 tasto 5"><div class="tema-sigle"><small>28</small>N.C.</div><div class="tema-corde"><span><b style="--corda:5">5</b></span><span><b style="--corda:4">7</b></span><span><b style="--corda:3">4</b></span><span><b style="--corda:3">5</b></span><span><b style="--corda:3">7</b></span><span><b style="--corda:2">5</b></span><span><b style="--corda:3">5</b></span></div></div>
+   <div class="tema-misura" role="img" aria-label="29 Em7add4 Dm7add4. corda 3 tasto 7"><div class="tema-sigle"><small>29</small>Em7add4 Dm7add4</div><div class="tema-corde"><span><b style="--corda:3">7</b></span></div></div>
+   <div class="tema-misura" role="img" aria-label="30 N.C.. corda 2 tasto 5, corda 2 tasto 5, corda 2 tasto 5"><div class="tema-sigle"><small>30</small>N.C.</div><div class="tema-corde"><span><b style="--corda:2">5</b></span><span><b style="--corda:2">5</b></span><span><b style="--corda:2">5</b></span></div></div>
+   <div class="tema-misura" role="img" aria-label="31 Em7add4 Dm7add4. corda 3 tasto 7, corda 4 tasto 7"><div class="tema-sigle"><small>31</small>Em7add4 Dm7add4</div><div class="tema-corde"><span><b style="--corda:3">7</b></span><span><b style="--corda:4">7</b></span></div></div>
+   <div class="tema-misura" role="img" aria-label="32 N.C.. pausa"><div class="tema-sigle"><small>32</small>N.C.</div><div class="tema-corde"><span><b style="--corda:3">–</b></span></div></div>
+   </div></details>
+
+.. END tema
+
+La TAB segue la linea del contrabbasso, portata sulle corde della chitarra. Nelle battute segnate N.C. suona la frase da sola. Nelle risposte ascolta i due accordi sul terzo movimento e sul levare del quarto. La prima domanda entra durante la battuta di conteggio più leggera.
+
 Il tema è una domanda e risposta: il contrabbasso espone una frase e il gruppo risponde con due accordi. Canta prima la frase del basso, poi la risposta, e nota che il disegno si ripete ogni due battute con piccole varianti.
 
 Nella sezione B tutto si ripete un semitono sopra: se sai cantare la A, per la B ti basta trovare la nuova nota di partenza. Sulla chitarra la frase del basso sta sulle corde gravi: cercala a orecchio, senza scriverla. L'introduzione a tempo libero della registrazione non fa parte della forma.

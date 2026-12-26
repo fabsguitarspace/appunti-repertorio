@@ -1,5 +1,4 @@
 # Catalogo del brano: fonte unica delle parti generate della scheda (ADR 0003).
-# Nessuna melodia, in alcuna forma (ADR 0002).
 slug = "mr-pc"
 titolo = "Mr. P.C."
 autori = [{ nome = "John Coltrane", ruolo = "musica" }]
@@ -17,6 +16,8 @@ versione = "blues minore in Do con A♭7–G7 nelle battute 9 e 10 e G7 nell'ult
 # ADR 0005: note al canto, una per accordo, ad altezza reale (E4 = prima corda a vuoto).
 # "-" = pausa, "?" = da trascrivere. Lo spartito si pubblica solo con canto_verificato = true.
 canto_verificato = true
+
+tema_audio = true
 
 [[sezioni]]
 nome = "A"
@@ -48,3 +49,22 @@ motivo = "stessa tonalità di Do minore e stesso passaggio da Cm7 a Fm7, con cro
 [[collegati]]
 slug = "footprints"
 motivo = "un altro blues minore in Do, di 24 battute in tre, con una discesa di accordi minori prima del ritorno alla tonica"
+
+[tab_tema]
+battute = [
+    "3:5 3:5 3:7 3:7 3:8 3:8 2:6 2:6", "2:8 2:6 3:8 3:5 4:8", "3:5 4:8 3:5", "~",
+    "2:6 2:6 2:8 2:8 2:9 2:9 1:6 1:6", "1:8 1:6 2:8 2:6 3:8", "3:5 4:8 3:5", "~ 3:8 3:5 3:8 2:7",
+    "~ 2:6 2:7", "~ 2:6 3:8 2:6 3:8", "3:5 4:8 3:5", "~",
+]
+
+[tab_tema.sigle]
+1 = "Cm"
+2 = "Cm"
+3 = "Cm"
+4 = "Cm"
+5 = "Fm"
+6 = "Fm"
+7 = "Cm"
+8 = "Cm"
+11 = "Cm"
+12 = "Cm"

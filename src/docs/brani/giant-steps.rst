@@ -98,6 +98,59 @@ Ascolti guidati
 Imparare la melodia a orecchio
 ------------------------------
 
+.. BEGIN tema: generato da scripts/generate_standards.py, non modificare a mano
+
+**Melodia e accordi**
+
+Quattro click danno il tempo. Il primo è accentato.
+
+Ascolta una frase a velocità di studio. Ferma l’audio e cantala senza chitarra. Cercala sullo strumento, poi riascolta e confronta gli attacchi, le pause e la durata dell’ultima nota. Quando riesci a unire due frasi, suonale sulla base senza melodia.
+
+**Studio, 80 BPM.**
+
+.. raw:: html
+
+   <audio controls class="audio-controls" preload="none" aria-label="Giant Steps, melodia e accordi a 80 BPM">
+     <source src="../_static/music/giant-steps-tema-studio.mp3" type="audio/mpeg">
+   </audio>
+
+**A tempo, 200 BPM.**
+
+.. raw:: html
+
+   <audio controls class="audio-controls" preload="none" aria-label="Giant Steps, melodia e accordi a 200 BPM">
+     <source src="../_static/music/giant-steps-tema.mp3" type="audio/mpeg">
+   </audio>
+
+.. raw:: html
+
+   <details class="tema-tab"><summary>Mostra la tablatura della melodia</summary>
+   <p>Prova prima a orecchio. La prima corda (Mi cantino) è in alto. I numeri indicano i tasti, la curva ⌒ prolunga la nota precedente e il trattino indica una pausa. Segui l’audio per il ritmo. Le sigle si riferiscono a questa esecuzione.</p>
+   <div class="tema-sezione">A · battuta 1</div><div class="tema-righe">
+   <div class="tema-misura" role="img" aria-label="1 Bmaj7 D7. corda 1 tasto 14, corda 1 tasto 10"><div class="tema-sigle"><small>1</small>Bmaj7 D7</div><div class="tema-corde"><span><b style="--corda:1">14</b></span><span><b style="--corda:1">10</b></span></div></div>
+   <div class="tema-misura" role="img" aria-label="2 Gmaj7 B♭7. corda 2 tasto 12, corda 3 tasto 12, corda 2 tasto 11"><div class="tema-sigle"><small>2</small>Gmaj7 B♭7</div><div class="tema-corde"><span><b style="--corda:2">12</b></span><span><b style="--corda:3">12</b></span><span><b style="--corda:2">11</b></span></div></div>
+   <div class="tema-misura" role="img" aria-label="3 E♭maj7. prolunga la nota precedente"><div class="tema-sigle"><small>3</small>E♭maj7</div><div class="tema-corde"><span><b style="--corda:2">⌒</b></span></div></div>
+   <div class="tema-misura" role="img" aria-label="4 Am7 D7. corda 2 tasto 12, corda 2 tasto 10"><div class="tema-sigle"><small>4</small>Am7 D7</div><div class="tema-corde"><span><b style="--corda:2">12</b></span><span><b style="--corda:2">10</b></span></div></div>
+   <div class="tema-misura" role="img" aria-label="5 Gmaj7 B♭7. corda 1 tasto 10, corda 2 tasto 11"><div class="tema-sigle"><small>5</small>Gmaj7 B♭7</div><div class="tema-corde"><span><b style="--corda:1">10</b></span><span><b style="--corda:2">11</b></span></div></div>
+   <div class="tema-misura" role="img" aria-label="6 E♭maj7 F♯7. corda 3 tasto 12, corda 4 tasto 13, corda 3 tasto 11"><div class="tema-sigle"><small>6</small>E♭maj7 F♯7</div><div class="tema-corde"><span><b style="--corda:3">12</b></span><span><b style="--corda:4">13</b></span><span><b style="--corda:3">11</b></span></div></div>
+   <div class="tema-misura" role="img" aria-label="7 Bmaj7. prolunga la nota precedente"><div class="tema-sigle"><small>7</small>Bmaj7</div><div class="tema-corde"><span><b style="--corda:3">⌒</b></span></div></div>
+   <div class="tema-misura" role="img" aria-label="8 Fm7 B♭7. corda 3 tasto 12, corda 3 tasto 10, corda 2 tasto 11"><div class="tema-sigle"><small>8</small>Fm7 B♭7</div><div class="tema-corde"><span><b style="--corda:3">12</b></span><span><b style="--corda:3">10</b></span><span><b style="--corda:2">11</b></span></div></div>
+   </div>
+   <div class="tema-sezione">B · battuta 9</div><div class="tema-righe">
+   <div class="tema-misura" role="img" aria-label="9 E♭maj7. prolunga la nota precedente"><div class="tema-sigle"><small>9</small>E♭maj7</div><div class="tema-corde"><span><b style="--corda:2">⌒</b></span></div></div>
+   <div class="tema-misura" role="img" aria-label="10 Am7 D7. corda 2 tasto 12, corda 2 tasto 10, corda 1 tasto 10"><div class="tema-sigle"><small>10</small>Am7 D7</div><div class="tema-corde"><span><b style="--corda:2">12</b></span><span><b style="--corda:2">10</b></span><span><b style="--corda:1">10</b></span></div></div>
+   <div class="tema-misura" role="img" aria-label="11 Gmaj7. prolunga la nota precedente"><div class="tema-sigle"><small>11</small>Gmaj7</div><div class="tema-corde"><span><b style="--corda:1">⌒</b></span></div></div>
+   <div class="tema-misura" role="img" aria-label="12 C♯m7 F♯7. corda 1 tasto 11, corda 1 tasto 11, corda 1 tasto 14"><div class="tema-sigle"><small>12</small>C♯m7 F♯7</div><div class="tema-corde"><span><b style="--corda:1">11</b></span><span><b style="--corda:1">11</b></span><span><b style="--corda:1">14</b></span></div></div>
+   <div class="tema-misura" role="img" aria-label="13 Bmaj7. prolunga la nota precedente"><div class="tema-sigle"><small>13</small>Bmaj7</div><div class="tema-corde"><span><b style="--corda:1">⌒</b></span></div></div>
+   <div class="tema-misura" role="img" aria-label="14 Fm7 B♭7. corda 1 tasto 15, corda 1 tasto 15, corda 1 tasto 18"><div class="tema-sigle"><small>14</small>Fm7 B♭7</div><div class="tema-corde"><span><b style="--corda:1">15</b></span><span><b style="--corda:1">15</b></span><span><b style="--corda:1">18</b></span></div></div>
+   <div class="tema-misura" role="img" aria-label="15 E♭maj7. prolunga la nota precedente"><div class="tema-sigle"><small>15</small>E♭maj7</div><div class="tema-corde"><span><b style="--corda:1">⌒</b></span></div></div>
+   <div class="tema-misura" role="img" aria-label="16 C♯m7 F♯7. corda 1 tasto 14, corda 1 tasto 14"><div class="tema-sigle"><small>16</small>C♯m7 F♯7</div><div class="tema-corde"><span><b style="--corda:1">14</b></span><span><b style="--corda:1">14</b></span></div></div>
+   </div></details>
+
+.. END tema
+
+A 80 BPM ascolta la fine della battuta 14. Il Si♭ arriva prima del cambio di accordo e continua per tutta la 15. Nella TAB lo trovi al 18º tasto del Mi cantino. Se la tua chitarra rende scomodo quel registro, prova a cantare la frase prima di suonarla un’ottava sotto.
+
 Il tema è fatto quasi solo di **note lunghe**, una o due per accordo: si canta
 più facilmente di quanto la velocità faccia pensare. Parti dalla take con
 Cedar Walton, che è più lenta, o abbassa la velocità di riproduzione della
@@ -106,8 +159,8 @@ versione di maggio.
 #. **Una nota per accordo.** Canta solo la nota che suona all'inizio di ogni
    accordo e tienila finché l'accordo non cambia. Nelle battute 3, 7, 9, 11, 13
    e 15 c'è un solo accordo: lì la nota lunga è anche l'arrivo sul nuovo centro.
-#. **Le due metà.** Le battute 9–10 ripetono la frase delle battute 3–4, sugli
-   stessi accordi. Dalla 12 torna una figura simile a quella delle battute 6–8,
+#. **Le due metà.** Confronta le battute 9–10 con le battute 3–4. Gli accordi
+   sono gli stessi, ma alla 10 il tema anticipa il Re della 11. Dalla 12 torna una figura simile a quella delle battute 6–8,
    un'ottava più in alto. Quando la riconosci, sai di essere nella seconda metà
    del chorus.
 #. **Sullo strumento.** Cerca le note sulla chitarra solo dopo averle cantate.

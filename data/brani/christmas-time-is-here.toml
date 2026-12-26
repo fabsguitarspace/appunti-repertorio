@@ -17,6 +17,8 @@ bpm_uso = 90
 versione = "tema in Fa maggiore da Hal Leonard, Jazz Play-Along 66, C Version, p. 18. La prima A si suona due volte. Le basi partono dal tema e seguono la forma intera, senza introduzione, sezione dei soli o coda. I tempi sono scelte di studio per il valzer lento."
 canto_verificato = false
 
+tema_audio = true
+
 [[sezioni]]
 nome = "A1"
 battute = ["Fmaj7","Eb7","Fmaj7","Eb7","Bm7b5 Bbm7","Am7 Abm7","Gm7 Gm7b5/C","Fmaj7"]
@@ -66,3 +68,27 @@ motivo = "confronta il Mi sopra B♭7 nella prima battuta con il La sopra E♭7 
 [[collegati]]
 slug = "footprints"
 motivo = "mantieni il piede sul primo movimento del 3/4 e confronta le frasi di otto battute del valzer con il ciclo di 24 battute del blues"
+
+[tab_tema]
+battute = [
+    "1:12 2:13 2:13 2:10", "2:10", "1:12 1:8 1:8 2:10", "2:10",
+    "2:10 3:10 3:10 3:9", "2:8 3:9 3:9 3:8", "3:7 3:10 3:7 3:10", "2:8",
+    "1:12 2:13 2:13 2:10", "2:10", "1:12 1:8 1:8 2:10", "2:10",
+    "2:10 3:10 3:10 3:9", "2:8 3:9 3:9 3:8", "3:7 3:10 3:7 3:10", "2:8",
+    "1:8 2:9 2:9 1:8", "1:8", "1:8 2:9 2:9 1:8", "1:8",
+    "1:8 2:10 2:10 1:8", "1:8 2:10 2:10 2:11", "2:11 3:12 3:12 2:10", "2:10",
+    "1:12 2:13 2:13 2:10", "2:10", "1:12 1:8 1:8 2:10", "2:10",
+    "2:10 3:10 3:10 3:9", "2:8 3:9 3:9 3:8", "3:7 3:10 3:7 3:10", "2:8",
+]
+
+[tab_tema.sigle]
+2 = "E♭7♯11"
+4 = "E♭7♯11"
+10 = "E♭7♯11"
+12 = "E♭7♯11"
+18 = "G♭7♯11"
+20 = "G♭7♯11"
+22 = "D7 D7♭9"
+24 = "C7 C7♭9"
+26 = "E♭7♯11"
+28 = "E♭7♯11"

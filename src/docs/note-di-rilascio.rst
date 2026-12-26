@@ -13,6 +13,7 @@ Il volume è in costruzione: le schede crescono un brano alla volta.
 26 dicembre 2026
 ~~~~~~~~~~~~~~~~
 
+- Puoi studiare a orecchio anche *Christmas Time Is Here*, *Footprints*, *Giant Steps*, *Mr. P.C.*, *So What*, *Song for My Father*, *Summertime* e *Take the “A” Train*. Ogni scheda offre due ascolti con conteggio e una tablatura da aprire per il confronto.
 - *Alone Together*, *Blue Monk*, *Body and Soul* e *C Jam Blues* aggiungono il tema a due velocità con conteggio iniziale e tablatura facoltativa. Le sigle nella tablatura seguono gli accordi degli ascolti.
 - Sotto i due ascolti di *All of Me*, *All the Things You Are*, *Autumn Leaves*, *Beautiful Love* e *Black Orpheus* puoi aprire la tablatura della melodia per controllare una frase dopo averla cercata a orecchio.
 - :doc:`All the Things You Are <brani/all-the-things-you-are>` aggiunge il tema in La♭ maggiore a 70 e 140 BPM, con quattro click iniziali e riferimenti temporali per le due A, il ponte e la ripresa.

@@ -1,5 +1,4 @@
 # Catalogo del brano: fonte unica delle parti generate della scheda (ADR 0003).
-# Nessuna melodia, in alcuna forma (ADR 0002).
 slug = "song-for-my-father"
 titolo = "Song for My Father"
 autori = [{ nome = "Horace Silver", ruolo = "musica" }]
@@ -22,6 +21,9 @@ versione = "griglia del lead sheet in Fa minore di riferimento: nelle sezioni A 
 # e il La♭4 la tredicesima minore. Verifica a orecchio sulla registrazione di riferimento da documentare.
 # Pubblicato su richiesta dell'utente il 16 dicembre 2026, prima della verifica a orecchio, che resta da fare.
 canto_verificato = true
+
+tema_audio = true
+tema_levare = 2
 
 [[sezioni]]
 nome = "A"
@@ -73,3 +75,18 @@ motivo = "l'altro brano latin di livello 1 in minore, con crome regolari e accor
 [[collegati]]
 slug = "mr-pc"
 motivo = "un altro brano in minore costruito su pochi accordi, dove la dominante torna sempre alla tonica"
+
+[tab_tema]
+levare = "3:5 2:6 2:9"
+battute = [
+    "1:8 1:9 1:8 1:6 2:9 1:6 1:8 1:6 2:9 2:6 2:9", "~ 1:6 2:9 2:6 3:8 2:6 2:8 2:6 3:8 4:10 3:8", "~", "~ 5:10 5:9",
+    "5:8 4:11", "3:10 2:8", "~", "~ 4:10 3:10 2:9",
+    "1:8 1:9 1:8 2:11 2:9 2:11 1:8 2:11 2:9 3:10 2:9", "~ 2:11 2:9 3:10 3:8 3:10 2:8 3:10 3:8 4:10 3:8", "~", "~ 5:10 5:9",
+    "5:8 3:6", "2:6 2:8", "~", "~ 3:8 3:8 3:8",
+    "3:8 3:6 2:6", "~ 2:6 2:6 2:6", "2:6 3:8 2:8", "~ 3:8 3:8 3:8",
+    "3:8 3:6 2:6", "2:6 2:9 1:6", "~", "~",
+]
+
+[tab_tema.sigle]
+6 = "C7sus4"
+14 = "C7sus4"

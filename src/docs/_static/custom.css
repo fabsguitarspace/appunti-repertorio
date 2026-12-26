@@ -157,6 +157,10 @@ html.dark .tema-righe {
     padding: 0 1px;
     font: 650 .88rem/1 ui-monospace, monospace;
 }
+.tema-righe:has(.tema-corde > span:nth-child(9)) { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+@container (max-width: 450px) {
+    .tema-righe:has(.tema-corde > span:nth-child(9)) { grid-template-columns: 1fr; }
+}
 @container (max-width: 600px) {
     .tema-righe { grid-template-columns: repeat(2, minmax(0, 1fr)); margin-inline: .5rem; }
     .tema-sigle { font-size: .8rem; gap: .25rem; word-spacing: .1rem; }

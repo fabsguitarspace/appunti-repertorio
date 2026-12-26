@@ -1,5 +1,4 @@
 # Catalogo del brano: fonte unica delle parti generate della scheda (ADR 0003).
-# Nessuna melodia, in alcuna forma (ADR 0002).
 slug = "giant-steps"
 titolo = "Giant Steps"
 autori = [{ nome = "John Coltrane", ruolo = "musica" }]
@@ -26,6 +25,8 @@ versione = "griglia del lead sheet, 16 battute senza introduzione né coda. Le p
 # Re♯4 su F♯7 alla 6 resta all'altezza del lead sheet. Verifica a orecchio sulla registrazione di riferimento da fare.
 # Pubblicato su richiesta dell'utente il 16 dicembre 2026, prima della verifica a orecchio, che resta da fare.
 canto_verificato = true
+
+tema_audio = true
 
 [[sezioni]]
 nome = "A"
@@ -69,3 +70,11 @@ motivo = "nel bridge il centro passa da Sol a Mi, una terza maggiore sotto: è l
 [[collegati]]
 slug = "so-what"
 motivo = "l'altro estremo del 1959: So What tiene un accordo per otto battute, Giant Steps cambia centro ogni due movimenti. Suonarli di seguito mostra le due strade del jazz di quell'anno"
+
+[tab_tema]
+battute = [
+    "1:14 1:10", "2:12 3:12 2:11", "~", "2:12 2:10",
+    "1:10 2:11", "3:12 4:13 3:11", "~", "3:12 3:10 2:11",
+    "~", "2:12 2:10 1:10", "~", "1:11 1:11 1:14",
+    "~", "1:15 1:15 1:18", "~", "1:14 1:14",
+]

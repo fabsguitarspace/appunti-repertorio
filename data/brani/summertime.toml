@@ -1,5 +1,4 @@
 # Catalogo del brano: fonte unica delle parti generate della scheda (ADR 0003).
-# Nessuna melodia, in alcuna forma (ADR 0002).
 slug = "summertime"
 titolo = "Summertime"
 autori = [{ nome = "George Gershwin", ruolo = "musica" }, { nome = "DuBose Heyward", ruolo = "testo" }]
@@ -26,6 +25,9 @@ versione = "Griglia di studio in Re minore, in 4/4, con quattro frasi di quattro
 # Verifica a orecchio sulla registrazione di riferimento da fare.
 # Pubblicato su richiesta dell'utente il 16 dicembre 2026, prima della verifica a orecchio, che resta da fare.
 canto_verificato = true
+
+tema_audio = true
+tema_levare = 1
 
 [[sezioni]]
 nome = "A"
@@ -86,3 +88,28 @@ motivo = "confronta due forme di sedici battute: entrambe toccano il iv e tornan
 [[collegati]]
 slug = "black-orpheus"
 motivo = "confronta l'arrivo sul iv minore e la relativa maggiore in un altro tema minore, con la stessa catena semidiminuito–dominante–tonica"
+
+[tab_tema]
+levare = "1:5 2:6"
+battute = [
+    "1:5", "~ 2:8 2:6 2:8 1:5 2:6", "3:7 4:7", "~ 1:5 2:6",
+    "2:8 2:8", "2:6 3:7 2:6 3:7 2:6", "2:5", "~ 1:5 2:6",
+    "1:5 1:5", "2:8 2:6 2:8 1:5 2:6", "3:7 4:7", "~ 4:7",
+    "3:5 4:7 3:5 3:7 2:6", "1:5 2:8 2:6", "3:7", "~",
+]
+
+[tab_tema.sigle]
+1 = "Dm"
+2 = "Dm"
+3 = "Dm"
+4 = "Dm D7♯9"
+5 = "Gm"
+6 = "Gm"
+8 = "A7♯9"
+9 = "Dm"
+10 = "Dm"
+11 = "Dm"
+12 = "Gm C7"
+14 = "Em7♭5 A7♯9"
+15 = "Dm"
+16 = "Em7♭5 A7♯9"
