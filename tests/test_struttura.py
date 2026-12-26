@@ -39,8 +39,28 @@ def test_marcatori_generati():
         assert text.index('.. BEGIN ' + tag) < text.index('.. END ' + tag), name
 
 
+def test_tema_audio():
+    g = generator()
+    music = DOCS / '_static/music'
+    expected = set()
+    for tune in g.load_catalogue():
+        slug = tune['slug']
+        card = (DOCS / 'brani' / f'{slug}.rst').read_text()
+        enabled = tune.get('tema_audio', False)
+        assert ('.. BEGIN tema:' in card) == enabled, slug
+        if enabled:
+            section = card.split('Imparare la melodia a orecchio\n', 1)[1].split('Mappa della forma\n', 1)[0]
+            assert g.block_tema(tune) in section, slug
+            for suffix in ('-studio', ''):
+                name = f'{slug}-tema{suffix}.mp3'
+                assert (music / name).stat().st_size > 0 and section.count(f'src="../_static/music/{name}"') == 1, name
+                expected.add(name)
+    assert {p.name for p in music.glob('*-tema*.*')} == expected
+    assert not list((ROOT / 'src/lilypond').glob('*-tema*.ly'))
+
+
 def test_nessuna_melodia():
-    # ADR 0002: nessuna melodia degli standard in alcuna forma.
+    # ADR 0002 e 0007: nessuna partitura del tema. Gli ascolti sono MP3 dedicati.
     for folder in [ROOT / 'src/lilypond', DOCS / '_static/music']:
         offending = [p.name for p in folder.rglob('*') if 'melodia' in p.name.lower()]
         assert not offending, offending
@@ -278,5 +298,5 @@ if __name__ == '__main__':
     for name, test in list(globals().items()):
         if name.startswith('test_'):
             test()
-    print('PASS: indice, marcatori, nessuna melodia, navigazione e libreria, catalogo e schede, ascolti, '
+    print('PASS: indice, marcatori, tema solo audio, navigazione e libreria, catalogo e schede, ascolti, '
           'ordine alfabetico, voicing, chord melody, metro, generatore stabile')

@@ -15,6 +15,7 @@ bpm_studio = 72
 bpm_uso = 132
 versione = "lead sheet in Re minore, p. 40, in 4/4. Le dodici battute comuni si suonano due volte, ciascuna volta con una chiusa diversa di quattro. La griglia espande il ritornello, realizza Dm come Dm7 e riduce le dominanti a settime. Il Re minore della 31 continua alla 32. I tempi delle basi sono scelte di studio."
 canto_verificato = false
+tema_audio = true
 
 [[sezioni]]
 nome = "A1"

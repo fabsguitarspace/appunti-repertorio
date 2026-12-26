@@ -14,11 +14,15 @@ successivo. Torna spesso indietro: ogni giro rende più solidi i precedenti.
 Perché il tema si impara a orecchio
 -----------------------------------
 
-Nelle schede non trovi la melodia scritta. È un limite imposto dal diritto
-d'autore, ma è anche la strada migliore: il jazz si è sempre tramandato
-così, dai dischi, dalle jam session e dai musicisti più esperti. Imparare
-il tema a orecchio costa più fatica che leggerlo, e proprio quella fatica
-lo rende tuo. Ecco perché.
+Prova a rispondere a una frase come se stessi suonando con un altro musicista.
+Ascoltala una volta, interrompi la registrazione e cantala da solo. Se ti
+manca la fine, accorcia la frase finché riesci a ricordarla per intero.
+
+Dove trovi **Melodia e accordi**, parti dall’audio lento per isolare il
+passaggio difficile. Poi torna al disco e ascolta quanto il solista anticipa
+o ritarda rispetto alla pulsazione. Infine registrati sulla base senza tema.
+Riascolta cercando un solo dettaglio da migliorare, per esempio il punto
+in cui finisce l’ultima nota.
 
 **Orecchio e memoria**
 

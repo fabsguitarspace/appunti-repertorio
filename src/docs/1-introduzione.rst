@@ -9,7 +9,7 @@ Chitarra Jazz <https://appunti-di-teoria-e-armonia-per-chitarra-jazz.readthedocs
 e `Appunti di Pratica per Chitarra Jazz <https://appunti-pratica-per-chitarra-jazz.readthedocs.io>`__,
 nasce libero.
 
-Tutti i contenuti qui presenti possono essere:
+I materiali originali di questi Appunti possono essere:
 
 - letti
 - copiati
@@ -18,7 +18,7 @@ Tutti i contenuti qui presenti possono essere:
 - adattati
 - utilizzati come base di studio o di insegnamento
 
-Non ci sono vincoli, licenze restrittive o condizioni nascoste.
+Queste indicazioni riguardano il materiale didattico originale. I brani di altri autori restano di pertinenza dei rispettivi titolari.
 
 Detto questo, se vorrai:
 
@@ -112,32 +112,27 @@ Le schede seguono la stessa struttura. La sezione **Chord melody** compare dove 
 #. **Accompagnamento** con shell in spartito, tablatura e audio, seguito
    da indicazioni per le quattro voci e il ritmo.
 #. **Chord melody**, dove presente: un metodo per arrangiare il tema
-   imparato a orecchio. Le schede verificate possono includere un voicing
+   imparato a orecchio. Le schede possono includere un voicing
    statico per cambio di accordo, con la nota del tema al canto.
 #. **Linee per improvvisare** con guide tones e note bersaglio.
 #. **Base per suonare**, senza melodia.
 #. **Piano di studio** con esercizi e indicazioni per verificare il lavoro.
 #. **Brani collegati**.
 
-Perché qui non trovi le melodie
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Il tema si impara ascoltando
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-Le melodie e i testi della maggior parte degli standard sono ancora
-protetti dal diritto d'autore. Nelle schede il tema si studia dalle
-registrazioni. Nei voicing di chord
-melody si indica solo la nota al canto sul cambio di accordo, senza
-ritmo o note di passaggio.
+Parti da una registrazione per sentire come il musicista respira e articola
+la frase. Nelle schede con **Melodia e accordi** trovi anche due ascolti
+al piano elettrico nella tonalità della griglia. Usa quello lento per
+cercare le note e quello a tempo per controllare come le colleghi.
 
-Non è soltanto un limite. Il tema di uno standard si impara meglio
-dall'ascolto: dalle registrazioni senti fraseggio, articolazione e respiro,
-che nessuno spartito restituisce davvero. Ogni scheda propone quindi gli
-ascolti, con il collegamento al video su YouTube quando è disponibile, e un
-procedimento per imparare il tema a orecchio. I motivi per cui questo
-passaggio è così importante sono in :ref:`tema-a-orecchio`.
-Se vuoi confrontarti con uno spartito, usa un'edizione autorizzata.
+Quando sai cantare una frase, prova a suonarla sulla **base senza melodia**.
+Se perdi il filo, torna all’ultima frase che ricordi e riparti da lì.
+Trovi il percorso completo in :ref:`tema-a-orecchio`.
 
-Gli studi delle schede sono **originali**. Sono costruiti sulle armonie del
-brano e non riproducono la melodia né gli assoli registrati.
+La scheda lascia a te la ricerca delle note sulla chitarra. La tablatura
+di chord melody mostra soltanto i voicing sui cambi di accordo.
 
 Spartiti, tablature e audio
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
@@ -147,8 +142,8 @@ Le convenzioni sono quelle degli `Appunti di Pratica <https://appunti-pratica-pe
 - Pentagramma e tablatura sono allineati, in accordatura standard.
 - La TAB indica corde e tasti di una soluzione possibile, non le dita.
 - Gli **shell** hanno tre note, sulle corde 6–4–3 o 5–4–3.
-- Ogni audio inizia con una battuta di impulsi di conteggio: quattro, o tre
-  nei brani in 3/4.
+- Le basi iniziano con una battuta di conteggio, quattro pulsazioni
+  in 4/4 e tre in 3/4. Negli ascolti del tema puoi sentire subito la levare.
 - Le basi hanno basso, batteria e accompagnamento, e lasciano libero lo
   spazio per il tema e per la tua improvvisazione.
 

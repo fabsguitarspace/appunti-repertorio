@@ -16,7 +16,7 @@ Le intestazioni e il loro ordine sono fissi. La sezione **Chord melody** è l'un
 | Perché studiarlo | Obiettivo didattico legato a forma, armonia, ritmo o fraseggio specifici del brano. |
 | Storia e contesto | Fatti pertinenti alla composizione, alle incisioni o alla diffusione, con almeno una fonte esterna citata nella sezione. Distinguere fatti documentati da ipotesi o attribuzioni controverse. |
 | Ascolti guidati | Almeno due registrazioni con un compito concreto per ciascuna; comprendere una versione di riferimento e una per chitarra quando disponibile. Non contare gli URL come compiti. |
-| Imparare la melodia a orecchio | Passaggi pratici di ascolto, canto e ricerca sullo strumento. Non stampare o incorporare la melodia: rispettare ADR 0002. |
+| Imparare la melodia a orecchio | Passaggi pratici di ascolto, canto e ricerca sullo strumento. Con il lead sheet fornito, includere i due MP3 di melodia e accordi, senza partitura del tema (ADR 0007). |
 | Mappa della forma | Tutte le sezioni, battute e sigle coerenti con il catalogo e con la versione dichiarata. La validazione numerica è automatica; l'armonia va confrontata con le fonti e gli ascolti. |
 | Lettura armonica | Funzioni, risoluzioni, centri tonali, collegamenti fra voci e varianti che caratterizzano questo standard. Separare le varianti e dichiarare quale versione guida la scheda. |
 | Accompagnamento | Indicazioni eseguibili per shell, voci superiori e ritmo, con esempi riferiti a punti riconoscibili della forma. Gli asset generati non dimostrano che le diteggiature siano musicalmente efficaci. |

@@ -943,6 +943,20 @@ def block_media(t, stem, alt, label):
             + audio(f"../_static/music/{t['slug']}-{stem}", f"{t['titolo']}, {label}"))
 
 
+def block_tema(t):
+    """Due MP3 preparati dal lead sheet fornito, separati dalle basi (ADR 0007)."""
+    parts = ['**Melodia e accordi**',
+             'Ascolta una frase a velocità di studio. Ferma l’audio e cantala senza chitarra. '
+             'Cercala sullo strumento, poi riascolta e confronta gli attacchi, le pause e la durata '
+             'dell’ultima nota. Quando riesci a unire due frasi, suonale sulla base senza melodia.']
+    for suffix, key, label in [('-studio', 'bpm_studio', 'Studio'), ('', 'bpm_uso', 'A tempo')]:
+        name = f"{t['slug']}-tema{suffix}"
+        bpm = t[key]
+        parts.append(f'**{label}, {bpm} BPM.**')
+        parts.append(audio(f'../_static/music/{name}', f"{t['titolo']}, melodia e accordi a {bpm} BPM"))
+    return '\n\n'.join(parts)
+
+
 def block_base(t):
     return (f"**Studio, {t['bpm_studio']} BPM, un chorus.**\n\n"
             + audio(f"../_static/music/{t['slug']}-base-studio", f"{t['titolo']}, base a {t['bpm_studio']} BPM")
@@ -1091,6 +1105,12 @@ def replace_block(text, name, body, path):
 def update(path, blocks, create=None):
     text = path.read_text() if path.exists() else create
     new = text
+    if 'tema' in blocks and '.. BEGIN tema:' not in text:
+        heading = dict(SKELETON)['melodia']
+        anchor = f'{heading}\n{"-" * len(heading)}\n\n'
+        new = text.replace(anchor, anchor + marker('tema', '') + '\n\n', 1)
+    elif 'tema' not in blocks and '.. BEGIN tema:' in text:
+        new = re.sub(r'^\.\. BEGIN tema:.*?^\.\. END tema\n\n', '', text, flags=re.M | re.S)
     for name, body in blocks.items():
         new = replace_block(new, name, body, path)
     if new != text or not path.exists():
@@ -1155,6 +1175,8 @@ def write_docs(tunes):
             'base': block_base(t),
             'collegati': block_collegati(t, by_slug),
         }
+        if t.get('tema_audio'):
+            blocks['tema'] = block_tema(t)
         if not has_chord_melody(t):
             del blocks['chordmelody']
         update(DOCS / 'brani' / f"{t['slug']}.rst", blocks, create=skeleton(t))

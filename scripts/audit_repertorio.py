@@ -290,6 +290,8 @@ def audit(root: Path = ROOT) -> dict:
             criteria["chord_melody"] = "partitura pubblicata"
         elif tune.get("chord_melody", True) is not False:
             criteria["chord_melody"] = "metodo senza partitura"
+        if tune.get("tema_audio"):
+            required_assets["tema con accordi"] = ("tema-studio.mp3", "tema.mp3")
         if published_cm:
             required_assets["chord melody"] = ("chord-melody.svg",)
         missing_assets = []

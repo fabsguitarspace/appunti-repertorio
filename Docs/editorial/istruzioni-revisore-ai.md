@@ -19,7 +19,7 @@ Agisci come revisore read-only, indipendente dall'autore della scheda. Non riscr
 - Esamina il percorso di ascolto e canto, la mappa della forma, l'analisi armonica, l'accompagnamento e il piano di studio. Chiediti se le azioni sono eseguibili e se l'esito è verificabile.
 - Controlla fonti e attribuzioni storiche; separa i fatti supportati da interpretazioni o controversie.
 - Confronta le schede tra loro per coerenza, senza imporre uguale lunghezza o lo stesso materiale a standard diversi.
-- Rispetta gli ADR: non richiedere la stampa della melodia; non proporre melodia, audio o MIDI di chord melody; tratta le eccezioni dichiarate come tali e valuta se il motivo sia sufficiente.
+- Rispetta gli ADR: non richiedere la stampa della melodia; controllare i due MP3 didattici del tema quando presenti (ADR 0007), distinti dal chord melody senza audio o MIDI; tratta le eccezioni dichiarate come tali e valuta se il motivo sia sufficiente.
 
 ## Evidenze e priorità
 

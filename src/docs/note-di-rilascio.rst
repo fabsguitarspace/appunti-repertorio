@@ -13,6 +13,7 @@ Il volume è in costruzione: le schede crescono un brano alla volta.
 26 dicembre 2026
 ~~~~~~~~~~~~~~~~
 
+- :doc:`Beautiful Love <brani/beautiful-love>` inaugura gli ascolti **Melodia e accordi** al piano elettrico. Impara il tema a orecchio a 72 BPM, riprovalo a 132 BPM e passa alle basi senza melodia.
 - :doc:`Beautiful Love <brani/beautiful-love>` in Re minore. Due chiuse a confronto, tre ascolti guidati, 28 voicing con tablatura e basi a 72 e 132 BPM. Le note al canto sono tratte dal foglio in 4/4 e restano da verificare a orecchio.
 
 24 dicembre 2026

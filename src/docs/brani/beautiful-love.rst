@@ -72,7 +72,31 @@ Ascolti guidati
 Imparare la melodia a orecchio
 ------------------------------
 
-**Prima del battere.** Ascolta l’attacco con la voce di Ballew. Canta la frase fino alla prima nota lunga e batti il tempo anche durante il respiro. Sul foglio le note prima del segno di ritornello sono in levare. Prova a entrare durante il conteggio della base, lasciando che il primo Em7♭5 cada sull’uno della prima battuta.
+.. BEGIN tema: generato da scripts/generate_standards.py, non modificare a mano
+
+**Melodia e accordi**
+
+Ascolta una frase a velocità di studio. Ferma l’audio e cantala senza chitarra. Cercala sullo strumento, poi riascolta e confronta gli attacchi, le pause e la durata dell’ultima nota. Quando riesci a unire due frasi, suonale sulla base senza melodia.
+
+**Studio, 72 BPM.**
+
+.. raw:: html
+
+   <audio controls class="audio-controls" preload="none" aria-label="Beautiful Love, melodia e accordi a 72 BPM">
+     <source src="../_static/music/beautiful-love-tema-studio.mp3" type="audio/mpeg">
+   </audio>
+
+**A tempo, 132 BPM.**
+
+.. raw:: html
+
+   <audio controls class="audio-controls" preload="none" aria-label="Beautiful Love, melodia e accordi a 132 BPM">
+     <source src="../_static/music/beautiful-love-tema.mp3" type="audio/mpeg">
+   </audio>
+
+.. END tema
+
+**Prima del battere.** Nei due audio il piano entra in levare, senza conteggio. Ascolta a 72 BPM fino al primo arrivo su Re minore, intorno a 10 secondi. Canta la frase da solo e batti il piede sul primo accordo, Em7♭5. Sulla base senza tema comincia a cantare durante il conteggio. Quando entra il basso devi essere già sul battere della prima battuta.
 
 **Due frasi imparentate.** Trova la prima frase sulla chitarra senza accordi. Prima di ascoltare la seconda, prova a trasportare la prima una terza sopra a orecchio. Riascolta le battute 5–7 e correggi gli intervalli. Controlla in particolare se riesci a tenere la nota che anticipa l’arrivo senza ribatterla sul primo movimento.
 

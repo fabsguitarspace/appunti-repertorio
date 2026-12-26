@@ -1,6 +1,6 @@
 # ADR 0002 — Nessuna melodia degli standard; ascolti tramite YouTube
 
-- Stato: Accettato; superato in parte dall'[ADR 0005](0005-voicing-chord-melody-sul-tema.md) (punto 1, solo chord melody)
+- Stato: Accettato; superato in parte dall'[ADR 0005](0005-voicing-chord-melody-sul-tema.md) (punto 1, solo chord melody) e dall’[ADR 0007](0007-tema-a-orecchio.md) per gli MP3 didattici del tema
 - Data: 2026-11-11
 - Decisore: utente responsabile dei progetti, nella conversazione di lavoro
 - Ambito: appunti-repertorio
