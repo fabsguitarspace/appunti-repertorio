@@ -64,7 +64,7 @@ def test_tema_audio():
 
 
 def test_nessuna_melodia():
-    # ADR 0002 e 0007: nessuna partitura del tema. Gli ascolti sono MP3 dedicati.
+    # ADR 0007 e 0008: gli ascolti e la TAB HTML non generano spartiti del tema.
     for folder in [ROOT / 'src/lilypond', DOCS / '_static/music']:
         offending = [p.name for p in folder.rglob('*') if 'melodia' in p.name.lower()]
         assert not offending, offending
@@ -302,5 +302,5 @@ if __name__ == '__main__':
     for name, test in list(globals().items()):
         if name.startswith('test_'):
             test()
-    print('PASS: indice, marcatori, tema solo audio, navigazione e libreria, catalogo e schede, ascolti, '
+    print('PASS: indice, marcatori, audio e TAB del tema, navigazione e libreria, catalogo e schede, ascolti, '
           'ordine alfabetico, voicing, chord melody, metro, generatore stabile')

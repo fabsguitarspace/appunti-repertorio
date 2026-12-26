@@ -141,3 +141,22 @@ motivo = "un'altra griglia che cambia tonalità ogni poche battute, sempre con u
 [[collegati]]
 slug = "there-will-never-be-another-you"
 motivo = "un altro swing medium di livello 2 in tonalità con i bemolli, con II–V verso tonalità vicine"
+
+[tab_tema]
+battute = [
+    "2:9", "1:9 2:9", "2:8 2:8 2:8 2:8", "2:8 1:8 2:8",
+    "2:6 2:6 2:6 2:6", "2:6 1:7 2:6", "3:9", "~",
+    "3:8", "2:9 3:8", "3:7 3:7 3:7 3:7", "3:7 2:8 3:7",
+    "4:10 4:10 4:10 4:10", "4:10 3:7 3:8 3:7 4:10", "4:9", "~ 3:7 2:8 1:10",
+    "1:10 1:8 1:8", "~ 3:8 3:9 1:8", "1:7", "~ 3:7 2:8 1:7",
+    "1:7 2:10 2:10", "~ 4:8 4:9 2:10", "2:9", "~",
+    "2:9", "1:9 2:9", "2:8 2:8 2:8 2:8", "2:8 1:8 2:8",
+    "3:10", "1:11 1:9", "3:8 3:8 3:8 3:8 3:8", "2:8 3:10",
+    "4:11 4:11 3:10 2:9", "1:13 3:12", "3:13", "-",
+]
+
+[tab_tema.sigle]
+16 = "Gmaj7 E7♯9"
+24 = "C7♯5"
+30 = "G♭13"
+36 = "A♭maj7"

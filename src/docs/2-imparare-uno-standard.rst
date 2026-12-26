@@ -24,6 +24,11 @@ o ritarda rispetto alla pulsazione. Infine registrati sulla base senza tema.
 Riascolta cercando un solo dettaglio da migliorare, per esempio il punto
 in cui finisce l’ultima nota.
 
+**Quando aprire la TAB.** Se una frase continua a sfuggirti, cantala e
+individua la battuta in cui perdi il filo. Apri la tablatura sotto gli
+ascolti e controlla solo quel passaggio. Richiudila e riparti dalla battuta
+precedente. Riesci a proseguire senza guardare i tasti indicati?
+
 **Orecchio e memoria**
 
 - **Impari il brano, non la pagina.** Se leggi il tema ricordi lo

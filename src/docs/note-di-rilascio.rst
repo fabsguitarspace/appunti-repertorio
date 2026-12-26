@@ -13,6 +13,7 @@ Il volume è in costruzione: le schede crescono un brano alla volta.
 26 dicembre 2026
 ~~~~~~~~~~~~~~~~
 
+- Sotto i due ascolti di *All of Me*, *All the Things You Are*, *Autumn Leaves*, *Beautiful Love* e *Black Orpheus* puoi aprire la tablatura della melodia per controllare una frase dopo averla cercata a orecchio.
 - :doc:`All the Things You Are <brani/all-the-things-you-are>` aggiunge il tema in La♭ maggiore a 70 e 140 BPM, con quattro click iniziali e riferimenti temporali per le due A, il ponte e la ripresa.
 - :doc:`Autumn Leaves <brani/autumn-leaves>` propone il tema con gli accordi a 60 e 120 BPM, trasportato da Mi minore a Sol minore per suonare con le basi della scheda.
 - Tutti gli ascolti **Melodia e accordi** iniziano con una battuta di conteggio. I click più leggeri accompagnano la levare. Aggiornati i tempi degli esercizi.

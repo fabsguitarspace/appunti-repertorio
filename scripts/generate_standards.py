@@ -23,6 +23,7 @@ esiste, ne crea lo scheletro con le sezioni del modello (analisi 001).
 """
 from __future__ import annotations
 
+from html import escape
 import math
 import itertools
 import re
@@ -943,6 +944,79 @@ def block_media(t, stem, alt, label):
             + audio(f"../_static/music/{t['slug']}-{stem}", f"{t['titolo']}, {label}"))
 
 
+def block_tab_tema(t):
+    """TAB a una voce, per battute, con le varianti armoniche degli MP3."""
+    tab = t['tab_tema']
+    bars = bars_of(t)
+    coda = tab.get('coda', [])
+    if coda:  # la coda sostituisce le ultime battute della griglia di accompagnamento
+        start = len(tab['battute']) - len(coda)
+        if not 0 < start <= len(bars):
+            raise ValueError(f"{t['slug']}: inizio coda non valido")
+        bars = bars[:start]
+    if len(tab['battute']) != len(bars) + len(coda):
+        raise ValueError(f"{t['slug']}: lunghezza TAB diversa dalla forma")
+    if bool(tab.get('levare')) != bool(t.get('tema_levare')):
+        raise ValueError(f"{t['slug']}: levare TAB diversa dall'audio")
+    overrides = tab.get('sigle', {})
+    if set(overrides) - {str(i + 1) for i in range(len(bars))}:
+        raise ValueError(f"{t['slug']}: sigla TAB fuori forma")
+    html = ['<details class="tema-tab"><summary>Mostra la tablatura della melodia</summary>',
+            '<p>Prova prima a orecchio. La prima corda (Mi cantino) è in alto. '
+            'I numeri indicano i tasti, la curva ⌒ prolunga la nota precedente e il trattino indica una pausa. '
+            'Segui l’audio per il ritmo. Le sigle si riferiscono a questa esecuzione.</p>']
+    previous = None
+    opened = False
+
+    def section(label):
+        nonlocal opened
+        if opened:
+            html.append('</div>')
+        html.append(f'<div class="tema-sezione">{escape(label)}</div><div class="tema-righe">')
+        opened = True
+
+    def measure(label, symbols, row):
+        nonlocal previous
+        marks, spoken = [], []
+        tokens = row.split()
+        if not tokens:
+            raise ValueError(f"{t['slug']}: battuta TAB vuota {label}")
+        for i, token in enumerate(tokens):
+            if token == '-' and len(tokens) == 1:
+                previous = None
+                string, mark, desc = 3, '–', 'pausa'
+            elif token == '~' and not i and previous:
+                string, mark, desc = previous, '⌒', 'prolunga la nota precedente'
+            else:
+                match = re.fullmatch(r'([1-6]):([0-9]|1[0-9]|2[0-4])', token)
+                if not match:
+                    raise ValueError(f"{t['slug']}: TAB non valida alla battuta {label}: {token}")
+                string, mark = int(match[1]), match[2]
+                previous = string
+                desc = f'corda {string} tasto {mark}'
+            marks.append(f'<span><b style="--corda:{string}">{mark}</b></span>')
+            spoken.append(desc)
+        title = escape(f"{label} {symbols}. " + ', '.join(spoken))
+        html.append(f'<div class="tema-misura" role="img" aria-label="{title}">'
+                    f'<div class="tema-sigle"><small>{label}</small>{escape(symbols)}</div>'
+                    f'<div class="tema-corde">{"".join(marks)}</div></div>')
+
+    if tab.get('levare'):
+        section('Levare')
+        measure('↗', '', tab['levare'])
+    for i, bar in enumerate(bars):
+        if bar['section']:
+            section(f"{bar['section']} · battuta {i+1}")
+        symbols = overrides.get(str(i+1), ' '.join(ch.text() for ch, _ in bar['chords']))
+        measure(str(i+1), symbols, tab['battute'][i])
+    if coda:
+        section('Coda')
+        for i, symbol in enumerate(coda):
+            measure(str(i+1), symbol, tab['battute'][len(bars)+i])
+    html.append('</div></details>')
+    return '.. raw:: html\n\n   ' + '\n   '.join(html)
+
+
 def block_tema(t):
     """Due MP3 preparati dal lead sheet fornito, separati dalle basi (ADR 0007)."""
     beats = meter(t)
@@ -959,6 +1033,7 @@ def block_tema(t):
         bpm = t[key]
         parts.append(f'**{label}, {bpm} BPM.**')
         parts.append(audio(f'../_static/music/{name}', f"{t['titolo']}, melodia e accordi a {bpm} BPM"))
+    parts.append(block_tab_tema(t))
     return '\n\n'.join(parts)
 
 

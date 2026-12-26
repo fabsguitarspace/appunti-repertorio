@@ -131,8 +131,11 @@ Quando sai cantare una frase, prova a suonarla sulla **base senza melodia**.
 Se perdi il filo, torna all’ultima frase che ricordi e riparti da lì.
 Trovi il percorso completo in :ref:`tema-a-orecchio`.
 
-La scheda lascia a te la ricerca delle note sulla chitarra. La tablatura
-di chord melody mostra soltanto i voicing sui cambi di accordo.
+Sul sito, dopo aver cercato una frase sulla chitarra, apri **Mostra la
+tablatura della melodia** sotto i due ascolti. Confronta la tua diteggiatura
+con quella proposta e poi richiudi il riquadro. Puoi suonare la stessa nota
+su corde diverse. La tablatura di chord melody, più avanti, mostra invece
+i voicing sui cambi di accordo.
 
 Spartiti, tablature e audio
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~

@@ -88,3 +88,79 @@
         width: calc(100% - 16rem); /* resta la colonna «In questa pagina» */
     }
 }
+
+/* TAB a una voce: quattro misure per riga, due in colonne strette. */
+.tema-tab {
+    container-type: inline-size;
+    margin: 1.2rem 0;
+    border: 1px solid var(--accent-7);
+    border-radius: .6rem;
+    overflow: hidden;
+}
+.tema-tab summary {
+    cursor: pointer;
+    padding: .8rem 1rem;
+    background: var(--accent-3);
+    color: var(--accent-12);
+    font-weight: 600;
+}
+.tema-tab summary:hover { background: var(--accent-4); }
+.tema-tab summary:focus-visible { outline: 2px solid var(--accent-10); outline-offset: -3px; }
+.tema-tab p { padding: 0 1rem; font-size: .92rem; }
+.tema-sezione {
+    color: var(--accent-11);
+    font-size: .9rem;
+    font-weight: 700;
+    margin: 1rem 1rem .25rem;
+}
+.tema-righe {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    row-gap: .9rem;
+    margin: 0 1rem 1.2rem;
+    --paper-tab: #fff;
+    --ink-tab: #172436;
+    --rule-tab: #8895a4;
+}
+html.dark .tema-righe {
+    --paper-tab: #1c222b;
+    --ink-tab: #f0f4fc;
+    --rule-tab: #818d9f;
+}
+.tema-misura { background: var(--paper-tab); color: var(--ink-tab); padding-bottom: .6rem; }
+.tema-sigle {
+    display: flex;
+    align-items: baseline;
+    gap: .4rem;
+    font-size: .86rem;
+    font-weight: 650;
+    line-height: 1.4;
+    padding: .3rem .25rem .65rem;
+    white-space: pre;
+    word-spacing: .3rem;
+}
+.tema-sigle small { font-size: .72rem; font-weight: 400; opacity: .76; }
+.tema-corde {
+    display: flex;
+    height: calc(5 * 1.05rem + 1px);
+    padding: 0 .2rem;
+    border-inline: 1px solid var(--rule-tab);
+    background: repeating-linear-gradient(to bottom, var(--rule-tab) 0 1px, transparent 1px 1.05rem);
+}
+.tema-corde span { position: relative; flex: 1; }
+.tema-corde b {
+    position: absolute;
+    top: calc((var(--corda) - 1) * 1.05rem + .5px);
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background: var(--paper-tab);
+    padding: 0 1px;
+    font: 650 .88rem/1 ui-monospace, monospace;
+}
+@container (max-width: 600px) {
+    .tema-righe { grid-template-columns: repeat(2, minmax(0, 1fr)); margin-inline: .5rem; }
+    .tema-sigle { font-size: .8rem; gap: .25rem; word-spacing: .1rem; }
+}
+@container (max-width: 300px) {
+    .tema-righe { grid-template-columns: 1fr; }
+}
