@@ -54,6 +54,10 @@ def test_tema_audio():
             for suffix in ('-studio', ''):
                 name = f'{slug}-tema{suffix}.mp3'
                 assert (music / name).stat().st_size > 0 and section.count(f'src="../_static/music/{name}"') == 1, name
+                bpm = tune['bpm_studio' if suffix else 'bpm_uso']
+                tag = f"count-in={g.meter(tune)}@{bpm};pickup={tune.get('tema_levare', 0)}"
+                with (music / name).open('rb') as stream:
+                    assert tag.encode() in stream.read(4096), f'{name}: rigenerare il conteggio'
                 expected.add(name)
     assert {p.name for p in music.glob('*-tema*.*')} == expected
     assert not list((ROOT / 'src/lilypond').glob('*-tema*.ly'))

@@ -1,5 +1,5 @@
 # Catalogo del brano: fonte unica delle parti generate della scheda (ADR 0003).
-# Nessuna melodia, in alcuna forma (ADR 0002).
+# Tema audio dal Real Book, vol. 1, sesta edizione, p. 49, con coda (ADR 0007).
 slug = "black-orpheus"
 titolo = "Black Orpheus (Manhã de Carnaval)"
 autori = [{ nome = "Luiz Bonfá", ruolo = "musica" }, { nome = "Antônio Maria", ruolo = "testo" }]
@@ -13,10 +13,12 @@ chiave = "a minor"
 feel = "bossa"
 bpm_uso = 140
 bpm_studio = 70
+tema_audio = true
+tema_levare = 1
 versione = "Griglia di studio in La minore, in 4/4: 32 battute, ABAC, otto battute per sezione. Due sigle nella stessa battuta durano due movimenti ciascuna. Le triadi minori sono rese come accordi di settima e le dominanti sono riportate senza ♭9. La griglia delle basi comincia dal primo battere del giro e termina con il turnaround, mentre l’anacrusi e la coda appartengono all’esecuzione del tema."
 
 # ADR 0005: note al canto, una per accordo, ad altezza reale (E4 = prima corda a vuoto).
-# "-" = pausa, "?" = da trascrivere. Lo spartito si pubblica solo con canto_verificato = true.
+# "-" = pausa, "?" = da trascrivere.
 # Note dal lead sheet ricevuto il 10 dicembre 2026: su ogni accordo la nota che suona sull'attacco, anche se legata,
 # o la prima attaccata dopo una pausa (Do4 su Am7 alla ventisettesima battuta).
 # E7 nella seconda battuta delle A: sul terzo movimento suona ancora il La (undicesima); si prende il Sol♯ del quarto,

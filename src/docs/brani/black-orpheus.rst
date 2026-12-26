@@ -97,6 +97,36 @@ Ascolti guidati
 Imparare la melodia a orecchio
 ------------------------------
 
+.. BEGIN tema: generato da scripts/generate_standards.py, non modificare a mano
+
+**Melodia e accordi**
+
+Quattro click danno il tempo. Il primo è accentato. Nella battuta di levare i click proseguono più piano fino al primo accordo.
+
+Ascolta una frase a velocità di studio. Ferma l’audio e cantala senza chitarra. Cercala sullo strumento, poi riascolta e confronta gli attacchi, le pause e la durata dell’ultima nota. Quando riesci a unire due frasi, suonale sulla base senza melodia.
+
+**Studio, 70 BPM.**
+
+.. raw:: html
+
+   <audio controls class="audio-controls" preload="none" aria-label="Black Orpheus (Manhã de Carnaval), melodia e accordi a 70 BPM">
+     <source src="../_static/music/black-orpheus-tema-studio.mp3" type="audio/mpeg">
+   </audio>
+
+**A tempo, 140 BPM.**
+
+.. raw:: html
+
+   <audio controls class="audio-controls" preload="none" aria-label="Black Orpheus (Manhã de Carnaval), melodia e accordi a 140 BPM">
+     <source src="../_static/music/black-orpheus-tema.mp3" type="audio/mpeg">
+   </audio>
+
+.. END tema
+
+**La levare.** Dopo i quattro click iniziali conta «uno, due, tre» sui click più leggeri. Canta la prima nota sul quattro. Il basso entra sull’uno successivo, a circa 0:07 nella versione a 70 BPM. Sulla base senza melodia usa direttamente il quarto colpo del conteggio.
+
+**Il finale.** Gli ascolti al piano seguono il *Real Book*, vol. 1, sesta edizione, p. 49, in La minore. Dopo la battuta 31 passano direttamente alla coda di sei battute, senza assoli. Ascolta da 1:53 a 70 BPM o da 0:57 a 140 BPM. Prova a riconoscere come cambia la terza ripetizione della frase. La base conserva invece Bm7♭5–E7 alla 32 per ricominciare il giro.
+
 #. Con Bonfá, trova il primo battere sotto il tema e distinguilo
    dall'anacrusi. Prima di prendere la chitarra, canta la frase
    iniziale sopra una pulsazione regolare. Tieni il conto anche

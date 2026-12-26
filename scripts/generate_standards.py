@@ -945,7 +945,12 @@ def block_media(t, stem, alt, label):
 
 def block_tema(t):
     """Due MP3 preparati dal lead sheet fornito, separati dalle basi (ADR 0007)."""
-    parts = ['**Melodia e accordi**',
+    beats = meter(t)
+    count = 'Quattro' if beats == 4 else 'Tre'
+    intro = f'{count} click danno il tempo. Il primo è accentato.'
+    if t.get('tema_levare'):
+        intro += ' Nella battuta di levare i click proseguono più piano fino al primo accordo.'
+    parts = ['**Melodia e accordi**', intro,
              'Ascolta una frase a velocità di studio. Ferma l’audio e cantala senza chitarra. '
              'Cercala sullo strumento, poi riascolta e confronta gli attacchi, le pause e la durata '
              'dell’ultima nota. Quando riesci a unire due frasi, suonale sulla base senza melodia.']

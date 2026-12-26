@@ -68,6 +68,8 @@ Imparare la melodia a orecchio
 
 **Melodia e accordi**
 
+Quattro click danno il tempo. Il primo è accentato. Nella battuta di levare i click proseguono più piano fino al primo accordo.
+
 Ascolta una frase a velocità di studio. Ferma l’audio e cantala senza chitarra. Cercala sullo strumento, poi riascolta e confronta gli attacchi, le pause e la durata dell’ultima nota. Quando riesci a unire due frasi, suonale sulla base senza melodia.
 
 **Studio, 60 BPM.**
@@ -88,13 +90,13 @@ Ascolta una frase a velocità di studio. Ferma l’audio e cantala senza chitarr
 
 .. END tema
 
-**Entra prima del basso.** Nel primo ascolto senti tre note in levare prima del primo accordo. A 60 BPM il basso entra al terzo secondo. Ferma il player dopo otto secondi e canta l’attacco senza chitarra. Batti il piede sul primo accordo e tieni la nota lunga anche quando cambia l’armonia. Sulla base senza tema lascia passare il primo dei quattro colpi di conteggio e comincia sul secondo.
+**Entra prima del basso.** Dopo il conteggio entra sul secondo click leggero con le tre note in levare. A 60 BPM il basso entra a 0:08. Ferma il player a 0:13 e canta l’attacco senza chitarra. Batti il piede sul primo accordo e tieni la nota lunga anche quando cambia l’armonia. Sulla base senza tema lascia passare il primo dei quattro colpi di conteggio e comincia sul secondo.
 
-**Due chiuse.** A 60 BPM parti da 0:19 e canta la fine della prima A. Riparti da 0:51 e prova a cantare la stessa frase. In entrambi i punti senti Am7♭5. Sul D7 che segue, ascolta come cambia la linea. La prima chiusa rilancia la levare, la seconda prepara il ponte. A 120 BPM prova a riconoscerle senza guardare il tempo del player.
+**Due chiuse.** A 60 BPM parti da 0:24 e canta la fine della prima A. Riparti da 0:56 e prova a cantare la stessa frase. In entrambi i punti senti Am7♭5. Sul D7 che segue, ascolta come cambia la linea. La prima chiusa rilancia la levare, la seconda prepara il ponte. A 120 BPM prova a riconoscerle senza guardare il tempo del player.
 
 **Dal foglio alla base.** Gli audio seguono il tema del *Real Book*, vol. 1, sesta edizione, p. 39. Melodia e accordi sono trasportati da Mi minore a Sol minore, una terza minore sopra. Le due A e le due chiuse sono incluse. Per studiare un giro completo si parte dalla levare e si termina sulla tonica, senza introduzione né coda.
 
-**Ascolta il finale.** A 60 BPM vai a 1:55, battuta 29. Il piano suona Am7♭5 per una battuta e D7(♭9) per la successiva. Nella base trovi invece E♭maj7 e poi Am7♭5–D7 nella stessa battuta. Canta la frase su entrambe le versioni e verifica che la nota di arrivo coincida con il Sol del basso alla 31.
+**Ascolta il finale.** A 60 BPM vai a 2:00, battuta 29. Il piano suona Am7♭5 per una battuta e D7(♭9) per la successiva. Nella base trovi invece E♭maj7 e poi Am7♭5–D7 nella stessa battuta. Canta la frase su entrambe le versioni e verifica che la nota di arrivo coincida con il Sol del basso alla 31.
 
 Mappa della forma
 -----------------

@@ -142,8 +142,10 @@ Le convenzioni sono quelle degli `Appunti di Pratica <https://appunti-pratica-pe
 - Pentagramma e tablatura sono allineati, in accordatura standard.
 - La TAB indica corde e tasti di una soluzione possibile, non le dita.
 - Gli **shell** hanno tre note, sulle corde 6–4–3 o 5–4–3.
-- Le basi iniziano con una battuta di conteggio, quattro pulsazioni
-  in 4/4 e tre in 3/4. Negli ascolti del tema puoi sentire subito la levare.
+- Le basi e gli ascolti **Melodia e accordi** iniziano con una battuta
+  di conteggio, quattro pulsazioni in 4/4 e tre in 3/4. Il primo click
+  del tema è accentato. Se la melodia comincia in levare, dopo il conteggio
+  senti un’altra battuta di click più leggeri che accompagna l’ingresso.
 - Le basi hanno basso, batteria e accompagnamento, e lasciano libero lo
   spazio per il tema e per la tua improvvisazione.
 

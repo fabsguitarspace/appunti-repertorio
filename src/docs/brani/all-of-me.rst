@@ -68,6 +68,8 @@ Imparare la melodia a orecchio
 
 **Melodia e accordi**
 
+Quattro click danno il tempo. Il primo è accentato.
+
 Ascolta una frase a velocità di studio. Ferma l’audio e cantala senza chitarra. Cercala sullo strumento, poi riascolta e confronta gli attacchi, le pause e la durata dell’ultima nota. Quando riesci a unire due frasi, suonale sulla base senza melodia.
 
 **Studio, 60 BPM.**
@@ -88,9 +90,9 @@ Ascolta una frase a velocità di studio. Ferma l’audio e cantala senza chitarr
 
 .. END tema
 
-**Canta prima di cercare i tasti.** L’audio parte sul primo movimento, senza conteggio. Ascolta i primi otto secondi a 60 BPM. Batti il piede mentre canti la nota lunga che attraversa la stanghetta. Riesci a mantenere la pulsazione e a distribuire le tre note successive sugli ultimi due movimenti della seconda battuta? Prova sulla chitarra e confronta con i primi quattro secondi a 120 BPM.
+**Canta prima di cercare i tasti.** Entra sull’uno dopo i quattro click. A 60 BPM ascolta le prime due battute da 0:04 a 0:12. Batti il piede mentre canti la nota lunga che attraversa la stanghetta. Riesci a mantenere la pulsazione e a distribuire le tre note successive sugli ultimi due movimenti della seconda battuta? Prova sulla chitarra e confronta con lo stesso passaggio da 0:02 a 0:06 a 120 BPM.
 
-**Dove cambia la frase?** A 60 BPM la seconda A comincia a 1:04. Canta insieme al piano e continua da solo da 1:36, quando entra la C. Riascolta il passaggio da F6 a Fm6, poi cerca lo stesso punto nell’incisione di Billie Holiday. Ascolta dove la voce anticipa o ritarda rispetto al piano di studio.
+**Dove cambia la frase?** A 60 BPM la seconda A comincia a 1:08. Canta insieme al piano e continua da solo da 1:40, quando entra la C. Riascolta il passaggio da F6 a Fm6, poi cerca lo stesso punto nell’incisione di Billie Holiday. Ascolta dove la voce anticipa o ritarda rispetto al piano di studio.
 
 **Due finali.** Gli ascolti seguono il *Real Book*, vol. 1, sesta edizione, p. 20. Alla battuta 27 senti Cmaj7 ed Em7♭5 con Si♭ al basso. La griglia della base usa Em7 per tutta la battuta. Il piano conclude su C6, lasciando suonare la nota finale per due battute. Sulla base senti invece Dm7–G7 alla 32 per rilanciare il giro.
 

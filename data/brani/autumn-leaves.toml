@@ -16,6 +16,7 @@ versione = "griglia d'uso più diffusa in Sol minore, con il II–V–I semplice
 # "-" = pausa, "?" = da trascrivere.
 # Tema audio dal Real Book, vol. 1, sesta edizione, p. 39. Mi minore → Sol minore (+3).
 tema_audio = true
+tema_levare = 3
 canto_verificato = true
 
 [[sezioni]]
