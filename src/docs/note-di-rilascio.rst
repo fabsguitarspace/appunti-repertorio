@@ -13,6 +13,7 @@ Il volume è in costruzione: le schede crescono un brano alla volta.
 26 dicembre 2026
 ~~~~~~~~~~~~~~~~
 
+- :doc:`All the Things You Are <brani/all-the-things-you-are>` aggiunge il tema in La♭ maggiore a 70 e 140 BPM, con quattro click iniziali e riferimenti temporali per le due A, il ponte e la ripresa.
 - :doc:`Autumn Leaves <brani/autumn-leaves>` propone il tema con gli accordi a 60 e 120 BPM, trasportato da Mi minore a Sol minore per suonare con le basi della scheda.
 - Tutti gli ascolti **Melodia e accordi** iniziano con una battuta di conteggio. I click più leggeri accompagnano la levare. Aggiornati i tempi degli esercizi.
 - :doc:`Black Orpheus <brani/black-orpheus>` aggiunge il tema in La minore con la coda a 70 e 140 BPM.

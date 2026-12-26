@@ -128,9 +128,37 @@ Per le versioni senza collegamento cerca la registrazione nei servizi di ascolto
 Imparare la melodia a orecchio
 ------------------------------
 
-Ascolta più volte la versione cantata, finché sai cantare la prima A senza registrazione. Il tema procede per note lunghe: ogni battuta ha una sola nota principale, spesso ripetuta. Cantala insieme alla fondamentale dell'accordo e senti che è quasi sempre la terza o la settima.
+.. BEGIN tema: generato da scripts/generate_standards.py, non modificare a mano
 
-Sulla chitarra cerca la prima A sulle prime tre corde, poi la seconda: è la stessa melodia una quinta sotto, in un'altra tonalità. Il bridge ripete la stessa frase due volte, la seconda una terza minore sotto; l'ultima A riparte come la prima e si allunga di quattro battute prima di chiudere su La♭.
+**Melodia e accordi**
+
+Quattro click danno il tempo. Il primo è accentato.
+
+Ascolta una frase a velocità di studio. Ferma l’audio e cantala senza chitarra. Cercala sullo strumento, poi riascolta e confronta gli attacchi, le pause e la durata dell’ultima nota. Quando riesci a unire due frasi, suonale sulla base senza melodia.
+
+**Studio, 70 BPM.**
+
+.. raw:: html
+
+   <audio controls class="audio-controls" preload="none" aria-label="All the Things You Are, melodia e accordi a 70 BPM">
+     <source src="../_static/music/all-the-things-you-are-tema-studio.mp3" type="audio/mpeg">
+   </audio>
+
+**A tempo, 140 BPM.**
+
+.. raw:: html
+
+   <audio controls class="audio-controls" preload="none" aria-label="All the Things You Are, melodia e accordi a 140 BPM">
+     <source src="../_static/music/all-the-things-you-are-tema.mp3" type="audio/mpeg">
+   </audio>
+
+.. END tema
+
+**Dopo i quattro click.** Entra sul primo accordo di Fa minore. L’audio segue le 36 battute del tema a p. 22 del *Real Book*, vol. 1, sesta edizione. Come nella base, si parte direttamente dal tema. Nell’audio con la melodia lascia risuonare La♭ maggiore alla fine. La base usa invece il giro fra parentesi per ricominciare.
+
+**Le due A.** A 70 BPM ascolta la prima frase e cantala senza piano. Alla battuta 9, circa 0:31, la seconda A riprende il disegno una quarta sotto. Cerca le due note iniziali sulla stessa corda, a cinque tasti di distanza. Prova a continuare da solo e controlla dove la seconda frase si discosta dalla prima.
+
+**Il ponte e la ripresa.** A 70 BPM entra con la voce a 0:58, all’inizio del ponte. Quando l’armonia passa da Mi maggiore a C7♯5, tieni ferma la nota lunga. Riesci a sentire il cambio sotto la voce? Alla battuta 25, circa 1:26, riparte la prima frase. Conta tre gruppi di quattro battute fino alla fine. Ripeti a 140 BPM partendo da 0:43 e confronta il tuo fraseggio con la versione cantata.
 
 Mappa della forma
 -----------------
@@ -169,7 +197,7 @@ Lettura armonica
 
 **Prima A.** Fm7–B♭m7–E♭7–A♭maj7 è un VI–II–V–I in La♭, seguito dal **D♭maj7**, il IV, che continua la catena di quinte. Poi **G7–Cmaj7**: un V–I che porta il brano in Do maggiore, una terza maggiore sopra La♭. Fra D♭maj7 e G7 c'è un tritono: il cambio di tonalità arriva senza preparazione.
 
-**Seconda A.** È la prima A una quinta sotto: Cm7–Fm7–B♭7–E♭maj7–A♭maj7 in Mi♭, poi **Am7♭5–D7–Gmaj7**, un II–V minore che risolve su un accordo maggiore, in Sol. **E7** all'ultima battuta è la dominante di Am7 e apre il bridge.
+**Seconda A.** Le prime cinque battute riprendono quelle della prima A una quarta sotto: Cm7–Fm7–B♭7–E♭maj7–A♭maj7 in Mi♭, poi **Am7♭5–D7–Gmaj7**, un II–V minore che risolve su un accordo maggiore, in Sol. **E7** all'ultima battuta è la dominante di Am7 e apre il bridge.
 
 **Bridge.** Due II–V–I: **Am7–D7–Gmaj7** in Sol e **F♯m7♭5–B7–Emaj7** in Mi, una terza maggiore sotto. **C7** è la dominante di Fm7 e riporta all'inizio, in La♭.
 
@@ -226,7 +254,7 @@ Il vocabolario è in `Voicing per il chord melody <https://appunti-pratica-per-c
 Linee per improvvisare
 ----------------------
 
-La linea suona per ogni accordo la **terza** o la **settima**, scegliendo sempre la nota più vicina alla precedente. Nella prima A scende lentamente: La♭, Sol, Fa, Mi, due battute per nota. La seconda A fa lo stesso una quinta sotto: Mi♭, Re, Do, Si. Sono quasi le stesse note del tema: suonando la linea senti già la melodia.
+La linea suona per ogni accordo la **terza** o la **settima**, scegliendo sempre la nota più vicina alla precedente. Nella prima A scende lentamente: La♭, Sol, Fa, Mi, due battute per nota. La seconda A riprende il disegno una quarta sotto: Mi♭, Re, Do, Si. Sono quasi le stesse note del tema: suonando la linea senti già la melodia.
 
 Prima di improvvisare, suona la linea sulla base di studio finché i cambi di tonalità non ti sorprendono più. Poi usala come scheletro: parti da una nota della linea su ogni cambio di accordo e collegale con note della scala di quella tonalità. Uno studio originale di un chorus completo sarà aggiunto in seguito.
 
