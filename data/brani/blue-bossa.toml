@@ -1,5 +1,4 @@
 # Catalogo del brano: fonte unica delle parti generate della scheda (ADR 0003).
-# Nessuna melodia, in alcuna forma (ADR 0002).
 slug = "blue-bossa"
 titolo = "Blue Bossa"
 autori = [{ nome = "Kenny Dorham", ruolo = "musica" }]
@@ -17,6 +16,9 @@ versione = "griglia d'uso più diffusa in Do minore, con il II–V minore nell'u
 # ADR 0005: note al canto, una per accordo, ad altezza reale (E4 = prima corda a vuoto).
 # "-" = pausa, "?" = da trascrivere. Lo spartito si pubblica solo con canto_verificato = true.
 canto_verificato = true
+
+tema_audio = true
+tema_levare = 1
 
 [[sezioni]]
 nome = "A"
@@ -60,3 +62,23 @@ motivo = "accordi minori tenuti per più battute, senza swing qui e senza cadenz
 [[collegati]]
 slug = "song-for-my-father"
 motivo = "l'altro brano latin di livello 1 in minore, in Fa, con la discesa del basso Fa–Mi♭–Re♭–Do"
+
+[tab_tema]
+levare = "2:8"
+battute = [
+    "1:15 1:13 2:16 2:15 2:13", "~ 3:15 3:13", "~ 1:15 1:13", "~",
+    "1:13 1:11 1:10 1:8 2:11", "~ 2:9 2:8", "~ 1:11 1:10", "~",
+    "1:11 1:9 1:8 2:11 2:9", "~ 3:11 3:11", "~ 3:10 2:11 2:9", "2:9",
+    "2:9 2:8 2:11 2:9", "2:9 2:8 2:11 2:9", "2:8", "~",
+]
+
+[tab_tema.sigle]
+1 = "Cm"
+2 = "Cm"
+4 = "B♭7"
+6 = "G7♯5(♯9)"
+7 = "Cm"
+8 = "Cm"
+14 = "G7♯5(♯9)"
+15 = "Cm"
+16 = "Dm7♭5 G7♯5"
