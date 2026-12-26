@@ -13,6 +13,7 @@ Il volume è in costruzione: le schede crescono un brano alla volta.
 26 dicembre 2026
 ~~~~~~~~~~~~~~~~
 
+- *Alone Together*, *Blue Monk*, *Body and Soul* e *C Jam Blues* aggiungono il tema a due velocità con conteggio iniziale e tablatura facoltativa. Le sigle nella tablatura seguono gli accordi degli ascolti.
 - Sotto i due ascolti di *All of Me*, *All the Things You Are*, *Autumn Leaves*, *Beautiful Love* e *Black Orpheus* puoi aprire la tablatura della melodia per controllare una frase dopo averla cercata a orecchio.
 - :doc:`All the Things You Are <brani/all-the-things-you-are>` aggiunge il tema in La♭ maggiore a 70 e 140 BPM, con quattro click iniziali e riferimenti temporali per le due A, il ponte e la ripresa.
 - :doc:`Autumn Leaves <brani/autumn-leaves>` propone il tema con gli accordi a 60 e 120 BPM, trasportato da Mi minore a Sol minore per suonare con le basi della scheda.

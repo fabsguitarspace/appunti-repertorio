@@ -94,6 +94,53 @@ Ascolti guidati
 Imparare la melodia a orecchio
 ------------------------------
 
+.. BEGIN tema: generato da scripts/generate_standards.py, non modificare a mano
+
+**Melodia e accordi**
+
+Quattro click danno il tempo. Il primo è accentato.
+
+Ascolta una frase a velocità di studio. Ferma l’audio e cantala senza chitarra. Cercala sullo strumento, poi riascolta e confronta gli attacchi, le pause e la durata dell’ultima nota. Quando riesci a unire due frasi, suonale sulla base senza melodia.
+
+**Studio, 72 BPM.**
+
+.. raw:: html
+
+   <audio controls class="audio-controls" preload="none" aria-label="C Jam Blues, melodia e accordi a 72 BPM">
+     <source src="../_static/music/c-jam-blues-tema-studio.mp3" type="audio/mpeg">
+   </audio>
+
+**A tempo, 120 BPM.**
+
+.. raw:: html
+
+   <audio controls class="audio-controls" preload="none" aria-label="C Jam Blues, melodia e accordi a 120 BPM">
+     <source src="../_static/music/c-jam-blues-tema.mp3" type="audio/mpeg">
+   </audio>
+
+.. raw:: html
+
+   <details class="tema-tab"><summary>Mostra la tablatura della melodia</summary>
+   <p>Prova prima a orecchio. La prima corda (Mi cantino) è in alto. I numeri indicano i tasti, la curva ⌒ prolunga la nota precedente e il trattino indica una pausa. Segui l’audio per il ritmo. Le sigle si riferiscono a questa esecuzione.</p>
+   <div class="tema-sezione">A · battuta 1</div><div class="tema-righe">
+   <div class="tema-misura" role="img" aria-label="1 C7. corda 2 tasto 8, corda 2 tasto 8"><div class="tema-sigle"><small>1</small>C7</div><div class="tema-corde"><span><b style="--corda:2">8</b></span><span><b style="--corda:2">8</b></span></div></div>
+   <div class="tema-misura" role="img" aria-label="2 F7. corda 2 tasto 8, corda 2 tasto 8, corda 2 tasto 8, corda 2 tasto 8"><div class="tema-sigle"><small>2</small>F7</div><div class="tema-corde"><span><b style="--corda:2">8</b></span><span><b style="--corda:2">8</b></span><span><b style="--corda:2">8</b></span><span><b style="--corda:2">8</b></span></div></div>
+   <div class="tema-misura" role="img" aria-label="3 C7. corda 2 tasto 8, corda 1 tasto 8"><div class="tema-sigle"><small>3</small>C7</div><div class="tema-corde"><span><b style="--corda:2">8</b></span><span><b style="--corda:1">8</b></span></div></div>
+   <div class="tema-misura" role="img" aria-label="4 C7. pausa"><div class="tema-sigle"><small>4</small>C7</div><div class="tema-corde"><span><b style="--corda:3">–</b></span></div></div>
+   <div class="tema-misura" role="img" aria-label="5 F7. corda 2 tasto 8, corda 2 tasto 8"><div class="tema-sigle"><small>5</small>F7</div><div class="tema-corde"><span><b style="--corda:2">8</b></span><span><b style="--corda:2">8</b></span></div></div>
+   <div class="tema-misura" role="img" aria-label="6 F7. corda 2 tasto 8, corda 2 tasto 8, corda 2 tasto 8, corda 2 tasto 8"><div class="tema-sigle"><small>6</small>F7</div><div class="tema-corde"><span><b style="--corda:2">8</b></span><span><b style="--corda:2">8</b></span><span><b style="--corda:2">8</b></span><span><b style="--corda:2">8</b></span></div></div>
+   <div class="tema-misura" role="img" aria-label="7 C7. corda 2 tasto 8, corda 1 tasto 8"><div class="tema-sigle"><small>7</small>C7</div><div class="tema-corde"><span><b style="--corda:2">8</b></span><span><b style="--corda:1">8</b></span></div></div>
+   <div class="tema-misura" role="img" aria-label="8 A7♯9. pausa"><div class="tema-sigle"><small>8</small>A7♯9</div><div class="tema-corde"><span><b style="--corda:3">–</b></span></div></div>
+   <div class="tema-misura" role="img" aria-label="9 Dm7. corda 2 tasto 8, corda 2 tasto 8"><div class="tema-sigle"><small>9</small>Dm7</div><div class="tema-corde"><span><b style="--corda:2">8</b></span><span><b style="--corda:2">8</b></span></div></div>
+   <div class="tema-misura" role="img" aria-label="10 G7. corda 2 tasto 8, corda 2 tasto 8, corda 2 tasto 8, corda 2 tasto 8"><div class="tema-sigle"><small>10</small>G7</div><div class="tema-corde"><span><b style="--corda:2">8</b></span><span><b style="--corda:2">8</b></span><span><b style="--corda:2">8</b></span><span><b style="--corda:2">8</b></span></div></div>
+   <div class="tema-misura" role="img" aria-label="11 C7. corda 2 tasto 8, corda 1 tasto 8"><div class="tema-sigle"><small>11</small>C7</div><div class="tema-corde"><span><b style="--corda:2">8</b></span><span><b style="--corda:1">8</b></span></div></div>
+   <div class="tema-misura" role="img" aria-label="12 C7. pausa"><div class="tema-sigle"><small>12</small>C7</div><div class="tema-corde"><span><b style="--corda:3">–</b></span></div></div>
+   </div></details>
+
+.. END tema
+
+Conta fino a quattro nelle battute 4, 8 e 12, dove il riff tace. L’audio segue il giro del tema, con F7 già alla seconda battuta e A7♯9–Dm7–G7 alle battute 8–10. Ripeti poi lo stesso riff sulla base a tre accordi.
+
 #. Sull'incisione di Ellington individua la prima esposizione del tema. Tieni il piede sui quarti e batti con la mano soltanto gli attacchi del riff. Continua a contare quando la frase tace.
 #. Canta il primo gruppo di quattro battute. Ascolta la nota ribattuta, il salto verso l'acuto e la durata dell'ultimo suono. Cerca le due altezze sulla chitarra soltanto quando riesci a cantarle, poi prova il riff sulla stessa corda.
 #. Ascolta i due gruppi successivi e prova a cantarli uno alla volta. Segna dove riconosci lo stesso disegno e dove l'orchestra ne cambia durata o accento. Tieni il piede durante le pause, poi ricomponi il chorus intero.

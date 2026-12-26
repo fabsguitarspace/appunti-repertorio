@@ -1,5 +1,4 @@
 # Catalogo del brano: fonte unica delle parti generate della scheda (ADR 0003).
-# Nessuna melodia, in alcuna forma (ADR 0002).
 slug = "body-and-soul"
 titolo = "Body and Soul"
 autori = [{ nome = "Johnny Green", ruolo = "musica" }, { nome = "Edward Heyman", ruolo = "testo" }, { nome = "Robert Sour", ruolo = "testo" }, { nome = "Frank Eyton", ruolo = "testo" }]
@@ -21,6 +20,8 @@ versione = "griglia del lead sheet in Re♭ di riferimento: le sezioni A partono
 # Verifica a orecchio sulla registrazione di riferimento da documentare.
 # Pubblicato su richiesta dell'utente il 16 dicembre 2026, prima della verifica a orecchio, che resta da fare.
 canto_verificato = true
+
+tema_audio = true
 
 [[sezioni]]
 nome = "A"
@@ -123,3 +124,33 @@ motivo = "l'altra ballad in maggiore del volume, con un bridge che cambia tonali
 [[collegati]]
 slug = "all-the-things-you-are"
 motivo = "un altro brano che cambia tonalità ogni poche battute con un II–V, a tempo medio"
+
+[tab_tema]
+battute = [
+    "3:8 3:10 3:8 3:10 3:8", "2:11 2:11", "2:9 2:11 2:9 2:11 2:9", "1:11 1:9 1:8 2:11",
+    "1:9 2:11 3:11 4:8", "3:11 3:8", "4:11 3:8 3:10 2:9 2:9 2:11 3:9", "4:11",
+    "3:8 3:10 3:8 3:10 3:8", "2:11 2:11", "2:9 2:11 2:9 2:11 2:9", "1:11 1:9 1:8 2:11",
+    "1:9 2:11 3:11 4:8", "3:11 3:8", "4:11 3:8 3:10 2:9 2:9 2:11 3:9", "4:11",
+    "3:7 3:9 2:7 2:10 2:10 2:10", "1:10 1:10 2:7 2:10 2:10 2:8", "2:7 2:7 3:7 3:9 4:11", "5:12",
+    "4:12 3:9 3:10 2:10 2:10 3:12", "1:12 1:12 1:7 1:10 1:10 2:10", "1:8 1:8 2:10 1:7 1:7 2:8", "3:9 3:8 3:7 2:11",
+    "3:8 3:10 3:8 3:10 3:8", "2:11 2:11", "2:9 2:11 2:9 2:11 2:9", "1:11 1:9 1:8 2:11",
+    "1:9 2:11 3:11 4:8", "3:11 3:8", "4:11 3:8 3:10 2:9 2:9 2:11 3:9", "4:11",
+]
+
+[tab_tema.sigle]
+1 = "E♭m7 B♭7♭9"
+4 = "Fm7 E°7"
+7 = "B♭m7 E♭m7 A♭7"
+8 = "D♭6 B♭7♭9"
+9 = "E♭m7 B♭7♭9"
+12 = "Fm7 E°7"
+15 = "B♭m7 E♭m7 A♭7"
+16 = "D♭6 Em7 A7"
+18 = "D/F♯ Gm7 C7"
+19 = "F♯m7 Bm7 Em7 A7"
+22 = "Cmaj7 E♭°7"
+24 = "C7 B7 B♭7"
+25 = "E♭m7 B♭7♭9"
+28 = "Fm7 E°7"
+31 = "B♭m7 E♭m7 A♭7"
+32 = "D♭6"

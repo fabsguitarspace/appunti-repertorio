@@ -132,12 +132,12 @@ html.dark .tema-righe {
     display: flex;
     align-items: baseline;
     gap: .4rem;
-    font-size: .86rem;
+    font-size: .8rem;
     font-weight: 650;
     line-height: 1.4;
     padding: .3rem .25rem .65rem;
     white-space: pre;
-    word-spacing: .3rem;
+    word-spacing: .08rem;
 }
 .tema-sigle small { font-size: .72rem; font-weight: 400; opacity: .76; }
 .tema-corde {

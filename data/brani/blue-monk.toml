@@ -1,5 +1,4 @@
 # Catalogo del brano: fonte unica delle parti generate della scheda (ADR 0003).
-# Nessuna melodia, in alcuna forma (ADR 0002).
 slug = "blue-monk"
 titolo = "Blue Monk"
 autori = [{ nome = "Thelonious Monk", ruolo = "musica" }]
@@ -17,6 +16,8 @@ versione = "jazz blues in Si♭ con il diminuito alla sesta battuta, come si suo
 # ADR 0005: note al canto, una per accordo, ad altezza reale (E4 = prima corda a vuoto).
 # "-" = pausa, "?" = da trascrivere. Lo spartito si pubblica solo con canto_verificato = true.
 canto_verificato = true
+
+tema_audio = true
 
 [[sezioni]]
 nome = "A"
@@ -41,3 +42,22 @@ compito = "Conta i chorus dell'assolo di chitarra e osserva se cambia la densit�
 [[collegati]]
 slug = "i-got-rhythm"
 motivo = "stessa tonalità e turnaround I–VI–II–V nelle ultime due battute"
+
+[tab_tema]
+battute = [
+    "3:7 3:8 3:9 2:6", "2:8 2:9 1:5 1:6", "2:6 2:8 2:6 2:5 3:8 5:7 3:6 3:7", "~ 3:6 3:5",
+    "2:8 2:9 2:10 1:6", "1:6 1:7 1:8 1:9", "2:6 2:8 2:6 3:9 3:8 5:7 3:6 3:7", "~ 2:6 2:6 2:6",
+    "2:6 5:8", "2:6 2:8 2:6 3:9 3:8 5:7 3:6 3:7", "~ 2:6 2:8 2:6 3:9 3:8 5:7", "3:6 3:7",
+]
+
+[tab_tema.sigle]
+1 = "B♭"
+2 = "E♭"
+3 = "B♭"
+5 = "E♭"
+6 = "E♭"
+7 = "B♭"
+8 = "B♭"
+9 = "F7"
+11 = "B♭"
+12 = "B♭"

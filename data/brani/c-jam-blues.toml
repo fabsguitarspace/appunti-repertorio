@@ -16,6 +16,8 @@ versione = "griglia di studio a tre accordi, con G7–F7 alle battute 9–10 e C
 # ADR 0005: il metodo è disponibile; lo spartito richiede una verifica delle note al canto.
 canto_verificato = false
 
+tema_audio = true
+
 [[sezioni]]
 nome = "A"
 battute = ["C7", "C7", "C7", "C7", "F7", "F7", "C7", "C7", "G7", "F7", "C7", "C7"]
@@ -66,3 +68,16 @@ motivo = "un altro brano del repertorio di Ellington per studiare lo swing con u
 [[collegati]]
 slug = "nows-the-time"
 motivo = "un altro blues costruito su un riff breve, in Fa e con la griglia bebop: confronta come i due temi lasciano spazio fra una frase e l'altra"
+
+[tab_tema]
+battute = [
+    "2:8 2:8", "2:8 2:8 2:8 2:8", "2:8 1:8", "-",
+    "2:8 2:8", "2:8 2:8 2:8 2:8", "2:8 1:8", "-",
+    "2:8 2:8", "2:8 2:8 2:8 2:8", "2:8 1:8", "-",
+]
+
+[tab_tema.sigle]
+2 = "F7"
+8 = "A7♯9"
+9 = "Dm7"
+10 = "G7"

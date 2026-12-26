@@ -16,6 +16,9 @@ bpm_studio = 72
 versione = "riduzione del lead sheet in Re minore a 126 BPM. Le due A durano 14 battute ciascuna, il ponte e la ripresa otto ciascuno. I minori senza settima diventano m7 e le dominanti perdono le alterazioni della nona. Due sigle si dividono la battuta a metà. Le basi ripetono il giro senza anacrusi né coda."
 canto_verificato = false
 
+tema_audio = true
+tema_levare = 1
+
 [[sezioni]]
 nome = "A"
 battute = ["Dm7","Em7b5 A7","Dm7","Em7b5 A7","Dm7","Am7b5 D7","Gm7","Gm7","Bm7 E7","Gm7 C7","Fmaj7","Em7 A7","Dmaj7","Dmaj7"]
@@ -57,3 +60,56 @@ motivo = "confronta le cadenze nel relativo maggiore e nella tonalità minore co
 [[collegati]]
 slug = "just-friends"
 motivo = "suona il passaggio da Cmaj7 a Cm7 e trasportalo un tono sopra per ritrovare la giunzione fra le due A"
+
+[tab_tema]
+levare = "3:7"
+battute = [
+    "3:10 3:7", "3:9 3:9", "~ 3:7 3:9 3:10", "2:10",
+    "~ 3:7 3:9 3:10", "2:10", "~ 2:8 2:10 2:11", "1:10 1:10",
+    "1:12 1:10", "1:8 1:8 2:11", "2:10 2:8 2:10 2:8", "2:10 2:8",
+    "2:7 2:7", "~ 3:7", "3:10 3:7", "3:9 3:9",
+    "~ 3:7 3:9 3:10", "2:10", "~ 3:7 3:9 3:10", "2:10",
+    "~ 2:8 2:10 2:11", "1:10 1:10", "1:12 1:10", "1:8 1:8 2:11",
+    "2:10 2:8 2:10 2:8", "2:10 2:8", "3:11 3:11", "~ 3:9",
+    "1:8", "~ 2:10 2:11 1:8 1:11 1:10", "2:11", "~ 3:9",
+    "2:11", "~ 2:8 2:10 2:11 1:9 1:8", "2:10 3:10", "2:8 3:7",
+    "3:10 3:7", "3:9 3:9", "~ 3:7 3:9 3:10", "2:10",
+    "~ 2:10 1:7 1:10", "1:13 1:9", "1:10 1:10", "~",
+]
+
+[tab_tema.sigle]
+1 = "Dm"
+2 = "Em7♭5 A7♯9"
+3 = "Dm"
+4 = "Em7♭5 A7♯9"
+5 = "Dm"
+6 = "Am7♭5 D7♯9"
+7 = "Gm"
+8 = "Gm"
+9 = "Bm E7"
+10 = "Gm C7"
+12 = "Em A7"
+15 = "Dm"
+16 = "Em7♭5 A7♯9"
+17 = "Dm"
+18 = "Em7♭5 A7♯9"
+19 = "Dm"
+20 = "Am7♭5 D7♯9"
+21 = "Gm"
+22 = "Gm"
+23 = "Bm E7"
+24 = "Gm C7"
+26 = "Em A7"
+30 = "D7♭9"
+31 = "Gm"
+32 = "Gm"
+34 = "C7♭9"
+36 = "Em7♭5 A7♯9"
+37 = "Dm"
+38 = "Em7♭5 A7♯9"
+39 = "Dm"
+40 = "Em7♭5 A7♯9"
+41 = "Dm"
+42 = "B♭7 A7♯9"
+43 = "Dm"
+44 = "E7♯9 A7♯9"

@@ -64,6 +64,53 @@ Ascolti guidati
 Imparare la melodia a orecchio
 ------------------------------
 
+.. BEGIN tema: generato da scripts/generate_standards.py, non modificare a mano
+
+**Melodia e accordi**
+
+Quattro click danno il tempo. Il primo è accentato.
+
+Ascolta una frase a velocità di studio. Ferma l’audio e cantala senza chitarra. Cercala sullo strumento, poi riascolta e confronta gli attacchi, le pause e la durata dell’ultima nota. Quando riesci a unire due frasi, suonale sulla base senza melodia.
+
+**Studio, 60 BPM.**
+
+.. raw:: html
+
+   <audio controls class="audio-controls" preload="none" aria-label="Blue Monk, melodia e accordi a 60 BPM">
+     <source src="../_static/music/blue-monk-tema-studio.mp3" type="audio/mpeg">
+   </audio>
+
+**A tempo, 120 BPM.**
+
+.. raw:: html
+
+   <audio controls class="audio-controls" preload="none" aria-label="Blue Monk, melodia e accordi a 120 BPM">
+     <source src="../_static/music/blue-monk-tema.mp3" type="audio/mpeg">
+   </audio>
+
+.. raw:: html
+
+   <details class="tema-tab"><summary>Mostra la tablatura della melodia</summary>
+   <p>Prova prima a orecchio. La prima corda (Mi cantino) è in alto. I numeri indicano i tasti, la curva ⌒ prolunga la nota precedente e il trattino indica una pausa. Segui l’audio per il ritmo. Le sigle si riferiscono a questa esecuzione.</p>
+   <div class="tema-sezione">A · battuta 1</div><div class="tema-righe">
+   <div class="tema-misura" role="img" aria-label="1 B♭. corda 3 tasto 7, corda 3 tasto 8, corda 3 tasto 9, corda 2 tasto 6"><div class="tema-sigle"><small>1</small>B♭</div><div class="tema-corde"><span><b style="--corda:3">7</b></span><span><b style="--corda:3">8</b></span><span><b style="--corda:3">9</b></span><span><b style="--corda:2">6</b></span></div></div>
+   <div class="tema-misura" role="img" aria-label="2 E♭. corda 2 tasto 8, corda 2 tasto 9, corda 1 tasto 5, corda 1 tasto 6"><div class="tema-sigle"><small>2</small>E♭</div><div class="tema-corde"><span><b style="--corda:2">8</b></span><span><b style="--corda:2">9</b></span><span><b style="--corda:1">5</b></span><span><b style="--corda:1">6</b></span></div></div>
+   <div class="tema-misura" role="img" aria-label="3 B♭. corda 2 tasto 6, corda 2 tasto 8, corda 2 tasto 6, corda 2 tasto 5, corda 3 tasto 8, corda 5 tasto 7, corda 3 tasto 6, corda 3 tasto 7"><div class="tema-sigle"><small>3</small>B♭</div><div class="tema-corde"><span><b style="--corda:2">6</b></span><span><b style="--corda:2">8</b></span><span><b style="--corda:2">6</b></span><span><b style="--corda:2">5</b></span><span><b style="--corda:3">8</b></span><span><b style="--corda:5">7</b></span><span><b style="--corda:3">6</b></span><span><b style="--corda:3">7</b></span></div></div>
+   <div class="tema-misura" role="img" aria-label="4 B♭7. prolunga la nota precedente, corda 3 tasto 6, corda 3 tasto 5"><div class="tema-sigle"><small>4</small>B♭7</div><div class="tema-corde"><span><b style="--corda:3">⌒</b></span><span><b style="--corda:3">6</b></span><span><b style="--corda:3">5</b></span></div></div>
+   <div class="tema-misura" role="img" aria-label="5 E♭. corda 2 tasto 8, corda 2 tasto 9, corda 2 tasto 10, corda 1 tasto 6"><div class="tema-sigle"><small>5</small>E♭</div><div class="tema-corde"><span><b style="--corda:2">8</b></span><span><b style="--corda:2">9</b></span><span><b style="--corda:2">10</b></span><span><b style="--corda:1">6</b></span></div></div>
+   <div class="tema-misura" role="img" aria-label="6 E♭. corda 1 tasto 6, corda 1 tasto 7, corda 1 tasto 8, corda 1 tasto 9"><div class="tema-sigle"><small>6</small>E♭</div><div class="tema-corde"><span><b style="--corda:1">6</b></span><span><b style="--corda:1">7</b></span><span><b style="--corda:1">8</b></span><span><b style="--corda:1">9</b></span></div></div>
+   <div class="tema-misura" role="img" aria-label="7 B♭. corda 2 tasto 6, corda 2 tasto 8, corda 2 tasto 6, corda 3 tasto 9, corda 3 tasto 8, corda 5 tasto 7, corda 3 tasto 6, corda 3 tasto 7"><div class="tema-sigle"><small>7</small>B♭</div><div class="tema-corde"><span><b style="--corda:2">6</b></span><span><b style="--corda:2">8</b></span><span><b style="--corda:2">6</b></span><span><b style="--corda:3">9</b></span><span><b style="--corda:3">8</b></span><span><b style="--corda:5">7</b></span><span><b style="--corda:3">6</b></span><span><b style="--corda:3">7</b></span></div></div>
+   <div class="tema-misura" role="img" aria-label="8 B♭. prolunga la nota precedente, corda 2 tasto 6, corda 2 tasto 6, corda 2 tasto 6"><div class="tema-sigle"><small>8</small>B♭</div><div class="tema-corde"><span><b style="--corda:3">⌒</b></span><span><b style="--corda:2">6</b></span><span><b style="--corda:2">6</b></span><span><b style="--corda:2">6</b></span></div></div>
+   <div class="tema-misura" role="img" aria-label="9 F7. corda 2 tasto 6, corda 5 tasto 8"><div class="tema-sigle"><small>9</small>F7</div><div class="tema-corde"><span><b style="--corda:2">6</b></span><span><b style="--corda:5">8</b></span></div></div>
+   <div class="tema-misura" role="img" aria-label="10 F7. corda 2 tasto 6, corda 2 tasto 8, corda 2 tasto 6, corda 3 tasto 9, corda 3 tasto 8, corda 5 tasto 7, corda 3 tasto 6, corda 3 tasto 7"><div class="tema-sigle"><small>10</small>F7</div><div class="tema-corde"><span><b style="--corda:2">6</b></span><span><b style="--corda:2">8</b></span><span><b style="--corda:2">6</b></span><span><b style="--corda:3">9</b></span><span><b style="--corda:3">8</b></span><span><b style="--corda:5">7</b></span><span><b style="--corda:3">6</b></span><span><b style="--corda:3">7</b></span></div></div>
+   <div class="tema-misura" role="img" aria-label="11 B♭. prolunga la nota precedente, corda 2 tasto 6, corda 2 tasto 8, corda 2 tasto 6, corda 3 tasto 9, corda 3 tasto 8, corda 5 tasto 7"><div class="tema-sigle"><small>11</small>B♭</div><div class="tema-corde"><span><b style="--corda:3">⌒</b></span><span><b style="--corda:2">6</b></span><span><b style="--corda:2">8</b></span><span><b style="--corda:2">6</b></span><span><b style="--corda:3">9</b></span><span><b style="--corda:3">8</b></span><span><b style="--corda:5">7</b></span></div></div>
+   <div class="tema-misura" role="img" aria-label="12 B♭. corda 3 tasto 6, corda 3 tasto 7"><div class="tema-sigle"><small>12</small>B♭</div><div class="tema-corde"><span><b style="--corda:3">6</b></span><span><b style="--corda:3">7</b></span></div></div>
+   </div></details>
+
+.. END tema
+
+Ascolta il salto al grave nella terza battuta e prova a cantarlo prima di cercarlo sulla chitarra. Qui il Mi♭ continua anche alla sesta battuta. Sulla base di studio, nello stesso punto, sentirai il Mi diminuito.
+
 Ascolta il tema almeno tre volte prima di prendere la chitarra. Cantalo seguendo la registrazione, poi senza: nota che lo stesso disegno ritorna in ogni gruppo di quattro battute e si adatta all'accordo del momento.
 
 Sulla chitarra parti dalla zona del sesto tasto, la stessa degli shell di questa scheda. Trova una frase alla volta, cantandola di nuovo quando sbagli invece di cercare a caso. Quando la conosci, suonala un'ottava sopra e ascolta come cambia il carattere.
