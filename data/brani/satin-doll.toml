@@ -1,5 +1,4 @@
 # Catalogo del brano: fonte unica delle parti generate della scheda (ADR 0003).
-# Nessuna melodia, in alcuna forma (ADR 0002).
 slug = "satin-doll"
 titolo = "Satin Doll"
 autori = [{ nome = "Duke Ellington", ruolo = "musica" }, { nome = "Billy Strayhorn", ruolo = "musica" }, { nome = "Johnny Mercer", ruolo = "testo" }]
@@ -17,6 +16,8 @@ versione = "griglia del lead sheet in Do. Le sigle sono semplificate alle forme 
 # ADR 0005: note al canto, una per accordo, ad altezza reale (E4 = prima corda a vuoto).
 # "-" = pausa, "?" = da trascrivere. Lo spartito si pubblica solo con canto_verificato = true.
 canto_verificato = true
+
+tema_audio = true
 
 [[sezioni]]
 nome = "A"
@@ -95,3 +96,23 @@ motivo = "anche qui i II–V puntano a gradi diversi della tonalità"
 [[collegati]]
 slug = "take-the-a-train"
 motivo = "il brano di Billy Strayhorn che divenne la sigla dell'orchestra di Ellington, anch'esso AABA in Do"
+
+[tab_tema]
+battute = [
+    "1:5 2:8 1:5 2:8 1:5", "1:5 2:8 1:5", "1:7 1:5 1:7 1:5 1:7", "1:7 1:5 1:7",
+    "1:10 1:8 1:10", "2:11 2:9 2:11 2:8", "~", "~",
+    "2:10 2:8 2:10 2:8 2:10", "2:10 2:8 2:10", "1:7 2:10 1:7 2:10 1:7", "1:7 2:10 1:7",
+    "1:10 1:8 1:10", "2:11 2:9 2:11 2:8", "~", "-",
+    "1:8 2:11 2:10 2:8 2:10 2:11 1:8", "~ 2:11 2:10 2:8 2:10 2:11 1:8", "~", "~",
+    "1:10 1:8 1:7 2:10 1:7 1:8 1:10", "~ 1:8 1:7 2:10 1:7 1:8 1:10", "~", "-",
+    "2:10 2:8 2:10 2:8 2:10", "2:10 2:8 2:10", "1:7 2:10 1:7 2:10 1:7", "1:7 2:10 1:7",
+    "1:10 1:8 1:10", "1:6 2:9 1:6 2:8", "~", "-",
+]
+
+[tab_tema.sigle]
+7 = "Cmaj7 Dm7"
+8 = "Em7 A7"
+23 = "G7 D7"
+24 = "G7"
+31 = "Cmaj7"
+32 = "Cmaj7"

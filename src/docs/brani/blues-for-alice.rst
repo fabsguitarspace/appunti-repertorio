@@ -86,6 +86,53 @@ Ascolti guidati
 Imparare la melodia a orecchio
 ------------------------------
 
+.. BEGIN tema: generato da scripts/generate_standards.py, non modificare a mano
+
+**Melodia e accordi**
+
+Quattro click danno il tempo. Il primo è accentato.
+
+Ascolta una frase a velocità di studio. Ferma l’audio e cantala senza chitarra. Cercala sullo strumento, poi riascolta e confronta gli attacchi, le pause e la durata dell’ultima nota. Quando riesci a unire due frasi, suonale sulla base senza melodia.
+
+**Studio, 80 BPM.**
+
+.. raw:: html
+
+   <audio controls class="audio-controls" preload="none" aria-label="Blues for Alice, melodia e accordi a 80 BPM">
+     <source src="../_static/music/blues-for-alice-tema-studio.mp3" type="audio/mpeg">
+   </audio>
+
+**A tempo, 160 BPM.**
+
+.. raw:: html
+
+   <audio controls class="audio-controls" preload="none" aria-label="Blues for Alice, melodia e accordi a 160 BPM">
+     <source src="../_static/music/blues-for-alice-tema.mp3" type="audio/mpeg">
+   </audio>
+
+.. raw:: html
+
+   <details class="tema-tab"><summary>Mostra la tablatura della melodia</summary>
+   <p>Prova prima a orecchio. La prima corda (Mi cantino) è in alto. I numeri indicano i tasti, la curva ⌒ prolunga la nota precedente e il trattino indica una pausa. Segui l’audio per il ritmo. Le sigle si riferiscono a questa esecuzione.</p>
+   <div class="tema-sezione">A · battuta 1</div><div class="tema-righe">
+   <div class="tema-misura" role="img" aria-label="1 F6. corda 1 tasto 13, corda 2 tasto 13, corda 2 tasto 10, corda 1 tasto 12, corda 2 tasto 13, corda 2 tasto 10"><div class="tema-sigle"><small>1</small>F6</div><div class="tema-corde"><span><b style="--corda:1">13</b></span><span><b style="--corda:2">13</b></span><span><b style="--corda:2">10</b></span><span><b style="--corda:1">12</b></span><span><b style="--corda:2">13</b></span><span><b style="--corda:2">10</b></span></div></div>
+   <div class="tema-misura" role="img" aria-label="2 Em7 A7♭9. corda 1 tasto 10, corda 1 tasto 12, corda 2 tasto 12, corda 1 tasto 10, corda 1 tasto 9, corda 2 tasto 11, corda 3 tasto 12, corda 2 tasto 10"><div class="tema-sigle"><small>2</small>Em7 A7♭9</div><div class="tema-corde"><span><b style="--corda:1">10</b></span><span><b style="--corda:1">12</b></span><span><b style="--corda:2">12</b></span><span><b style="--corda:1">10</b></span><span><b style="--corda:1">9</b></span><span><b style="--corda:2">11</b></span><span><b style="--corda:3">12</b></span><span><b style="--corda:2">10</b></span></div></div>
+   <div class="tema-misura" role="img" aria-label="3 Dm7 G7. prolunga la nota precedente, corda 3 tasto 10, corda 4 tasto 12, corda 3 tasto 12, corda 2 tasto 10, corda 3 tasto 10, corda 3 tasto 9"><div class="tema-sigle"><small>3</small>Dm7 G7</div><div class="tema-corde"><span><b style="--corda:2">⌒</b></span><span><b style="--corda:3">10</b></span><span><b style="--corda:4">12</b></span><span><b style="--corda:3">12</b></span><span><b style="--corda:2">10</b></span><span><b style="--corda:3">10</b></span><span><b style="--corda:3">9</b></span></div></div>
+   <div class="tema-misura" role="img" aria-label="4 Cm7 F7. corda 3 tasto 8, corda 2 tasto 8, corda 2 tasto 11, corda 1 tasto 10, corda 1 tasto 9, corda 3 tasto 10, corda 3 tasto 10, corda 2 tasto 8, corda 3 tasto 10"><div class="tema-sigle"><small>4</small>Cm7 F7</div><div class="tema-corde"><span><b style="--corda:3">8</b></span><span><b style="--corda:2">8</b></span><span><b style="--corda:2">11</b></span><span><b style="--corda:1">10</b></span><span><b style="--corda:1">9</b></span><span><b style="--corda:3">10</b></span><span><b style="--corda:3">10</b></span><span><b style="--corda:2">8</b></span><span><b style="--corda:3">10</b></span></div></div>
+   <div class="tema-misura" role="img" aria-label="5 B♭7. corda 1 tasto 8, corda 2 tasto 11, corda 3 tasto 10, corda 2 tasto 9, corda 4 tasto 8, corda 2 tasto 8"><div class="tema-sigle"><small>5</small>B♭7</div><div class="tema-corde"><span><b style="--corda:1">8</b></span><span><b style="--corda:2">11</b></span><span><b style="--corda:3">10</b></span><span><b style="--corda:2">9</b></span><span><b style="--corda:4">8</b></span><span><b style="--corda:2">8</b></span></div></div>
+   <div class="tema-misura" role="img" aria-label="6 B♭m7 E♭7. corda 1 tasto 11, corda 1 tasto 9, corda 2 tasto 11, corda 2 tasto 9, corda 1 tasto 8, corda 3 tasto 10, corda 2 tasto 8, corda 2 tasto 10"><div class="tema-sigle"><small>6</small>B♭m7 E♭7</div><div class="tema-corde"><span><b style="--corda:1">11</b></span><span><b style="--corda:1">9</b></span><span><b style="--corda:2">11</b></span><span><b style="--corda:2">9</b></span><span><b style="--corda:1">8</b></span><span><b style="--corda:3">10</b></span><span><b style="--corda:2">8</b></span><span><b style="--corda:2">10</b></span></div></div>
+   <div class="tema-misura" role="img" aria-label="7 Am7 D7. prolunga la nota precedente, corda 3 tasto 9, corda 4 tasto 10, corda 3 tasto 7, corda 1 tasto 9"><div class="tema-sigle"><small>7</small>Am7 D7</div><div class="tema-corde"><span><b style="--corda:2">⌒</b></span><span><b style="--corda:3">9</b></span><span><b style="--corda:4">10</b></span><span><b style="--corda:3">7</b></span><span><b style="--corda:1">9</b></span></div></div>
+   <div class="tema-misura" role="img" aria-label="8 A♭m7 D♭7. prolunga la nota precedente, corda 1 tasto 7, corda 3 tasto 8, corda 2 tasto 11, corda 3 tasto 13"><div class="tema-sigle"><small>8</small>A♭m7 D♭7</div><div class="tema-corde"><span><b style="--corda:1">⌒</b></span><span><b style="--corda:1">7</b></span><span><b style="--corda:3">8</b></span><span><b style="--corda:2">11</b></span><span><b style="--corda:3">13</b></span></div></div>
+   <div class="tema-misura" role="img" aria-label="9 Gm7. corda 3 tasto 12, corda 1 tasto 13, corda 1 tasto 13, corda 1 tasto 13, corda 2 tasto 12, corda 3 tasto 12, corda 4 tasto 12"><div class="tema-sigle"><small>9</small>Gm7</div><div class="tema-corde"><span><b style="--corda:3">12</b></span><span><b style="--corda:1">13</b></span><span><b style="--corda:1">13</b></span><span><b style="--corda:1">13</b></span><span><b style="--corda:2">12</b></span><span><b style="--corda:3">12</b></span><span><b style="--corda:4">12</b></span></div></div>
+   <div class="tema-misura" role="img" aria-label="10 C7. corda 2 tasto 10, corda 2 tasto 8, corda 1 tasto 8, corda 2 tasto 11, corda 1 tasto 11, corda 1 tasto 8"><div class="tema-sigle"><small>10</small>C7</div><div class="tema-corde"><span><b style="--corda:2">10</b></span><span><b style="--corda:2">8</b></span><span><b style="--corda:1">8</b></span><span><b style="--corda:2">11</b></span><span><b style="--corda:1">11</b></span><span><b style="--corda:1">8</b></span></div></div>
+   <div class="tema-misura" role="img" aria-label="11 Am7 D7. prolunga la nota precedente, corda 2 tasto 10, corda 3 tasto 9, corda 2 tasto 8, corda 1 tasto 10"><div class="tema-sigle"><small>11</small>Am7 D7</div><div class="tema-corde"><span><b style="--corda:1">⌒</b></span><span><b style="--corda:2">10</b></span><span><b style="--corda:3">9</b></span><span><b style="--corda:2">8</b></span><span><b style="--corda:1">10</b></span></div></div>
+   <div class="tema-misura" role="img" aria-label="12 Gm7 C7. prolunga la nota precedente, corda 2 tasto 11, corda 3 tasto 7, corda 2 tasto 10"><div class="tema-sigle"><small>12</small>Gm7 C7</div><div class="tema-corde"><span><b style="--corda:1">⌒</b></span><span><b style="--corda:2">11</b></span><span><b style="--corda:3">7</b></span><span><b style="--corda:2">10</b></span></div></div>
+   </div></details>
+
+.. END tema
+
+Canta la prima frase fino al La che anticipa la terza battuta. Ripetila tenendo il piede sui quarti. Quando la nota attraversa la stanghetta, cambia accordo senza riattaccarla.
+
 Il tema non è un riff come quello di :doc:`Now's the Time <nows-the-time>`: è una lunga frase bebop che cambia a ogni battuta e segue gli accordi da vicino. Per impararlo a orecchio dividilo in pezzi di due battute: ascolta un pezzo dalla versione di riferimento, cantalo, poi cercalo sulla chitarra prima di passare al successivo.
 
 Segna dove comincia ogni frase rispetto al primo movimento della battuta: nel bebop molte frasi partono in levare. Quando lo canti tutto, cantalo sopra la base a 80 BPM e controlla che ogni frase arrivi sull'accordo giusto.

@@ -1,5 +1,4 @@
 # Catalogo del brano: fonte unica delle parti generate della scheda (ADR 0003).
-# Nessuna melodia, in alcuna forma (ADR 0002).
 slug = "blues-for-alice"
 titolo = "Blues for Alice"
 autori = [{ nome = "Charlie Parker", ruolo = "musica" }]
@@ -17,6 +16,8 @@ versione = "«Bird blues» in Fa dal lead sheet in Do: il primo accordo è F6 e 
 # Nessuna sezione Chord melody: il tema bebop è una linea continua, e un voicing a ogni cambio ne interromperebbe il profilo.
 chord_melody = false
 chord_melody_escluso_motivo = "Il tema è una linea bebop continua che segue gli accordi a ogni battuta; un voicing per cambio ne interromperebbe il profilo melodico. La scheda mantiene guide tones e accompagnamento per studiare la griglia."
+
+tema_audio = true
 
 [[sezioni]]
 nome = "A"
@@ -69,3 +70,14 @@ motivo = "il jazz blues di partenza, quasi tutto su accordi di settima: misura q
 [[collegati]]
 slug = "satin-doll"
 motivo = "altre catene di II–V che si spostano senza risolvere, su una forma AABA di 32 battute"
+
+[tab_tema]
+battute = [
+    "1:13 2:13 2:10 1:12 2:13 2:10", "1:10 1:12 2:12 1:10 1:9 2:11 3:12 2:10", "~ 3:10 4:12 3:12 2:10 3:10 3:9", "3:8 2:8 2:11 1:10 1:9 3:10 3:10 2:8 3:10",
+    "1:8 2:11 3:10 2:9 4:8 2:8", "1:11 1:9 2:11 2:9 1:8 3:10 2:8 2:10", "~ 3:9 4:10 3:7 1:9", "~ 1:7 3:8 2:11 3:13",
+    "3:12 1:13 1:13 1:13 2:12 3:12 4:12", "2:10 2:8 1:8 2:11 1:11 1:8", "~ 2:10 3:9 2:8 1:10", "~ 2:11 3:7 2:10",
+]
+
+[tab_tema.sigle]
+2 = "Em7 A7♭9"
+11 = "Am7 D7"

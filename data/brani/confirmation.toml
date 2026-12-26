@@ -1,5 +1,4 @@
 # Griglia di studio: chart di JazzAdvice, Confirmation (C Instruments).
-# Nessuna melodia, in alcuna forma (ADR 0002).
 slug = "confirmation"
 titolo = "Confirmation"
 autori = [{ nome = "Charlie Parker", ruolo = "musica" }]
@@ -17,6 +16,9 @@ versione = "griglia di studio in Fa maggiore, 32 battute secondo il chart di Jaz
 # Nessuna sezione Chord melody: è un tema bebop di crome continue, come Ornithology e Scrapple from the Apple.
 chord_melody = false
 chord_melody_escluso_motivo = "Il tema è una linea di crome quasi continua che attraversa due accordi per battuta: un voicing a ogni sigla interromperebbe il fraseggio e non renderebbe riconoscibile il tema. La scheda mette a fuoco orecchio, forma, guide tones e linee sui II–V."
+
+tema_audio = true
+tema_levare = 1
 
 [[sezioni]]
 nome = "A"
@@ -77,3 +79,29 @@ motivo = "la stessa famiglia di temi bebop in crome continue, con modulazioni pe
 [[collegati]]
 slug = "tune-up"
 motivo = "i II–V–I portano a tonalità lontane come nel bridge di Confirmation, ma ciascuno dura quattro battute: un passo intermedio prima del ritmo armonico di queste A"
+
+[tab_tema]
+levare = "3:5"
+battute = [
+    "1:5 1:8 1:5 1:6 1:5 2:5 2:6 2:7", "2:8 1:10 2:11 1:8 2:11 2:8 2:10 4:11 2:8", "~ 3:10 2:10", "2:8 2:11 2:10 2:11 2:10 2:8 3:10 2:11",
+    "2:12 2:11 3:13 2:11 3:13 3:10 2:11 2:10", "2:13 2:11 2:13 2:11 3:12 3:11 2:10 4:12 2:12", "~ 1:12 2:10 1:12 1:10", "1:9 3:10 2:8 3:9 1:8",
+    "2:10 3:10 1:7 2:10 1:7 2:9 2:8 2:10", "2:6 2:8 3:8 3:6 2:8", "~ 2:6 1:5", "2:8 1:6 1:5 1:6 1:5 2:8 2:6 3:6 2:6 2:6",
+    "~ 2:9 1:6 2:6 1:5 1:6", "3:7 2:8 1:6 1:5 1:6 1:5 2:7", "2:8 1:6 1:5 1:6 1:5 2:8 1:8 2:9 2:10 3:10", "1:10",
+    "1:8 2:8 3:8 4:10 1:7 2:8 2:8", "2:11 1:8 2:11 2:8 3:8 2:9 3:11", "2:10 2:8 2:10 2:8 2:8", "2:11",
+    "1:9 3:8 2:11 1:8 2:11 3:11 2:9 3:10 3:9", "3:8 2:9 2:9 2:9 2:9 3:11 3:9", "3:10 2:9 1:8 1:11 1:10 1:7 1:9 1:6 1:8", "2:8 3:6 2:6 2:9 3:9 3:7 4:10",
+    "1:8 2:11 2:10 3:9 3:10 3:11", "2:8 1:10 2:11 1:8 2:11 2:8 2:10 4:11 2:8", "~ 3:10 2:10", "2:8 2:11 2:10 2:11 2:10 2:8 2:6 1:6",
+    "1:7 1:6 2:9 1:6 2:9 2:6 1:6 1:5", "1:8 1:6 1:8 1:6 1:4 1:5 3:6 3:7 2:6", "~ 2:6 1:5 2:6", "2:6",
+]
+
+[tab_tema.sigle]
+1 = "F6"
+3 = "Dm"
+8 = "C7"
+9 = "F6"
+11 = "Dm"
+16 = "F6"
+17 = "Cm Cm(maj7)"
+18 = "Cm7 F7"
+25 = "F6"
+27 = "Dm"
+32 = "F"

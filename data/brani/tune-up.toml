@@ -1,6 +1,5 @@
 # Catalogo del brano: fonte unica delle parti generate della scheda (ADR 0003).
-# Nessuna melodia, in alcuna forma (ADR 0002).
-# Griglia ricostruita senza lead sheet dell'utente: segue le sigle degli assoli di Miles Davis
+# Griglia delle basi: segue le sigle degli assoli di Miles Davis
 # trascritte dal Jazzomat Research Project (solo325), da confrontare con le registrazioni.
 slug = "tune-up"
 titolo = "Tune Up"
@@ -16,26 +15,30 @@ feel = "up swing"
 bpm_uso = 200
 bpm_studio = 80
 versione = "Griglia di studio in Re maggiore, 32 battute in quattro sezioni da otto, secondo la trascrizione armonica dell'assolo del 1953 del Jazzomat Research Project (solo325; i metadati discografici divergono dalla discografia di Peter Losin). Le alterazioni dei dominanti (A7♯9 a fine chorus) sono omesse. Molte griglie scrivono la forma come 16 battute ripetute e cambiano le ultime quattro: con B♭maj7 a battuta 12 invece di E♭maj7, oppure con Em7–A7 al posto di Em7–F7."
-# Nessuna sezione Chord melody: le note al canto andrebbero verificate su un lead sheet, che per
-# questo brano non è stato fornito.
-chord_melody = false
-chord_melody_escluso_motivo = "La griglia è ricostruita senza un lead sheet e le note del tema non sono verificate: un arrangiamento pubblicherebbe una melodia non controllata (ADR 0005). Il tema è una frase breve che scende di un tono con le tonalità; la scheda chiede di impararla a orecchio e di trasportarla."
+# Canto dal Real Book p. 418. Le note seguono il tema sopra i cambi della base.
+canto_verificato = false
+
+tema_audio = true
 
 [[sezioni]]
 nome = "A"
 battute = ["Em7", "A7", "Dmaj7", "Dmaj7", "Dm7", "G7", "Cmaj7", "Cmaj7"]
+canto = ["A4","E4","F#4","-","G4","D4","E4","E4"]
 
 [[sezioni]]
 nome = "B"
 battute = ["Cm7", "F7", "Bbmaj7", "Ebmaj7", "Em7", "F7", "Bbmaj7", "Em7 A7"]
+canto = ["Eb4","Eb4","D5","D5","A4","G4","A4","- C5"]
 
 [[sezioni]]
 nome = "A"
 battute = ["Em7", "A7", "Dmaj7", "Dmaj7", "Dm7", "G7", "Cmaj7", "Cmaj7"]
+canto = ["A4","E4","F#4","-","G4","D4","E4","E4"]
 
 [[sezioni]]
 nome = "C"
 battute = ["Cm7", "F7", "Bbmaj7", "Ebmaj7", "Em7", "A7", "Dmaj7", "Em7 A7"]
+canto = ["Eb4","Eb4","D5","D5","A4","A4","A4","- -"]
 
 [[ascolti]]
 ruolo = "riferimento"
@@ -73,3 +76,21 @@ motivo = "un altro tema che il quintetto di Miles Davis incide nella stessa sedu
 [[collegati]]
 slug = "all-the-things-you-are"
 motivo = "un altro standard che attraversa più centri tonali con II–V–I completi: confronta come la forma li collega"
+
+[tab_tema]
+battute = [
+    "1:5 2:8", "3:8 3:9 2:7", "~", "-",
+    "2:8 2:7", "3:6 3:7 3:9", "~", "3:9 3:7",
+    "3:8 3:8 3:8", "~ 2:6 2:8 2:10", "1:10 1:10", "1:10 1:8",
+    "2:10 2:10", "2:8 2:10 1:8 2:10 2:8", "2:10 2:10", "1:8 2:11",
+    "2:10 2:8", "3:8 3:9 3:11", "~", "-",
+    "2:8 3:11", "4:11 3:7 3:9", "~", "3:9 3:7",
+    "3:8 3:8 3:8", "~ 3:10 2:8 2:10", "1:10 1:10", "1:10 1:8",
+    "2:10 2:10", "~", "2:10", "-",
+]
+
+[tab_tema.sigle]
+12 = "B♭maj7"
+16 = "A7"
+28 = "B♭maj7"
+32 = "Dmaj7"

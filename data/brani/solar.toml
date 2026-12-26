@@ -1,5 +1,4 @@
 # Catalogo del brano: fonte unica delle parti generate della scheda (ADR 0003).
-# Nessuna melodia, in alcuna forma (ADR 0002).
 slug = "solar"
 titolo = "Solar"
 autori = [{ nome = "Miles Davis", ruolo = "musica" }]
@@ -23,6 +22,8 @@ versione = "griglia del lead sheet in Do minore di riferimento: l'accordo di ton
 # Verifica a orecchio sulla registrazione di riferimento da documentare.
 # Pubblicato su richiesta dell'utente il 16 dicembre 2026, prima della verifica a orecchio, che resta da fare.
 canto_verificato = true
+
+tema_audio = true
 
 [[sezioni]]
 nome = "A"
@@ -96,3 +97,15 @@ motivo = "un altro brano in Do minore che passa per Re♭ maggiore con il II–V
 [[collegati]]
 slug = "all-the-things-you-are"
 motivo = "un altro swing medium di livello 2 che cambia tonalità con un II–V ogni poche battute"
+
+[tab_tema]
+battute = [
+    "1:8 1:7 1:10 1:8", "2:8 2:10", "2:11 2:11 2:10 1:8 2:11", "~",
+    "2:10 2:9 2:11 2:10", "4:10 3:10 2:8", "2:9 2:9 2:8 2:11 2:9", "~ 2:8",
+    "~ 2:6 3:8 3:7 3:5 2:7", "~ 2:6 3:8 3:6 3:5 2:6", "~", "-",
+]
+
+[tab_tema.sigle]
+1 = "Cm"
+2 = "Cm"
+12 = "Dm7♭5 G7♭9"

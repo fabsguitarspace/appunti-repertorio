@@ -1190,7 +1190,7 @@
         "ascolti": "conforme",
         "rimando_teoria": "conforme",
         "rimando_pratica": "conforme",
-        "chord_melody": "eccezione motivata",
+        "chord_melody": "partitura pubblicata",
         "risorse": "conforme",
         "brani_collegati": "conforme"
       },
@@ -1199,12 +1199,11 @@
         "reference_listenings": 2,
         "guitar_listenings": 1,
         "theory_links": 2,
-        "practice_links": 3,
+        "practice_links": 5,
         "related_titles": 4,
         "notes": {
           "rimando_teoria": "2 rimando/i rilevato/i",
-          "rimando_pratica": "3 rimando/i rilevato/i",
-          "chord_melody": "La griglia è ricostruita senza un lead sheet e le note del tema non sono verificate: un arrangiamento pubblicherebbe una melodia non controllata (ADR 0005). Il tema è una frase breve che scende di un tono con le tonalità; la scheda chiede di impararla a orecchio e di trasportarla."
+          "rimando_pratica": "5 rimando/i rilevato/i"
         }
       }
     },

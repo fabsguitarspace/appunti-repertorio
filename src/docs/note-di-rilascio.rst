@@ -13,6 +13,7 @@ Il volume è in costruzione: le schede crescono un brano alla volta.
 26 dicembre 2026
 ~~~~~~~~~~~~~~~~
 
+- Aggiunti il chord melody di :doc:`Tune Up <brani/tune-up>` e i temi a due velocità con TAB per *Blues for Alice*, *Confirmation*, *Oleo*, *Satin Doll*, *Scrapple from the Apple*, *Solar*, *The Girl from Ipanema*, *There Will Never Be Another You* e *Tune Up*.
 - Nuova scheda di :doc:`Billie’s Bounce <brani/billies-bounce>` con tema, accompagnamento e chord melody. Puoi confrontare il tema con quello di *Now’s the Time* sullo stesso giro in Fa.
 - Due ascolti con conteggio e TAB anche per *Honeysuckle Rose*, *In a Sentimental Mood*, *Just Friends*, *Lady Bird*, *Maiden Voyage*, *Misty*, *My Funny Valentine* e *Now’s the Time*.
 - Puoi studiare a orecchio anche *Christmas Time Is Here*, *Footprints*, *Giant Steps*, *Mr. P.C.*, *So What*, *Song for My Father*, *Summertime* e *Take the “A” Train*. Ogni scheda offre due ascolti con conteggio e una tablatura da aprire per il confronto.

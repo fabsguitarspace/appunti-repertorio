@@ -1,5 +1,4 @@
 # Catalogo del brano: fonte unica delle parti generate della scheda (ADR 0003).
-# Nessuna melodia, in alcuna forma (ADR 0002).
 slug = "oleo"
 titolo = "Oleo"
 autori = [{ nome = "Sonny Rollins", ruolo = "musica" }]
@@ -17,6 +16,8 @@ versione = "rhythm changes in Si♭ nella forma di 32 battute, come nel lead she
 # Nessuna sezione Chord melody: il tema bebop ha attacchi in levare, pause e un tempo d'uso veloce.
 chord_melody = false
 chord_melody_escluso_motivo = "Il tema bebop è rapido e spezzato, con attacchi in levare e pause; un voicing a ogni sigla ne altererebbe il profilo ritmico. La scheda separa lo studio del tema dall'accompagnamento."
+
+tema_audio = true
 
 [[sezioni]]
 nome = "A"
@@ -80,3 +81,22 @@ motivo = "un altro tema bebop costruito su un riff breve, su un blues invece che
 [[collegati]]
 slug = "ornithology"
 motivo = "un altro contrafact bebop a tempo veloce, sugli accordi di How High the Moon invece che sui rhythm changes"
+
+[tab_tema]
+battute = [
+    "2:11 2:8 1:8 2:11", "~ 2:8 1:10 1:11 1:10", "2:11 2:8 1:10 1:11 1:10 1:8", "2:11 2:8 2:9 2:10 2:11 2:8",
+    "1:8 2:11 2:8 2:11", "2:11 2:8 1:11 1:10 2:11 1:8", "2:8 2:11 2:8", "1:10 1:8 1:10 1:8 2:10 3:10",
+    "2:11 2:8 1:8 2:11", "~ 2:8 1:10 1:11 1:10", "2:11 2:8 1:10 1:11 1:10 1:8", "2:11 2:8 2:9 2:10 2:11 2:8",
+    "1:8 2:11 2:8 2:11", "2:11 2:8 1:11 1:10 2:11 1:8", "2:8 2:11 2:8", "1:9 2:11 1:8 2:11",
+    "-", "-", "-", "-",
+    "-", "-", "-", "-",
+    "2:11 2:8 1:8 2:11", "~ 2:8 1:10 1:11 1:10", "2:11 2:8 1:10 1:11 1:10 1:8", "2:11 2:8 2:9 2:10 2:11 2:8",
+    "1:8 2:11 2:8 2:11", "2:11 2:8 1:11 1:10 2:11 1:8", "2:8 2:11 2:8", "1:9 2:11 1:8 2:11",
+]
+
+[tab_tema.sigle]
+5 = "Fm7 B♭7"
+13 = "Fm7 B♭7"
+16 = "Cm7 F7 B♭6"
+29 = "Fm7 B♭7"
+32 = "Cm7 F7 B♭6"

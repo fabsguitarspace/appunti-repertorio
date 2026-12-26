@@ -104,6 +104,53 @@ Ascolti guidati
 Imparare la melodia a orecchio
 ------------------------------
 
+.. BEGIN tema: generato da scripts/generate_standards.py, non modificare a mano
+
+**Melodia e accordi**
+
+Quattro click danno il tempo. Il primo è accentato.
+
+Ascolta una frase a velocità di studio. Ferma l’audio e cantala senza chitarra. Cercala sullo strumento, poi riascolta e confronta gli attacchi, le pause e la durata dell’ultima nota. Quando riesci a unire due frasi, suonale sulla base senza melodia.
+
+**Studio, 70 BPM.**
+
+.. raw:: html
+
+   <audio controls class="audio-controls" preload="none" aria-label="Solar, melodia e accordi a 70 BPM">
+     <source src="../_static/music/solar-tema-studio.mp3" type="audio/mpeg">
+   </audio>
+
+**A tempo, 140 BPM.**
+
+.. raw:: html
+
+   <audio controls class="audio-controls" preload="none" aria-label="Solar, melodia e accordi a 140 BPM">
+     <source src="../_static/music/solar-tema.mp3" type="audio/mpeg">
+   </audio>
+
+.. raw:: html
+
+   <details class="tema-tab"><summary>Mostra la tablatura della melodia</summary>
+   <p>Prova prima a orecchio. La prima corda (Mi cantino) è in alto. I numeri indicano i tasti, la curva ⌒ prolunga la nota precedente e il trattino indica una pausa. Segui l’audio per il ritmo. Le sigle si riferiscono a questa esecuzione.</p>
+   <div class="tema-sezione">A · battuta 1</div><div class="tema-righe">
+   <div class="tema-misura" role="img" aria-label="1 Cm. corda 1 tasto 8, corda 1 tasto 7, corda 1 tasto 10, corda 1 tasto 8"><div class="tema-sigle"><small>1</small>Cm</div><div class="tema-corde"><span><b style="--corda:1">8</b></span><span><b style="--corda:1">7</b></span><span><b style="--corda:1">10</b></span><span><b style="--corda:1">8</b></span></div></div>
+   <div class="tema-misura" role="img" aria-label="2 Cm. corda 2 tasto 8, corda 2 tasto 10"><div class="tema-sigle"><small>2</small>Cm</div><div class="tema-corde"><span><b style="--corda:2">8</b></span><span><b style="--corda:2">10</b></span></div></div>
+   <div class="tema-misura" role="img" aria-label="3 Gm7. corda 2 tasto 11, corda 2 tasto 11, corda 2 tasto 10, corda 1 tasto 8, corda 2 tasto 11"><div class="tema-sigle"><small>3</small>Gm7</div><div class="tema-corde"><span><b style="--corda:2">11</b></span><span><b style="--corda:2">11</b></span><span><b style="--corda:2">10</b></span><span><b style="--corda:1">8</b></span><span><b style="--corda:2">11</b></span></div></div>
+   <div class="tema-misura" role="img" aria-label="4 C7. prolunga la nota precedente"><div class="tema-sigle"><small>4</small>C7</div><div class="tema-corde"><span><b style="--corda:2">⌒</b></span></div></div>
+   <div class="tema-misura" role="img" aria-label="5 Fmaj7. corda 2 tasto 10, corda 2 tasto 9, corda 2 tasto 11, corda 2 tasto 10"><div class="tema-sigle"><small>5</small>Fmaj7</div><div class="tema-corde"><span><b style="--corda:2">10</b></span><span><b style="--corda:2">9</b></span><span><b style="--corda:2">11</b></span><span><b style="--corda:2">10</b></span></div></div>
+   <div class="tema-misura" role="img" aria-label="6 Fmaj7. corda 4 tasto 10, corda 3 tasto 10, corda 2 tasto 8"><div class="tema-sigle"><small>6</small>Fmaj7</div><div class="tema-corde"><span><b style="--corda:4">10</b></span><span><b style="--corda:3">10</b></span><span><b style="--corda:2">8</b></span></div></div>
+   <div class="tema-misura" role="img" aria-label="7 Fm7. corda 2 tasto 9, corda 2 tasto 9, corda 2 tasto 8, corda 2 tasto 11, corda 2 tasto 9"><div class="tema-sigle"><small>7</small>Fm7</div><div class="tema-corde"><span><b style="--corda:2">9</b></span><span><b style="--corda:2">9</b></span><span><b style="--corda:2">8</b></span><span><b style="--corda:2">11</b></span><span><b style="--corda:2">9</b></span></div></div>
+   <div class="tema-misura" role="img" aria-label="8 B♭7. prolunga la nota precedente, corda 2 tasto 8"><div class="tema-sigle"><small>8</small>B♭7</div><div class="tema-corde"><span><b style="--corda:2">⌒</b></span><span><b style="--corda:2">8</b></span></div></div>
+   <div class="tema-misura" role="img" aria-label="9 E♭maj7. prolunga la nota precedente, corda 2 tasto 6, corda 3 tasto 8, corda 3 tasto 7, corda 3 tasto 5, corda 2 tasto 7"><div class="tema-sigle"><small>9</small>E♭maj7</div><div class="tema-corde"><span><b style="--corda:2">⌒</b></span><span><b style="--corda:2">6</b></span><span><b style="--corda:3">8</b></span><span><b style="--corda:3">7</b></span><span><b style="--corda:3">5</b></span><span><b style="--corda:2">7</b></span></div></div>
+   <div class="tema-misura" role="img" aria-label="10 E♭m7 A♭7. prolunga la nota precedente, corda 2 tasto 6, corda 3 tasto 8, corda 3 tasto 6, corda 3 tasto 5, corda 2 tasto 6"><div class="tema-sigle"><small>10</small>E♭m7 A♭7</div><div class="tema-corde"><span><b style="--corda:2">⌒</b></span><span><b style="--corda:2">6</b></span><span><b style="--corda:3">8</b></span><span><b style="--corda:3">6</b></span><span><b style="--corda:3">5</b></span><span><b style="--corda:2">6</b></span></div></div>
+   <div class="tema-misura" role="img" aria-label="11 D♭maj7. prolunga la nota precedente"><div class="tema-sigle"><small>11</small>D♭maj7</div><div class="tema-corde"><span><b style="--corda:2">⌒</b></span></div></div>
+   <div class="tema-misura" role="img" aria-label="12 Dm7♭5 G7♭9. pausa"><div class="tema-sigle"><small>12</small>Dm7♭5 G7♭9</div><div class="tema-corde"><span><b style="--corda:3">–</b></span></div></div>
+   </div></details>
+
+.. END tema
+
+Dopo i quattro click aspetta la prima pausa di croma. Nella battuta 12 il tema tace. Conta tutti e quattro i movimenti e prova a ripartire con lo stesso attacco.
+
 Ascolta più volte il tema nella versione di riferimento, finché sai cantarlo senza registrazione. È lungo 12 battute: quando lo sai cantare, conta le battute con le dita e senti dove ricomincia.
 
 Sulla chitarra cercalo sulle prime tre corde, in Do minore. Poi cantalo sopra la base di studio e fermati sulla prima nota di ogni battuta: senti se è una nota dell'accordo o una tensione. Confrontalo con la linea delle guide tones più sotto: dove il tema si appoggia sulla terza o sulla settima, la linea e la melodia si incontrano.

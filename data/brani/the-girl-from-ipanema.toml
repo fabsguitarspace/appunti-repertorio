@@ -1,5 +1,4 @@
 # Catalogo del brano: fonte unica delle parti generate della scheda (ADR 0003).
-# Nessuna melodia, in alcuna forma (ADR 0002).
 slug = "the-girl-from-ipanema"
 titolo = "The Girl from Ipanema"
 autori = [{ nome = "Antonio Carlos Jobim", ruolo = "musica" }, { nome = "Vinícius de Moraes", ruolo = "testo originale" }, { nome = "Norman Gimbel", ruolo = "testo inglese" }]
@@ -17,6 +16,8 @@ versione = "griglia del lead sheet in Fa, con il bridge di 16 battute. Le sigle 
 # ADR 0005: note al canto, una per accordo, ad altezza reale (E4 = prima corda a vuoto).
 # "-" = pausa, "?" = da trascrivere. Lo spartito si pubblica solo con canto_verificato = true.
 canto_verificato = true
+
+tema_audio = true
 
 [[sezioni]]
 nome = "A"
@@ -80,3 +81,26 @@ motivo = "l'altra bossa del volume, in minore: anche lì la sezione centrale si 
 [[collegati]]
 slug = "misty"
 motivo = "un altro AABA il cui bridge si allontana dalla tonalità: confronta come ciascuno dei due brani torna alla tonica"
+
+[tab_tema]
+battute = [
+    "2:8 2:5 2:5 3:7 2:8", "~ 2:5 2:5 2:5 3:7 2:8", "~ 2:5 2:5 3:7 2:8", "~ 2:8 2:5 2:5 2:5 3:7 2:6",
+    "~ 3:7 3:7 3:7 3:5 2:5", "~ 3:5 3:5 3:5 4:8", "3:5", "~",
+    "2:8 2:5 2:5 3:7 2:8", "~ 2:5 2:5 2:5 3:7 2:8", "~ 2:5 2:5 3:7 2:8", "~ 2:8 2:5 2:5 2:5 3:7 2:6",
+    "~ 3:7 3:7 3:7 3:5 2:5", "~ 3:5 3:5 3:5 4:8", "3:5", "~",
+    "2:6", "~ 2:7 2:6 2:4 2:6 2:4", "3:6 2:4", "~ 1:4",
+    "~", "~ 1:5 1:4 2:7 1:4 2:7", "2:5 2:7", "~ 1:5",
+    "~", "~ 1:6 1:5 2:8 1:5 2:8", "2:6 2:8", "~ 1:5 1:6",
+    "1:8 3:5 3:7 3:9 2:6 2:8", "2:9 1:5", "1:6 4:8 3:5 3:7 2:5 2:6", "2:7",
+    "2:8 2:5 2:5 3:7 2:8", "~ 2:5 2:5 2:5 3:7 2:8", "~ 2:5 2:5 3:7 2:8", "~ 2:8 2:5 2:5 2:5 3:7 1:5",
+    "~ 2:6 2:6 2:6 3:7 1:8", "~ 2:5 2:5 2:5 3:7", "2:5", "-",
+]
+
+[tab_tema.sigle]
+6 = "G♭7♭5"
+8 = "G♭7♭5"
+14 = "G♭7♭5"
+30 = "D7♭9(♯11)"
+32 = "C7♭9(♯11)"
+38 = "G♭7♭5"
+40 = "G♭7♭5"

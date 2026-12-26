@@ -16,6 +16,9 @@ versione = "griglia d'uso più diffusa in Mi♭."
 # "-" = pausa, "?" = da trascrivere. Lo spartito si pubblica solo con canto_verificato = true.
 canto_verificato = true
 
+tema_audio = true
+tema_levare = 1
+
 [[sezioni]]
 nome = "A"
 battute = ["Ebmaj7", "Ebmaj7", "Dm7b5", "G7", "Cm7", "Cm7", "Bbm7", "Eb7"]
@@ -58,3 +61,26 @@ motivo = "stessa forma ABAC di 32 battute"
 [[collegati]]
 slug = "misty"
 motivo = "stessa tonalità di Mi♭"
+
+[tab_tema]
+levare = "4:8"
+battute = [
+    "3:5 3:7 3:8 2:6", "2:8 1:6 2:6 3:8", "2:6", "~ 2:8",
+    "3:8 2:6 2:8 1:6", "1:8 1:11 1:8 2:11", "1:8", "~ 2:11",
+    "1:11 1:8 2:11 2:8", "2:8 3:10 2:8 2:9", "2:11 2:8 3:10 3:8", "3:10 3:8 3:10 3:8",
+    "1:10 1:8 2:11 2:10", "2:8 3:10 2:8 3:10", "2:9", "~ 4:8",
+    "4:10 3:7 3:8 3:10", "2:8 2:11 3:10 3:8", "3:10", "~ 2:8",
+    "3:8 3:10 2:8 2:11", "1:8 1:11 1:8 2:11", "1:8", "~ 2:11",
+    "1:11 1:8 2:11 2:8", "2:8 3:10 2:8 2:9", "2:11 2:8 3:10 3:8", "1:10 1:8",
+    "2:11 1:11 1:10 1:8", "2:11 3:8 2:11 2:9", "3:10 2:8", "3:8",
+]
+
+[tab_tema.sigle]
+10 = "D♭9"
+26 = "D♭9"
+27 = "E♭maj7"
+28 = "Am7 D7"
+29 = "E♭maj7 D7"
+30 = "Gm7 C7"
+31 = "Fm7 B♭7"
+32 = "E♭"

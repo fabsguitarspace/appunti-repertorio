@@ -50,7 +50,7 @@ Schede nel catalogo: **42** · schede RST: **42** · lacune rilevate: **0**.
 | The Christmas Song | OK | OK | OK | OK | OK | OK | PUBBLICATA | OK | OK |
 | The Girl from Ipanema | OK | OK | OK | OK | OK | OK | PUBBLICATA | OK | OK |
 | There Will Never Be Another You | OK | OK | OK | OK | OK | OK | PUBBLICATA | OK | OK |
-| Tune Up | OK | OK | OK | OK | OK | OK | ECCEZIONE | OK | OK |
+| Tune Up | OK | OK | OK | OK | OK | OK | PUBBLICATA | OK | OK |
 | Wave | OK | OK | OK | OK | OK | OK | PUBBLICATA | OK | OK |
 
 ## Lacune e priorità

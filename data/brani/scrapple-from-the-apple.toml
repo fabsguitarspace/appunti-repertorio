@@ -1,5 +1,4 @@
 # Catalogo del brano: fonte unica delle parti generate della scheda (ADR 0003).
-# Nessuna melodia, in alcuna forma (ADR 0002).
 slug = "scrapple-from-the-apple"
 titolo = "Scrapple from the Apple"
 autori = [{ nome = "Charlie Parker", ruolo = "musica" }]
@@ -17,6 +16,8 @@ versione = "Griglia di studio in Fa maggiore, 32 battute in quattro sezioni da o
 # Nessuna sezione Chord melody: è un tema bebop di crome continue, come Ornithology e Oleo.
 chord_melody = false
 chord_melody_escluso_motivo = "Nelle A, anticipi e cromatismi collegano gli accordi: una presa a ogni sigla rappresenterebbe male il fraseggio. Nella versione di riferimento il bridge lascia spazio all’improvvisazione."
+
+tema_audio = true
 
 [[sezioni]]
 nome = "A"
@@ -70,3 +71,23 @@ motivo = "trasponi il bridge di dominanti e confronta come le due forme riprendo
 [[collegati]]
 slug = "blues-for-alice"
 motivo = "un altro tema di Charlie Parker in Fa, dove il fraseggio bebop corre su una catena di II–V"
+
+[tab_tema]
+battute = [
+    "2:7 2:8 1:6 1:5 2:8 2:6 3:7", "2:8 1:8 1:6 1:5", "1:6 1:13 1:10 2:11 3:12 3:10 4:12 3:12 4:13", "2:10 2:11 2:10",
+    "2:13 2:10 3:12 3:10 3:12 1:13", "1:10 1:12 1:10 2:10 2:11 2:12", "2:13 2:10 2:11 2:10 3:11 3:12", "2:13 2:10 2:11 2:13",
+    "3:11 3:12 2:11 2:10 3:12 3:10 4:12", "3:12 2:13 2:11 2:10", "2:11 1:13 1:10 2:11 3:12 3:10 4:12 3:12 4:13", "2:10 2:11 2:10",
+    "2:13 2:10 3:12 3:10 3:12 1:13", "1:10 1:12 1:10 2:10 2:11 2:12", "2:13 2:10 2:11 2:10 3:11 3:12", "3:10 4:10 3:9 3:10",
+    "-", "-", "-", "-",
+    "-", "-", "-", "-",
+    "3:11 3:12 2:11 2:10 3:12 3:10 4:12", "3:12 2:13 2:11 2:10", "2:11 1:13 1:10 2:11 3:12 3:10 4:12 3:12 4:13", "2:10 2:11 2:10",
+    "2:13 2:10 3:12 3:10 3:12 1:13", "1:10 1:12 1:10 2:10 2:11 2:12", "2:13 2:10 2:11 2:10 3:11 3:12", "3:10 4:10 3:9 3:10",
+]
+
+[tab_tema.sigle]
+6 = "B♭7 B°7"
+7 = "Fmaj7 Gm7"
+14 = "B♭7 B°7"
+15 = "Fmaj7 Gm7"
+30 = "B♭7 B°7"
+31 = "Fmaj7 Gm7 C7"
