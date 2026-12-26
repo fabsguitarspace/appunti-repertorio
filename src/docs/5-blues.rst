@@ -19,6 +19,10 @@ Brani
      - Forma
      - Tonalità
      - Livello
+   * - :doc:`brani/billies-bounce`
+     - blues 12
+     - Fa maggiore
+     - 2
    * - :doc:`brani/blue-monk`
      - blues 12
      - Si♭ maggiore
@@ -43,6 +47,7 @@ Brani
 .. toctree::
    :hidden:
 
+   brani/billies-bounce
    brani/blue-monk
    brani/blues-for-alice
    brani/c-jam-blues

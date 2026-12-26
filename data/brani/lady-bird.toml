@@ -1,5 +1,4 @@
 # Griglia di studio: Learn Jazz Standards, Lady Bird (C Instruments).
-# Nessuna nota del tema; ADR 0002 e ADR 0005.
 slug = "lady-bird"
 titolo = "Lady Bird"
 autori = [{ nome = "Tadd Dameron", ruolo = "musica" }]
@@ -21,6 +20,8 @@ versione = "griglia di studio in Do maggiore, 16 battute secondo il chart di Lea
 # anticipato alla fine della battuta 14 dura su tutto il turnaround.
 # Pubblicato su richiesta dell'utente il 20 dicembre 2026, prima della verifica a orecchio, che resta da fare.
 canto_verificato = true
+
+tema_audio = true
 
 [[sezioni]]
 nome = "A"
@@ -80,3 +81,15 @@ motivo = "una forma ancora più breve, utile per mantenere la pulsazione e ricon
 [[collegati]]
 slug = "giant-steps"
 motivo = "le fondamentali percorrono salti ampi mentre le voci interne possono muoversi poco; il meccanismo armonico resta diverso"
+
+[tab_tema]
+battute = [
+    "2:8 2:8 2:8", "2:8 2:8 2:8", "1:6 2:9 3:5 3:8", "2:8 2:5",
+    "2:8 2:8 2:8", "2:8 2:8 2:8", "1:8 1:6 3:8 2:6", "1:8 1:5",
+    "1:6 1:5 1:4", "1:6 1:5 1:4", "1:7 1:6 1:5", "1:7 1:6 1:5",
+    "1:8 1:5 2:6 2:5", "~ 3:6 3:7 2:8", "~", "~",
+]
+
+[tab_tema.sigle]
+15 = "Cmaj7 E♭7"
+16 = "A♭maj7 D♭7"

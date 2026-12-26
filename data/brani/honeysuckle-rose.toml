@@ -1,5 +1,4 @@
 # Catalogo del brano: fonte unica delle parti generate della scheda (ADR 0003).
-# Nessuna melodia, in alcuna forma (ADR 0002).
 slug = "honeysuckle-rose"
 titolo = "Honeysuckle Rose"
 autori = [{ nome = "Fats Waller", ruolo = "musica" }, { nome = "Andy Razaf", ruolo = "testo" }]
@@ -14,6 +13,8 @@ feel = "medium swing"
 bpm_uso = 140
 bpm_studio = 70
 versione = "griglia di studio in Fa maggiore basata sulla chart del JazzShiryokan: AABA di 32 battute, con turnarounds nelle sezioni A e bridge di dominanti. Le armonizzazioni delle A variano fra le fonti e le registrazioni; le battute senza due sigle proseguono sull'accordo indicato."
+
+tema_audio = true
 
 [[sezioni]]
 nome = "A"
@@ -56,3 +57,45 @@ motivo = "stessa forma di 32 battute, con un bridge costruito sulla successione 
 [[collegati]]
 slug = "scrapple-from-the-apple"
 motivo = "il tema di Charlie Parker scritto sugli accordi delle sezioni A, con il bridge dei rhythm changes"
+
+[tab_tema]
+battute = [
+    "1:8 1:6 3:7 2:6 1:5", "1:8 1:6 3:7 2:6 1:5", "1:8 1:6 3:7 2:6 1:5 1:5", "1:5 1:5 2:8 2:6 3:7",
+    "2:6 2:6 2:6", "~ 1:5 2:8 2:6 3:7", "2:6", "-",
+    "1:8 1:6 3:7 2:6 1:5", "1:8 1:6 3:7 2:6 1:5", "1:8 1:6 3:7 2:6 1:5 1:5", "1:5 1:5 2:8 2:6 3:7",
+    "2:6 2:6 2:6", "~ 1:5 2:8 2:6 3:7", "2:6", "-",
+    "2:6 2:8", "2:9 2:10", "2:11 1:8 2:11 1:8", "1:9 1:8 2:11",
+    "2:8 2:10", "2:11 1:7", "1:8 1:10 1:8 1:10", "1:11 1:10 1:8",
+    "1:8 2:11 3:7 2:6 1:5", "1:8 1:6 3:7 2:6 1:5", "1:8 1:6 3:7 2:6 1:5 1:5", "1:5 1:5 2:8 2:6 3:7",
+    "2:6 2:6 2:6", "~ 1:5 2:8 2:6 3:7", "2:6", "-",
+]
+
+[tab_tema.sigle]
+1 = "Gm C7"
+2 = "Gm C7"
+3 = "Gm C7"
+4 = "Gm C7"
+5 = "F F7/A"
+6 = "B♭maj7 B°"
+7 = "Fmaj7 B♭7"
+8 = "Am D7"
+9 = "Gm C7"
+10 = "Gm C7"
+11 = "Gm C7"
+12 = "Gm C7"
+13 = "F F7/A"
+14 = "B♭maj7 B°"
+15 = "Fmaj7"
+16 = "Fmaj7"
+17 = "Cm"
+19 = "B♭"
+20 = "B♭"
+22 = "Dm G7"
+25 = "Gm C7"
+26 = "Gm C7"
+27 = "Gm C7"
+28 = "Gm C7"
+29 = "F F7/A"
+30 = "B♭maj7 B°"
+31 = "Fmaj7 B♭7"
+32 = "F"

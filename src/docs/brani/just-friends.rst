@@ -80,6 +80,82 @@ Ascolti guidati
 Imparare la melodia a orecchio
 ------------------------------
 
+.. BEGIN tema: generato da scripts/generate_standards.py, non modificare a mano
+
+**Melodia e accordi**
+
+Quattro click danno il tempo. Il primo è accentato. Nella battuta di levare i click proseguono più piano fino al primo accordo.
+
+Ascolta una frase a velocità di studio. Ferma l’audio e cantala senza chitarra. Cercala sullo strumento, poi riascolta e confronta gli attacchi, le pause e la durata dell’ultima nota. Quando riesci a unire due frasi, suonale sulla base senza melodia.
+
+**Studio, 76 BPM.**
+
+.. raw:: html
+
+   <audio controls class="audio-controls" preload="none" aria-label="Just Friends, melodia e accordi a 76 BPM">
+     <source src="../_static/music/just-friends-tema-studio.mp3" type="audio/mpeg">
+   </audio>
+
+**A tempo, 144 BPM.**
+
+.. raw:: html
+
+   <audio controls class="audio-controls" preload="none" aria-label="Just Friends, melodia e accordi a 144 BPM">
+     <source src="../_static/music/just-friends-tema.mp3" type="audio/mpeg">
+   </audio>
+
+.. raw:: html
+
+   <details class="tema-tab"><summary>Mostra la tablatura della melodia</summary>
+   <p>Prova prima a orecchio. La prima corda (Mi cantino) è in alto. I numeri indicano i tasti, la curva ⌒ prolunga la nota precedente e il trattino indica una pausa. Segui l’audio per il ritmo. Le sigle si riferiscono a questa esecuzione.</p>
+   <div class="tema-sezione">Levare</div><div class="tema-righe">
+   <div class="tema-misura" role="img" aria-label="↗ . corda 1 tasto 7"><div class="tema-sigle"><small>↗</small></div><div class="tema-corde"><span><b style="--corda:1">7</b></span></div></div>
+   </div>
+   <div class="tema-sezione">A · battuta 1</div><div class="tema-righe">
+   <div class="tema-misura" role="img" aria-label="1 Cmaj7. corda 1 tasto 7"><div class="tema-sigle"><small>1</small>Cmaj7</div><div class="tema-corde"><span><b style="--corda:1">7</b></span></div></div>
+   <div class="tema-misura" role="img" aria-label="2 Cmaj7. prolunga la nota precedente, corda 1 tasto 5, corda 1 tasto 7, corda 2 tasto 10"><div class="tema-sigle"><small>2</small>Cmaj7</div><div class="tema-corde"><span><b style="--corda:1">⌒</b></span><span><b style="--corda:1">5</b></span><span><b style="--corda:1">7</b></span><span><b style="--corda:2">10</b></span></div></div>
+   <div class="tema-misura" role="img" aria-label="3 Cm. corda 3 tasto 8"><div class="tema-sigle"><small>3</small>Cm</div><div class="tema-corde"><span><b style="--corda:3">8</b></span></div></div>
+   <div class="tema-misura" role="img" aria-label="4 F7. prolunga la nota precedente, corda 2 tasto 10"><div class="tema-sigle"><small>4</small>F7</div><div class="tema-corde"><span><b style="--corda:3">⌒</b></span><span><b style="--corda:2">10</b></span></div></div>
+   <div class="tema-misura" role="img" aria-label="5 Gmaj7. corda 2 tasto 10"><div class="tema-sigle"><small>5</small>Gmaj7</div><div class="tema-corde"><span><b style="--corda:2">10</b></span></div></div>
+   <div class="tema-misura" role="img" aria-label="6 Gmaj7. prolunga la nota precedente, corda 2 tasto 10, corda 2 tasto 8, corda 2 tasto 10, corda 2 tasto 8"><div class="tema-sigle"><small>6</small>Gmaj7</div><div class="tema-corde"><span><b style="--corda:2">⌒</b></span><span><b style="--corda:2">10</b></span><span><b style="--corda:2">8</b></span><span><b style="--corda:2">10</b></span><span><b style="--corda:2">8</b></span></div></div>
+   <div class="tema-misura" role="img" aria-label="7 B♭m. corda 4 tasto 9"><div class="tema-sigle"><small>7</small>B♭m</div><div class="tema-corde"><span><b style="--corda:4">9</b></span></div></div>
+   <div class="tema-misura" role="img" aria-label="8 E♭7. prolunga la nota precedente, corda 2 tasto 8"><div class="tema-sigle"><small>8</small>E♭7</div><div class="tema-corde"><span><b style="--corda:4">⌒</b></span><span><b style="--corda:2">8</b></span></div></div>
+   </div>
+   <div class="tema-sezione">B · battuta 9</div><div class="tema-righe">
+   <div class="tema-misura" role="img" aria-label="9 Am. corda 2 tasto 8, corda 3 tasto 9, corda 2 tasto 8, corda 3 tasto 9"><div class="tema-sigle"><small>9</small>Am</div><div class="tema-corde"><span><b style="--corda:2">8</b></span><span><b style="--corda:3">9</b></span><span><b style="--corda:2">8</b></span><span><b style="--corda:3">9</b></span></div></div>
+   <div class="tema-misura" role="img" aria-label="10 D7. corda 2 tasto 7, corda 2 tasto 7"><div class="tema-sigle"><small>10</small>D7</div><div class="tema-corde"><span><b style="--corda:2">7</b></span><span><b style="--corda:2">7</b></span></div></div>
+   <div class="tema-misura" role="img" aria-label="11 F♯m7♭5 B7♯9. corda 2 tasto 7, corda 3 tasto 7, corda 2 tasto 7, corda 3 tasto 7"><div class="tema-sigle"><small>11</small>F♯m7♭5 B7♯9</div><div class="tema-corde"><span><b style="--corda:2">7</b></span><span><b style="--corda:3">7</b></span><span><b style="--corda:2">7</b></span><span><b style="--corda:3">7</b></span></div></div>
+   <div class="tema-misura" role="img" aria-label="12 Em. corda 3 tasto 9, corda 2 tasto 7, corda 2 tasto 8, corda 1 tasto 7"><div class="tema-sigle"><small>12</small>Em</div><div class="tema-corde"><span><b style="--corda:3">9</b></span><span><b style="--corda:2">7</b></span><span><b style="--corda:2">8</b></span><span><b style="--corda:1">7</b></span></div></div>
+   <div class="tema-misura" role="img" aria-label="13 A7♯11. corda 1 tasto 12, corda 2 tasto 12"><div class="tema-sigle"><small>13</small>A7♯11</div><div class="tema-corde"><span><b style="--corda:1">12</b></span><span><b style="--corda:2">12</b></span></div></div>
+   <div class="tema-misura" role="img" aria-label="14 A7. prolunga la nota precedente, corda 3 tasto 9, corda 3 tasto 9, corda 2 tasto 7, corda 2 tasto 8"><div class="tema-sigle"><small>14</small>A7</div><div class="tema-corde"><span><b style="--corda:2">⌒</b></span><span><b style="--corda:3">9</b></span><span><b style="--corda:3">9</b></span><span><b style="--corda:2">7</b></span><span><b style="--corda:2">8</b></span></div></div>
+   <div class="tema-misura" role="img" aria-label="15 Am D7. corda 1 tasto 7, corda 2 tasto 10"><div class="tema-sigle"><small>15</small>Am D7</div><div class="tema-corde"><span><b style="--corda:1">7</b></span><span><b style="--corda:2">10</b></span></div></div>
+   <div class="tema-misura" role="img" aria-label="16 Dm G7. prolunga la nota precedente, corda 1 tasto 7"><div class="tema-sigle"><small>16</small>Dm G7</div><div class="tema-corde"><span><b style="--corda:2">⌒</b></span><span><b style="--corda:1">7</b></span></div></div>
+   </div>
+   <div class="tema-sezione">A · battuta 17</div><div class="tema-righe">
+   <div class="tema-misura" role="img" aria-label="17 Cmaj7. corda 1 tasto 7"><div class="tema-sigle"><small>17</small>Cmaj7</div><div class="tema-corde"><span><b style="--corda:1">7</b></span></div></div>
+   <div class="tema-misura" role="img" aria-label="18 Cmaj7. prolunga la nota precedente, corda 2 tasto 10, corda 1 tasto 7, corda 2 tasto 10"><div class="tema-sigle"><small>18</small>Cmaj7</div><div class="tema-corde"><span><b style="--corda:1">⌒</b></span><span><b style="--corda:2">10</b></span><span><b style="--corda:1">7</b></span><span><b style="--corda:2">10</b></span></div></div>
+   <div class="tema-misura" role="img" aria-label="19 Cm. corda 3 tasto 8"><div class="tema-sigle"><small>19</small>Cm</div><div class="tema-corde"><span><b style="--corda:3">8</b></span></div></div>
+   <div class="tema-misura" role="img" aria-label="20 F7. prolunga la nota precedente, corda 2 tasto 10"><div class="tema-sigle"><small>20</small>F7</div><div class="tema-corde"><span><b style="--corda:3">⌒</b></span><span><b style="--corda:2">10</b></span></div></div>
+   <div class="tema-misura" role="img" aria-label="21 Gmaj7. corda 2 tasto 10"><div class="tema-sigle"><small>21</small>Gmaj7</div><div class="tema-corde"><span><b style="--corda:2">10</b></span></div></div>
+   <div class="tema-misura" role="img" aria-label="22 Gmaj7. prolunga la nota precedente, corda 2 tasto 10, corda 2 tasto 8, corda 2 tasto 10, corda 2 tasto 8"><div class="tema-sigle"><small>22</small>Gmaj7</div><div class="tema-corde"><span><b style="--corda:2">⌒</b></span><span><b style="--corda:2">10</b></span><span><b style="--corda:2">8</b></span><span><b style="--corda:2">10</b></span><span><b style="--corda:2">8</b></span></div></div>
+   <div class="tema-misura" role="img" aria-label="23 B♭m. corda 4 tasto 9"><div class="tema-sigle"><small>23</small>B♭m</div><div class="tema-corde"><span><b style="--corda:4">9</b></span></div></div>
+   <div class="tema-misura" role="img" aria-label="24 E♭7. prolunga la nota precedente, corda 2 tasto 8"><div class="tema-sigle"><small>24</small>E♭7</div><div class="tema-corde"><span><b style="--corda:4">⌒</b></span><span><b style="--corda:2">8</b></span></div></div>
+   </div>
+   <div class="tema-sezione">C · battuta 25</div><div class="tema-righe">
+   <div class="tema-misura" role="img" aria-label="25 Am. corda 2 tasto 8, corda 3 tasto 9, corda 2 tasto 8, corda 3 tasto 9"><div class="tema-sigle"><small>25</small>Am</div><div class="tema-corde"><span><b style="--corda:2">8</b></span><span><b style="--corda:3">9</b></span><span><b style="--corda:2">8</b></span><span><b style="--corda:3">9</b></span></div></div>
+   <div class="tema-misura" role="img" aria-label="26 D7. corda 2 tasto 7, corda 2 tasto 10"><div class="tema-sigle"><small>26</small>D7</div><div class="tema-corde"><span><b style="--corda:2">7</b></span><span><b style="--corda:2">10</b></span></div></div>
+   <div class="tema-misura" role="img" aria-label="27 F♯m7♭5 B7♯11. corda 2 tasto 10, corda 2 tasto 7, corda 2 tasto 10, corda 2 tasto 7"><div class="tema-sigle"><small>27</small>F♯m7♭5 B7♯11</div><div class="tema-corde"><span><b style="--corda:2">10</b></span><span><b style="--corda:2">7</b></span><span><b style="--corda:2">10</b></span><span><b style="--corda:2">7</b></span></div></div>
+   <div class="tema-misura" role="img" aria-label="28 Em. corda 2 tasto 8, corda 2 tasto 10, corda 1 tasto 7, corda 1 tasto 10"><div class="tema-sigle"><small>28</small>Em</div><div class="tema-corde"><span><b style="--corda:2">8</b></span><span><b style="--corda:2">10</b></span><span><b style="--corda:1">7</b></span><span><b style="--corda:1">10</b></span></div></div>
+   <div class="tema-misura" role="img" aria-label="29 A7. corda 1 tasto 12, corda 3 tasto 9"><div class="tema-sigle"><small>29</small>A7</div><div class="tema-corde"><span><b style="--corda:1">12</b></span><span><b style="--corda:3">9</b></span></div></div>
+   <div class="tema-misura" role="img" aria-label="30 Am D7. corda 1 tasto 12, corda 2 tasto 12"><div class="tema-sigle"><small>30</small>Am D7</div><div class="tema-corde"><span><b style="--corda:1">12</b></span><span><b style="--corda:2">12</b></span></div></div>
+   <div class="tema-misura" role="img" aria-label="31 G. corda 3 tasto 12"><div class="tema-sigle"><small>31</small>G</div><div class="tema-corde"><span><b style="--corda:3">12</b></span></div></div>
+   <div class="tema-misura" role="img" aria-label="32 Dm G7. prolunga la nota precedente"><div class="tema-sigle"><small>32</small>Dm G7</div><div class="tema-corde"><span><b style="--corda:3">⌒</b></span></div></div>
+   </div></details>
+
+.. END tema
+
+Gli ascolti trasportano il tema da Fa a Sol maggiore per suonarlo sulla base. Conta due movimenti per la levare e ascolta come cambia la frase alla battuta 26 rispetto alla 10.
+
 #. Parti da Sarah Vaughan. Trova l'inizio del ritornello e canta le prime quattro battute. Metti in pausa la registrazione e ripetile a voce. Poi rimetti il disco e batti i quarti fra una frase e l'altra. Cerca lo stesso profilo nella frase delle battute 5–8, un tono sotto, e canta le due frasi una dopo l'altra.
 #. Trova una frase su una sola corda. Verifica prima le note tenute e poi le note più brevi. Se la registrazione è in un'altra tonalità, canta la frase sul disco e trasferiscila in Sol a partire dagli intervalli. Prova sulla base lenta: il primo accordo è Cmaj7 e il Sol maggiore arriva alla quinta battuta.
 #. Separa i due finali. Canta 9–16 e poi 25–32, facendo partire il conteggio dalla fine della A precedente. Segna il punto in cui il primo finale rimanda a Cmaj7 e quello in cui il secondo si posa su Gmaj7. Con Parker cerca lo stesso profilo melodico dopo l'introduzione, anche quando gli attacchi cambiano.

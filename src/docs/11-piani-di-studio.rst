@@ -31,6 +31,7 @@ Livello 2
 
 - :doc:`brani/all-the-things-you-are` — AABA 36, medium swing
 - :doc:`brani/beautiful-love` — ABAC 32, medium swing
+- :doc:`brani/billies-bounce` — blues 12, medium swing
 - :doc:`brani/black-orpheus` — ABAC 32, bossa
 - :doc:`brani/christmas-time-is-here` — AABA 32, jazz waltz
 - :doc:`brani/days-of-wine-and-roses` — ABAC 32, medium swing

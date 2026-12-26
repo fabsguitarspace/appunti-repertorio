@@ -80,6 +80,56 @@ Ascolti guidati
 Imparare la melodia a orecchio
 ------------------------------
 
+.. BEGIN tema: generato da scripts/generate_standards.py, non modificare a mano
+
+**Melodia e accordi**
+
+Quattro click danno il tempo. Il primo è accentato. Nella battuta di levare i click proseguono più piano fino al primo accordo.
+
+Ascolta una frase a velocità di studio. Ferma l’audio e cantala senza chitarra. Cercala sullo strumento, poi riascolta e confronta gli attacchi, le pause e la durata dell’ultima nota. Quando riesci a unire due frasi, suonale sulla base senza melodia.
+
+**Studio, 80 BPM.**
+
+.. raw:: html
+
+   <audio controls class="audio-controls" preload="none" aria-label="Now's the Time, melodia e accordi a 80 BPM">
+     <source src="../_static/music/nows-the-time-tema-studio.mp3" type="audio/mpeg">
+   </audio>
+
+**A tempo, 160 BPM.**
+
+.. raw:: html
+
+   <audio controls class="audio-controls" preload="none" aria-label="Now's the Time, melodia e accordi a 160 BPM">
+     <source src="../_static/music/nows-the-time-tema.mp3" type="audio/mpeg">
+   </audio>
+
+.. raw:: html
+
+   <details class="tema-tab"><summary>Mostra la tablatura della melodia</summary>
+   <p>Prova prima a orecchio. La prima corda (Mi cantino) è in alto. I numeri indicano i tasti, la curva ⌒ prolunga la nota precedente e il trattino indica una pausa. Segui l’audio per il ritmo. Le sigle si riferiscono a questa esecuzione.</p>
+   <div class="tema-sezione">Levare</div><div class="tema-righe">
+   <div class="tema-misura" role="img" aria-label="↗ . corda 3 tasto 5"><div class="tema-sigle"><small>↗</small></div><div class="tema-corde"><span><b style="--corda:3">5</b></span></div></div>
+   </div>
+   <div class="tema-sezione">A · battuta 1</div><div class="tema-righe">
+   <div class="tema-misura" role="img" aria-label="1 F7. corda 2 tasto 6, corda 2 tasto 6, corda 2 tasto 7, corda 2 tasto 8, corda 3 tasto 5, corda 2 tasto 6, corda 3 tasto 5"><div class="tema-sigle"><small>1</small>F7</div><div class="tema-corde"><span><b style="--corda:2">6</b></span><span><b style="--corda:2">6</b></span><span><b style="--corda:2">7</b></span><span><b style="--corda:2">8</b></span><span><b style="--corda:3">5</b></span><span><b style="--corda:2">6</b></span><span><b style="--corda:3">5</b></span></div></div>
+   <div class="tema-misura" role="img" aria-label="2 B♭7. corda 2 tasto 6, corda 2 tasto 6, corda 2 tasto 7, corda 2 tasto 8, corda 3 tasto 5, corda 2 tasto 6, corda 3 tasto 5"><div class="tema-sigle"><small>2</small>B♭7</div><div class="tema-corde"><span><b style="--corda:2">6</b></span><span><b style="--corda:2">6</b></span><span><b style="--corda:2">7</b></span><span><b style="--corda:2">8</b></span><span><b style="--corda:3">5</b></span><span><b style="--corda:2">6</b></span><span><b style="--corda:3">5</b></span></div></div>
+   <div class="tema-misura" role="img" aria-label="3 F7. corda 2 tasto 6, corda 2 tasto 6, corda 2 tasto 7, corda 2 tasto 8, corda 3 tasto 5, corda 2 tasto 6, corda 2 tasto 6, corda 2 tasto 7, corda 2 tasto 8, corda 3 tasto 5"><div class="tema-sigle"><small>3</small>F7</div><div class="tema-corde"><span><b style="--corda:2">6</b></span><span><b style="--corda:2">6</b></span><span><b style="--corda:2">7</b></span><span><b style="--corda:2">8</b></span><span><b style="--corda:3">5</b></span><span><b style="--corda:2">6</b></span><span><b style="--corda:2">6</b></span><span><b style="--corda:2">7</b></span><span><b style="--corda:2">8</b></span><span><b style="--corda:3">5</b></span></div></div>
+   <div class="tema-misura" role="img" aria-label="4 F7. corda 2 tasto 6, corda 2 tasto 6, corda 2 tasto 7, corda 2 tasto 8, corda 3 tasto 5, corda 2 tasto 6, corda 3 tasto 5"><div class="tema-sigle"><small>4</small>F7</div><div class="tema-corde"><span><b style="--corda:2">6</b></span><span><b style="--corda:2">6</b></span><span><b style="--corda:2">7</b></span><span><b style="--corda:2">8</b></span><span><b style="--corda:3">5</b></span><span><b style="--corda:2">6</b></span><span><b style="--corda:3">5</b></span></div></div>
+   <div class="tema-misura" role="img" aria-label="5 B♭7. corda 2 tasto 6, corda 2 tasto 6, corda 2 tasto 7, corda 2 tasto 8, corda 3 tasto 5, corda 2 tasto 6, corda 4 tasto 8"><div class="tema-sigle"><small>5</small>B♭7</div><div class="tema-corde"><span><b style="--corda:2">6</b></span><span><b style="--corda:2">6</b></span><span><b style="--corda:2">7</b></span><span><b style="--corda:2">8</b></span><span><b style="--corda:3">5</b></span><span><b style="--corda:2">6</b></span><span><b style="--corda:4">8</b></span></div></div>
+   <div class="tema-misura" role="img" aria-label="6 B♭7. corda 2 tasto 6, corda 2 tasto 6, corda 2 tasto 7, corda 2 tasto 8, corda 3 tasto 5, corda 2 tasto 6, corda 3 tasto 4"><div class="tema-sigle"><small>6</small>B♭7</div><div class="tema-corde"><span><b style="--corda:2">6</b></span><span><b style="--corda:2">6</b></span><span><b style="--corda:2">7</b></span><span><b style="--corda:2">8</b></span><span><b style="--corda:3">5</b></span><span><b style="--corda:2">6</b></span><span><b style="--corda:3">4</b></span></div></div>
+   <div class="tema-misura" role="img" aria-label="7 F7. corda 2 tasto 6, corda 2 tasto 6, corda 2 tasto 7, corda 2 tasto 8, corda 3 tasto 5, corda 2 tasto 6, corda 2 tasto 6, corda 2 tasto 7, corda 2 tasto 8, corda 3 tasto 5"><div class="tema-sigle"><small>7</small>F7</div><div class="tema-corde"><span><b style="--corda:2">6</b></span><span><b style="--corda:2">6</b></span><span><b style="--corda:2">7</b></span><span><b style="--corda:2">8</b></span><span><b style="--corda:3">5</b></span><span><b style="--corda:2">6</b></span><span><b style="--corda:2">6</b></span><span><b style="--corda:2">7</b></span><span><b style="--corda:2">8</b></span><span><b style="--corda:3">5</b></span></div></div>
+   <div class="tema-misura" role="img" aria-label="8 Am7 D7. corda 2 tasto 6, corda 2 tasto 6, corda 2 tasto 7, corda 2 tasto 8, corda 3 tasto 5, corda 2 tasto 6, corda 1 tasto 4"><div class="tema-sigle"><small>8</small>Am7 D7</div><div class="tema-corde"><span><b style="--corda:2">6</b></span><span><b style="--corda:2">6</b></span><span><b style="--corda:2">7</b></span><span><b style="--corda:2">8</b></span><span><b style="--corda:3">5</b></span><span><b style="--corda:2">6</b></span><span><b style="--corda:1">4</b></span></div></div>
+   <div class="tema-misura" role="img" aria-label="9 Gm7. prolunga la nota precedente, corda 1 tasto 6, corda 1 tasto 5, corda 2 tasto 6, corda 3 tasto 7, corda 3 tasto 4, corda 3 tasto 7"><div class="tema-sigle"><small>9</small>Gm7</div><div class="tema-corde"><span><b style="--corda:1">⌒</b></span><span><b style="--corda:1">6</b></span><span><b style="--corda:1">5</b></span><span><b style="--corda:2">6</b></span><span><b style="--corda:3">7</b></span><span><b style="--corda:3">4</b></span><span><b style="--corda:3">7</b></span></div></div>
+   <div class="tema-misura" role="img" aria-label="10 C7. corda 2 tasto 8, corda 2 tasto 6, corda 2 tasto 8, corda 2 tasto 6, corda 3 tasto 8"><div class="tema-sigle"><small>10</small>C7</div><div class="tema-corde"><span><b style="--corda:2">8</b></span><span><b style="--corda:2">6</b></span><span><b style="--corda:2">8</b></span><span><b style="--corda:2">6</b></span><span><b style="--corda:3">8</b></span></div></div>
+   <div class="tema-misura" role="img" aria-label="11 Am7 D7. corda 3 tasto 5, corda 3 tasto 5, corda 3 tasto 8"><div class="tema-sigle"><small>11</small>Am7 D7</div><div class="tema-corde"><span><b style="--corda:3">5</b></span><span><b style="--corda:3">5</b></span><span><b style="--corda:3">8</b></span></div></div>
+   <div class="tema-misura" role="img" aria-label="12 Gm7 C7. corda 3 tasto 5"><div class="tema-sigle"><small>12</small>Gm7 C7</div><div class="tema-corde"><span><b style="--corda:3">5</b></span></div></div>
+   </div></details>
+
+.. END tema
+
+Qui il riff è accompagnato dal giro per gli assoli condiviso con :doc:`billies-bounce`. Sulla base di questa scheda prova a conservare gli stessi attacchi mentre il basso cambia percorso fra la sesta e l’ottava battuta.
+
 Il tema è corto e ripetitivo: impararlo a orecchio richiede poco tempo, e proprio per questo conviene farlo con cura. Ascolta il primo chorus della versione di riferimento e canta il riff finché lo ripeti senza registrazione.
 
 Segna i punti in cui il riff cambia: la sesta battuta, dove una nota sale di semitono sopra il diminuito, e la nona, dove il tema lascia il riff per una frase discendente verso Gm7 e C7. Sulla chitarra parti dalla zona del primo tasto, sulla prima e sulla seconda corda; poi trova lo stesso riff un'ottava sopra, intorno al tredicesimo tasto.

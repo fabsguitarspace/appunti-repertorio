@@ -1,5 +1,4 @@
 # Catalogo del brano: fonte unica delle parti generate della scheda (ADR 0003).
-# Nessuna melodia, in alcuna forma (ADR 0002).
 slug = "in-a-sentimental-mood"
 titolo = "In a Sentimental Mood"
 autori = [{ nome = "Duke Ellington", ruolo = "musica" }, { nome = "Manny Kurtz", ruolo = "testo" }, { nome = "Irving Mills", ruolo = "testo" }]
@@ -17,6 +16,9 @@ versione = "griglia del lead sheet in Fa: le sezioni A partono da Re minore e ch
 # ADR 0005: note al canto, una per accordo, ad altezza reale (E4 = prima corda a vuoto).
 # "-" = pausa, "?" = da trascrivere. Lo spartito si pubblica solo con canto_verificato = true.
 canto_verificato = true
+
+tema_audio = true
+tema_levare = 3
 
 [[sezioni]]
 nome = "A"
@@ -98,3 +100,43 @@ motivo = "lo stesso gioco fra una tonalità minore e la sua relativa maggiore, q
 [[collegati]]
 slug = "satin-doll"
 motivo = "un altro brano di Duke Ellington, a tempo medio, con la stessa forma AABA di 32 battute"
+
+[tab_tema]
+levare = "2:6 2:8 1:5 1:8 2:15 1:13"
+battute = [
+    "1:15", "~ 1:13 1:15 1:13 1:12 2:15 2:13", "3:14 2:15 3:14", "~ 3:14 2:13 2:15 3:13 3:12 4:15",
+    "4:12 4:15 3:14 2:13", "1:12 2:15", "3:15 4:14", "3:12 4:15 3:12 3:14 2:13 2:15 1:13",
+    "1:15", "~ 1:13 1:15 1:13 1:12 1:10 2:13", "2:10 1:10 2:10", "~ 2:10 2:13 1:10 3:13 3:12 3:10",
+    "4:12 3:10 2:10 2:13", "1:12 1:10", "2:11 3:9", "3:10",
+    "1:8 2:11 1:8 1:11 1:9 1:8 2:11", "3:10 3:8 3:10 3:11 2:9 3:10 3:8", "4:11 3:11 2:8 2:11", "2:12 2:13 1:11 1:12 1:13 1:16",
+    "2:13 3:15 2:13 2:16 2:14 2:13 3:15", "4:15 4:13 4:15 4:16 3:13 4:15 4:13", "5:15", "4:15 3:12 3:14 2:13 2:15 1:13",
+    "1:15", "~ 1:13 1:15 1:13 1:12 2:15 2:13", "3:14 2:15 3:14", "~ 3:14 2:13 2:15 3:13 3:12 4:15",
+    "4:12 4:15 3:14 2:13", "1:12 2:15", "3:15 4:14", "4:15",
+]
+
+[tab_tema.sigle]
+1 = "Dm Dm(maj7)"
+3 = "Gm Gm(maj7)"
+4 = "Gm7 Gm6 A7"
+5 = "Dm"
+6 = "D7"
+7 = "Gm7 G♭7"
+8 = "Fmaj7"
+9 = "Dm Dm(maj7)"
+11 = "Gm Gm(maj7)"
+12 = "Gm7 Gm6 A7"
+13 = "Dm"
+14 = "D7"
+15 = "Gm7 G♭7"
+16 = "Fmaj7 E♭m7 A♭7"
+19 = "D♭maj7 B♭7"
+20 = "E♭7 A♭7"
+21 = "D♭maj7 B♭m7"
+24 = "C7"
+25 = "Dm Dm(maj7)"
+27 = "Gm Gm(maj7)"
+28 = "Gm7 Gm6 A7"
+29 = "Dm"
+30 = "D7"
+31 = "Gm7 C7♭9"
+32 = "Fmaj7"

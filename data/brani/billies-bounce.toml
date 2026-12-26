@@ -1,0 +1,59 @@
+# Aebersold, Concert Key Chord Progressions, p. 5, foglio fornito dall’utente.
+slug = "billies-bounce"
+titolo = "Billie’s Bounce"
+autori = [{ nome = "Charlie Parker", ruolo = "musica" }]
+anno = 1945
+origine = "blues strumentale inciso da Charlie Parker per la Savoy a New York il 26 novembre 1945"
+famiglia = "5-blues"
+forma = "blues 12"
+livello = 2
+tonalita = "Fa maggiore"
+chiave = "f major"
+feel = "medium swing"
+bpm_uso = 160
+bpm_studio = 80
+versione = "giro per gli assoli della pagina 5 di Concert Key Chord Progressions. Uso lo stesso giro sotto il tema, con B♭7 alla seconda battuta, Gm7–C7 alle battute 9–10 e due accordi per battuta nel turnaround. Le sigle minori diventano m7."
+canto_verificato = false
+
+tema_audio = true
+tema_levare = 1
+
+[[sezioni]]
+nome = "A"
+battute = ["F7","Bb7","F7","F7","Bb7","Bb7","F7","Am7 D7","Gm7","C7","Am7 D7","Gm7 C7"]
+# Note di appoggio del tema. Alla prima battuta si armonizza il Fa dopo il levare e le prime due crome.
+canto = ["F4","F4","F4","A4","Bb4","Bb4","C5","E5 F#4","D5","F5","C5 F4","F4 F4"]
+
+[[ascolti]]
+ruolo = "riferimento"
+artista = "Charlie Parker"
+versione = "Billie's Bounce (Original Take 5), Savoy, 1945"
+youtube = "https://www.youtube.com/watch?v=ChMEL38sc0w"
+compito = "Conta dalla prima battuta intera. Batti il piede mentre il tema si interrompe alla terza battuta. Riesci a cantare l’attacco della quinta senza perdere il tempo?"
+
+[[ascolti]]
+ruolo = "chitarra"
+artista = "George Benson"
+versione = "estratto dal vivo, assolo di chitarra"
+youtube = "https://www.youtube.com/watch?v=QhxaPQS8_rc"
+compito = "Scegli una frase breve dell’assolo. Batti i quarti e canta solo gli attacchi. Su quale parte del movimento finisce la frase? Ripeti il ritmo su una corda."
+
+[[collegati]]
+slug = "nows-the-time"
+motivo = "stessa tonalità e stessi tempi di studio. Alterna i due temi sulla base di Billie’s Bounce e controlla se la levare arriva sempre nello stesso punto"
+
+[[collegati]]
+slug = "blues-for-alice"
+motivo = "un altro blues di Parker in Fa. Segui il basso nelle prime quattro battute e confronta le due strade per arrivare al Si♭ della quinta"
+
+[[collegati]]
+slug = "blue-monk"
+motivo = "confronta il cromatismo iniziale di Monk con le piccole variazioni ritmiche delle prime quattro battute di Parker"
+
+[tab_tema]
+levare = "3:5"
+battute = [
+    "4:9 4:10 3:10 2:9 2:10 3:10 3:7 3:10", "~ 3:7 3:10 3:10 3:7", "3:10 3:10 3:7 3:10 3:7", "2:9 2:10 3:10 2:8 3:10 3:7 3:10 2:8 3:10 3:10",
+    "2:10 2:11 3:10 2:9", "~ 2:11 2:11 1:11 1:8 1:13 1:11", "1:13 2:13 1:12", "~ 3:12 4:14 3:11 1:11 2:13 2:14",
+    "2:15 1:15 1:14 1:15 1:14 1:10 2:11 3:10", "1:13 1:13 1:12 1:12 1:10 1:10", "2:13 3:10 4:12 3:10", "3:10 4:12 3:10",
+]

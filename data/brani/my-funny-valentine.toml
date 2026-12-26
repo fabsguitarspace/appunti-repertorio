@@ -1,5 +1,4 @@
 # Catalogo del brano: fonte unica delle parti generate della scheda (ADR 0003).
-# Nessuna melodia, in alcuna forma (ADR 0002).
 slug = "my-funny-valentine"
 titolo = "My Funny Valentine"
 autori = [{ nome = "Richard Rodgers", ruolo = "musica" }, { nome = "Lorenz Hart", ruolo = "testo" }]
@@ -24,6 +23,8 @@ versione = "griglia del lead sheet in Do minore: due A di 8 battute, un bridge d
 # Verifica a orecchio sulla registrazione di riferimento da fare.
 # Pubblicato su richiesta dell'utente il 16 dicembre 2026, prima della verifica a orecchio, che resta da fare.
 canto_verificato = true
+
+tema_audio = true
 
 [[sezioni]]
 nome = "A"
@@ -84,3 +85,44 @@ motivo = "un altro tema che alterna una tonalità minore e la sua relativa maggi
 [[collegati]]
 slug = "misty"
 motivo = "un'altra ballad AABA. In Misty il Mi♭ maggiore è il centro di partenza, mentre qui è la meta della cadenza finale"
+
+[tab_tema]
+battute = [
+    "3:5 3:7 3:8", "3:7 3:8 3:7", "3:5 3:7 3:8", "3:7 3:8 3:7",
+    "3:5 3:7 3:8", "1:6 2:9 2:8", "2:6", "~",
+    "3:8 2:6 2:8", "2:6 2:8 2:6", "3:8 2:6 2:8", "2:6 2:8 2:6",
+    "3:8 2:6 2:8", "1:10 1:8 2:11 2:10", "2:9", "~ 2:8 3:10",
+    "2:11 3:8 3:8 3:7", "3:8 3:8 3:7", "1:8 3:8 3:8 3:7", "3:8 3:8 3:7",
+    "1:10 3:8 3:8 3:7", "3:8 3:10 2:8", "1:8", "~ 3:7",
+    "4:10 3:7 3:8", "3:7 3:8 3:7", "3:8 3:10 2:8", "3:10 2:8 3:10",
+    "1:8 1:10 1:11", "1:10 1:11 1:10", "1:11", "~",
+    "3:8 3:10 2:8", "3:10 2:8 3:10", "3:8", "-",
+]
+
+[tab_tema.sigle]
+1 = "Cm"
+2 = "Cm(maj7)"
+3 = "Cm7"
+4 = "Cm6"
+8 = "G7♭9"
+9 = "Cm"
+10 = "Cm(maj7)"
+11 = "Cm7"
+12 = "Cm6"
+13 = "A♭maj7"
+16 = "B♭7♭9"
+17 = "E♭maj7 Fm7"
+18 = "Gm7 Fm7"
+19 = "E♭maj7 Fm7"
+20 = "Gm7 Fm7"
+22 = "Cm B♭7 A7"
+24 = "Dm7♭5 G7♭9"
+25 = "Cm"
+26 = "Cm(maj7)"
+30 = "Dm7♭5 G7♭9"
+31 = "Cm"
+32 = "B♭7 A7♯11"
+33 = "A♭maj7"
+34 = "Fm7 B♭7♭9"
+35 = "E♭6"
+36 = "Dm7♭5 G7♭9"

@@ -19,6 +19,9 @@ versione = "chorus in Sol maggiore di Learn Jazz Standards, dalla griglia nell'a
 # Pubblicato su richiesta dell'utente il 16 dicembre 2026, prima della verifica a orecchio, che resta da fare.
 canto_verificato = true
 
+tema_audio = true
+tema_levare = 2
+
 [[sezioni]]
 nome = "A"
 battute = ["Cmaj7", "Cmaj7", "Cm7", "F7", "Gmaj7", "Gmaj7", "Bbm7", "Eb7"]
@@ -74,3 +77,34 @@ motivo = "confronta l’arrivo diretto da ♭VII7 alla tonica. D♭7–E♭maj7 
 [[collegati]]
 slug = "ornithology"
 motivo = "confronta due ABAC in Sol con il cambio da maggiore a minore. Lì la coppia costruita sul Sol conduce verso Fa, qui quella costruita sul Do riporta alla tonica Sol"
+
+[tab_tema]
+levare = "1:7"
+battute = [
+    "1:7", "~ 1:5 1:7 2:10", "3:8", "~ 2:10",
+    "2:10", "~ 2:10 2:8 2:10 2:8", "4:9", "~ 2:8",
+    "2:8 3:9 2:8 3:9", "2:7 2:7", "2:7 3:7 2:7 3:7", "3:9 2:7 2:8 1:7",
+    "1:12 2:12", "~ 3:9 3:9 2:7 2:8", "1:7 2:10", "~ 1:7",
+    "1:7", "~ 2:10 1:7 2:10", "3:8", "~ 2:10",
+    "2:10", "~ 2:10 2:8 2:10 2:8", "4:9", "~ 2:8",
+    "2:8 3:9 2:8 3:9", "2:7 2:10", "2:10 2:7 2:10 2:7", "2:8 2:10 1:7 1:10",
+    "1:12 3:9", "1:12 2:12", "3:12", "~",
+]
+
+[tab_tema.sigle]
+3 = "Cm"
+7 = "B♭m"
+9 = "Am"
+11 = "F♯m7♭5 B7♯9"
+12 = "Em"
+13 = "A7♯11"
+15 = "Am D7"
+16 = "Dm G7"
+19 = "Cm"
+23 = "B♭m"
+25 = "Am"
+27 = "F♯m7♭5 B7♯11"
+28 = "Em"
+30 = "Am D7"
+31 = "G"
+32 = "Dm G7"

@@ -1,5 +1,4 @@
 # Catalogo del brano: fonte unica delle parti generate della scheda (ADR 0003).
-# Nessuna melodia, in alcuna forma (ADR 0002).
 slug = "nows-the-time"
 titolo = "Now's the Time"
 autori = [{ nome = "Charlie Parker", ruolo = "musica" }]
@@ -17,6 +16,9 @@ versione = "blues bebop in Fa con il diminuito alla sesta battuta e la discesa c
 # Nessuna sezione Chord melody: il tema è un riff monofonico ripetuto sopra i cambi armonici.
 chord_melody = false
 chord_melody_escluso_motivo = "Il tema è un riff monofonico ripetuto mentre l'armonia cambia; un voicing per ogni sigla sostituirebbe il riff, che è il principale obiettivo di apprendimento a orecchio."
+
+tema_audio = true
+tema_levare = 1
 
 [[sezioni]]
 nome = "A"
@@ -65,3 +67,18 @@ motivo = "l'altra forma su cui Charlie Parker scrisse molti temi: stesso linguag
 [[collegati]]
 slug = "blues-for-alice"
 motivo = "il blues di Charlie Parker che sostituisce quasi ogni accordo con un II–V: il passo successivo, al livello 3"
+
+[tab_tema]
+levare = "3:5"
+battute = [
+    "2:6 2:6 2:7 2:8 3:5 2:6 3:5", "2:6 2:6 2:7 2:8 3:5 2:6 3:5", "2:6 2:6 2:7 2:8 3:5 2:6 2:6 2:7 2:8 3:5", "2:6 2:6 2:7 2:8 3:5 2:6 3:5",
+    "2:6 2:6 2:7 2:8 3:5 2:6 4:8", "2:6 2:6 2:7 2:8 3:5 2:6 3:4", "2:6 2:6 2:7 2:8 3:5 2:6 2:6 2:7 2:8 3:5", "2:6 2:6 2:7 2:8 3:5 2:6 1:4",
+    "~ 1:6 1:5 2:6 3:7 3:4 3:7", "2:8 2:6 2:8 2:6 3:8", "3:5 3:5 3:8", "3:5",
+]
+
+[tab_tema.sigle]
+6 = "B♭7"
+7 = "F7"
+8 = "Am7 D7"
+11 = "Am7 D7"
+12 = "Gm7 C7"

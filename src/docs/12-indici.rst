@@ -83,6 +83,7 @@ Per forma
 
 **blues 12**
 
+- :doc:`brani/billies-bounce`
 - :doc:`brani/blue-monk`
 - :doc:`brani/blues-for-alice`
 - :doc:`brani/c-jam-blues`
@@ -114,6 +115,7 @@ Per tonalità
 
 **Fa maggiore**
 
+- :doc:`brani/billies-bounce`
 - :doc:`brani/blues-for-alice`
 - :doc:`brani/christmas-time-is-here`
 - :doc:`brani/confirmation`
@@ -224,6 +226,7 @@ Per tempo e feel
 - :doc:`brani/alone-together`
 - :doc:`brani/autumn-leaves`
 - :doc:`brani/beautiful-love`
+- :doc:`brani/billies-bounce`
 - :doc:`brani/blue-monk`
 - :doc:`brani/blues-for-alice`
 - :doc:`brani/c-jam-blues`
@@ -273,6 +276,7 @@ Per livello
 
 - :doc:`brani/all-the-things-you-are`
 - :doc:`brani/beautiful-love`
+- :doc:`brani/billies-bounce`
 - :doc:`brani/black-orpheus`
 - :doc:`brani/christmas-time-is-here`
 - :doc:`brani/days-of-wine-and-roses`

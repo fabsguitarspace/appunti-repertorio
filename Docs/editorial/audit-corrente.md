@@ -2,7 +2,7 @@
 
 Generato in modo deterministico da `scripts/audit_repertorio.py`. Il report registra evidenze osservabili; non assegna punteggi e non certifica la correttezza o la qualità musicale.
 
-Schede nel catalogo: **41** · schede RST: **41** · lacune rilevate: **0**.
+Schede nel catalogo: **42** · schede RST: **42** · lacune rilevate: **0**.
 
 ## Matrice comparativa
 
@@ -15,6 +15,7 @@ Schede nel catalogo: **41** · schede RST: **41** · lacune rilevate: **0**.
 | Alone Together | OK | OK | OK | OK | OK | OK | PUBBLICATA | OK | OK |
 | Autumn Leaves | OK | OK | OK | OK | OK | OK | PUBBLICATA | OK | OK |
 | Beautiful Love | OK | OK | OK | OK | OK | OK | PUBBLICATA | OK | OK |
+| Billie’s Bounce | OK | OK | OK | OK | OK | OK | PUBBLICATA | OK | OK |
 | Black Orpheus (Manhã de Carnaval) | OK | OK | OK | OK | OK | OK | PUBBLICATA | OK | OK |
 | Blue Bossa | OK | OK | OK | OK | OK | OK | PUBBLICATA | OK | OK |
 | Blue Monk | OK | OK | OK | OK | OK | OK | PUBBLICATA | OK | OK |
