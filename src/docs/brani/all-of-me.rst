@@ -64,9 +64,35 @@ Ascolti guidati
 Imparare la melodia a orecchio
 ------------------------------
 
-Il tema procede per frasi ampie, con note lunghe nei punti di arrivo. Cantalo seguendo la versione di riferimento e nota dove la voce si allontana dal tempo per poi ritornarci: è una libertà interpretativa, non una differenza nella forma.
+.. BEGIN tema: generato da scripts/generate_standards.py, non modificare a mano
 
-Sulla chitarra cerca prima le note lunghe di ogni frase, poi riempi lo spazio fra una e l'altra. Le due sezioni A iniziano allo stesso modo: imparane una e verifica che la seconda coincida.
+**Melodia e accordi**
+
+Ascolta una frase a velocità di studio. Ferma l’audio e cantala senza chitarra. Cercala sullo strumento, poi riascolta e confronta gli attacchi, le pause e la durata dell’ultima nota. Quando riesci a unire due frasi, suonale sulla base senza melodia.
+
+**Studio, 60 BPM.**
+
+.. raw:: html
+
+   <audio controls class="audio-controls" preload="none" aria-label="All of Me, melodia e accordi a 60 BPM">
+     <source src="../_static/music/all-of-me-tema-studio.mp3" type="audio/mpeg">
+   </audio>
+
+**A tempo, 120 BPM.**
+
+.. raw:: html
+
+   <audio controls class="audio-controls" preload="none" aria-label="All of Me, melodia e accordi a 120 BPM">
+     <source src="../_static/music/all-of-me-tema.mp3" type="audio/mpeg">
+   </audio>
+
+.. END tema
+
+**Canta prima di cercare i tasti.** L’audio parte sul primo movimento, senza conteggio. Ascolta i primi otto secondi a 60 BPM. Batti il piede mentre canti la nota lunga che attraversa la stanghetta. Riesci a mantenere la pulsazione e a distribuire le tre note successive sugli ultimi due movimenti della seconda battuta? Prova sulla chitarra e confronta con i primi quattro secondi a 120 BPM.
+
+**Dove cambia la frase?** A 60 BPM la seconda A comincia a 1:04. Canta insieme al piano e continua da solo da 1:36, quando entra la C. Riascolta il passaggio da F6 a Fm6, poi cerca lo stesso punto nell’incisione di Billie Holiday. Ascolta dove la voce anticipa o ritarda rispetto al piano di studio.
+
+**Due finali.** Gli ascolti seguono il *Real Book*, vol. 1, sesta edizione, p. 20. Alla battuta 27 senti Cmaj7 ed Em7♭5 con Si♭ al basso. La griglia della base usa Em7 per tutta la battuta. Il piano conclude su C6, lasciando suonare la nota finale per due battute. Sulla base senti invece Dm7–G7 alla 32 per rilanciare il giro.
 
 Mappa della forma
 -----------------
