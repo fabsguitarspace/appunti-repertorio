@@ -22,6 +22,9 @@ versione = "griglia di studio in Fa maggiore (32 battute, ABAC), secondo Learn J
 # Pubblicazione su richiesta dell'utente prima della verifica a orecchio (ADR 0005).
 canto_verificato = true
 
+tema_audio = true
+tema_levare = 1
+
 [[sezioni]]
 nome = "A"
 battute = ["Fmaj7", "Eb7", "Am7", "D7", "Gm7", "Gm7", "Bbm7", "Eb7"]
@@ -81,3 +84,45 @@ motivo = "il ritorno alla tonica dopo il IV minore e il ♭VII7 offre un altro c
 [[collegati]]
 slug = "there-will-never-be-another-you"
 motivo = "altra forma ABAC di 32 battute: confronta i finali B e C senza affidarti all'ordine delle sole sigle"
+
+[tab_tema]
+levare = "3:5"
+battute = [
+    "2:10", "~ 2:8 2:10 1:8", "1:10 1:8", "~ 1:8 2:10",
+    "2:10 3:7 3:7", "~ 1:8 2:10", "2:10 3:6 3:6", "~ 2:10 2:8",
+    "2:8 4:10 3:7 3:9", "2:8 3:10 2:10 1:10", "1:8 1:6", "1:8 1:6 2:10 2:8",
+    "2:10 3:9", "2:8 3:10 3:9 3:7", "2:8", "~ 4:10",
+    "2:10", "~ 2:8 2:10 1:8", "1:10 1:8", "~ 1:8 2:10",
+    "2:10 3:7 3:7", "~ 1:8 2:10", "2:10 3:6 3:6", "~ 2:10 2:8",
+    "2:8 4:10 3:7 3:9", "3:10 2:8 2:10 1:8", "1:12", "~ 1:10",
+    "1:8 2:10 2:8 3:10", "2:10 2:10 3:7", "3:10", "~",
+]
+
+[tab_tema.sigle]
+2 = "E♭7♯11"
+3 = "Am"
+4 = "D7♯9"
+5 = "Gm"
+6 = "Gm"
+7 = "E♭7♯11"
+8 = "E♭7♯11"
+10 = "Dm"
+11 = "Gm"
+12 = "Gm Gm/F"
+13 = "Em7♭5 A7♯9"
+14 = "Dm7♭5 G7"
+15 = "Gm/C"
+16 = "C7♭9"
+18 = "E♭7♯11"
+19 = "Am"
+20 = "D7♯9"
+21 = "Gm"
+22 = "Gm"
+23 = "E♭7♯11"
+24 = "E♭7♯11"
+26 = "Dm Dm/C"
+28 = "E7♯9"
+29 = "Am Dm"
+30 = "Gm C7"
+31 = "F D7♯9"
+32 = "Gm C7"
