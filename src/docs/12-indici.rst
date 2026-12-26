@@ -69,6 +69,7 @@ Per forma
 **ABAC 32**
 
 - :doc:`brani/all-of-me`
+- :doc:`brani/beautiful-love`
 - :doc:`brani/black-orpheus`
 - :doc:`brani/days-of-wine-and-roses`
 - :doc:`brani/just-friends`
@@ -156,6 +157,7 @@ Per tonalità
 **Re minore**
 
 - :doc:`brani/alone-together`
+- :doc:`brani/beautiful-love`
 - :doc:`brani/summertime`
 
 **Re sospeso (modale)**
@@ -221,6 +223,7 @@ Per tempo e feel
 - :doc:`brani/all-the-things-you-are`
 - :doc:`brani/alone-together`
 - :doc:`brani/autumn-leaves`
+- :doc:`brani/beautiful-love`
 - :doc:`brani/blue-monk`
 - :doc:`brani/blues-for-alice`
 - :doc:`brani/c-jam-blues`
@@ -269,6 +272,7 @@ Per livello
 **Livello 2**
 
 - :doc:`brani/all-the-things-you-are`
+- :doc:`brani/beautiful-love`
 - :doc:`brani/black-orpheus`
 - :doc:`brani/christmas-time-is-here`
 - :doc:`brani/days-of-wine-and-roses`

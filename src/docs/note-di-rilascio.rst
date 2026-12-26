@@ -10,6 +10,11 @@ Qui trovi che cosa è stato aggiunto o cambiato in ogni versione degli Appunti d
 
 Il volume è in costruzione: le schede crescono un brano alla volta.
 
+26 dicembre 2026
+~~~~~~~~~~~~~~~~
+
+- :doc:`Beautiful Love <brani/beautiful-love>` in Re minore. Due chiuse a confronto, tre ascolti guidati, 28 voicing con tablatura e basi a 72 e 132 BPM. Le note al canto sono tratte dal foglio in 4/4 e restano da verificare a orecchio.
+
 24 dicembre 2026
 ~~~~~~~~~~~~~~~~
 

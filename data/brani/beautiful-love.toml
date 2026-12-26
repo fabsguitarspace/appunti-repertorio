@@ -1,0 +1,66 @@
+# Beautiful Love.pdf fornito dall’utente, p. 40. Anacrusi fuori forma.
+# "-" indica una pausa al cambio. Alla 29 il canto ha Do♯ sopra la sigla B7(#9).
+slug = "beautiful-love"
+titolo = "Beautiful Love"
+autori = [{nome = "Victor Young", ruolo = "musica"}, {nome = "Wayne King", ruolo = "musica"}, {nome = "Egbert Van Alstyne", ruolo = "musica"}, {nome = "Haven Gillespie", ruolo = "testo"}]
+anno = 1931
+origine = "canzone presentata nel 1931 dall’orchestra di Wayne King"
+famiglia = "6-swing-medium"
+forma = "ABAC 32"
+livello = 2
+tonalita = "Re minore"
+chiave = "d minor"
+feel = "medium swing"
+bpm_studio = 72
+bpm_uso = 132
+versione = "lead sheet in Re minore, p. 40, in 4/4. Le dodici battute comuni si suonano due volte, ciascuna volta con una chiusa diversa di quattro. La griglia espande il ritornello, realizza Dm come Dm7 e riduce le dominanti a settime. Il Re minore della 31 continua alla 32. I tempi delle basi sono scelte di studio."
+canto_verificato = false
+
+[[sezioni]]
+nome = "A1"
+battute = ["Em7b5","A7","Dm7","Dm7","Gm7","C7","Fmaj7","Em7b5 A7"]
+canto = ["A4","F4","F4","-","C5","A4","A4","- B4"]
+
+[[sezioni]]
+nome = "B"
+battute = ["Dm7","Gm7","Bb7","A7","Dm7","G7","Em7b5","A7"]
+canto = ["E5","C5","E4","-","A4","C#4","E4","-"]
+
+[[sezioni]]
+nome = "A2"
+battute = ["Em7b5","A7","Dm7","Dm7","Gm7","C7","Fmaj7","Em7b5 A7"]
+canto = ["A4","F4","F4","-","C5","A4","A4","- B4"]
+
+[[sezioni]]
+nome = "C"
+battute = ["Dm7","Gm7","Bb7","A7","Dm7 B7","Bb7 A7","Dm7","Dm7"]
+canto = ["E5","C5","E4","-","A4 C#4","F4 E4","D4","-"]
+
+[[ascolti]]
+ruolo = "riferimento"
+artista = "Bill Evans Trio"
+versione = "Beautiful Love, take 2, da Explorations (Riverside, 1961)"
+youtube = "https://www.youtube.com/watch?v=dDG7cVYKGmA"
+compito = "Individua il primo attacco completo del tema. Canta le due frasi iniziali e segui il basso fino alla prima chiusa. Quando torna il tema, continua a contare e indica il momento in cui la seconda chiusa prende una strada diversa."
+
+[[ascolti]]
+ruolo = "riferimento"
+artista = "Regent Club Orchestra con Smith Ballew"
+versione = "Beautiful Love, incisione del 1931"
+youtube = "https://www.youtube.com/watch?v=-9yzERmu7lc"
+compito = "Vai all’ingresso della voce. Scegli una frase e canta solo le vocali, conservando i respiri. Cerca la stessa frase nel piano di Evans e confronta il tempo che passa fra la fine della frase e la ripartenza."
+
+[[ascolti]]
+ruolo = "chitarra"
+artista = "Alex Farran"
+versione = "Beautiful Love, lezione di chord melody per chitarra sola (2023)"
+youtube = "https://www.youtube.com/watch?v=8V4MHPTnJ9Y"
+compito = "Segui il canto nella dimostrazione. Scegli un punto in cui cambia il basso mentre la voce superiore è ferma. Ripeti il gesto con due sole voci e verifica che la nota acuta continui a suonare."
+
+[[collegati]]
+slug = "alone-together"
+motivo = "confronta il II–V di Re minore con quello che porta a Re maggiore alla battuta 13 di Alone Together. Ascolta il passaggio da Fa a Fa♯ sullo stesso basso"
+
+[[collegati]]
+slug = "black-orpheus"
+motivo = "trasporta la cadenza iniziale da Re minore a La minore. Suona prima in swing e poi con il ritmo di bossa della seconda scheda"

@@ -35,6 +35,10 @@ Brani
      - AABC 32
      - Sol minore
      - 1
+   * - :doc:`brani/beautiful-love`
+     - ABAC 32
+     - Re minore
+     - 2
    * - :doc:`brani/days-of-wine-and-roses`
      - ABAC 32
      - Fa maggiore
@@ -75,6 +79,7 @@ Brani
    brani/all-the-things-you-are
    brani/alone-together
    brani/autumn-leaves
+   brani/beautiful-love
    brani/days-of-wine-and-roses
    brani/honeysuckle-rose
    brani/just-friends
