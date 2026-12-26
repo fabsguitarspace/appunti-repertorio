@@ -1,5 +1,4 @@
 # Catalogo del brano: fonte unica delle parti generate della scheda (ADR 0003).
-# Nessuna melodia, in alcuna forma (ADR 0002).
 # Fonte della griglia: lead sheet acquisito il 15 dicembre 2026 (arrangiamento © 2002 Corcovado Music Corp.).
 slug = "wave"
 titolo = "Wave"
@@ -25,6 +24,9 @@ versione = "Griglia di studio in Re maggiore adattata dal lead sheet Corcovado M
 # Verifica a orecchio sulla registrazione di riferimento da fare.
 # Pubblicato su richiesta dell'utente il 16 dicembre 2026, prima della verifica a orecchio, che resta da fare.
 canto_verificato = true
+
+tema_audio = true
+tema_levare = 2
 
 [[sezioni]]
 nome = "A"
@@ -78,3 +80,51 @@ motivo = "ascolta il IV minore: Gm6 dopo Gmaj7 alle battute 5–6 di Wave fa lo 
 [[collegati]]
 slug = "black-orpheus"
 motivo = "confronta una bossa in minore, con frasi di otto battute, con le A di dodici battute di Wave"
+
+[tab_tema]
+levare = "1:7 1:10 1:9"
+battute = [
+    "2:10 3:11", "2:8 2:11 1:9 1:12 1:15 1:14 1:17", "~", "1:17 1:17 1:19 1:17",
+    "~ 1:15 1:15 1:14 1:15", "~ 1:14 1:15 1:17 1:14", "~", "1:14 1:17 1:16 1:15 1:14 1:14",
+    "~ 2:15 2:15 2:15 2:12 2:15 1:12", "1:13 2:15 2:13 3:15 3:12 4:15 4:15", "~ 4:12", "~ 2:12 2:15 2:14",
+    "3:14 4:16", "4:17 3:15 2:14 2:17 1:15 1:14 1:17", "~", "1:17 1:17 1:19 1:17",
+    "~ 1:15 1:15 1:14 1:15", "~ 1:14 1:15 1:17 1:14", "~", "1:14 1:17 1:16 1:15 1:14 1:14",
+    "~ 1:10 1:10 1:10 2:12 1:10 1:12", "1:13 1:10 2:13 2:11 3:12 3:10 3:10", "~ 4:12", "~",
+    "1:10 1:8 2:11 2:10", "2:8 2:10 2:11 1:10", "1:8 1:8 1:8", "~",
+    "1:8 2:11 2:9 2:8", "3:10 2:8 2:9 1:8", "2:11 2:11 2:11", "~ 2:11 1:10 1:9",
+    "2:10 3:11", "2:8 2:11 1:9 1:12 1:15 1:14 1:17", "~", "1:17 1:17 1:19 1:17",
+    "~ 1:15 1:15 1:14 1:15", "~ 1:14 1:15 1:17 1:14", "~", "1:14 1:17 1:16 1:15 1:14 1:14",
+    "~ 2:15 2:15 2:15 2:12 2:15 1:12", "1:13 2:15 2:13 3:15 3:12 4:15 4:15", "~ 4:12", "~",
+]
+
+[tab_tema.sigle]
+2 = "B♭°7"
+3 = "Am7"
+4 = "D7♭9"
+7 = "F♯13 F♯7♯5"
+8 = "B9 B7♭9"
+9 = "Bm7/E E7"
+10 = "B♭7 A7♯5"
+11 = "Dm9 G13"
+12 = "Dm9 G13"
+14 = "B♭°7"
+15 = "Am7"
+16 = "D7♭9"
+19 = "F♯13 F♯7♯5"
+20 = "B9 B7♭9"
+21 = "Bm7/E E7"
+22 = "B♭7 A7♯5"
+23 = "Dm9 G13"
+24 = "Dm9 G13"
+26 = "C9/B♭"
+30 = "B♭9/A♭"
+32 = "A7♭9"
+34 = "B♭°7"
+35 = "Am7"
+36 = "D7♭9"
+39 = "F♯13 F♯7♯5"
+40 = "B9 B7♭9"
+41 = "Bm7/E E7"
+42 = "B♭7 A7♯5"
+43 = "Dm9 G13"
+44 = "Dm9 G13"

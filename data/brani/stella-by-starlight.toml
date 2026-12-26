@@ -1,5 +1,4 @@
 # Catalogo del brano: fonte unica delle parti generate della scheda (ADR 0003).
-# Nessuna melodia, in alcuna forma (ADR 0002).
 slug = "stella-by-starlight"
 titolo = "Stella by Starlight"
 autori = [{ nome = "Victor Young", ruolo = "musica" }, { nome = "Ned Washington", ruolo = "testo" }]
@@ -22,6 +21,9 @@ versione = "griglia del lead sheet in Si♭ di riferimento: 32 battute in quattr
 # Verifica a orecchio sulla registrazione di riferimento da documentare.
 # Pubblicato su richiesta dell'utente il 16 dicembre 2026, prima della verifica a orecchio, che resta da fare.
 canto_verificato = true
+
+tema_audio = true
+tema_levare = 1
 
 [[sezioni]]
 nome = "A"
@@ -117,3 +119,29 @@ motivo = "lo stesso II–V minore, m7♭5 e dominante, che lì si risolve sulla 
 [[collegati]]
 slug = "all-the-things-you-are"
 motivo = "un'altra forma lunga che attraversa più tonalità con catene di II–V"
+
+[tab_tema]
+levare = "1:6"
+battute = [
+    "1:5", "~ 2:8 1:5 1:6", "2:6", "~ 2:6",
+    "2:8", "~ 2:6 2:6 2:8", "4:8", "~ 3:5",
+    "3:8 3:7 3:5 4:8", "3:7 2:5", "2:8 2:6 2:6", "~ 2:8",
+    "1:6 1:5 2:8 2:6", "2:8 1:5 1:6", "1:10 1:8 1:8", "~ 1:10",
+    "1:11", "~ 1:11 1:11 1:10", "1:13", "~ 1:11 1:10 1:8 2:11",
+    "1:10 1:10", "~ 1:8 2:11 2:10", "1:8", "~ 2:11",
+    "2:10", "~ 2:8 2:10 2:11", "3:10", "~ 3:10 3:10 3:8",
+    "3:11", "~ 3:11 3:11 3:10", "3:10", "~",
+]
+
+[tab_tema.sigle]
+2 = "A7♭9"
+10 = "Em7♭5 A7♭9"
+14 = "Em7♭5 A7♭9"
+16 = "D7♭9"
+17 = "G7♯5"
+18 = "G7♯5"
+21 = "A♭7♯11"
+22 = "A♭7♯11"
+26 = "A7♭9"
+28 = "G7♭9"
+30 = "F7♭9"

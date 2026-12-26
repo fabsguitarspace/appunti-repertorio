@@ -1,5 +1,4 @@
 # Catalogo del brano: fonte unica delle parti generate della scheda (ADR 0003).
-# Nessuna melodia, in alcuna forma (ADR 0002).
 slug = "ornithology"
 titolo = "Ornithology"
 autori = [{ nome = "Charlie Parker", ruolo = "musica" }, { nome = "Benny Harris", ruolo = "musica" }]
@@ -17,6 +16,9 @@ versione = "griglia d'uso più diffusa in Sol, quella di How High the Moon: Gmaj
 # Nessuna sezione Chord melody: la linea bebop veloce segue i cambi di centro tonale senza pause.
 chord_melody = false
 chord_melody_escluso_motivo = "La linea bebop veloce attraversa i cambi di centro tonale; un voicing a ogni sigla interromperebbe il flusso del tema. La scheda mette a fuoco orecchio, forma e guide tones."
+
+tema_audio = true
+tema_levare = 1
 
 [[sezioni]]
 nome = "A"
@@ -108,3 +110,31 @@ motivo = "un altro standard che cambia tonalità ogni poche battute, sempre con 
 [[collegati]]
 slug = "solar"
 motivo = "in 12 battute e in Do minore, riprende la discesa per toni fra centri maggiori che senti in Ornithology"
+
+[tab_tema]
+levare = "3:7"
+battute = [
+    "2:8 1:5 1:7 1:8 1:10 1:7 1:8 1:10", "1:7 2:8 3:7", "2:8 2:10 2:11 2:13 1:10 1:12 1:13", "~ 2:8 2:10 2:11 1:10",
+    "1:8 2:10 3:10 2:11 2:9 2:10 3:10", "2:9", "~ 2:8 3:10 3:9 2:8 3:10 4:10", "3:10 3:8 3:7 1:9",
+    "1:10 1:8 2:11 2:10 1:8 2:11 2:8", "2:10 2:8 2:7 3:7", "2:10 2:8 3:7 4:8 3:10 3:8 3:7", "1:7 1:8 1:10",
+    "~ 1:7 2:10 2:8", "2:9 1:7 1:10 1:13 1:12 2:13", "~ 2:10 3:12 3:10", "3:11 2:10 2:13 1:11 1:10 4:12",
+    "3:12 2:10 2:12 2:13 1:10 2:12 2:13 1:10", "2:12 3:12 4:12", "3:12 2:10 2:11 2:13 1:10 1:12 1:13", "~ 2:8 2:10 2:11 1:10",
+    "1:8 2:10 3:10 2:11 2:9 2:10 3:10", "2:9", "~ 2:8 3:10 3:9 2:8 3:10 4:10", "3:10 3:8 3:7 1:9",
+    "1:10 1:8 2:11 2:10 1:8 2:11 2:8", "2:10 2:8 2:7 3:7", "2:10 2:8 3:7 4:9 3:10 3:8 3:7", "3:15",
+    "2:12 2:15 1:14 2:15 1:13 2:14 2:11 3:13", "3:14 2:13 1:12 2:13 1:11 2:12 3:13 3:11", "3:12", "-",
+]
+
+[tab_tema.sigle]
+3 = "Gm7 C7"
+4 = "Gm7 C7"
+9 = "E♭7"
+11 = "Gm7"
+12 = "D7"
+19 = "Gm7 C7"
+20 = "Gm7 C7"
+25 = "E♭7"
+27 = "G"
+28 = "D7"
+29 = "Bm7 B♭m7"
+30 = "Am7 A♭m7"
+31 = "G"

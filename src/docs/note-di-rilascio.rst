@@ -13,6 +13,7 @@ Il volume è in costruzione: le schede crescono un brano alla volta.
 26 dicembre 2026
 ~~~~~~~~~~~~~~~~
 
+- *I Got Rhythm*, *Ornithology*, *Stella by Starlight*, *The Christmas Song* e *Wave* aggiungono il tema a due velocità con conteggio e tablatura facoltativa.
 - Aggiunti il chord melody di :doc:`Tune Up <brani/tune-up>` e i temi a due velocità con TAB per *Blues for Alice*, *Confirmation*, *Oleo*, *Satin Doll*, *Scrapple from the Apple*, *Solar*, *The Girl from Ipanema*, *There Will Never Be Another You* e *Tune Up*.
 - Nuova scheda di :doc:`Billie’s Bounce <brani/billies-bounce>` con tema, accompagnamento e chord melody. Puoi confrontare il tema con quello di *Now’s the Time* sullo stesso giro in Fa.
 - Due ascolti con conteggio e TAB anche per *Honeysuckle Rose*, *In a Sentimental Mood*, *Just Friends*, *Lady Bird*, *Maiden Voyage*, *Misty*, *My Funny Valentine* e *Now’s the Time*.

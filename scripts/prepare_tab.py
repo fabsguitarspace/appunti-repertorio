@@ -13,7 +13,7 @@ def fingering(notes):
         choices = {}
         for string, base in OPEN.items():
             fret = note - base
-            if not 1 <= fret <= 18:
+            if not 1 <= fret <= 19:
                 continue
             for pos in range(max(1, fret - 3), fret + 1):
                 def cost(entry):

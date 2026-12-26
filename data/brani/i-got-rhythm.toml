@@ -16,6 +16,8 @@ versione = "rhythm changes nella forma jazz di 32 battute. Nella versione origin
 # "-" = pausa, "?" = da trascrivere. Lo spartito si pubblica solo con canto_verificato = true.
 canto_verificato = true
 
+tema_audio = true
+
 [[sezioni]]
 nome = "A"
 battute = ["Bb6 G7", "Cm7 F7", "Bb6 G7", "Cm7 F7", "Bb7", "Eb6 Edim7", "Bb6/F G7", "Cm7 F7"]
@@ -60,3 +62,41 @@ motivo = "stessa tonalità; il turnaround I–VI–II–V delle sezioni A chiude
 [[collegati]]
 slug = "oleo"
 motivo = "contrafact di Sonny Rollins sugli stessi accordi, con Gm7 alla prima battuta e E♭maj7–E♭m6 alla sesta"
+
+[tab_tema]
+battute = [
+    "2:6 2:8", "1:6 1:8", "1:8 1:6", "2:8 2:6",
+    "2:6 2:8", "1:6 1:8 1:11 1:8", "1:10 1:10 1:8 1:10 1:8", "2:11",
+    "3:10 2:8", "2:11 1:8", "1:8 2:11", "2:8 3:10",
+    "3:10 2:8", "2:11 1:8 1:11 1:8", "1:10 1:10 1:8 1:10 1:8", "2:11",
+    "1:10 1:10", "1:10 1:12", "1:10 1:10", "1:10 2:8",
+    "1:8 1:8", "1:8 1:10", "1:8 1:8", "1:8",
+    "3:10 2:8", "2:11 1:8", "1:8 2:11", "2:8 3:10",
+    "3:10 2:8", "2:11 1:8 1:11 1:8", "1:10 1:10 1:8 1:10 1:8", "2:11",
+]
+
+[tab_tema.sigle]
+1 = "B♭maj7 Gm"
+2 = "Cm F7"
+3 = "Dm G7"
+4 = "Cm F7"
+5 = "Fm B♭7"
+6 = "E♭maj7 A♭7"
+7 = "Cm/F F7"
+8 = "B♭maj7 F7♯9"
+9 = "B♭maj7 Gm"
+10 = "Cm F7"
+11 = "Dm G7"
+12 = "Cm F7"
+13 = "Fm B♭7"
+14 = "E♭maj7 A♭7"
+15 = "Cm/F F7"
+16 = "B♭maj7"
+25 = "B♭maj7 Gm"
+26 = "Cm F7"
+27 = "Dm G7"
+28 = "Cm F7"
+29 = "Fm B♭7"
+30 = "E♭maj7 A♭7"
+31 = "Cm/F F7"
+32 = "B♭maj7 F7♯9"

@@ -127,7 +127,14 @@ html.dark .tema-righe {
     --ink-tab: #f0f4fc;
     --rule-tab: #818d9f;
 }
-.tema-misura { background: var(--paper-tab); color: var(--ink-tab); padding-bottom: .6rem; }
+.tema-misura {
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    background: var(--paper-tab);
+    color: var(--ink-tab);
+    padding-bottom: .6rem;
+}
 .tema-sigle {
     display: flex;
     align-items: baseline;
@@ -136,7 +143,7 @@ html.dark .tema-righe {
     font-weight: 650;
     line-height: 1.4;
     padding: .3rem .25rem .65rem;
-    white-space: pre;
+    white-space: normal;
     word-spacing: .08rem;
 }
 .tema-sigle small { font-size: .72rem; font-weight: 400; opacity: .76; }
