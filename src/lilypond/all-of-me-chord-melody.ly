@@ -31,12 +31,12 @@ cm = \absolute { \cadenzaOn \omit Staff.TimeSignature
   <d\5 a\4 c'\3 f'\2>1^\markup { \concat { "D" "m7" } } \bar "|" \nuovaBattuta \break
   \section \sectionLabel "C" <c'\4 f'\3 a'\2 d''\1>1^\markup { \concat { "F" "6" } } \bar "|" \nuovaBattuta
   <c'\4 f'\3 af'\2 d''\1>1^\markup { \concat { "F" "m6" } } \bar "|" \nuovaBattuta
-  <e\6 d'\4 g'\3 b'\2>1^\markup { \concat { "E" "m7" } } \bar "|" \nuovaBattuta
-  <e\6 cs'\4 g'\3 b'\2>1^\markup { \concat { "A" "7" } } \bar "|" \nuovaBattuta \break
-  <a\5 d'\4 f'\3 c''\2>1^\markup { \concat { "D" "m7" } } \bar "|" \nuovaBattuta
+  <g\5 c'\4 e'\3 b'\2>1^\markup { \concat { "C" "maj7" } } <bf,\6 g\4 d'\3 e'\2>1^\markup { \concat { "E" "m7" \raise #0.7 \fontsize #-3 \flat "5" "/" "B" \raise #0.7 \fontsize #-3 \flat } } \bar "|" \nuovaBattuta
+  <e\5 cs'\3 g'\2 b'\1>1^\markup { \concat { "A" "7" } } \bar "|" \nuovaBattuta \break
+  <a\4 d'\3 f'\2 c''\1>1^\markup { \concat { "D" "m7" } } \bar "|" \nuovaBattuta
   <g\5 f'\3 b'\2 e''\1>1^\markup { \concat { "G" "7" } } \bar "|" \nuovaBattuta
-  <a\5 e'\4 g'\3 c''\2>1^\markup { \concat { "C" "6" } } \bar "|" \nuovaBattuta
-  r1^\markup { \concat { "D" "m7" } } r1^\markup { \concat { "G" "7" } } \bar "|" \nuovaBattuta \bar "|." }
+  <a\5 e'\4 g'\3 c''\2>1^\markup { \concat { "C" "6" } } <gf\6 ef'\4 bff'\3 c''\2>1^\markup { \concat { "E" \raise #0.7 \fontsize #-3 \flat "dim7" } } \bar "|" \nuovaBattuta
+  <f\6 d'\4 a'\3 c''\2>1^\markup { \concat { "D" "m7" } } <b\4 f'\3 g'\2 c''\1>1^\markup { \concat { "G" "7" } } \bar "|" \nuovaBattuta \bar "|." }
 \score {
  \new StaffGroup <<
   \new Staff { \clef "treble_8" \key c \major \cm }

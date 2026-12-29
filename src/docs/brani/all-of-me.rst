@@ -26,7 +26,7 @@ All of Me
    * - Famiglia
      - :doc:`../6-swing-medium`
    * - Versione seguita
-     - griglia d'uso più diffusa, con C6 come accordo di tonica.
+     - The Real Book, vol. 1, sesta edizione, p. 20. Le parti A e B di 16 battute sono suddivise qui in quattro frasi di otto (ABAC). Le basi includono il raccordo facoltativo.
 
 .. END identita
 
@@ -139,7 +139,7 @@ Ascolta una frase a velocità di studio. Ferma l’audio e cantala senza chitarr
 
 **Dove cambia la frase?** A 60 BPM la seconda A comincia a 1:08. Canta insieme al piano e continua da solo da 1:40, quando entra la C. Riascolta il passaggio da F6 a Fm6, poi cerca lo stesso punto nell’incisione di Billie Holiday. Ascolta dove la voce anticipa o ritarda rispetto al piano di studio.
 
-**Due finali.** Gli ascolti seguono il *Real Book*, vol. 1, sesta edizione, p. 20. Alla battuta 27 senti Cmaj7 ed Em7♭5 con Si♭ al basso. La griglia della base usa Em7 per tutta la battuta. Il piano conclude su C6, lasciando suonare la nota finale per due battute. Sulla base senti invece Dm7–G7 alla 32 per rilanciare il giro.
+**Due finali.** Nel tema il Do finale dura due battute su C6. Per ripartire, le basi seguono le sigle fra parentesi del *Real Book*. A metà della 31 passa da C6 a Mi♭ diminuito di settima. Alla 32 suona Dm7 e G7, due movimenti ciascuno, poi rientra su C6.
 
 Mappa della forma
 -----------------
@@ -163,8 +163,8 @@ Mappa della forma
 
 **C** — 8 battute
 
-    | F6 | Fm6 | Em7 | A7 |
-    | Dm7 | G7 | C6 | Dm7 G7 |
+    | F6 | Fm6 | Cmaj7 Em7♭5/B♭ | A7 |
+    | Dm7 | G7 | C6 E♭dim7 | Dm7 G7 |
 
 .. image:: ../_static/music/all-of-me-griglia.*
    :width: 100%
@@ -175,10 +175,10 @@ Mappa della forma
 Lettura armonica
 ----------------
 
-In Do: C6 (I) → E7 (III7, dominante del VI) → A7 (VI7, dominante del II) → Dm7 (II). È una catena di dominanti secondarie che scende per quinte verso il II.
+Nelle due A, dopo C6, le fondamentali scendono per quinte da Mi a La e poi a Re. E7 fa attendere Am7. Arriva invece A7, che porta a Dm7. Canta il Sol♯ di E7 che sale a La, poi il Do♯ di A7 che sale a Re.
 
-- **B**: E7 si risolve davvero su **Am7** (VI); poi D7 (II7, dominante del V) porta a Dm7–G7, il II–V che riporta al I.
-- **C**: F6 (IV) diventa **Fm6** (iv minore, preso in prestito dal Do minore: interscambio modale), poi Em7–A7–Dm7–G7 conduce alla cadenza finale su C6.
+- **B**: E7 si risolve davvero su **Am7** (VI); poi D7 prepara G7. Prima di arrivarci, il basso resta su Re e il Fa♯ scende a Fa naturale. Si forma così Dm7, che apre il II–V di ritorno a Do.
+- **C**: F6 (IV) diventa **Fm6** (iv minore, preso in prestito dal Do minore: interscambio modale), poi arriva Cmaj7. A metà della battuta 27 suona Em7♭5 con Si♭ al basso. Canta la discesa Do–Si♭–La fino ad A7 e ascolta come Dm7–G7 riporta a C6.
 
 Approfondisci dominanti secondarie e interscambio modale in `Armonia cromatica <https://appunti-di-teoria-e-armonia-per-chitarra-jazz.readthedocs.io/it/latest/7-armonia-cromatica.html>`__.
 
@@ -210,12 +210,14 @@ Chord melody
 
 Il chord melody è il tema suonato da soli, con gli accordi sotto. La scheda propone un voicing per ogni cambio di accordo, senza ritmo e senza le note fra un cambio e l'altro: l'arrangiamento lo completi tu, partendo dal tema imparato a orecchio.
 
+**Note al canto da verificare a orecchio.** Confronta la voce più acuta della tablatura con l’ascolto di riferimento.
+
 Il vocabolario è in `Voicing per il chord melody <https://appunti-pratica-per-chitarra-jazz.readthedocs.io/it/latest/6-accordi.html#chord-melody-voicings>`__ negli Appunti di Pratica. L'esempio `Mettere tutto insieme: otto battute <https://appunti-pratica-per-chitarra-jazz.readthedocs.io/it/latest/6-accordi.html#mettere-tutto-insieme-otto-battute>`__ mostra il procedimento su una progressione originale.
 
 #. Trova il tema in Do maggiore sulle prime tre corde, all'ottava più acuta che ti è comoda: la melodia deve restare sempre sopra gli accordi.
 #. Su ogni cambio di accordo suona il voicing dello spartito qui sotto: ha la nota del tema al canto ed è scelto per muovere la mano il meno possibile. Se una forma non ti è comoda, cercane un'altra drop 2 o drop 3 con la stessa nota in cima, senza la settima al basso, senza stirare la mano su quattro tasti diversi e senza saltare corde fra le voci: si salta solo, come nel drop 3, la corda sopra il basso. Dove nessuna lo permette, lo spartito ripiega, in quest'ordine, su close position, rootless, voicing per quarte, upper structure o una forma aperta con la terza al basso. Se nemmeno così c'è una forma comoda, su un accordo maj7 con la fondamentale al canto suona la sesta al posto della settima; altrimenti porta la nota del tema un'ottava sotto.
 #. Fra un cambio e l'altro suona le note del tema da sole, o con il solo basso sotto.
-#. In una battuta su 32 gli accordi cambiano a metà battuta: lì scegli forme drop 2 o drop 3 vicine fra loro, per non spostare la mano.
+#. In 3 battute su 32 gli accordi cambiano a metà battuta: lì scegli forme drop 2 o drop 3 vicine fra loro, per non spostare la mano.
 #. Studialo lento ma in tempo: accordi sui tempi forti e sulle note lunghe, note singole sulle crome.
 
 .. image:: ../_static/music/all-of-me-chord-melody.*

@@ -30,11 +30,11 @@ guide = \absolute { \time 4/4
   c'1\3^\markup { \concat { "D" "m7" } } | \break
   \section \sectionLabel "C" d'1\3^\markup { \concat { "F" "6" } } |
   d'1\3^\markup { \concat { "F" "m6" } } |
-  d'1\3^\markup { \concat { "E" "m7" } } |
+  e'2\3^\markup { \concat { "C" "maj7" } } d'2\3^\markup { \concat { "E" "m7" \raise #0.7 \fontsize #-3 \flat "5" "/" "B" \raise #0.7 \fontsize #-3 \flat } } |
   cs'1\3^\markup { \concat { "A" "7" } } | \break
   c'1\3^\markup { \concat { "D" "m7" } } |
   b1\3^\markup { \concat { "G" "7" } } |
-  a1\3^\markup { \concat { "C" "6" } } |
+  a2\3^\markup { \concat { "C" "6" } } dff'2\3^\markup { \concat { "E" \raise #0.7 \fontsize #-3 \flat "dim7" } } |
   c'2\3^\markup { \concat { "D" "m7" } } b2\3^\markup { \concat { "G" "7" } } | \bar "|." }
 comp = \absolute { \time 4/4
   \sectionLabel "A" <c\5 e\4 a\3>1 |
@@ -63,11 +63,11 @@ comp = \absolute { \time 4/4
   <d\5 f\4 c'\3>1 | \break
   \section \sectionLabel "C" <f\5 a\4 d'\3>1 |
   <f\5 af\4 d'\3>1 |
-  <e\5 g\4 d'\3>1 |
+  <c\6 b\4 e'\3>2 <e\5 bf\4 d'\3 g'\2>2 |
   <a,\6 g\4 cs'\3>1 | \break
   <d\5 f\4 c'\3>1 |
   <g,\6 f\4 b\3>1 |
-  <c\5 e\4 a\3>1 |
+  <c\5 e\4 a\3>2 <ef\5 bff\4 dff'\3 gf'\2>2 |
   <d\5 f\4 c'\3>2 <g,\6 f\4 b\3>2 | }
 \score {
  \new StaffGroup <<

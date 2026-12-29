@@ -32,11 +32,11 @@
   b'4^\markup { \concat { "D" "m7" } } b'4 b'4 b'4 | \break
   \section \sectionLabel "C" b'4^\markup { \concat { "F" "6" } } b'4 b'4 b'4 |
   b'4^\markup { \concat { "F" "m6" } } b'4 b'4 b'4 |
-  b'4^\markup { \concat { "E" "m7" } } b'4 b'4 b'4 |
+  b'4^\markup { \concat { "C" "maj7" } } b'4 b'4^\markup { \concat { "E" "m7" \raise #0.7 \fontsize #-3 \flat "5" "/" "B" \raise #0.7 \fontsize #-3 \flat } } b'4 |
   b'4^\markup { \concat { "A" "7" } } b'4 b'4 b'4 | \break
   b'4^\markup { \concat { "D" "m7" } } b'4 b'4 b'4 |
   b'4^\markup { \concat { "G" "7" } } b'4 b'4 b'4 |
-  b'4^\markup { \concat { "C" "6" } } b'4 b'4 b'4 |
+  b'4^\markup { \concat { "C" "6" } } b'4 b'4^\markup { \concat { "E" \raise #0.7 \fontsize #-3 \flat "dim7" } } b'4 |
   b'4^\markup { \concat { "D" "m7" } } b'4 b'4^\markup { \concat { "G" "7" } } b'4 | \improvisationOff \bar "|."
  }
  \layout { indent = 0 system-count = #8

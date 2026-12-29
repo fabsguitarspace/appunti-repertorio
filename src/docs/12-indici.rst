@@ -23,6 +23,7 @@ Per forma
 - :doc:`brani/body-and-soul`
 - :doc:`brani/christmas-time-is-here`
 - :doc:`brani/confirmation`
+- :doc:`brani/have-you-met-miss-jones`
 - :doc:`brani/honeysuckle-rose`
 - :doc:`brani/i-got-rhythm`
 - :doc:`brani/in-a-sentimental-mood`
@@ -120,6 +121,7 @@ Per tonalità
 - :doc:`brani/christmas-time-is-here`
 - :doc:`brani/confirmation`
 - :doc:`brani/days-of-wine-and-roses`
+- :doc:`brani/have-you-met-miss-jones`
 - :doc:`brani/honeysuckle-rose`
 - :doc:`brani/nows-the-time`
 - :doc:`brani/scrapple-from-the-apple`
@@ -231,6 +233,7 @@ Per tempo e feel
 - :doc:`brani/blues-for-alice`
 - :doc:`brani/c-jam-blues`
 - :doc:`brani/days-of-wine-and-roses`
+- :doc:`brani/have-you-met-miss-jones`
 - :doc:`brani/honeysuckle-rose`
 - :doc:`brani/lady-bird`
 - :doc:`brani/nows-the-time`
@@ -303,6 +306,7 @@ Per livello
 - :doc:`brani/body-and-soul`
 - :doc:`brani/confirmation`
 - :doc:`brani/giant-steps`
+- :doc:`brani/have-you-met-miss-jones`
 - :doc:`brani/i-got-rhythm`
 - :doc:`brani/oleo`
 - :doc:`brani/ornithology`

@@ -2,7 +2,7 @@
 
 Generato in modo deterministico da `scripts/audit_repertorio.py`. Il report registra evidenze osservabili; non assegna punteggi e non certifica la correttezza o la qualità musicale.
 
-Schede nel catalogo: **42** · schede RST: **42** · lacune rilevate: **0**.
+Schede nel catalogo: **43** · schede RST: **43** · lacune rilevate: **0**.
 
 ## Matrice comparativa
 
@@ -27,6 +27,7 @@ Schede nel catalogo: **42** · schede RST: **42** · lacune rilevate: **0**.
 | Days of Wine and Roses | OK | OK | OK | OK | OK | OK | PUBBLICATA | OK | OK |
 | Footprints | OK | OK | OK | OK | OK | OK | PUBBLICATA | OK | OK |
 | Giant Steps | OK | OK | OK | OK | OK | OK | PUBBLICATA | OK | OK |
+| Have You Met Miss Jones? | OK | OK | OK | OK | OK | OK | PUBBLICATA | OK | OK |
 | Honeysuckle Rose | OK | OK | OK | OK | OK | OK | SOLO METODO | OK | OK |
 | I Got Rhythm | OK | OK | OK | OK | OK | OK | PUBBLICATA | OK | OK |
 | In a Sentimental Mood | OK | OK | OK | OK | OK | OK | PUBBLICATA | OK | OK |

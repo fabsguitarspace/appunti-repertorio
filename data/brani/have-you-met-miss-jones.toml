@@ -1,0 +1,61 @@
+slug = "have-you-met-miss-jones"
+titolo = "Have You Met Miss Jones?"
+autori = [{nome="Richard Rodgers", ruolo="musica"}, {nome="Lorenz Hart", ruolo="testo"}]
+anno = 1937
+origine = "musical I’d Rather Be Right"
+famiglia = "6-swing-medium"
+forma = "AABA 32"
+livello = 3
+tonalita = "Fa maggiore"
+chiave = "f major"
+feel = "medium swing"
+bpm_studio = 72
+bpm_uso = 144
+versione = "The Real Book, vol. 1, sesta edizione, p. 172. Le basi usano il raccordo facoltativo a battuta 32. Il tema chiude su Fa."
+canto_verificato = false
+tema_audio = true
+[[sezioni]]
+nome="A"
+battute=["Fmaj7","F#dim7","Gm7","C7","Am7","Dm7","Gm7","C7"]
+canto=["A4","C4","D4","A4","D5","F4","Bb4","Bb4"]
+[[sezioni]]
+nome="A"
+battute=["Fmaj7","F#dim7","Gm7","C7","Am7","Dm7","Cm7","F7"]
+canto=["A4","C4","D4","A4","D5","F4","C5","D5"]
+[[sezioni]]
+nome="B"
+battute=["Bbmaj7","Abm7 Db7","Gbmaj7","Em7 A7","Dmaj7","Abm7 Db7","Gbmaj7","Gm7 C7"]
+canto=["C5","Ab4 Ab4","Ab4","E4 E4","E4","Db5 Db5","Bb4","Bb4 Bb4"]
+[[sezioni]]
+nome="A"
+battute=["Fmaj7","F#dim7","Gm7","C7 Bb7","Am7 D7","Gm7 C7","Fmaj7","Gm7 C7"]
+canto=["A4","C4","D4","A4 C5","E5 E5","E5 A4","F4","F4 -"]
+[[ascolti]]
+ruolo="riferimento"
+artista="Ella Fitzgerald"
+versione="Ella Fitzgerald Sings the Rodgers and Hart Song Book (1956)"
+youtube="https://www.youtube.com/watch?v=679xX9wt6JE"
+compito="Annota la prima parola di ciascuna sezione del ritornello. Al secondo ascolto chiudi gli appunti e anticipa l’ultima A."
+[[ascolti]]
+ruolo="chitarra"
+artista="Joe Pass"
+versione="Virtuoso"
+youtube="https://www.youtube.com/watch?v=h0xUBEU3z5A"
+compito="Segui prima la voce acuta, poi il basso. Individua un punto in cui il basso continua a muoversi mentre il canto respira. Quale delle due voci ti fa riconoscere prima la ripresa?"
+[[collegati]]
+slug="giant-steps"
+motivo="Confronta quanto tempo hai per riconoscere ciascun centro nelle due divisioni dell’ottava per terze maggiori."
+[tab_tema]
+battute = [
+    "1:5 3:7 3:5 3:7 3:5", "~", "3:7 2:5 2:6 2:8 1:5", "~ 1:6 1:8",
+    "1:10 2:8 2:6 2:8 2:6", "~ 1:5", "1:6", "~",
+    "1:5 3:7 3:5 3:7 3:5", "~", "3:7 2:5 2:6 2:8 1:5", "~ 1:6 1:8",
+    "1:10 2:8 3:10 2:8 3:10", "~ 2:10", "1:8", "1:10 1:10 1:10",
+    "1:8 1:6 2:6 2:8 2:9", "~ 2:9 2:9 2:9", "2:9 2:7 3:6 3:8", "3:9 3:9 3:9 3:9 3:9",
+    "~ 3:7 2:7 2:10", "1:9 1:9 2:11", "~", "~",
+    "2:10 4:12 4:10 4:12 4:10", "~", "4:12 3:9 3:10 3:12 2:10", "~ 2:11 2:13 1:10 1:12",
+    "~", "~ 1:10 2:10 3:12 3:10", "~", "~",
+]
+
+[tab_tema.sigle]
+32 = "Fmaj7"

@@ -59,6 +59,7 @@ Livello 3
 - :doc:`brani/body-and-soul` — AABA 32, ballad
 - :doc:`brani/confirmation` — AABA 32, up swing
 - :doc:`brani/giant-steps` — AB 16, up swing
+- :doc:`brani/have-you-met-miss-jones` — AABA 32, medium swing
 - :doc:`brani/i-got-rhythm` — AABA 32, up swing
 - :doc:`brani/oleo` — AABA 32, up swing
 - :doc:`brani/ornithology` — ABAC 32, up swing

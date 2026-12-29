@@ -43,6 +43,10 @@ Brani
      - ABAC 32
      - Fa maggiore
      - 2
+   * - :doc:`brani/have-you-met-miss-jones`
+     - AABA 32
+     - Fa maggiore
+     - 3
    * - :doc:`brani/honeysuckle-rose`
      - AABA 32
      - Fa maggiore
@@ -81,6 +85,7 @@ Brani
    brani/autumn-leaves
    brani/beautiful-love
    brani/days-of-wine-and-roses
+   brani/have-you-met-miss-jones
    brani/honeysuckle-rose
    brani/just-friends
    brani/satin-doll
