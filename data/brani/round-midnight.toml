@@ -1,0 +1,87 @@
+slug = "round-midnight"
+titolo = "’Round Midnight"
+anno = 1944
+origine = "prima incisione dell’orchestra di Cootie Williams"
+famiglia = "7-ballad"
+forma = "AABA 32"
+livello = 3
+tonalita = "Mi♭ minore"
+chiave = "ef minor"
+feel = "ballad"
+bpm_studio = 48
+bpm_uso = 72
+versione = "The Real Book, vol. 1, sesta edizione, p. 345. Le basi usano settime per le dominanti alterate, A♭m7 per A♭m9 e Fm7 per Fm7 senza quinta. Il basso cromatico iniziale è distribuito sui movimenti 1, 2 e 3. La C del foglio è la ripresa finale di A."
+canto_verificato = false
+tema_audio = true
+autori = [{nome = "Thelonious Monk", ruolo = "musica"}, {nome = "Cootie Williams", ruolo = "credito musicale"}, {nome = "Bernie Hanighen", ruolo = "testo"}]
+
+[[sezioni]]
+nome = "A"
+battute = ["Ebm7 Ebm7/D Ebm7/Db", "Cdim7 Abm7 Db7", "Cm7b5", "Bm7 E7 Bbm7 Eb7", "Abm7 Db7", "Ebm7 Ab7", "Cm7b5 B7", "Bb7"]
+canto = ["- Bb4 Gb4", "Eb4 Bb4 Ab4", "Eb4", "A4 Ab4 Ab4 G4", "Ab4 F5", "Bb4 Bb4", "Gb4 F4", "D4"]
+movimenti = {"1" = [1, 1, 2]}
+
+[[sezioni]]
+nome = "A"
+battute = ["Ebm7 Ebm7/D Ebm7/Db", "Cdim7 Abm7 Db7", "Cm7b5", "Bm7 E7 Bbm7 Eb7", "Abm7 Db7", "Ebm7 Ab7", "Cm7b5 B7 Bb7", "Ebm6"]
+canto = ["- Bb4 Gb4", "Eb4 Bb4 Ab4", "Eb4", "A4 Ab4 Ab4 G4", "Ab4 F5", "Bb4 Bb4", "Gb4 F4 Eb4", "Eb4"]
+movimenti = {"1" = [1, 1, 2], "7" = [1, 1, 2]}
+
+[[sezioni]]
+nome = "B"
+battute = ["Cm7b5 B7", "Bb7", "Cm7b5 B7", "Bb7", "Abm7 Fm7 Bb7", "Cm7b5 F7", "D7 C7", "Abm7 Fm7 Bb7"]
+canto = ["Gb4 F4", "D4", "Gb4 F4", "D4", "Db5 B4 B4", "Gb4 F4", "Eb5 Db5", "Db5 B4 B4"]
+
+[[sezioni]]
+nome = "A"
+battute = ["Ebm7 Ebm7/D Ebm7/Db", "Cdim7 Abm7 Db7", "Cm7b5", "Bm7 E7 Bbm7 Eb7", "Abm7 Db7", "Ebm7 Ab7", "Cm7b5 B7 Bb7", "Ebm6"]
+canto = ["- Bb4 Gb4", "Eb4 Bb4 Ab4", "Eb4", "A4 Ab4 Ab4 G4", "Ab4 F5", "Bb4 Bb4", "Gb4 F4 Eb4", "Eb4"]
+movimenti = {"1" = [1, 1, 2], "7" = [1, 1, 2]}
+
+[tab_tema]
+battute = [
+    "4:8 3:8 2:6 1:6 2:7 4:8", "3:8 3:8 1:6 2:9", "3:8 2:7 1:6 1:9 1:7 3:8", "2:10 2:9 2:9 2:8",
+    "2:9 1:7 1:11 1:14 1:13 1:7", "1:6", "2:7 2:6 3:8", "3:7 1:6",
+    "4:8 3:8 2:6 1:6 2:7 4:8", "3:8 3:8 1:6 2:9", "3:8 2:7 1:6 1:9 1:7 3:8", "2:10 2:9 2:9 2:8",
+    "2:9 1:7 1:11 1:14 1:13 1:7", "1:6", "2:7 2:6 3:8 3:8", "~",
+    "2:7 2:6 3:8", "3:7 4:8", "2:7 2:6 3:8", "3:7 1:6",
+    "1:9 1:7", "2:7 2:6", "1:11 1:9", "1:9 1:7",
+    "4:8 3:8 2:6 1:6 2:7 4:8", "3:8 3:8 1:6 2:9", "3:8 2:7 1:6 1:9 1:7 3:8", "2:10 2:9 2:9 2:8",
+    "2:9 1:7 1:11 1:14 1:13 2:12", "2:11", "3:11 3:10 4:13 4:13", "~",
+]
+
+[tab_tema.sigle]
+2 = "Cdim7 A♭m9 D♭7"
+6 = "E♭m7 A♭7♭5"
+7 = "Cm7♭5 B7♭5"
+8 = "B♭7♭5♭9"
+10 = "Cdim7 A♭m9 D♭7"
+14 = "E♭m7 A♭7♭5"
+15 = "Cm7♭5 B7♭5 B♭7"
+17 = "Cm7♭5 B7♭5"
+18 = "B♭7♭5"
+19 = "Cm7♭5 B7♭5"
+20 = "B♭7♭5"
+23 = "D7♭9 C7♭9"
+26 = "Cdim7 A♭m9 D♭7"
+30 = "E♭m7 A♭7♭5"
+31 = "Cm7♭5 B7♭5 B♭7"
+
+
+[[ascolti]]
+ruolo = "riferimento"
+artista = "Thelonious Monk"
+versione = "al pianoforte"
+youtube = "https://www.youtube.com/watch?v=IrAfjW5qiyo"
+compito = "Riconosci l’attacco del tema dopo gli eventuali gesti introduttivi. Conta quanto spazio separa la prima salita dalla sua risposta."
+
+[[ascolti]]
+ruolo = "chitarra"
+artista = "Wes Montgomery Trio"
+versione = "versione in trio"
+youtube = "https://www.youtube.com/watch?v=nA___-b3Fn4"
+compito = "Ascolta la durata delle note acute. Scegli una pausa della chitarra e individua quale strumento mantiene il tempo in quello spazio."
+
+[[collegati]]
+slug = "body-and-soul"
+motivo = "Confronta il cambio di registro nel bridge e la preparazione del ritorno a casa nelle due ballad."

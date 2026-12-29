@@ -2,7 +2,7 @@
 
 Generato in modo deterministico da `scripts/audit_repertorio.py`. Il report registra evidenze osservabili; non assegna punteggi e non certifica la correttezza o la qualità musicale.
 
-Schede nel catalogo: **44** · schede RST: **44** · lacune rilevate: **0**.
+Schede nel catalogo: **50** · schede RST: **50** · lacune rilevate: **0**.
 
 ## Matrice comparativa
 
@@ -11,6 +11,7 @@ Schede nel catalogo: **44** · schede RST: **44** · lacune rilevate: **0**.
 | Brano | Struttura | Prosa | Fonti storia | Ascolti | Teoria | Pratica | Chord melody | Risorse | Collegati |
 |---|---|---|---|---|---|---|---|---|---|
 | All of Me | OK | OK | OK | OK | OK | OK | PUBBLICATA | OK | OK |
+| All of You | OK | OK | OK | OK | OK | OK | PUBBLICATA | OK | OK |
 | All the Things You Are | OK | OK | OK | OK | OK | OK | PUBBLICATA | OK | OK |
 | Alone Together | OK | OK | OK | OK | OK | OK | PUBBLICATA | OK | OK |
 | Autumn Leaves | OK | OK | OK | OK | OK | OK | PUBBLICATA | OK | OK |
@@ -22,8 +23,10 @@ Schede nel catalogo: **44** · schede RST: **44** · lacune rilevate: **0**.
 | Blues for Alice | OK | OK | OK | OK | OK | OK | ECCEZIONE | OK | OK |
 | Body and Soul | OK | OK | OK | OK | OK | OK | PUBBLICATA | OK | OK |
 | C Jam Blues | OK | OK | OK | OK | OK | OK | SOLO METODO | OK | OK |
+| Cherokee (Indian Love Song) | OK | OK | OK | OK | OK | OK | PUBBLICATA | OK | OK |
 | Christmas Time Is Here | OK | OK | OK | OK | OK | OK | PUBBLICATA | OK | OK |
 | Confirmation | OK | OK | OK | OK | OK | OK | ECCEZIONE | OK | OK |
+| Corcovado (Quiet Nights of Quiet Stars) | OK | OK | OK | OK | OK | OK | PUBBLICATA | OK | OK |
 | Days of Wine and Roses | OK | OK | OK | OK | OK | OK | PUBBLICATA | OK | OK |
 | Footprints | OK | OK | OK | OK | OK | OK | PUBBLICATA | OK | OK |
 | Giant Steps | OK | OK | OK | OK | OK | OK | PUBBLICATA | OK | OK |
@@ -39,13 +42,16 @@ Schede nel catalogo: **44** · schede RST: **44** · lacune rilevate: **0**.
 | My Funny Valentine | OK | OK | OK | OK | OK | OK | PUBBLICATA | OK | OK |
 | Now's the Time | OK | OK | OK | OK | OK | OK | ECCEZIONE | OK | OK |
 | Oleo | OK | OK | OK | OK | OK | OK | ECCEZIONE | OK | OK |
+| On Green Dolphin Street | OK | OK | OK | OK | OK | OK | PUBBLICATA | OK | OK |
 | Ornithology | OK | OK | OK | OK | OK | OK | ECCEZIONE | OK | OK |
+| ’Round Midnight | OK | OK | OK | OK | OK | OK | PUBBLICATA | OK | OK |
 | Satin Doll | OK | OK | OK | OK | OK | OK | PUBBLICATA | OK | OK |
 | Scrapple from the Apple | OK | OK | OK | OK | OK | OK | ECCEZIONE | OK | OK |
 | So What | OK | OK | OK | OK | OK | OK | PUBBLICATA | OK | OK |
 | Solar | OK | OK | OK | OK | OK | OK | PUBBLICATA | OK | OK |
 | Some Day My Prince Will Come | OK | OK | OK | OK | OK | OK | PUBBLICATA | OK | OK |
 | Song for My Father | OK | OK | OK | OK | OK | OK | PUBBLICATA | OK | OK |
+| St. Thomas | OK | OK | OK | OK | OK | OK | PUBBLICATA | OK | OK |
 | Stella by Starlight | OK | OK | OK | OK | OK | OK | PUBBLICATA | OK | OK |
 | Summertime | OK | OK | OK | OK | OK | OK | PUBBLICATA | OK | OK |
 | Take the “A” Train | OK | OK | OK | OK | OK | OK | PUBBLICATA | OK | OK |

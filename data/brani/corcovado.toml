@@ -1,0 +1,73 @@
+slug = "corcovado"
+titolo = "Corcovado (Quiet Nights of Quiet Stars)"
+anno = 1960
+origine = "bossa nova brasiliana"
+famiglia = "8-latin-bossa"
+forma = "ABAC 36"
+livello = 2
+tonalita = "Do maggiore"
+chiave = "c major"
+feel = "bossa"
+bpm_studio = 72
+bpm_uso = 132
+versione = "The Real Book, vol. 1, sesta edizione, p. 335. Le sezioni durano 8, 8, 8 e 12 battute. Nella base B♭7 e G7 sostituiscono le dominanti alterate alle battute 26 e 30. A7 alla 36 serve per ripartire."
+canto_verificato = false
+tema_audio = true
+autori = [{nome = "Antônio Carlos Jobim", ruolo = "musica e testo"}, {nome = "Gene Lees", ruolo = "testo inglese"}]
+
+[[sezioni]]
+nome = "A"
+battute = ["D7/A", "D7/A", "Abdim7", "Abdim7", "Gm7", "C7", "Fdim7 Fmaj7", "Fmaj7"]
+canto = ["E4", "E4", "E4", "E4", "D4", "D4", "E4 D4", "D4"]
+
+[[sezioni]]
+nome = "B"
+battute = ["Fm7", "Bb7", "Em7", "A7#5", "D7", "D7", "Dm7", "Abdim7"]
+canto = ["G4", "G4", "F4", "F4", "E4", "E4", "F4", "F4"]
+
+[[sezioni]]
+nome = "A"
+battute = ["D7/A", "D7/A", "Abdim7", "Abdim7", "Gm7", "C7", "Fdim7 Fmaj7", "Fmaj7"]
+canto = ["E4", "E4", "E4", "E4", "D4", "D4", "E4 D4", "D4"]
+
+[[sezioni]]
+nome = "C"
+battute = ["Fm7", "Bb7", "Em7", "Am7", "Dm7", "G7", "Em7", "A7#5", "Dm7", "G7", "C6", "A7"]
+canto = ["C5", "E4", "B4", "D4", "A4", "C4", "G4", "G4", "A4", "C4", "C4", "-"]
+
+[tab_tema]
+battute = [
+    "2:5 3:7 2:5 3:7 2:5", "~ 3:7 2:5", "2:5 3:7 2:5 3:7 2:5", "~ 3:7 2:5",
+    "3:7 3:5 3:7 3:5 3:7", "~ 3:5 2:6 2:5 2:5", "~ 3:7", "~",
+    "2:8 2:6 2:8 2:6 2:8", "~ 2:6 2:8", "2:6 2:5 2:6 2:5 2:6", "~ 2:5 2:6",
+    "2:5 3:7 2:5 3:7 2:5", "~ 3:7 2:5 3:7 2:6", "~ 2:5 2:6 2:5 2:6", "~ 2:5 3:7 3:5",
+    "2:5 3:7 2:5 3:7 2:5", "~ 3:7 2:5", "2:5 3:7 2:5 3:7 2:5", "~ 3:7 2:5 2:5 2:8 3:7",
+    "~ 3:5 3:7 3:5", "3:7 3:5 2:6 2:5 2:5", "~ 3:7", "~",
+    "1:8 1:6 2:9 2:8 3:10", "3:9 3:7", "1:7 2:10 2:8 3:10 3:9", "3:7 4:10",
+    "2:10 2:8 3:10 3:9 3:7", "4:10 4:9 4:10 3:7 2:8", "~", "~",
+    "2:10 2:8 3:10 3:9 3:7", "4:10 4:9 4:10 3:7 4:10", "~", "-",
+]
+
+[tab_tema.sigle]
+26 = "B♭7♭5"
+30 = "G7♭9"
+36 = "N.C."
+
+
+[[ascolti]]
+ruolo = "riferimento"
+artista = "Stan Getz e João Gilberto"
+versione = "Getz/Gilberto"
+youtube = "https://www.youtube.com/watch?v=s3nfZ_aRRV0"
+compito = "Batti i movimenti uno e tre seguendo il basso. Individua un ingresso della voce che precede il cambio di accordo e continua a battere senza seguirne l’anticipo."
+
+[[ascolti]]
+ruolo = "chitarra"
+artista = "Brazilian Guitar Institute"
+versione = "BGI Live 31, chitarra sola"
+youtube = "https://www.youtube.com/watch?v=fnNooq2yPbs"
+compito = "Segna il punto in cui potrebbe terminare il tema e ascolta quanto si prolunga la coda. Segui prima il pollice, poi la voce superiore."
+
+[[collegati]]
+slug = "wave"
+motivo = "Confronta la durata delle ultime frasi e prova a mantenere la stessa pulsazione di bossa durante i cambi cromatici."

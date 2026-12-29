@@ -1,0 +1,78 @@
+slug = "all-of-you"
+titolo = "All of You"
+anno = 1954
+origine = "musical Silk Stockings, in scena a Broadway nel 1955"
+famiglia = "7-ballad"
+forma = "ABAC 32"
+livello = 2
+tonalita = "Mi♭ maggiore"
+chiave = "ef major"
+feel = "ballad"
+bpm_studio = 60
+bpm_uso = 108
+versione = "The Real Book, vol. 1, sesta edizione, p. 21. Lettura in tempo di ballad. Le basi riducono le dominanti di nona a settime e includono il raccordo facoltativo di Fm7. Il tema si ferma al Fine."
+canto_verificato = false
+tema_audio = true
+tema_levare = 3
+autori = [{nome = "Cole Porter", ruolo = "musica e testo"}]
+
+[[sezioni]]
+nome = "A"
+battute = ["Abm6", "Ebmaj7", "Fm7b5", "Bb7", "Abm6", "Ebmaj7", "Abm7", "Db7"]
+canto = ["Ab4", "G4", "B4", "Ab4", "Ab4", "G4", "B4", "Bb4"]
+
+[[sezioni]]
+nome = "B"
+battute = ["Gm7", "Gbdim7", "Fm7", "Bb7", "Ebmaj7 D7", "Gm7b5/Db C7", "Fm7", "Bb7"]
+canto = ["C5", "C5", "C5", "D4", "Bb4 Bb4", "Bb4 Db5", "Bb4", "C4"]
+
+[[sezioni]]
+nome = "A"
+battute = ["Abm6", "Ebmaj7", "Fm7b5", "Bb7", "Abm6", "Ebmaj7", "Gm7", "C7"]
+canto = ["Ab4", "G4", "B4", "Ab4", "Ab4", "G4", "C4", "Bb4"]
+
+[[sezioni]]
+nome = "C"
+battute = ["Abmaj7", "Am7b5 D7", "Gm7 D7", "C7", "Fm7 C7", "Fm7 Bb7", "Eb6", "Fm7"]
+canto = ["D5", "D5 Eb5", "G4 G4", "G4", "Ab4 Bb4", "C5 D4", "Eb4", "-"]
+
+[tab_tema]
+levare = "3:8 2:6 2:8"
+battute = [
+    "2:9 2:8", "2:8 4:8", "4:9 2:9", "2:9 2:6",
+    "2:9 2:8", "2:8 4:8", "4:9 1:6", "1:6 2:9",
+    "1:8 1:6", "1:8 1:6", "1:8 3:7", "3:7 4:10",
+    "2:11 2:11", "2:11 1:9 1:8", "2:11 4:10 4:10", "~ 3:7 3:8 2:6",
+    "2:9 2:8", "2:8 4:8", "4:9 2:9", "2:9 2:6",
+    "2:9 2:8", "2:8 4:8 3:5 3:7 3:8", "3:5 1:6", "1:6 1:7",
+    "1:10 1:8 1:10 1:8", "1:10 1:8 1:11 1:10 1:8", "2:8", "~ 4:10",
+    "2:9 2:11", "1:8 3:7", "3:8", "-",
+]
+
+[tab_tema.sigle]
+4 = "B♭7♭9"
+14 = "Gm7♭5/D♭ C7♭9"
+20 = "B♭7♭9"
+24 = "C7♭9"
+26 = "Am7♭5 D7♭9"
+27 = "Gm7 D7♭9"
+32 = "N.C."
+
+
+[[ascolti]]
+ruolo = "riferimento"
+artista = "Miles Davis"
+versione = "con John Coltrane e Red Garland"
+youtube = "https://www.youtube.com/watch?v=XIhFoCHQUWw"
+compito = "Segui il contrabbasso durante la prima esposizione. Confronta la sua nota di appoggio con il movimento indicato sulla griglia, soprattutto nelle prime quattro battute."
+
+[[ascolti]]
+ruolo = "chitarra"
+artista = "Fish guitar Hiro"
+versione = "take 2, 2021"
+youtube = "https://www.youtube.com/watch?v=SV_rYYYldII"
+compito = "Canta la levare insieme alla chitarra. Quando torna la frase iniziale, ascolta se il chitarrista lascia vibrare la nota lunga o la interrompe prima della risposta."
+
+[[collegati]]
+slug = "all-of-me"
+motivo = "Il IV minore compare già in apertura in All of You. Cerca lo stesso colore nella frase conclusiva di All of Me."

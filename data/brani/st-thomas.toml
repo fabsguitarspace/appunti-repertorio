@@ -1,0 +1,81 @@
+slug = "st-thomas"
+titolo = "St. Thomas"
+anno = 1956
+origine = "incisione per Saxophone Colossus"
+famiglia = "8-latin-bossa"
+forma = "AABC 16"
+livello = 2
+tonalita = "Do maggiore"
+chiave = "c major"
+feel = "calypso"
+bpm_studio = 112
+bpm_uso = 224
+versione = "Jamey Aebersold, vol. 74, Latin Jazz, p. 13. Tema di sedici battute, senza le otto battute di introduzione per percussioni né le ripetizioni del play-along. Le basi aggiungono la sesta alle triadi maggiori e la settima alle minori. A7 sostituisce A7♯9. Alle battute 9 e 11 il cambio cade sul quarto movimento nelle basi e sul suo levare nel tema."
+canto_verificato = false
+tema_audio = true
+autori = [{nome = "Sonny Rollins", ruolo = "musica"}]
+
+[[sezioni]]
+nome = "A"
+battute = ["C6", "Em7 A7", "Dm7 G7", "C6"]
+canto = ["G4", "G4 E4", "G4 B4", "-"]
+
+[[sezioni]]
+nome = "A"
+battute = ["C6", "Em7 A7", "Dm7 G7", "C6"]
+canto = ["G4", "G4 E4", "G4 B4", "-"]
+
+[[sezioni]]
+nome = "B"
+battute = ["Em7b5 A7", "A7", "Dm7 G7", "G7"]
+canto = ["E5 F5", "-", "F5 E5", "-"]
+movimenti = {"1" = [3, 1], "3" = [3, 1]}
+
+[[sezioni]]
+nome = "C"
+battute = ["C6 C7", "F6 F#dim7", "C6/G G7 C6", "C6"]
+canto = ["E5 D5", "C5 A4", "G4 B4 C5", "-"]
+
+[tab_tema]
+battute = [
+    "2:8 1:8 1:7 1:5", "2:8 1:5 2:5 2:6", "2:8 1:8 1:7 1:8", "-",
+    "2:8 1:8 1:7 1:5", "2:8 1:5 2:5 2:6", "2:8 1:8 1:7 1:8", "-",
+    "1:12 1:13 1:15", "-", "1:13 1:12 2:15", "-",
+    "1:12 2:15", "2:13 3:14", "3:12 2:13 2:12 2:13", "-",
+]
+
+[tab_tema.sigle]
+1 = "C"
+2 = "Em A7"
+3 = "Dm G7"
+4 = "C"
+5 = "C"
+6 = "Em A7"
+7 = "Dm G7"
+8 = "C"
+9 = "Em7♭5 A7♯9"
+10 = "A7♯9"
+11 = "Dm G7"
+13 = "C C7"
+14 = "F F♯dim7"
+15 = "C/G G7 C"
+16 = "C"
+
+
+[[ascolti]]
+ruolo = "riferimento"
+artista = "Sonny Rollins Trio"
+versione = "Live in Stockholm, 1959"
+youtube = "https://www.youtube.com/watch?v=6uejpqBFNUo"
+compito = "Segui il sax fino alla prima battuta vuota. Mantieni la pulsazione e anticipa con la voce il successivo ingresso."
+
+[[ascolti]]
+ruolo = "chitarra"
+artista = "Ron Carter e Jim Hall"
+versione = "contrabbasso e chitarra"
+youtube = "https://www.youtube.com/watch?v=qafAKKrEUHQ"
+compito = "Durante le pause della chitarra segui la risposta del contrabbasso. Riascolta lo stesso passaggio battendo soltanto il secondo e il quarto movimento."
+
+[[collegati]]
+slug = "blue-bossa"
+motivo = "Due forme di sedici battute. Confronta il posto delle pause nel calypso con la continuità del basso in Blue Bossa."

@@ -55,6 +55,10 @@ Brani
      - ABAC 32
      - Sol maggiore
      - 2
+   * - :doc:`brani/on-green-dolphin-street`
+     - ABAC 32
+     - Mi♭ maggiore
+     - 3
    * - :doc:`brani/satin-doll`
      - AABA 32
      - Do maggiore
@@ -92,6 +96,7 @@ Brani
    brani/have-you-met-miss-jones
    brani/honeysuckle-rose
    brani/just-friends
+   brani/on-green-dolphin-street
    brani/satin-doll
    brani/solar
    brani/someday-my-prince-will-come

@@ -1,0 +1,85 @@
+slug = "cherokee"
+titolo = "Cherokee (Indian Love Song)"
+anno = 1938
+origine = "movimento della Indian Suite"
+famiglia = "9-bebop-contrafact"
+forma = "AABA 64"
+livello = 3
+tonalita = "Si♭ maggiore"
+chiave = "bf major"
+feel = "fast swing"
+bpm_studio = 100
+bpm_uso = 200
+versione = "The Real Book, vol. 1, sesta edizione, p. 77. Quattro sezioni di sedici battute. Nelle basi A♭9 e G7♭9 sono ridotti a settime. Il tema tiene il Si♭ al Fine, le basi usano il raccordo fra parentesi."
+canto_verificato = false
+tema_audio = true
+autori = [{nome = "Ray Noble", ruolo = "musica e testo"}]
+
+[[sezioni]]
+nome = "A"
+battute = ["Bbmaj7", "Bbmaj7 F7#5", "Fm7", "Bb7", "Ebmaj7", "Ebmaj7", "Ab7", "Ab7", "Bb6", "Bb6 Dm7", "C7", "C7", "Cm7", "Dm7b5 G7", "Cm7", "F7#5"]
+canto = ["D4", "F4 G4", "Bb4", "G4", "F4", "D4", "D4", "C4", "Bb4", "D4 F4", "D5", "Bb4", "G4", "F4 D4", "C4", "Db4"]
+
+[[sezioni]]
+nome = "A"
+battute = ["Bbmaj7", "Bbmaj7 F7#5", "Fm7", "Bb7", "Ebmaj7", "Ebmaj7", "Ab7", "Ab7", "Bb6", "Bb6 Dm7", "C7", "C7", "Cm7", "F7", "Bb6", "Bb6"]
+canto = ["D4", "F4 G4", "Bb4", "G4", "F4", "D4", "D4", "C4", "Bb4", "D4 F4", "D5", "Bb4", "G4", "D4", "Bb4", "Bb4"]
+
+[[sezioni]]
+nome = "B"
+battute = ["C#m7", "F#7", "Bmaj7", "Bmaj7", "Bm7", "E7", "Amaj7", "A6", "Am7", "D7", "Gmaj7", "Gmaj7", "Gm7", "C7", "Cm7", "F7#5"]
+canto = ["Eb5", "Eb5", "Db5", "Gb4", "Db5", "Gb4", "E4", "E4", "B4", "B4", "A4", "D4", "A4", "D4", "C4", "Db4"]
+
+[[sezioni]]
+nome = "A"
+battute = ["Bbmaj7", "Bbmaj7 F7#5", "Fm7", "Bb7", "Ebmaj7", "Ebmaj7", "Ab7", "Ab7", "Bb6", "Bb6 Dm7", "C7", "C7", "Cm7", "F7", "Bb6", "Cm7 F7#5"]
+canto = ["D4", "F4 G4", "Bb4", "G4", "F4", "D4", "D4", "C4", "Bb4", "D4 F4", "D5", "Bb4", "G4", "D4", "Bb4", "Bb4 Bb4"]
+
+[tab_tema]
+battute = [
+    "3:7", "2:6 2:8", "1:6", "2:8",
+    "2:6", "3:7 2:6", "3:7", "3:5",
+    "4:8", "3:7 2:6", "1:10", "1:6",
+    "2:8", "2:6 3:7", "3:5", "3:6",
+    "3:7", "2:6 2:8", "1:6", "2:8",
+    "2:6", "3:7 2:6", "3:7", "3:5",
+    "4:8", "3:7 2:6", "1:10", "2:11",
+    "3:12", "4:12", "4:8", "~",
+    "1:11", "~ 1:9", "1:9 2:11 2:7", "~ 1:9",
+    "1:9 1:7 2:7", "~ 1:7", "3:9", "~",
+    "1:7", "~ 2:10", "2:10 2:7 3:7", "~ 2:10",
+    "2:10 3:10 3:7", "~ 2:8", "4:10", "3:6",
+    "3:7", "2:6 2:8", "1:6", "2:8",
+    "2:6", "3:7 3:10", "3:7", "4:10",
+    "4:8", "3:7 3:10", "1:10", "1:6",
+    "2:8", "3:7", "4:8", "~",
+]
+
+[tab_tema.sigle]
+7 = "A♭9"
+8 = "A♭9"
+14 = "Dm7♭5 G7♭9"
+23 = "A♭9"
+24 = "A♭9"
+55 = "A♭9"
+56 = "A♭9"
+64 = "B♭6"
+
+
+[[ascolti]]
+ruolo = "riferimento"
+artista = "Clifford Brown"
+versione = "Cherokee, incisione rimasterizzata"
+youtube = "https://www.youtube.com/watch?v=KGLkQ3Uosjw"
+compito = "Conta quattro gruppi di sedici battute. Segnala l’inizio del bridge e verifica se ritrovi l’ultima A senza seguire tutte le crome."
+
+[[ascolti]]
+ruolo = "chitarra"
+artista = "Joe Pass"
+versione = "Cherokee, versione in studio"
+youtube = "https://www.youtube.com/watch?v=a3UK85x6Sr0"
+compito = "Segui una frase della chitarra attraverso il cambio di tonalità. Osserva se termina sulla nuova tonica o se prosegue oltre il primo movimento."
+
+[[collegati]]
+slug = "tune-up"
+motivo = "In entrambi i brani si incontrano centri maggiori a distanza di tono. Conta quante battute hai a disposizione per ciascuna risoluzione."

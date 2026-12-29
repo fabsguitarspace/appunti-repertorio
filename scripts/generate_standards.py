@@ -769,6 +769,13 @@ def bassline(chords, feel, full=4):
         _, s3 = chord.tone('3')
         _, s5 = chord.tone('5')
         _, s7 = chord.tone('7')
+        if feel == 'calypso':
+            # Il basso risponde in levare senza prolungare i cambi brevi.
+            if beats == 4:
+                events += [(r, '4.'), (r + s5, '8'), (r, '4.'), (r + s5, '8')]
+            else:
+                events.append((r, DURATION[beats]))
+            continue
         if feel == 'ballad':
             events += [(r, '2'), (r + s5, '2')] if beats == 4 else [(r, DURATION[beats])]
             continue
@@ -811,6 +818,8 @@ def bassline(chords, feel, full=4):
 
 
 def drum_bar(feel, full=4):
+    if feel == 'calypso':
+        return '<bd hh>8 hh hh <ss hh> <bd hh> hh <ss hh> hh'
     if full == 3:                       # jazz waltz: ride in tre, charleston sul secondo movimento
         if feel == 'ballad':
             return 'cymr4 <cymr hh>4 cymr4'
@@ -832,6 +841,24 @@ def base_source(tune, bars, voicings, choruses, bpm, label):
     bass = ' '.join(f'{pitch_name(p)}{d}' for p, d in bassline(chords, feel, full))
     comp = ' '.join(voicing_token(v, DURATION[b]) for v, (c, b) in zip(voicings, chords))
     drums = ' '.join(drum_bar(feel, full) for _ in bars)
+    if tune.get('sezioni_pedale'):
+        # Il pedale resta sulla tonica anche sotto gli accordi di passaggio.
+        bass_parts, drum_parts = [], []
+        offset = 0
+        for index, section in enumerate(tune['sezioni'], 1):
+            end = offset + len(section['battute'])
+            group = flat_chords(bars[offset:end])
+            pedal = index in tune['sezioni_pedale']
+            if pedal:
+                tonic = pitch_name(bass_root(group[0][0].bass))
+                bass_parts.extend([f'{tonic}4. {tonic}8 {tonic}2'] * (end - offset))
+            else:
+                next_chord = bars[end % len(bars)]['chords'][0][0]
+                walk = bassline(group + [(next_chord, full)], 'swing', full)
+                bass_parts.extend(f'{pitch_name(p)}{d}' for p, d in walk[:-full])
+            drum_parts.extend([drum_bar('crome dritte' if pedal else 'swing', full)] * (end - offset))
+            offset = end
+        bass, drums = ' '.join(bass_parts), ' '.join(drum_parts)
     countin = ' '.join(['hh4\\p'] + ['hh'] * (full - 1))
     systems = math.ceil(len(bars) / 4)
     unfold = rf'\repeat unfold {choruses}'

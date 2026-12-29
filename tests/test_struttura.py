@@ -285,6 +285,22 @@ def test_metro():
     raise AssertionError('metro 5/4 accettato')
 
 
+def test_durata_basso_sezioni_pedale():
+    # L’indice di battuta non coincide con quello di accordo dopo i cambi interni.
+    g = generator()
+    for tune in g.load_catalogue():
+        if not tune.get('sezioni_pedale'):
+            continue
+        bars = g.bars_of(tune)
+        chords = [c for c, _ in g.flat_chords(bars)]
+        source = g.base_source(tune, bars, g.voice_lead(chords), 1, tune['bpm_studio'], 'Studio')
+        line = next(row for row in source.splitlines() if 'electric bass' in row)
+        notes = line.split('absolute {', 1)[1].split('}', 1)[0].split()
+        eighths = {'4.': 3, '8': 1, '2': 4, '4': 2}
+        durations = [eighths[re.search(r'[0-9]+[.]?$', note)[0]] for note in notes]
+        assert sum(durations) == 2 * len(bars) * g.meter(tune), tune['slug']
+
+
 def test_generatore_stabile():
     # Rieseguire il generatore non deve cambiare sorgenti né schede.
     g = generator()

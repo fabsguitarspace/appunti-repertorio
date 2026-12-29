@@ -1,0 +1,77 @@
+slug = "on-green-dolphin-street"
+titolo = "On Green Dolphin Street"
+anno = 1947
+origine = "film Green Dolphin Street"
+famiglia = "6-swing-medium"
+forma = "ABAC 32"
+livello = 3
+tonalita = "Mi♭ maggiore"
+chiave = "ef major"
+feel = "latin e swing"
+bpm_studio = 96
+bpm_uso = 203
+versione = "Jamey Aebersold, vol. 34, Jam Session, p. 1. Tema in Mi♭, senza intro e coda in dissolvenza. Nelle A le sigle esplicitano il pedale. Le basi alternano crome regolari e swing nelle uscite, riducendo le dominanti con nona aumentata a settime. Le sigle minori sono realizzate con la settima."
+canto_verificato = false
+tema_audio = true
+sezioni_pedale = [1, 3]
+autori = [{nome = "Bronisław Kaper", ruolo = "musica"}, {nome = "Ned Washington", ruolo = "testo"}]
+
+[[sezioni]]
+nome = "A"
+battute = ["Ebmaj7", "Ebmaj7", "Gbmaj7/Eb", "Gbmaj7/Eb", "Fmaj7/Eb", "Emaj7/Eb", "Ebmaj7", "Ebmaj7 C7"]
+canto = ["Eb5", "Eb5", "Db5", "Db5", "C5", "C5", "Bb4", "Bb4 Bb4"]
+
+[[sezioni]]
+nome = "B"
+battute = ["Fm7", "Bb7", "Ebmaj7", "Bbm7 Eb7", "Abm7", "Db7", "Gbmaj7", "Fm7 Bb7"]
+canto = ["Bb4", "Ab4", "Bb4", "Bb4 Bb4", "Db5", "B4", "Db5", "Db5 D5"]
+
+[[sezioni]]
+nome = "A"
+battute = ["Ebmaj7", "Ebmaj7", "Gbmaj7/Eb", "Gbmaj7/Eb", "Fmaj7/Eb", "Emaj7/Eb", "Ebmaj7", "Ebmaj7 C7"]
+canto = ["Eb5", "Eb5", "Db5", "Db5", "C5", "C5", "Bb4", "Bb4 Bb4"]
+
+[[sezioni]]
+nome = "C"
+battute = ["Fm7", "Dm7b5 G7", "Cm7 Cm7/Bb", "Am7b5 D7", "Gm7 C7", "Fm7 Bb7", "Ebmaj7", "Fm7 Bb7"]
+canto = ["Bb4", "Ab4 B4", "F5 Eb5", "Eb4 Gb4", "C5 Bb4", "Bb4 Bb4", "Bb4", "Bb4 Bb4"]
+
+[tab_tema]
+battute = [
+    "1:11 1:11", "~ 1:10 2:11 2:8", "1:9", "~",
+    "1:8 1:8", "~ 2:12 2:9 3:9", "2:11", "~",
+    "2:11 3:10 3:12", "2:9 2:11 2:12 1:9", "2:11 2:11", "~ 2:11",
+    "1:9 2:9 2:11", "2:12 1:9 1:10 1:12", "1:9 1:9", "~ 1:10",
+    "1:11 1:11", "~ 1:10 2:11 3:12", "2:14", "~",
+    "2:13 2:13", "~ 2:12 3:13 4:14", "3:15", "~",
+    "3:15 4:15 3:12", "3:13 3:15 2:12 1:15", "1:13 1:11", "3:8 3:10 3:11 1:10",
+    "1:8 2:11", "~ 2:11 2:11 2:11", "2:11", "~",
+]
+
+[tab_tema.sigle]
+8 = "E♭maj7 C7♯9"
+10 = "B♭7♯9"
+14 = "D♭7♯9"
+24 = "E♭maj7 C7♯9"
+26 = "Dm7♭5 G7♯9"
+28 = "Am7♭5 D7♯9"
+29 = "Gm7 C7♯9"
+
+
+[[ascolti]]
+ruolo = "riferimento"
+artista = "Miles Davis"
+versione = "con John Coltrane"
+youtube = "https://www.youtube.com/watch?v=DR_SnnWhlrM"
+compito = "Segui la nota ripetuta del basso. Segna il punto in cui comincia a camminare e confrontalo con il passaggio dalla A alla prima uscita."
+
+[[ascolti]]
+ruolo = "chitarra"
+artista = "Barney Kessel"
+versione = "dal vivo, 1975"
+youtube = "https://www.youtube.com/watch?v=AEaZNoPpzbU"
+compito = "Ascolta la durata degli accordi prima e dopo il cambio di ritmo. Imita gli attacchi a corde stoppate senza accelerare."
+
+[[collegati]]
+slug = "so-what"
+motivo = "Confronta un basso fermo sotto accordi mobili con una sezione in cui rimane stabile anche il modo."

@@ -19,6 +19,10 @@ Brani
      - Forma
      - Tonalità
      - Livello
+   * - :doc:`brani/all-of-you`
+     - ABAC 32
+     - Mi♭ maggiore
+     - 2
    * - :doc:`brani/body-and-soul`
      - AABA 32
      - Re♭ maggiore
@@ -47,10 +51,15 @@ Brani
      - AABA 32
      - Fa maggiore
      - 3
+   * - :doc:`brani/round-midnight`
+     - AABA 32
+     - Mi♭ minore
+     - 3
 
 .. toctree::
    :hidden:
 
+   brani/all-of-you
    brani/body-and-soul
    brani/christmas-time-is-here
    brani/in-a-sentimental-mood
@@ -58,5 +67,6 @@ Brani
    brani/my-funny-valentine
    brani/stella-by-starlight
    brani/the-christmas-song
+   brani/round-midnight
 
 .. END brani

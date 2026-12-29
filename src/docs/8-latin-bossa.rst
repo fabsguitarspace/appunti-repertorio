@@ -27,10 +27,18 @@ Brani
      - AB 16
      - Do minore
      - 1
+   * - :doc:`brani/corcovado`
+     - ABAC 36
+     - Do maggiore
+     - 2
    * - :doc:`brani/song-for-my-father`
      - AAB 24
      - Fa minore
      - 1
+   * - :doc:`brani/st-thomas`
+     - AABC 16
+     - Do maggiore
+     - 2
    * - :doc:`brani/the-girl-from-ipanema`
      - AABA 40
      - Fa maggiore
@@ -45,7 +53,9 @@ Brani
 
    brani/black-orpheus
    brani/blue-bossa
+   brani/corcovado
    brani/song-for-my-father
+   brani/st-thomas
    brani/the-girl-from-ipanema
    brani/wave
 

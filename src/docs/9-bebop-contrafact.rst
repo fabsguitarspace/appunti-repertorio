@@ -19,6 +19,10 @@ Brani
      - Forma
      - Tonalità
      - Livello
+   * - :doc:`brani/cherokee`
+     - AABA 64
+     - Si♭ maggiore
+     - 3
    * - :doc:`brani/confirmation`
      - AABA 32
      - Fa maggiore
@@ -51,6 +55,7 @@ Brani
 .. toctree::
    :hidden:
 
+   brani/cherokee
    brani/confirmation
    brani/i-got-rhythm
    brani/lady-bird

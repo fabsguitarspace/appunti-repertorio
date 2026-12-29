@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "summary": {
-    "catalog_entries": 44,
-    "sheets_found": 44,
+    "catalog_entries": 50,
+    "sheets_found": 50,
     "findings_total": 0,
     "findings_by_priority": {
       "P1": 0,
@@ -38,6 +38,35 @@
         "notes": {
           "rimando_teoria": "1 rimando/i rilevato/i",
           "rimando_pratica": "4 rimando/i rilevato/i"
+        }
+      }
+    },
+    {
+      "slug": "all-of-you",
+      "title": "All of You",
+      "family": "7-ballad",
+      "difficulty_level": 2,
+      "criteria": {
+        "struttura": "conforme",
+        "contenuti_narrativi": "conforme",
+        "fonti_storia": "conforme",
+        "ascolti": "conforme",
+        "rimando_teoria": "conforme",
+        "rimando_pratica": "conforme",
+        "chord_melody": "partitura pubblicata",
+        "risorse": "conforme",
+        "brani_collegati": "conforme"
+      },
+      "evidence": {
+        "historical_source_links": 1,
+        "reference_listenings": 1,
+        "guitar_listenings": 1,
+        "theory_links": 1,
+        "practice_links": 2,
+        "related_titles": 1,
+        "notes": {
+          "rimando_teoria": "1 rimando/i rilevato/i",
+          "rimando_pratica": "2 rimando/i rilevato/i"
         }
       }
     },
@@ -362,6 +391,35 @@
       }
     },
     {
+      "slug": "cherokee",
+      "title": "Cherokee (Indian Love Song)",
+      "family": "9-bebop-contrafact",
+      "difficulty_level": 3,
+      "criteria": {
+        "struttura": "conforme",
+        "contenuti_narrativi": "conforme",
+        "fonti_storia": "conforme",
+        "ascolti": "conforme",
+        "rimando_teoria": "conforme",
+        "rimando_pratica": "conforme",
+        "chord_melody": "partitura pubblicata",
+        "risorse": "conforme",
+        "brani_collegati": "conforme"
+      },
+      "evidence": {
+        "historical_source_links": 1,
+        "reference_listenings": 1,
+        "guitar_listenings": 1,
+        "theory_links": 1,
+        "practice_links": 2,
+        "related_titles": 1,
+        "notes": {
+          "rimando_teoria": "1 rimando/i rilevato/i",
+          "rimando_pratica": "2 rimando/i rilevato/i"
+        }
+      }
+    },
+    {
       "slug": "christmas-time-is-here",
       "title": "Christmas Time Is Here",
       "family": "7-ballad",
@@ -417,6 +475,35 @@
           "rimando_teoria": "2 rimando/i rilevato/i",
           "rimando_pratica": "3 rimando/i rilevato/i",
           "chord_melody": "Il tema è una linea di crome quasi continua che attraversa due accordi per battuta: un voicing a ogni sigla interromperebbe il fraseggio e non renderebbe riconoscibile il tema. La scheda mette a fuoco orecchio, forma, guide tones e linee sui II–V."
+        }
+      }
+    },
+    {
+      "slug": "corcovado",
+      "title": "Corcovado (Quiet Nights of Quiet Stars)",
+      "family": "8-latin-bossa",
+      "difficulty_level": 2,
+      "criteria": {
+        "struttura": "conforme",
+        "contenuti_narrativi": "conforme",
+        "fonti_storia": "conforme",
+        "ascolti": "conforme",
+        "rimando_teoria": "conforme",
+        "rimando_pratica": "conforme",
+        "chord_melody": "partitura pubblicata",
+        "risorse": "conforme",
+        "brani_collegati": "conforme"
+      },
+      "evidence": {
+        "historical_source_links": 1,
+        "reference_listenings": 1,
+        "guitar_listenings": 1,
+        "theory_links": 1,
+        "practice_links": 2,
+        "related_titles": 1,
+        "notes": {
+          "rimando_teoria": "1 rimando/i rilevato/i",
+          "rimando_pratica": "2 rimando/i rilevato/i"
         }
       }
     },
@@ -858,6 +945,35 @@
       }
     },
     {
+      "slug": "on-green-dolphin-street",
+      "title": "On Green Dolphin Street",
+      "family": "6-swing-medium",
+      "difficulty_level": 3,
+      "criteria": {
+        "struttura": "conforme",
+        "contenuti_narrativi": "conforme",
+        "fonti_storia": "conforme",
+        "ascolti": "conforme",
+        "rimando_teoria": "conforme",
+        "rimando_pratica": "conforme",
+        "chord_melody": "partitura pubblicata",
+        "risorse": "conforme",
+        "brani_collegati": "conforme"
+      },
+      "evidence": {
+        "historical_source_links": 1,
+        "reference_listenings": 1,
+        "guitar_listenings": 1,
+        "theory_links": 1,
+        "practice_links": 2,
+        "related_titles": 1,
+        "notes": {
+          "rimando_teoria": "1 rimando/i rilevato/i",
+          "rimando_pratica": "2 rimando/i rilevato/i"
+        }
+      }
+    },
+    {
       "slug": "ornithology",
       "title": "Ornithology",
       "family": "9-bebop-contrafact",
@@ -884,6 +1000,35 @@
           "rimando_teoria": "1 rimando/i rilevato/i",
           "rimando_pratica": "1 rimando/i rilevato/i",
           "chord_melody": "La linea bebop veloce attraversa i cambi di centro tonale; un voicing a ogni sigla interromperebbe il flusso del tema. La scheda mette a fuoco orecchio, forma e guide tones."
+        }
+      }
+    },
+    {
+      "slug": "round-midnight",
+      "title": "’Round Midnight",
+      "family": "7-ballad",
+      "difficulty_level": 3,
+      "criteria": {
+        "struttura": "conforme",
+        "contenuti_narrativi": "conforme",
+        "fonti_storia": "conforme",
+        "ascolti": "conforme",
+        "rimando_teoria": "conforme",
+        "rimando_pratica": "conforme",
+        "chord_melody": "partitura pubblicata",
+        "risorse": "conforme",
+        "brani_collegati": "conforme"
+      },
+      "evidence": {
+        "historical_source_links": 1,
+        "reference_listenings": 1,
+        "guitar_listenings": 1,
+        "theory_links": 1,
+        "practice_links": 2,
+        "related_titles": 1,
+        "notes": {
+          "rimando_teoria": "1 rimando/i rilevato/i",
+          "rimando_pratica": "2 rimando/i rilevato/i"
         }
       }
     },
@@ -1059,6 +1204,35 @@
         "notes": {
           "rimando_teoria": "2 rimando/i rilevato/i",
           "rimando_pratica": "4 rimando/i rilevato/i"
+        }
+      }
+    },
+    {
+      "slug": "st-thomas",
+      "title": "St. Thomas",
+      "family": "8-latin-bossa",
+      "difficulty_level": 2,
+      "criteria": {
+        "struttura": "conforme",
+        "contenuti_narrativi": "conforme",
+        "fonti_storia": "conforme",
+        "ascolti": "conforme",
+        "rimando_teoria": "conforme",
+        "rimando_pratica": "conforme",
+        "chord_melody": "partitura pubblicata",
+        "risorse": "conforme",
+        "brani_collegati": "conforme"
+      },
+      "evidence": {
+        "historical_source_links": 1,
+        "reference_listenings": 1,
+        "guitar_listenings": 1,
+        "theory_links": 1,
+        "practice_links": 2,
+        "related_titles": 1,
+        "notes": {
+          "rimando_teoria": "1 rimando/i rilevato/i",
+          "rimando_pratica": "2 rimando/i rilevato/i"
         }
       }
     },
