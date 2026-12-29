@@ -49,6 +49,7 @@ LETTERS = 'CDEFGAB'
 NATURAL = {'C': 0, 'D': 2, 'E': 4, 'F': 5, 'G': 7, 'A': 9, 'B': 11}
 # qualità → (terza, settima o sesta, quinta) come (passi di lettera, semitoni)
 QUALITIES = {
+    '7#5': ((2, 4), (6, 10), (4, 8)),
     'maj7': ((2, 4), (6, 11), (4, 7)),
     '6': ((2, 4), (5, 9), (4, 7)),
     '7': ((2, 4), (6, 10), (4, 7)),
@@ -57,10 +58,10 @@ QUALITIES = {
     'm7b5': ((2, 3), (6, 10), (4, 6)),
     'dim7': ((2, 3), (6, 9), (4, 6)),
 }
-FOUR_NOTE = {'m7b5', 'dim7'}
+FOUR_NOTE = {'m7b5', 'dim7', '7#5'}
 # Feel con crome regolari: basso su fondamentale e quinta con anticipo, charleston e cassa.
 STRAIGHT = {'bossa', 'crome dritte'}   # niente shell: servono la quinta diminuita e la terza
-CHORD_RE = re.compile(r'^([A-G])([b#]?)(maj7|m7b5|dim7|m7|m6|6|7)(?:/([A-G])([b#]?))?$')
+CHORD_RE = re.compile(r'^([A-G])([b#]?)(maj7|m7b5|dim7|m7|m6|6|7#5|7)(?:/([A-G])([b#]?))?$')
 SECTION_ORDER = ['identita', 'perche', 'storia', 'ascolti', 'melodia', 'forma', 'armonia',
                  'accompagnamento', 'guide', 'base', 'piano', 'collegati']
 
@@ -126,12 +127,12 @@ class Chord:
         return self.root.up(steps, semis), semis
 
     def text(self):
-        quality = {'m7b5': 'm7♭5'}.get(self.quality, self.quality)
+        quality = {'m7b5': 'm7♭5', '7#5': '7♯5'}.get(self.quality, self.quality)
         out = self.root.text() + quality
         return out + ('/' + self.bass.text() if self.bass != self.root else '')
 
     def markup(self):
-        quality = {'m7b5': r'"m7" \raise #0.7 \fontsize #-3 \flat "5"'}.get(self.quality, f'"{self.quality}"')
+        quality = {'7#5': r'"7" \raise #0.7 \fontsize #-3 \sharp "5"', 'm7b5': r'"m7" \raise #0.7 \fontsize #-3 \flat "5"'}.get(self.quality, f'"{self.quality}"')
         bass = f' "/" {self.bass.markup()}' if self.bass != self.root else ''
         return rf'\markup {{ \concat {{ {self.root.markup()} {quality}{bass} }} }}'
 
@@ -196,7 +197,7 @@ def load_catalogue():
 # --------------------------------------------------------------------------- voicing
 
 def candidates(chord):
-    """Shell possibili: shell 6-4-3 / 5-4-3, oppure 4 note per m7♭5 e dim7."""
+    """Shell possibili: shell 6-4-3 / 5-4-3, oppure 4 note per m7♭5, dim7 e 7♯5."""
     r3, s3 = chord.tone('3')
     r7, s7 = chord.tone('7')
     r5, s5 = chord.tone('5')
@@ -332,7 +333,7 @@ def cm_pitch_classes(chord, top):
 
     Fondamentale, terza, quinta e settima (o sesta); una tensione al canto sostituisce la fondamentale
     (nona, ♭9, ♯9) oppure la quinta (11, ♯11, 13, ♭13), salvo negli accordi in cui la quinta
-    diminuita è necessaria (m7♭5, dim7), dove sostituisce la fondamentale."""
+    alterata è necessaria (m7♭5, dim7, 7♯5), dove sostituisce la fondamentale."""
     tones = {'R': chord.root.pc, '3': chord.tone('3')[0].pc, '5': chord.tone('5')[0].pc,
              '7': chord.tone('7')[0].pc}
     if top.pc not in tones.values():
@@ -400,6 +401,7 @@ def cm_candidates(chord, top_note, top, allow_stretch=False):
 CM_FALLBACK = ('close', 'rootless', 'quarte', 'upper structure', 'spread')
 # Tensioni ammesse oltre ai suoni dell'accordo, come (passi di lettera, semitoni) dalla fondamentale.
 CM_TENSIONS = {
+    '7#5': ((1, 2),),
     'maj7': ((1, 2), (5, 9)), '6': ((1, 2),), '7': ((1, 2), (5, 9)),
     'm7': ((1, 2), (3, 5)), 'm6': ((1, 2), (3, 5)), 'm7b5': ((3, 5), (5, 8)), 'dim7': ((1, 2), (3, 5)),
 }

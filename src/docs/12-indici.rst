@@ -75,6 +75,7 @@ Per forma
 - :doc:`brani/days-of-wine-and-roses`
 - :doc:`brani/just-friends`
 - :doc:`brani/ornithology`
+- :doc:`brani/someday-my-prince-will-come`
 - :doc:`brani/there-will-never-be-another-you`
 - :doc:`brani/tune-up`
 
@@ -177,6 +178,7 @@ Per tonalità
 - :doc:`brani/blue-monk`
 - :doc:`brani/i-got-rhythm`
 - :doc:`brani/oleo`
+- :doc:`brani/someday-my-prince-will-come`
 - :doc:`brani/stella-by-starlight`
 
 **Sol maggiore**
@@ -220,6 +222,7 @@ Per tempo e feel
 
 - :doc:`brani/christmas-time-is-here`
 - :doc:`brani/footprints`
+- :doc:`brani/someday-my-prince-will-come`
 
 **medium swing**
 
@@ -295,6 +298,7 @@ Per livello
 - :doc:`brani/satin-doll`
 - :doc:`brani/scrapple-from-the-apple`
 - :doc:`brani/solar`
+- :doc:`brani/someday-my-prince-will-come`
 - :doc:`brani/the-girl-from-ipanema`
 - :doc:`brani/there-will-never-be-another-you`
 - :doc:`brani/tune-up`

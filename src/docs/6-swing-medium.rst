@@ -63,6 +63,10 @@ Brani
      - A 12
      - Do minore
      - 2
+   * - :doc:`brani/someday-my-prince-will-come`
+     - ABAC 32
+     - Si♭ maggiore
+     - 2
    * - :doc:`brani/summertime`
      - ABAC 16
      - Re minore
@@ -90,6 +94,7 @@ Brani
    brani/just-friends
    brani/satin-doll
    brani/solar
+   brani/someday-my-prince-will-come
    brani/summertime
    brani/take-the-a-train
    brani/there-will-never-be-another-you

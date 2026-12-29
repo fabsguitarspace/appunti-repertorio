@@ -1,0 +1,66 @@
+slug = "someday-my-prince-will-come"
+titolo = "Some Day My Prince Will Come"
+autori = [{nome="Frank Churchill", ruolo="musica"}, {nome="Larry Morey", ruolo="testo"}]
+anno = 1937
+origine = "film Biancaneve e i sette nani"
+famiglia = "6-swing-medium"
+forma = "ABAC 32"
+livello = 2
+tonalita = "Si♭ maggiore"
+chiave = "bf major"
+metro = "3/4"
+feel = "jazz waltz"
+bpm_studio = 84
+bpm_uso = 144
+versione = "The Real Book, vol. 1, sesta edizione, p. 367. Ritornello scritto per esteso. Negli esercizi e nelle basi le triadi maggiori delle battute 27, 29, 31 e 32 sono arricchite con la sesta. Il tema conserva le triadi del foglio."
+tema_audio = true
+canto_verificato = false
+[[sezioni]]
+nome = "A"
+battute = ["Bbmaj7","D7#5","Ebmaj7","G7#5","Cm7","G7#5","C7","F7"]
+canto = ["F4","Bb4","A4","G4","G4","Eb5","D5","C5"]
+[[sezioni]]
+nome = "B"
+battute = ["Dm7","C#dim7","Cm7","F7","Dm7","C#dim7","Cm7","F7"]
+canto = ["F5","A5","F5","C5","F5","A5","F5","F5"]
+[[sezioni]]
+nome = "A"
+battute = ["Bbmaj7","D7#5","Ebmaj7","G7#5","Cm7","G7#5","C7","F7"]
+canto = ["F4","Bb4","A4","G4","G4","Eb5","D5","C5"]
+[[sezioni]]
+nome = "C"
+battute = ["Fm7","Bb7","Eb6","Edim7","Bb6/F","Cm7/F F7","Bb6","Bb6"]
+canto = ["F5","C6","C5","A5","F5","D5 C5","Bb4","Bb4"]
+[[ascolti]]
+ruolo = "riferimento"
+artista = "Miles Davis"
+versione = "Someday My Prince Will Come (1961)"
+youtube = "https://www.youtube.com/watch?v=RHkJNX_ctQ4"
+compito = "Segui il basso nell’introduzione e continua a battere solo il primo tempo quando entra la tromba. Individua il passaggio dalla nota ripetuta al basso mobile."
+[[ascolti]]
+ruolo = "chitarra"
+artista = "Martin Taylor"
+versione = "chitarra sola, fingerstyle"
+youtube = "https://www.youtube.com/watch?v=ECyslhkQf0s"
+compito = "Segui il pollice per quattro battute, poi ascolta la voce più acuta. Dove il pollice scandisce il tempo mentre il canto resta fermo?"
+[[collegati]]
+slug = "christmas-time-is-here"
+motivo = "Ripeti lo stesso accompagnamento in tre a tempo più lento e confronta la durata delle pause fra gli attacchi."
+
+[tab_tema]
+battute = [
+    "2:6", "1:6 2:7", "1:5 2:8", "2:8",
+    "2:8", "1:11 2:12", "1:10 2:13", "2:13 1:10 1:11",
+    "1:13 1:13", "1:17 1:17", "1:13", "2:13 1:10 1:11",
+    "1:13 1:13", "1:17 1:17", "1:13", "~",
+    "2:6", "1:6 2:7", "1:5 2:8", "2:8",
+    "2:8", "1:11 2:12", "1:10 2:13", "2:13 1:10 1:11",
+    "1:13 1:12 1:13", "1:20 1:18", "2:13 2:11 2:13", "1:17 1:15",
+    "1:13 1:11", "1:10 1:8", "1:6", "~",
+]
+
+[tab_tema.sigle]
+27 = "E♭"
+29 = "B♭/F"
+31 = "B♭"
+32 = "B♭"

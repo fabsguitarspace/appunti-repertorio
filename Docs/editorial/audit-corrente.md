@@ -2,7 +2,7 @@
 
 Generato in modo deterministico da `scripts/audit_repertorio.py`. Il report registra evidenze osservabili; non assegna punteggi e non certifica la correttezza o la qualità musicale.
 
-Schede nel catalogo: **43** · schede RST: **43** · lacune rilevate: **0**.
+Schede nel catalogo: **44** · schede RST: **44** · lacune rilevate: **0**.
 
 ## Matrice comparativa
 
@@ -44,6 +44,7 @@ Schede nel catalogo: **43** · schede RST: **43** · lacune rilevate: **0**.
 | Scrapple from the Apple | OK | OK | OK | OK | OK | OK | ECCEZIONE | OK | OK |
 | So What | OK | OK | OK | OK | OK | OK | PUBBLICATA | OK | OK |
 | Solar | OK | OK | OK | OK | OK | OK | PUBBLICATA | OK | OK |
+| Some Day My Prince Will Come | OK | OK | OK | OK | OK | OK | PUBBLICATA | OK | OK |
 | Song for My Father | OK | OK | OK | OK | OK | OK | PUBBLICATA | OK | OK |
 | Stella by Starlight | OK | OK | OK | OK | OK | OK | PUBBLICATA | OK | OK |
 | Summertime | OK | OK | OK | OK | OK | OK | PUBBLICATA | OK | OK |
