@@ -168,7 +168,7 @@ Mappa della forma
 
 .. END forma
 
-Conta quattro gruppi di otto. Alla 8 il II–V riporta in Do minore; alla 16 Fm7–B♭7 anticipa Mi♭ maggiore. Alla 32 scegli il II–V se ricominci o mantieni la tonica per terminare; la base non comprende la coda del foglio.
+Conta quattro gruppi di otto. Alla 8 il II–V riporta in Do minore; alla 16 Fm7–B♭7 anticipa Mi♭ maggiore. Il II–V alla 32 prepara la ripresa. Le basi lo suonano anche nell’ultimo chorus e omettono la coda scritta. Senza base, per un finale breve, prolunga la tonica della 31 fino alla fine della 32.
 
 Lettura armonica
 ----------------
@@ -192,7 +192,7 @@ Accompagnamento
 
 .. END accompagnamento
 
-Suona solo due note guida per ogni cambio. Nelle A mantieni il Sol dove possibile e fai emergere la sensibile prima di risolvere su Do. Sul ponte lascia durare i primi due accordi, senza riempire ogni quarto; confronta poi una comping più sincopata.
+Suona solo due note guida per ogni cambio. Nelle A mantieni il Sol dove possibile e fai emergere la sensibile prima di risolvere su Do. Sul ponte lascia durare i primi due accordi, senza riempire ogni quarto; confronta poi un comping più sincopato.
 
 Chord melody
 ------------
@@ -238,7 +238,7 @@ Linee per improvvisare
 
 .. END guide
 
-Improvvisa nelle A con una cellula di due o tre note e varia la posizione ritmica. Ai cambi verso Cm7 mira a Mi♭ o Do; sul ponte privilegia la terza dei punti di arrivo. Registra un chorus usando metà delle note che suoneresti normalmente. Riprendi `Appunti di Pratica <https://appunti-pratica-per-chitarra-jazz.readthedocs.io/it/latest/ritmo-melodico.html#ritmo-melodico>`__ per il lavoro su ritmo e note guida.
+Improvvisa nelle A con una cellula di due o tre note e varia la posizione ritmica. Ai cambi verso Cm7 mira a Mi♭ o Do; sul ponte privilegia la terza dei punti di arrivo. Nella prima A lascia una battuta di risposta vuota dopo ogni frase. Nella seconda A anticipa l’ingresso di una croma, conservando le pause. Dopo il ponte riprendi il ritmo iniziale. Registra un chorus e controlla se distingui le tre A dal solo ritmo. Riprendi `Appunti di Pratica <https://appunti-pratica-per-chitarra-jazz.readthedocs.io/it/latest/ritmo-melodico.html#ritmo-melodico>`__ per il lavoro su ritmo e note guida.
 
 Base per suonare
 ----------------
@@ -279,6 +279,6 @@ Brani collegati
 .. BEGIN collegati: generato da scripts/generate_standards.py, non modificare a mano
 
 - :doc:`Beautiful Love <beautiful-love>`: confronta il II–V minore e il passaggio al relativo maggiore, in due forme differenti.
-- :doc:`Autumn Leaves <autumn-leaves>`: ritrova le due famiglie di cadenze ma in una forma AABA.
+- :doc:`Autumn Leaves <autumn-leaves>`: confronta le cadenze maggiori e minori nella forma AABC di Autumn Leaves e nella forma AABA di Softly.
 
 .. END collegati

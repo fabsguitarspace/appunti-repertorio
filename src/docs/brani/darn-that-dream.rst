@@ -33,7 +33,7 @@ Darn That Dream
 Perché studiarlo
 ----------------
 
-Questa ballad mette alla prova il collegamento fra suoni, non la quantità di accordi memorizzati. Nella A il basso scende cromaticamente mentre l’armonia cambia quasi ogni quarto; le tre A non hanno la stessa uscita. Impara a sentire la linea del basso e a lasciare spazio alle note lunghe.
+Questa ballad mette alla prova il collegamento fra suoni, non la quantità di accordi memorizzati. Alla terza battuta di ogni A il basso scende di un tono e poi di due semitoni, con un accordo per quarto. Le tre A non hanno la stessa uscita. Impara a sentire la linea del basso e a lasciare spazio alle note lunghe.
 
 Storia e contesto
 -----------------
@@ -133,7 +133,7 @@ Ascolta una frase a velocità di studio. Ferma l’audio e cantala senza chitarr
 
 .. END tema
 
-Canta le prime due battute senza accordi. Poi risolvi il passaggio della terza battuta distinguendo la direzione ascendente del canto dalla discesa del basso. Ripeti le sei battute comuni, alternando le prime due chiuse e quella finale. Impara infine la frase del ponte separatamente, prima di unirla alla A.
+Canta le prime due battute senza accordi. Alla terza battuta canta la frase e indica con la mano dove cambia direzione. Ripeti mentre suoni la discesa del basso. Ripeti le sei battute comuni, alternando le prime due chiuse e quella finale. Impara infine la frase del ponte separatamente, prima di unirla alla A.
 
 Gli ascolti seguono la forma integrale AABA, con le tre chiuse distinte.
 
@@ -173,7 +173,7 @@ A1 e A2 condividono sei battute; anche A3 le riprende. Alla 8 i quattro accordi 
 Lettura armonica
 ----------------
 
-Il II–V di La♭ della prima battuta (B♭m7–E♭7) non arriva alla tonica attesa: prosegue verso Am7. B7 prepara Em7. Alla 3 il basso Mi–Re–Do♯–Do scende mentre le note del canto salgono: ascolta il ruolo delle inversioni, non ridurre tutto a una scala di Sol. La coppia Bm7♭5–E7 conduce al II, Am7. Il ponte sposta l’attenzione su Mi♭ maggiore; l’ultima coppia E♭7–D7 riporta a Sol.  Riprendi `Armonia funzionale <https://appunti-di-teoria-e-armonia-per-chitarra-jazz.readthedocs.io/it/latest/6-armonia-funzionale.html>`__ negli Appunti di Teoria. Confronta le dominanti secondarie con il II–V che non risolve sulla tonica attesa.
+Il II–V di La♭ della prima battuta (B♭m7–E♭7) non arriva alla tonica attesa: prosegue verso Am7. B7 prepara Em7. Alla 3 il basso Mi–Re–Do♯–Do scende prima di un tono e poi per semitoni. Il canto sale nel complesso, ma tra il secondo e il terzo movimento scende insieme al basso. Ascolta come le inversioni rendono continua la linea inferiore. La coppia Bm7♭5–E7 conduce al II, Am7. Il ponte sposta l’attenzione su Mi♭ maggiore; l’ultima coppia E♭7–D7 riporta a Sol.  Riprendi `Armonia funzionale <https://appunti-di-teoria-e-armonia-per-chitarra-jazz.readthedocs.io/it/latest/6-armonia-funzionale.html>`__ negli Appunti di Teoria. Confronta le dominanti secondarie con il II–V che non risolve sulla tonica attesa.
 
 Accompagnamento
 ---------------
@@ -238,7 +238,9 @@ Linee per improvvisare
 
 .. END guide
 
-Costruisci una linea lenta che attraversi ciascuna A senza raddoppiare tutte le sigle. Alla terza battuta scegli una voce comune o un movimento di semitono, al ponte fai sentire il Sol di E♭maj7. Studia `Appunti di Pratica <https://appunti-pratica-per-chitarra-jazz.readthedocs.io/it/latest/6-accordi.html#chord-melody-voicings>`__ per le note guida e il voice leading.
+Costruisci una linea lenta che attraversi ciascuna A senza raddoppiare tutte le sigle. Alla terza battuta scegli una voce comune o un movimento di semitono, al ponte fai sentire il Sol di E♭maj7. Tra Em7 ed Em7/Re tieni fermo il Sol mentre il basso si muove. Passando ad A7/Do♯ e poi a Cm6, confronta due possibilità per la voce interna. Prima conserva Sol, poi prova a scendere da Mi a Mi♭ sull’ultimo cambio.
+
+Usa lo spostamento ritmico di `Ritmo melodico <https://appunti-pratica-per-chitarra-jazz.readthedocs.io/it/latest/ritmo-melodico.html#ritmo-melodico>`__ negli Appunti di Pratica. Riprendi la stessa cellula nella seconda A con un ingresso ritardato di una croma. Riascolta e verifica se riconosci il motivo anche con una diversa nota di arrivo.
 
 Base per suonare
 ----------------
@@ -269,7 +271,7 @@ Piano di studio
 ---------------
 
 1. Memorizza il tema delle sei battute comuni.
-2. Suona il basso cromatico della terza battuta a metronomo.
+2. Suona il basso della terza battuta a metronomo e canta sopra la frase senza perdere i quattro attacchi.
 3. Ripeti le tre A con le diverse chiuse, poi il ponte.
 4. Registra tema e accompagnamento: le note lunghe devono durare anche quando cambiano le voci inferiori.
 

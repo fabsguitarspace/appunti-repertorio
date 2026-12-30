@@ -202,7 +202,9 @@ Linee per improvvisare
 
 .. END guide
 
-Scegli una nota lunga per ogni evento armonico importante, non per ogni movimento. Nei due arrivi su Dm7 canta Fa e prova un diverso registro; nel passaggio E7♯5–Am7 ascolta Sol♯ che converge su La. Riprendi `Appunti di Pratica <https://appunti-pratica-per-chitarra-jazz.readthedocs.io/it/latest/6-accordi.html#chord-melody-voicings>`__ per mantenere una frase con poche note e pause.
+Scegli una nota lunga per ogni evento armonico importante, non per ogni movimento. Confronta i tre arrivi su Dm7. Alle battute 3 e 7 ti guida la sensibile di A7, alla 10 arrivi da Am7 senza quella spinta. Canta Fa sui tre arrivi e cambia registro al secondo. Nel passaggio E7♯5–Am7 ascolta Sol♯ che converge su La.
+
+Riprendi `Ritmo melodico <https://appunti-pratica-per-chitarra-jazz.readthedocs.io/it/latest/ritmo-melodico.html#ritmo-melodico>`__ negli Appunti di Pratica. Registra due cicli. Alla 10 lascia che la frase prosegua sulla 1 del ciclo successivo. Ripeti la prova interrompendo la frase alla 10 e lasciando in silenzio la 1. Riascolta e controlla se sai indicare il ritorno anche quando la chitarra tace.
 
 Base per suonare
 ----------------

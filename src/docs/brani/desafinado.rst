@@ -26,7 +26,7 @@ Desafinado
    * - Famiglia
      - :doc:`../8-latin-bossa`
    * - Versione seguita
-     - The Real Book, vol. 1, 6th ed., pp. 108–109 (PDF pp. 107–108). Ripetizione dell’inizio con due chiuse di otto battute; B di 16, C di 20. Le dominanti con ♭5, ♭9 e ♯9 sono ridotte a settime nella base: G7♭5 alle 3–4, 19–20, 51–52; G7♭9 alle 13–14; D7♭9 alle 8, 24 e 12; A7♭9 alla 10; C7♭9 alle 16 e 48; E7♯9 nella 28. Il C7 finale tra parentesi serve solo al giro successivo.
+     - The Real Book, vol. 1, 6th ed., pp. 108–109 (PDF pp. 107–108). Ripetizione dell’inizio con due chiuse di otto battute; B di 16, C di 20. Le dominanti con ♭5, ♭9 e ♯9 sono ridotte a settime nella base: G7♭5 alle 3–4, 19–20, 51–52; G7♭9 alle 13–14; D7♭9 alle 8, 12 e 24; A7♭9 alla 10; C7♭9 alle 16 e 48; E7♯9 nella 28. Il C7 tra parentesi prepara la ripresa. Le basi lo mantengono a ogni giro.
 
 .. END identita
 
@@ -213,12 +213,31 @@ Mappa della forma
 
 .. END forma
 
-Conta A1 e A2 come 16 battute ciascuna: le prime otto coincidono. La seconda chiusa entra già in La maggiore. Il B dura 16 battute e il C ne dura 20; non abbreviare la frase finale contando soltanto 16. Il C7 alla 68 è una ripartenza facoltativa.
+Conta A1 e A2 come 16 battute ciascuna: le prime otto coincidono. La seconda chiusa entra già in La maggiore. Il B dura 16 battute e il C ne dura 20; non abbreviare la frase finale contando soltanto 16. Per orientarti, segui questi quattro punti di riferimento.
+
+.. list-table::
+   :header-rows: 1
+
+   * - Sezione
+     - Battute
+     - Punto di riferimento
+   * - A1
+     - 1–16
+     - Prima chiusa e ritorno a Fa
+   * - A2
+     - 17–32
+     - Seconda chiusa e arrivo in La alla 29
+   * - B
+     - 33–48
+     - La maggiore, poi Do maggiore alla 41
+   * - C
+     - 49–68
+     - Ritorno a Fa e chiusa di venti battute
 
 Lettura armonica
 ----------------
 
-Il G7♭5 delle prime A crea attrito rispetto al Fmaj7; in questo punto la quinta abbassata è un colore caratteristico, non necessariamente una cadenza con risoluzione immediata. Nella prima chiusa A7 e D7 spostano l’attenzione verso Sol; G♭maj7 e C7 preparano il ritorno cromatico. Nella seconda chiusa il passaggio Gm7–B♭m6–Fmaj7 usa il IV minore; Bm7♭5–E7 conduce a La maggiore. Nel B la sequenza I, ♭II° e II–V torna sia in La sia, con altre note, in Do. C ritorna a Fa e prolunga la chiusura con dominanti e prestito dal minore.  Riprendi `Armonia funzionale <https://appunti-di-teoria-e-armonia-per-chitarra-jazz.readthedocs.io/it/latest/6-armonia-funzionale.html>`__ negli Appunti di Teoria. Confronta la cadenza plagale minore e le tonicizzazioni intermedie.
+Il G7♭5 delle prime A crea attrito rispetto al Fmaj7; in questo punto la quinta abbassata è un colore caratteristico, non necessariamente una cadenza con risoluzione immediata. Nella prima chiusa A7 e D7 spostano l’attenzione verso Sol; G♭maj7 e C7 preparano il ritorno cromatico. Nella seconda chiusa il passaggio Gm7–B♭m6–Fmaj7 usa il IV minore; Bm7♭5–E7 conduce a La maggiore. Confronta le battute 33–36 in La con le 41–44 in Do. Il foglio scrive B♭dim7 alla 34 e C♯dim7 alla 42. In La, leggi il Si♭ come La♯ per sentire la salita da La a Si. In Do, la grafia mostra già il passaggio da Do a Re attraverso Do♯. In entrambi i casi il diminuito di passaggio (♯I°7) collega il I al II del successivo II–V. C ritorna a Fa e prolunga la chiusura con dominanti e prestito dal minore.  Riprendi `Armonia funzionale <https://appunti-di-teoria-e-armonia-per-chitarra-jazz.readthedocs.io/it/latest/6-armonia-funzionale.html>`__ negli Appunti di Teoria. Confronta la cadenza plagale minore e le tonicizzazioni intermedie.
 
 Accompagnamento
 ---------------
@@ -283,7 +302,7 @@ Linee per improvvisare
 
 .. END guide
 
-Suona una linea con le sole terze e settime; alla seconda chiusa ascolta Re♭ su B♭m6 e La su Fmaj7. Nel B mira a Do♯ su Amaj7 e Mi su Cmaj7. Riutilizza la stessa cellula ritmica nei tre centri, adattando gli intervalli invece di cambiare fingering a ogni sigla. Riprendi `Appunti di Pratica <https://appunti-pratica-per-chitarra-jazz.readthedocs.io/it/latest/ritmo-melodico.html#ritmo-melodico>`__ per il ritmo e le note guida.
+Parti dalle terze e dalle settime, usando la sesta sugli accordi di sesta. Alla seconda chiusa ascolta Re♭ su B♭m6 e La su Fmaj7. Nel B mira a Do♯ su Amaj7 e Mi su Cmaj7. Riutilizza la stessa cellula ritmica nei tre centri, adattando gli intervalli ai diversi accordi. Registra le battute 33–52, poi ribatti con le mani il ritmo che hai suonato. Verifica che il motivo resti riconoscibile nei passaggi a Do e a Fa. Riprendi `Appunti di Pratica <https://appunti-pratica-per-chitarra-jazz.readthedocs.io/it/latest/ritmo-melodico.html#ritmo-melodico>`__ per il ritmo e le note guida.
 
 Base per suonare
 ----------------
@@ -309,6 +328,8 @@ Base per suonare
 .. END base
 
 A 72 BPM prova solo le due diverse chiuse, poi B e C. A 136 BPM accompagna senza tema e segna il ritorno al Fmaj7 alla 49. Se non riesci a riconoscere la forma dal basso, torna al tempo lento.
+
+Entrambe le basi mantengono il C7 alla 68 anche nell’ultimo giro. Per esercitarti a concludere, suona senza base e prolunga il F6 della 67 per tutta la 68.
 
 Piano di studio
 ---------------

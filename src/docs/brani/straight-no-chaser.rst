@@ -51,7 +51,7 @@ Ascolti guidati
 
   **Compito.** Batti 2 e 4 mentre ascolti la frase: individua dove la stessa idea inizia in punti diversi della battuta. Non interrompere il conteggio nella sesta battuta.
 
-- **Wes Montgomery** — Echoes of Indiana Avenue, registrazioni del 1958 (versione per chitarra).
+- **Wes Montgomery** — Echoes of Indiana Avenue (Resonance, 2012), raccolta di registrazioni del 1957–1958 (versione per chitarra).
 
   **Compito.** Segui l’attacco delle frasi nel solo, identificando le risposte nella seconda e nella terza parte del blues; prova a imitare solo il ritmo.
 
@@ -155,7 +155,7 @@ Accompagnamento
 
 .. END accompagnamento
 
-Suona gli shell sul 2 e 4 senza inseguire la linea melodica. Alla 4 prova sia il cambio in levare verso E♭7 sia l’attacco sul quarto movimento indicato nel foglio. Alla sesta battuta mantieni il tempo anche se il tema tace.
+Suona gli shell sul 2 e 4 senza inseguire la linea melodica. Alla battuta 4 suona E♭7 sul quarto movimento, come nella griglia e nella base. Poi, con il solo metronomo, anticipalo sull’«e» del tre e tienilo sul quattro senza ribatterlo. Alterna le due versioni e controlla che il primo movimento della 5 cada sempre nello stesso punto. Alla sesta battuta mantieni il tempo anche se il tema tace.
 
 Chord melody
 ------------
@@ -201,7 +201,7 @@ Linee per improvvisare
 
 .. END guide
 
-Usa una breve cellula ritmica originale e spostane l’inizio di una croma nel chorus seguente. Mantieni come bersagli Re e La♭ sul I7, Sol e Re♭ sul IV7. Su F7 prova a risolvere verso la terza di B♭7. Riprendi `Appunti di Pratica <https://appunti-pratica-per-chitarra-jazz.readthedocs.io/it/latest/ritmo-melodico.html#ritmo-melodico>`__ per esercizi di ritmo melodico.
+Usa una breve cellula ritmica originale e spostane l’inizio di una croma nel chorus seguente. Mantieni come bersagli Re e La♭ sul I7, Sol e Re♭ sul IV7. Su F7 prova a risolvere verso la terza di B♭7. Registra i due chorus e batti il ritmo del primo mentre ascolti il secondo. Controlla se lo scarto di una croma si conserva anche dopo le pause e attraverso i cambi di accordo. Riprendi `Appunti di Pratica <https://appunti-pratica-per-chitarra-jazz.readthedocs.io/it/latest/ritmo-melodico.html#ritmo-melodico>`__ per esercizi di ritmo melodico.
 
 Base per suonare
 ----------------

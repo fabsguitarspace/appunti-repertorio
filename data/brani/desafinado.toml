@@ -12,7 +12,7 @@ chiave = "f major"
 feel = "bossa"
 bpm_studio = 72
 bpm_uso = 136
-versione = "The Real Book, vol. 1, 6th ed., pp. 108–109 (PDF pp. 107–108). Ripetizione dell’inizio con due chiuse di otto battute; B di 16, C di 20. Le dominanti con ♭5, ♭9 e ♯9 sono ridotte a settime nella base: G7♭5 alle 3–4, 19–20, 51–52; G7♭9 alle 13–14; D7♭9 alle 8, 24 e 12; A7♭9 alla 10; C7♭9 alle 16 e 48; E7♯9 nella 28. Il C7 finale tra parentesi serve solo al giro successivo."
+versione = "The Real Book, vol. 1, 6th ed., pp. 108–109 (PDF pp. 107–108). Ripetizione dell’inizio con due chiuse di otto battute; B di 16, C di 20. Le dominanti con ♭5, ♭9 e ♯9 sono ridotte a settime nella base: G7♭5 alle 3–4, 19–20, 51–52; G7♭9 alle 13–14; D7♭9 alle 8, 12 e 24; A7♭9 alla 10; C7♭9 alle 16 e 48; E7♯9 nella 28. Il C7 tra parentesi prepara la ripresa. Le basi lo mantengono a ogni giro."
 
 canto_verificato = false
 tema_audio = true
