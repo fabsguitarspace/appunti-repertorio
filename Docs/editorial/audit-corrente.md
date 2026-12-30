@@ -2,7 +2,7 @@
 
 Generato in modo deterministico da `scripts/audit_repertorio.py`. Il report registra evidenze osservabili; non assegna punteggi e non certifica la correttezza o la qualità musicale.
 
-Schede nel catalogo: **50** · schede RST: **50** · lacune rilevate: **0**.
+Schede nel catalogo: **55** · schede RST: **55** · lacune rilevate: **0**.
 
 ## Matrice comparativa
 
@@ -19,6 +19,7 @@ Schede nel catalogo: **50** · schede RST: **50** · lacune rilevate: **0**.
 | Billie’s Bounce | OK | OK | OK | OK | OK | OK | PUBBLICATA | OK | OK |
 | Black Orpheus (Manhã de Carnaval) | OK | OK | OK | OK | OK | OK | PUBBLICATA | OK | OK |
 | Blue Bossa | OK | OK | OK | OK | OK | OK | PUBBLICATA | OK | OK |
+| Blue in Green | OK | OK | OK | OK | OK | OK | PUBBLICATA | OK | OK |
 | Blue Monk | OK | OK | OK | OK | OK | OK | PUBBLICATA | OK | OK |
 | Blues for Alice | OK | OK | OK | OK | OK | OK | ECCEZIONE | OK | OK |
 | Body and Soul | OK | OK | OK | OK | OK | OK | PUBBLICATA | OK | OK |
@@ -27,7 +28,9 @@ Schede nel catalogo: **50** · schede RST: **50** · lacune rilevate: **0**.
 | Christmas Time Is Here | OK | OK | OK | OK | OK | OK | PUBBLICATA | OK | OK |
 | Confirmation | OK | OK | OK | OK | OK | OK | ECCEZIONE | OK | OK |
 | Corcovado (Quiet Nights of Quiet Stars) | OK | OK | OK | OK | OK | OK | PUBBLICATA | OK | OK |
+| Darn That Dream | OK | OK | OK | OK | OK | OK | PUBBLICATA | OK | OK |
 | Days of Wine and Roses | OK | OK | OK | OK | OK | OK | PUBBLICATA | OK | OK |
+| Desafinado | OK | OK | OK | OK | OK | OK | PUBBLICATA | OK | OK |
 | Footprints | OK | OK | OK | OK | OK | OK | PUBBLICATA | OK | OK |
 | Giant Steps | OK | OK | OK | OK | OK | OK | PUBBLICATA | OK | OK |
 | Have You Met Miss Jones? | OK | OK | OK | OK | OK | OK | PUBBLICATA | OK | OK |
@@ -48,11 +51,13 @@ Schede nel catalogo: **50** · schede RST: **50** · lacune rilevate: **0**.
 | Satin Doll | OK | OK | OK | OK | OK | OK | PUBBLICATA | OK | OK |
 | Scrapple from the Apple | OK | OK | OK | OK | OK | OK | ECCEZIONE | OK | OK |
 | So What | OK | OK | OK | OK | OK | OK | PUBBLICATA | OK | OK |
+| Softly, as in a Morning Sunrise | OK | OK | OK | OK | OK | OK | PUBBLICATA | OK | OK |
 | Solar | OK | OK | OK | OK | OK | OK | PUBBLICATA | OK | OK |
 | Some Day My Prince Will Come | OK | OK | OK | OK | OK | OK | PUBBLICATA | OK | OK |
 | Song for My Father | OK | OK | OK | OK | OK | OK | PUBBLICATA | OK | OK |
 | St. Thomas | OK | OK | OK | OK | OK | OK | PUBBLICATA | OK | OK |
 | Stella by Starlight | OK | OK | OK | OK | OK | OK | PUBBLICATA | OK | OK |
+| Straight, No Chaser | OK | OK | OK | OK | OK | OK | PUBBLICATA | OK | OK |
 | Summertime | OK | OK | OK | OK | OK | OK | PUBBLICATA | OK | OK |
 | Take the “A” Train | OK | OK | OK | OK | OK | OK | PUBBLICATA | OK | OK |
 | The Christmas Song | OK | OK | OK | OK | OK | OK | PUBBLICATA | OK | OK |

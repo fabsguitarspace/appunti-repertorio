@@ -1,0 +1,62 @@
+# Griglia ricavata dal foglio musicale locale indicato nel campo versione.
+slug = "desafinado"
+titolo = "Desafinado"
+autori = [{"nome" = "Antônio Carlos Jobim", "ruolo" = "musica"}, {"nome" = "Newton Mendonça", "ruolo" = "testo"}]
+anno = 1958
+origine = "canzone della prima bossa nova, incisa da João Gilberto"
+famiglia = "8-latin-bossa"
+forma = "A1 A2 B C 68"
+livello = 3
+tonalita = "Fa maggiore"
+chiave = "f major"
+feel = "bossa"
+bpm_studio = 72
+bpm_uso = 136
+versione = "The Real Book, vol. 1, 6th ed., pp. 108–109 (PDF pp. 107–108). Ripetizione dell’inizio con due chiuse di otto battute; B di 16, C di 20. Le dominanti con ♭5, ♭9 e ♯9 sono ridotte a settime nella base: G7♭5 alle 3–4, 19–20, 51–52; G7♭9 alle 13–14; D7♭9 alle 8, 24 e 12; A7♭9 alla 10; C7♭9 alle 16 e 48; E7♯9 nella 28. Il C7 finale tra parentesi serve solo al giro successivo."
+
+canto_verificato = false
+tema_audio = true
+
+[[sezioni]]
+nome = "A1"
+battute = ["Fmaj7", "Fmaj7", "G7", "G7", "Gm7", "C7", "Am7b5", "D7", "Gm7", "A7", "D7", "D7", "G7", "G7", "Gbmaj7", "C7"]
+canto = ["C4", "E4", "F4", "Db4", "D4", "F4", "C5", "Eb4", "D4", "Bb4", "F#4", "Eb4", "Ab4", "Ab4", "F4", "Db4"]
+
+[[sezioni]]
+nome = "A2"
+battute = ["Fmaj7", "Fmaj7", "G7", "G7", "Gm7", "C7", "Am7b5", "D7", "Gm7", "Bbm6", "Fmaj7", "Bm7b5 E7", "Amaj7", "Bbdim7", "Bm7", "E7"]
+canto = ["C4", "E4", "F4", "Db4", "D4", "F4", "C5", "Eb4", "C5", "Bb4", "G4", "G4 G4", "E4", "E4", "E4", "E4"]
+
+[[sezioni]]
+nome = "B"
+battute = ["Amaj7", "Bbdim7", "Bm7", "E7", "Amaj7", "F#m7", "Bm7", "E7", "Cmaj7", "C#dim7", "Dm7", "G7", "Gm7", "Ebm6", "G7", "C7"]
+canto = ["E4", "E4", "E4", "E4", "E4", "B4", "E4", "E4", "G4", "G4", "G4", "G4", "Bb4", "C5", "G4", "G4"]
+
+[[sezioni]]
+nome = "C"
+battute = ["Fmaj7", "Fmaj7", "G7", "G7", "Gm7", "C7", "Am7b5", "D7", "Gm7", "Bbm6", "Fmaj7", "Dm7", "G7", "G7", "Bbm7", "Eb7", "G7", "Gm7 C7", "F6", "C7"]
+canto = ["C4", "E4", "F4", "Db4", "D4", "F4", "D5", "Bb4", "C5", "Bb4", "A4", "G4", "F4", "D4", "F4", "C5", "F4", "F4 D#4", "G4", "-"]
+
+[[ascolti]]
+ruolo = "riferimento"
+artista = "João Gilberto"
+versione = "Chega de saudade (Odeon, 1959)"
+compito = "Ascolta come il canto anticipa o ritarda rispetto al pollice della chitarra. Conta il primo ritorno del tema, poi riconosci il nuovo colore nella seconda chiusa."
+
+[[ascolti]]
+ruolo = "chitarra"
+artista = "Stan Getz e Charlie Byrd"
+versione = "Jazz Samba (Verve, 1962)"
+compito = "Mantieni il basso regolare mentre ascolti il fraseggio del sax e gli attacchi della chitarra. Confronta la pulsazione e la forma con quella del foglio."
+youtube = "https://www.youtube.com/watch?v=bp2QFbOtkSM"
+
+[[collegati]]
+slug = "wave"
+motivo = "altro percorso di Jobim in cui le cadenze devono convivere con un ritmo stabile"
+
+[[collegati]]
+slug = "the-girl-from-ipanema"
+motivo = "due brani di bossa con un ponte lontano dal centro iniziale"
+
+[tab_tema]
+battute = ["3:5 3:7 2:5 2:6 2:5", "~ 3:7 3:6 3:7 2:6", "~ 3:6 3:6", "~", "3:7 2:5 2:6 2:8 2:6", "~ 2:5 3:8 2:5 1:8", "~ 3:8 3:8", "~", "3:7 1:8 1:6 1:5 2:8 1:6", "~ 1:5 3:8 2:5 2:7", "~ 1:5 2:7 3:7 3:8", "~", "2:9 2:8 2:6 3:7 2:9", "~ 2:8 2:6 3:7 2:6", "~ 3:6 3:6", "~", "3:5 3:7 2:5 2:6 2:5", "~ 3:7 3:6 3:7 2:6", "~ 3:6 3:6", "~", "3:7 2:5 2:6 2:8 2:6", "~ 2:5 3:8 2:5 1:8", "~ 3:8 3:8", "~", "1:8 1:6 1:5 2:8 1:6", "~ 1:5 2:8 2:6 2:8", "~ 2:6 2:8", "~", "2:5 2:7 2:5 2:7 3:9", "~ 3:7 3:6 3:7 3:9", "~", "~ 3:6 3:9", "~ 2:7 3:9 2:7 3:9", "~ 3:7 3:6 3:7 3:9", "~ 4:9 3:9", "~", "3:9 2:7 2:9 1:5 1:7", "~ 1:5 3:6 3:7 2:5", "~ 2:7 2:5 2:7 2:5", "~ 2:5 2:8", "~ 1:5 2:8 1:5 2:8", "~ 2:6 2:5 2:6", "2:8 3:7 2:8 3:7 2:8", "~ 3:7 2:8 1:5", "1:6 1:5 1:6 1:5 1:8", "~ 1:6 1:5 1:6 2:8", "~", "~", "3:5 3:7 2:5 2:6 2:5", "~ 3:7 3:6 3:7 2:6", "~ 3:6 3:6", "~", "3:7 2:5 2:6 2:8 2:6", "~ 2:5 3:8 2:5 1:10", "~ 1:9 1:8 1:7 2:11", "~ 1:10 2:10", "1:8 2:11 2:10 2:8 2:11", "~ 2:10 2:8 3:10 2:10", "~ 3:9 2:8", "~ 3:7 3:9", "2:6 2:6 2:6 2:6 2:6 2:6", "3:7 3:9 2:6 2:6", "2:6 2:6 2:6 2:6 1:8", "~ 1:6 3:7 3:9", "2:6 2:6 2:6 2:6 2:6 2:6 2:6", "~ 3:9 3:8 3:9 2:8", "~ 2:6 2:6", "-"]

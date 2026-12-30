@@ -48,9 +48,11 @@ Livello 2
 - :doc:`brani/nows-the-time` — blues 12, medium swing
 - :doc:`brani/satin-doll` — AABA 32, medium swing
 - :doc:`brani/scrapple-from-the-apple` — AABA 32, medium swing
+- :doc:`brani/softly-as-in-a-morning-sunrise` — AABA 32, medium swing
 - :doc:`brani/solar` — A 12, medium swing
 - :doc:`brani/someday-my-prince-will-come` — ABAC 32, jazz waltz
 - :doc:`brani/st-thomas` — AABC 16, calypso
+- :doc:`brani/straight-no-chaser` — Blues 12, medium swing
 - :doc:`brani/the-girl-from-ipanema` — AABA 40, bossa
 - :doc:`brani/there-will-never-be-another-you` — ABAC 32, medium swing
 - :doc:`brani/tune-up` — ABAC 32, up swing
@@ -59,10 +61,13 @@ Livello 3
 ---------
 
 - :doc:`brani/alone-together` — AABA′ 44, medium swing
+- :doc:`brani/blue-in-green` — Ciclica 10, ballad
 - :doc:`brani/blues-for-alice` — blues 12, medium swing
 - :doc:`brani/body-and-soul` — AABA 32, ballad
 - :doc:`brani/cherokee` — AABA 64, fast swing
 - :doc:`brani/confirmation` — AABA 32, up swing
+- :doc:`brani/darn-that-dream` — AABA 32, ballad
+- :doc:`brani/desafinado` — A1 A2 B C 68, bossa
 - :doc:`brani/giant-steps` — AB 16, up swing
 - :doc:`brani/have-you-met-miss-jones` — AABA 32, medium swing
 - :doc:`brani/i-got-rhythm` — AABA 32, up swing

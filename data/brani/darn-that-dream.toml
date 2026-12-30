@@ -1,0 +1,64 @@
+# Griglia ricavata dal foglio musicale locale indicato nel campo versione.
+slug = "darn-that-dream"
+titolo = "Darn That Dream"
+autori = [{"nome" = "Jimmy Van Heusen", "ruolo" = "musica"}, {"nome" = "Eddie DeLange", "ruolo" = "testo"}]
+anno = 1939
+origine = "musical Swingin’ the Dream"
+famiglia = "7-ballad"
+forma = "AABA 32"
+livello = 3
+tonalita = "Sol maggiore"
+chiave = "g major"
+feel = "ballad"
+bpm_studio = 54
+bpm_uso = 72
+versione = "The Real Book, vol. 1, 6th ed., p. 99 (PDF p. 98). Conservati i cambi su ogni quarto nella 3 e nella 8; nelle battute con tre accordi la durata è riportata esplicitamente. La G6 conclusiva è tenuta; le prime due chiuse sono distinte."
+
+canto_verificato = false
+tema_audio = true
+
+[[sezioni]]
+nome = "A1"
+battute = ["Gmaj7 Bbm7 Eb7", "Am7 B7", "Em7 Em7/D A7/C# Cm6", "Bm7b5 E7", "Am7 F7", "Bm7 Bbm7", "Am7 D7", "Bm7 E7 Am7 D7"]
+canto = ["D4 Eb4 Eb4", "E4 F4", "G4 B4 G#4 B4", "D5 B4", "B4 C5", "F#4 F4", "D4 F#4", "D4 D4 D4 D4"]
+
+[[sezioni]]
+nome = "A2"
+battute = ["Gmaj7 Bbm7 Eb7", "Am7 B7", "Em7 Em7/D A7/C# Cm6", "Bm7b5 E7", "Am7 F7", "Bm7 Bbm7", "Am7 D7", "G6 Fm7 Bb7"]
+canto = ["D4 Eb4 Eb4", "E4 F4", "G4 B4 G#4 B4", "D5 B4", "B4 C5", "F#4 F4", "D4 B4", "G4 G4 -"]
+
+[[sezioni]]
+nome = "B"
+battute = ["Ebmaj7 Cm7", "Fm7 Bb7", "Gm7 F#m7", "Fm7 Bb7", "Ebmaj7 Cm7", "Am7b5 D7 Gm7", "Am7 D7", "Eb7 D7"]
+canto = ["G4 F4", "C5 Bb4", "D5 C#5", "Bb4 F4", "G4 F4", "G4 A4 Bb4", "D5 D5", "Bb4 B4"]
+movimenti = {"6" = [1, 1, 2]}
+
+[[sezioni]]
+nome = "A3"
+battute = ["Gmaj7 Bbm7 Eb7", "Am7 B7", "Em7 Em7/D A7/C# Cm6", "Bm7b5 E7", "Am7 F7", "Bm7 Bbm7", "Am7 D7", "G6"]
+canto = ["D4 Eb4 Eb4", "E4 F4", "G4 B4 G#4 B4", "D5 B4", "B4 C5", "F#4 F4", "D4 B4", "G4"]
+
+[[ascolti]]
+ruolo = "riferimento"
+artista = "Miles Davis con Kenny Hagood"
+versione = "Birth of the Cool, registrazione del 1950"
+compito = "Canta una frase della voce e segui il basso nella terza battuta; individua il ponte senza affidarti all’arrangiamento dei fiati."
+youtube = "https://www.youtube.com/watch?v=0QiX51dbg0M"
+
+[[ascolti]]
+ruolo = "chitarra"
+artista = "Bill Evans e Jim Hall"
+versione = "Undercurrent (1962)"
+compito = "Ascolta come la chitarra lascia spazio al piano: scegli due battute e prova ad accompagnare con una sola voce interna e il basso."
+youtube = "https://www.youtube.com/watch?v=0mBpd5X-slQ"
+
+[[collegati]]
+slug = "body-and-soul"
+motivo = "due ballad con una deviazione tonale nel ponte e armonia cromatica"
+
+[[collegati]]
+slug = "misty"
+motivo = "confronta le diverse chiuse delle A e i collegamenti cromatici"
+
+[tab_tema]
+battute = ["3:7 2:8 3:8 3:8", "3:9 2:10 3:10 2:7", "2:8 1:7 2:9 2:10 1:7 1:8", "1:10 1:12 1:7", "1:7 1:10 1:8 1:7 2:10 2:8", "2:7 2:10 3:10 3:8", "3:7 2:7", "3:7", "3:7 2:8 3:8 3:8", "3:9 2:10 3:10 2:7", "2:8 1:7 2:9 2:10 1:7 1:8", "1:10 1:12 1:7", "1:7 1:10 1:8 1:7 2:10 2:8", "2:7 2:10 3:10 3:8", "3:7 1:7", "2:8", "2:8 2:8 3:10 3:8", "1:8 1:8 2:11 1:8", "1:10 1:11 1:10 1:9 1:7", "2:11 2:9 3:10", "2:8 2:8 3:10 3:8", "2:8 2:10 2:11 1:8", "1:10 1:10 1:10 1:10 3:7", "1:6 1:7", "3:7 2:8 3:8 3:8", "3:9 2:10 3:10 2:7", "2:8 1:7 2:9 2:10 1:7 1:8", "1:10 1:12 1:7", "1:7 1:10 1:8 1:7 2:10 2:8", "2:7 2:10 3:10 3:8", "3:7 1:7", "2:8"]

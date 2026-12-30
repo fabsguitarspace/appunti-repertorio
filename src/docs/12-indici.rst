@@ -14,6 +14,10 @@ Per forma
 
 - :doc:`brani/solar`
 
+**A1 A2 B C 68**
+
+- :doc:`brani/desafinado`
+
 **AAB 24**
 
 - :doc:`brani/song-for-my-father`
@@ -23,6 +27,7 @@ Per forma
 - :doc:`brani/body-and-soul`
 - :doc:`brani/christmas-time-is-here`
 - :doc:`brani/confirmation`
+- :doc:`brani/darn-that-dream`
 - :doc:`brani/have-you-met-miss-jones`
 - :doc:`brani/honeysuckle-rose`
 - :doc:`brani/i-got-rhythm`
@@ -33,6 +38,7 @@ Per forma
 - :doc:`brani/satin-doll`
 - :doc:`brani/scrapple-from-the-apple`
 - :doc:`brani/so-what`
+- :doc:`brani/softly-as-in-a-morning-sunrise`
 - :doc:`brani/take-the-a-train`
 - :doc:`brani/the-christmas-song`
 - :doc:`brani/round-midnight`
@@ -98,6 +104,14 @@ Per forma
 
 - :doc:`brani/stella-by-starlight`
 
+**Blues 12**
+
+- :doc:`brani/straight-no-chaser`
+
+**Ciclica 10**
+
+- :doc:`brani/blue-in-green`
+
 **blues 12**
 
 - :doc:`brani/billies-bounce`
@@ -130,6 +144,7 @@ Per tonalità
 - :doc:`brani/footprints`
 - :doc:`brani/mr-pc`
 - :doc:`brani/my-funny-valentine`
+- :doc:`brani/softly-as-in-a-morning-sunrise`
 - :doc:`brani/solar`
 
 **Fa maggiore**
@@ -139,6 +154,7 @@ Per tonalità
 - :doc:`brani/christmas-time-is-here`
 - :doc:`brani/confirmation`
 - :doc:`brani/days-of-wine-and-roses`
+- :doc:`brani/desafinado`
 - :doc:`brani/have-you-met-miss-jones`
 - :doc:`brani/honeysuckle-rose`
 - :doc:`brani/nows-the-time`
@@ -186,6 +202,7 @@ Per tonalità
 
 - :doc:`brani/alone-together`
 - :doc:`brani/beautiful-love`
+- :doc:`brani/blue-in-green`
 - :doc:`brani/summertime`
 
 **Re sospeso (modale)**
@@ -204,9 +221,11 @@ Per tonalità
 - :doc:`brani/oleo`
 - :doc:`brani/someday-my-prince-will-come`
 - :doc:`brani/stella-by-starlight`
+- :doc:`brani/straight-no-chaser`
 
 **Sol maggiore**
 
+- :doc:`brani/darn-that-dream`
 - :doc:`brani/just-friends`
 - :doc:`brani/ornithology`
 
@@ -224,7 +243,9 @@ Per tempo e feel
 **ballad**
 
 - :doc:`brani/all-of-you`
+- :doc:`brani/blue-in-green`
 - :doc:`brani/body-and-soul`
+- :doc:`brani/darn-that-dream`
 - :doc:`brani/in-a-sentimental-mood`
 - :doc:`brani/misty`
 - :doc:`brani/my-funny-valentine`
@@ -237,6 +258,7 @@ Per tempo e feel
 - :doc:`brani/black-orpheus`
 - :doc:`brani/blue-bossa`
 - :doc:`brani/corcovado`
+- :doc:`brani/desafinado`
 - :doc:`brani/song-for-my-father`
 - :doc:`brani/the-girl-from-ipanema`
 - :doc:`brani/wave`
@@ -282,7 +304,9 @@ Per tempo e feel
 - :doc:`brani/satin-doll`
 - :doc:`brani/scrapple-from-the-apple`
 - :doc:`brani/so-what`
+- :doc:`brani/softly-as-in-a-morning-sunrise`
 - :doc:`brani/solar`
+- :doc:`brani/straight-no-chaser`
 - :doc:`brani/summertime`
 - :doc:`brani/take-the-a-train`
 - :doc:`brani/there-will-never-be-another-you`
@@ -338,9 +362,11 @@ Per livello
 - :doc:`brani/nows-the-time`
 - :doc:`brani/satin-doll`
 - :doc:`brani/scrapple-from-the-apple`
+- :doc:`brani/softly-as-in-a-morning-sunrise`
 - :doc:`brani/solar`
 - :doc:`brani/someday-my-prince-will-come`
 - :doc:`brani/st-thomas`
+- :doc:`brani/straight-no-chaser`
 - :doc:`brani/the-girl-from-ipanema`
 - :doc:`brani/there-will-never-be-another-you`
 - :doc:`brani/tune-up`
@@ -348,10 +374,13 @@ Per livello
 **Livello 3**
 
 - :doc:`brani/alone-together`
+- :doc:`brani/blue-in-green`
 - :doc:`brani/blues-for-alice`
 - :doc:`brani/body-and-soul`
 - :doc:`brani/cherokee`
 - :doc:`brani/confirmation`
+- :doc:`brani/darn-that-dream`
+- :doc:`brani/desafinado`
 - :doc:`brani/giant-steps`
 - :doc:`brani/have-you-met-miss-jones`
 - :doc:`brani/i-got-rhythm`

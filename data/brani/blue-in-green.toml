@@ -1,0 +1,55 @@
+# Griglia ricavata dal foglio musicale locale indicato nel campo versione.
+slug = "blue-in-green"
+titolo = "Blue in Green"
+autori = [{"nome" = "Miles Davis", "ruolo" = "musica, attribuzione del Real Book"}, {"nome" = "Bill Evans", "ruolo" = "contributo compositivo documentato, attribuzione discussa"}]
+anno = 1959
+origine = "ballad da Kind of Blue"
+famiglia = "10-modale-moderno"
+forma = "Ciclica 10"
+livello = 3
+tonalita = "Re minore"
+chiave = "d minor"
+feel = "ballad"
+bpm_studio = 48
+bpm_uso = 64
+versione = "The Real Book, vol. 1, 6th ed., p. 51 (PDF p. 50): forma circolare di 10 battute in Re minore. Dm7 dura tre quarti alla 3, D♭7♭5 il quarto. La base riduce le dominanti alterate a settime, salvo E7♯5, e B♭maj7♯11 a maj7; D♭7♭5 a D♭7. Coda di quattro battute esterna ai chorus; intro dell’incisione non inclusa."
+
+canto_verificato = false
+tema_audio = true
+
+[[sezioni]]
+nome = "Ciclo"
+battute = ["Gm7", "A7", "Dm7 Db7", "Cm7 F7", "Bbmaj7", "A7", "Dm7", "E7#5", "Am7", "Dm7"]
+canto = ["F5", "C5", "A4 G4", "F4 D5", "E4", "C5", "G4", "C5", "B4", "F5"]
+movimenti = {"3" = [3, 1]}
+
+[[ascolti]]
+ruolo = "riferimento"
+artista = "Miles Davis"
+versione = "Kind of Blue (Columbia, 1959)"
+compito = "Distingui l’introduzione del piano dal primo ciclo. Conta dieci battute, e ascolta come la durata del ciclo può cambiare nelle improvvisazioni."
+youtube = "https://www.youtube.com/watch?v=veDgWww1hIQ"
+
+[[ascolti]]
+ruolo = "riferimento"
+artista = "Bill Evans Trio"
+versione = "Portrait in Jazz, take 3 (Riverside, 1959)"
+compito = "Confronta il tema del piano e il basso con la lettura di Miles. Segna il ritorno da Re minore a Sol minore."
+youtube = "https://www.youtube.com/watch?v=kSXeZrjWrs8"
+
+[[ascolti]]
+ruolo = "chitarra"
+artista = "Ralph Towner e Paolo Fresu"
+versione = "Chiaroscuro (ECM, 2009)"
+compito = "Ascolta la distanza fra gli attacchi di tromba e chitarra; prova a conservare la durata delle note senza riempire i silenzi."
+
+[[collegati]]
+slug = "so-what"
+motivo = "stesso album, ma qui ciclo armonico breve e mobile invece di accordi modali lunghi"
+
+[[collegati]]
+slug = "alone-together"
+motivo = "confronta i diversi modi in cui la tonalità di Re minore può essere suggerita da cadenze, senza dichiararla subito"
+
+[tab_tema]
+battute = ["1:13 1:12", "2:13 2:11", "2:10 3:12", "3:10 1:10", "3:9 4:12 4:11 4:12 3:10 2:10", "2:13 2:10", "3:12 3:10", "2:13 3:13", "2:12 2:10", "1:13"]

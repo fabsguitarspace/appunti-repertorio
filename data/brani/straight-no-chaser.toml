@@ -1,0 +1,50 @@
+# Griglia ricavata dal foglio musicale locale indicato nel campo versione.
+slug = "straight-no-chaser"
+titolo = "Straight, No Chaser"
+autori = [{"nome" = "Thelonious Monk", "ruolo" = "musica"}]
+anno = 1951
+origine = "tema blues strumentale"
+famiglia = "5-blues"
+forma = "Blues 12"
+livello = 2
+tonalita = "Si♭ maggiore"
+chiave = "bf major"
+feel = "medium swing"
+bpm_studio = 80
+bpm_uso = 144
+versione = "The Real Book, vol. 1, 6th ed., p. 386 (PDF p. 385), in Si♭. La griglia segue le sigle del tema: quick change alla 2, anticipo di E♭7 sul quarto movimento della 4, F7 alle 9–10, B♭7 alle 11–12. La coda e l’anacrusi non rientrano nella forma delle basi. La lettura di Miles Davis in Fa è una variante di tonalità."
+
+canto_verificato = false
+tema_audio = true
+tema_levare = 4
+
+[[sezioni]]
+nome = "Blues"
+battute = ["Bb7", "Eb7", "Bb7", "Bb7 Eb7", "Eb7", "Eb7", "Bb7", "Bb7", "F7", "F7", "Bb7", "Bb7"]
+canto = ["Bb4", "Db5", "Bb4", "Db5 Db5", "F4", "-", "F4", "Bb4", "Db5", "A4", "Bb4", "-"]
+movimenti = {"4" = [3, 1]}
+
+[[ascolti]]
+ruolo = "riferimento"
+artista = "Thelonious Monk"
+versione = "Genius of Modern Music, registrazione del 1951"
+compito = "Batti 2 e 4 mentre ascolti la frase: individua dove la stessa idea inizia in punti diversi della battuta. Non interrompere il conteggio nella sesta battuta."
+youtube = "https://www.youtube.com/watch?v=5iiAQGBiWkQ"
+
+[[ascolti]]
+ruolo = "chitarra"
+artista = "Wes Montgomery"
+versione = "Echoes of Indiana Avenue, registrazioni del 1958"
+compito = "Segui l’attacco delle frasi nel solo, identificando le risposte nella seconda e nella terza parte del blues; prova a imitare solo il ritmo."
+
+[[collegati]]
+slug = "blue-monk"
+motivo = "due blues di Monk in Si♭, con diverso uso del cromatismo e delle pause"
+
+[[collegati]]
+slug = "nows-the-time"
+motivo = "confronta il lavoro sul motivo a partire da due blues di dodici battute"
+
+[tab_tema]
+levare = "2:6"
+battute = ["1:6 1:8 1:9 1:10 3:10 2:11 1:8", "1:9 1:10 1:11 1:9 3:10", "2:11 1:8 1:9 1:10 3:10 2:11 1:8", "1:9 1:10 3:10 2:11 1:8 1:9", "3:10 2:11 1:8 1:9 1:10 1:11 1:9", "-", "3:10 2:11 1:8 1:9 1:10 3:10", "2:11 1:8 1:9 1:10 3:10 2:11 1:8", "1:9 1:10 1:11 3:10 3:11 2:8 2:9 2:10", "~ 2:11 1:7 1:8 1:9 1:10 1:11 3:10", "2:11 1:8 1:9 1:10", "-"]

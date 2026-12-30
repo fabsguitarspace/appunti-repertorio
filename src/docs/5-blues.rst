@@ -43,6 +43,10 @@ Brani
      - blues 12
      - Fa maggiore
      - 2
+   * - :doc:`brani/straight-no-chaser`
+     - Blues 12
+     - Si♭ maggiore
+     - 2
 
 .. toctree::
    :hidden:
@@ -53,5 +57,6 @@ Brani
    brani/c-jam-blues
    brani/mr-pc
    brani/nows-the-time
+   brani/straight-no-chaser
 
 .. END brani

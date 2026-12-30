@@ -1,0 +1,62 @@
+# Griglia ricavata dal foglio musicale locale indicato nel campo versione.
+slug = "softly-as-in-a-morning-sunrise"
+titolo = "Softly, as in a Morning Sunrise"
+autori = [{"nome" = "Sigmund Romberg", "ruolo" = "musica"}, {"nome" = "Oscar Hammerstein II", "ruolo" = "testo"}]
+anno = 1928
+origine = "operetta The New Moon"
+famiglia = "6-swing-medium"
+forma = "AABA 32"
+livello = 2
+tonalita = "Do minore"
+chiave = "c minor"
+feel = "medium swing"
+bpm_studio = 80
+bpm_uso = 160
+versione = "Aebersold, vol. 40, p. 14 (PDF p. 17), in Do minore. Le prime sette battute delle A sono comuni, l’ottava prepara la ripresa o il ponte; C–, F– ed E♭ sono realizzati con settime, G7(♯9) e C7(♯9) ridotti a G7 e C7. La coda scritta è esterna al chorus; alla battuta 32 il II–V tra parentesi serve a ripartire."
+
+canto_verificato = false
+tema_audio = true
+
+[[sezioni]]
+nome = "A1"
+battute = ["Cm7", "Dm7b5 G7", "Cm7", "Dm7b5 G7", "Cm7", "Dm7b5 G7", "Cm7", "Dm7b5 G7"]
+canto = ["C5", "F4 G4", "C5", "Eb4 F4", "G4", "G4 Eb4", "C4", "G4 G4"]
+
+[[sezioni]]
+nome = "A2"
+battute = ["Cm7", "Dm7b5 G7", "Cm7", "Dm7b5 G7", "Cm7", "Dm7b5 G7", "Cm7", "Fm7 Bb7"]
+canto = ["C5", "F4 G4", "C5", "Eb4 F4", "G4", "G4 Eb4", "C4", "Eb4 G4"]
+
+[[sezioni]]
+nome = "B"
+battute = ["Ebmaj7", "Ebmaj7", "C7", "C7", "Fm7", "F#dim7", "Dm7b5", "G7"]
+canto = ["Bb4", "Bb4", "Bb4", "E4", "C5", "C5", "D5", "Eb5"]
+
+[[sezioni]]
+nome = "A3"
+battute = ["Cm7", "Dm7b5 G7", "Cm7", "Dm7b5 G7", "Cm7", "Dm7b5 G7", "Cm7", "Dm7b5 G7"]
+canto = ["C5", "F4 G4", "C5", "Eb4 F4", "G4", "G4 Eb4", "C4", "C4 -"]
+
+[[ascolti]]
+ruolo = "riferimento"
+artista = "Sonny Rollins"
+versione = "A Night at the Village Vanguard (Blue Note, 1957)"
+compito = "Segui il contrabbasso senza aspettare accordi espliciti dal pianoforte. Conta due A e ascolta il cambio di colore all’inizio del ponte."
+youtube = "https://www.youtube.com/watch?v=rzYiJ4MfXkg"
+
+[[ascolti]]
+ruolo = "chitarra"
+artista = "John Scofield"
+versione = "Live (Enja, 1977)"
+compito = "Nel chorus individua una frase che lascia spazio e una che attraversa il cambio di armonia; riprova il ritmo, senza imitare tutte le note."
+
+[[collegati]]
+slug = "beautiful-love"
+motivo = "confronta il II–V minore e il passaggio al relativo maggiore, in due forme differenti"
+
+[[collegati]]
+slug = "autumn-leaves"
+motivo = "ritrova le due famiglie di cadenze ma in una forma AABA"
+
+[tab_tema]
+battute = ["1:8 2:8", "2:6 2:8 2:6 2:8 2:6", "1:8 3:8", "3:8 2:6 3:8 2:6 3:8", "2:8 3:5", "2:8 2:9 2:8 3:8 3:7", "4:10", "2:8", "1:8 2:8", "3:10 2:8 3:10 2:8 3:10", "1:8 3:8", "3:8 3:10 3:8 3:10 3:8", "2:8 4:10", "2:8 2:9 2:8 3:8 3:7", "4:10", "3:8 3:10 2:8 2:9 2:11", "2:11 3:8", "2:11 1:8 2:11 1:8 2:11", "2:11 3:9", "~ 3:9 3:10 2:8 2:9 2:11", "1:8 3:10", "1:8 1:10 1:8 1:10 1:8", "1:10 1:10", "1:11 1:11 1:10 1:8", "1:8 2:8", "3:10 2:8 3:10 2:8 3:10", "1:8 3:8", "3:8 3:10 3:8 3:10 3:8", "2:8 4:10", "2:8 2:9 2:8 3:8 3:7", "4:10", "~"]

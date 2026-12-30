@@ -31,6 +31,10 @@ Brani
      - ABAC 36
      - Do maggiore
      - 2
+   * - :doc:`brani/desafinado`
+     - A1 A2 B C 68
+     - Fa maggiore
+     - 3
    * - :doc:`brani/song-for-my-father`
      - AAB 24
      - Fa minore
@@ -54,6 +58,7 @@ Brani
    brani/black-orpheus
    brani/blue-bossa
    brani/corcovado
+   brani/desafinado
    brani/song-for-my-father
    brani/st-thomas
    brani/the-girl-from-ipanema

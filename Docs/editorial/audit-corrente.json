@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "summary": {
-    "catalog_entries": 50,
-    "sheets_found": 50,
+    "catalog_entries": 55,
+    "sheets_found": 55,
     "findings_total": 0,
     "findings_by_priority": {
       "P1": 0,
@@ -274,6 +274,35 @@
       }
     },
     {
+      "slug": "blue-in-green",
+      "title": "Blue in Green",
+      "family": "10-modale-moderno",
+      "difficulty_level": 3,
+      "criteria": {
+        "struttura": "conforme",
+        "contenuti_narrativi": "conforme",
+        "fonti_storia": "conforme",
+        "ascolti": "conforme",
+        "rimando_teoria": "conforme",
+        "rimando_pratica": "conforme",
+        "chord_melody": "partitura pubblicata",
+        "risorse": "conforme",
+        "brani_collegati": "conforme"
+      },
+      "evidence": {
+        "historical_source_links": 2,
+        "reference_listenings": 2,
+        "guitar_listenings": 1,
+        "theory_links": 1,
+        "practice_links": 3,
+        "related_titles": 2,
+        "notes": {
+          "rimando_teoria": "1 rimando/i rilevato/i",
+          "rimando_pratica": "3 rimando/i rilevato/i"
+        }
+      }
+    },
+    {
       "slug": "blue-monk",
       "title": "Blue Monk",
       "family": "5-blues",
@@ -508,6 +537,35 @@
       }
     },
     {
+      "slug": "darn-that-dream",
+      "title": "Darn That Dream",
+      "family": "7-ballad",
+      "difficulty_level": 3,
+      "criteria": {
+        "struttura": "conforme",
+        "contenuti_narrativi": "conforme",
+        "fonti_storia": "conforme",
+        "ascolti": "conforme",
+        "rimando_teoria": "conforme",
+        "rimando_pratica": "conforme",
+        "chord_melody": "partitura pubblicata",
+        "risorse": "conforme",
+        "brani_collegati": "conforme"
+      },
+      "evidence": {
+        "historical_source_links": 1,
+        "reference_listenings": 1,
+        "guitar_listenings": 1,
+        "theory_links": 1,
+        "practice_links": 3,
+        "related_titles": 2,
+        "notes": {
+          "rimando_teoria": "1 rimando/i rilevato/i",
+          "rimando_pratica": "3 rimando/i rilevato/i"
+        }
+      }
+    },
+    {
       "slug": "days-of-wine-and-roses",
       "title": "Days of Wine and Roses",
       "family": "6-swing-medium",
@@ -533,6 +591,35 @@
         "notes": {
           "rimando_teoria": "3 rimando/i rilevato/i",
           "rimando_pratica": "4 rimando/i rilevato/i"
+        }
+      }
+    },
+    {
+      "slug": "desafinado",
+      "title": "Desafinado",
+      "family": "8-latin-bossa",
+      "difficulty_level": 3,
+      "criteria": {
+        "struttura": "conforme",
+        "contenuti_narrativi": "conforme",
+        "fonti_storia": "conforme",
+        "ascolti": "conforme",
+        "rimando_teoria": "conforme",
+        "rimando_pratica": "conforme",
+        "chord_melody": "partitura pubblicata",
+        "risorse": "conforme",
+        "brani_collegati": "conforme"
+      },
+      "evidence": {
+        "historical_source_links": 2,
+        "reference_listenings": 1,
+        "guitar_listenings": 1,
+        "theory_links": 1,
+        "practice_links": 3,
+        "related_titles": 2,
+        "notes": {
+          "rimando_teoria": "1 rimando/i rilevato/i",
+          "rimando_pratica": "3 rimando/i rilevato/i"
         }
       }
     },
@@ -1121,6 +1208,35 @@
       }
     },
     {
+      "slug": "softly-as-in-a-morning-sunrise",
+      "title": "Softly, as in a Morning Sunrise",
+      "family": "6-swing-medium",
+      "difficulty_level": 2,
+      "criteria": {
+        "struttura": "conforme",
+        "contenuti_narrativi": "conforme",
+        "fonti_storia": "conforme",
+        "ascolti": "conforme",
+        "rimando_teoria": "conforme",
+        "rimando_pratica": "conforme",
+        "chord_melody": "partitura pubblicata",
+        "risorse": "conforme",
+        "brani_collegati": "conforme"
+      },
+      "evidence": {
+        "historical_source_links": 2,
+        "reference_listenings": 1,
+        "guitar_listenings": 1,
+        "theory_links": 1,
+        "practice_links": 3,
+        "related_titles": 2,
+        "notes": {
+          "rimando_teoria": "1 rimando/i rilevato/i",
+          "rimando_pratica": "3 rimando/i rilevato/i"
+        }
+      }
+    },
+    {
       "slug": "solar",
       "title": "Solar",
       "family": "6-swing-medium",
@@ -1261,6 +1377,35 @@
         "related_titles": 3,
         "notes": {
           "rimando_teoria": "2 rimando/i rilevato/i",
+          "rimando_pratica": "3 rimando/i rilevato/i"
+        }
+      }
+    },
+    {
+      "slug": "straight-no-chaser",
+      "title": "Straight, No Chaser",
+      "family": "5-blues",
+      "difficulty_level": 2,
+      "criteria": {
+        "struttura": "conforme",
+        "contenuti_narrativi": "conforme",
+        "fonti_storia": "conforme",
+        "ascolti": "conforme",
+        "rimando_teoria": "conforme",
+        "rimando_pratica": "conforme",
+        "chord_melody": "partitura pubblicata",
+        "risorse": "conforme",
+        "brani_collegati": "conforme"
+      },
+      "evidence": {
+        "historical_source_links": 1,
+        "reference_listenings": 1,
+        "guitar_listenings": 1,
+        "theory_links": 1,
+        "practice_links": 3,
+        "related_titles": 2,
+        "notes": {
+          "rimando_teoria": "1 rimando/i rilevato/i",
           "rimando_pratica": "3 rimando/i rilevato/i"
         }
       }

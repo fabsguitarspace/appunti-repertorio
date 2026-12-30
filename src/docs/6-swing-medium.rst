@@ -63,6 +63,10 @@ Brani
      - AABA 32
      - Do maggiore
      - 2
+   * - :doc:`brani/softly-as-in-a-morning-sunrise`
+     - AABA 32
+     - Do minore
+     - 2
    * - :doc:`brani/solar`
      - A 12
      - Do minore
@@ -98,6 +102,7 @@ Brani
    brani/just-friends
    brani/on-green-dolphin-street
    brani/satin-doll
+   brani/softly-as-in-a-morning-sunrise
    brani/solar
    brani/someday-my-prince-will-come
    brani/summertime

@@ -31,6 +31,10 @@ Brani
      - AABA 32
      - Fa maggiore
      - 2
+   * - :doc:`brani/darn-that-dream`
+     - AABA 32
+     - Sol maggiore
+     - 3
    * - :doc:`brani/in-a-sentimental-mood`
      - AABA 32
      - Fa maggiore (Re minore)
@@ -62,6 +66,7 @@ Brani
    brani/all-of-you
    brani/body-and-soul
    brani/christmas-time-is-here
+   brani/darn-that-dream
    brani/in-a-sentimental-mood
    brani/misty
    brani/my-funny-valentine

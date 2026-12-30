@@ -10,6 +10,11 @@ Qui trovi che cosa è stato aggiunto o cambiato in ogni versione degli Appunti d
 
 Il volume è in costruzione: le schede crescono un brano alla volta.
 
+30 dicembre 2026
+~~~~~~~~~~~~~~~~
+
+- Cinque nuove schede: :doc:`Softly, as in a Morning Sunrise <brani/softly-as-in-a-morning-sunrise>`, :doc:`Darn That Dream <brani/darn-that-dream>`, :doc:`Desafinado <brani/desafinado>`, :doc:`Straight, No Chaser <brani/straight-no-chaser>` e :doc:`Blue in Green <brani/blue-in-green>`. Analisi della forma e dell'armonia, ascolti guidati, esercizi, griglie, shell, note guida, basi e temi con TAB a due velocità. Le trascrizioni e le note al canto derivano dai fogli musicali citati nelle singole schede; resta da verificare a orecchio la corrispondenza con le incisioni.
+
 26 dicembre 2026
 ~~~~~~~~~~~~~~~~
 

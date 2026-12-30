@@ -19,6 +19,10 @@ Brani
      - Forma
      - Tonalità
      - Livello
+   * - :doc:`brani/blue-in-green`
+     - Ciclica 10
+     - Re minore
+     - 3
    * - :doc:`brani/footprints`
      - blues 24
      - Do minore
@@ -39,6 +43,7 @@ Brani
 .. toctree::
    :hidden:
 
+   brani/blue-in-green
    brani/footprints
    brani/giant-steps
    brani/maiden-voyage
